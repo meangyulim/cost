@@ -1,6 +1,6 @@
 {
   "report_id": "kr-pre-2026-11-30",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-11-30T08:30:11+09:00",
   "queued_at_utc": "2026-11-29T23:30:11Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-11-30/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "[장전 11/30] 美 단축장 반도체 +4.69%, NXT 하이닉스 +3.78%·삼성 +1.95%. 증안펀드 10.76조 납입 결정, 오늘 금융위 긴급회의. 야간선물 +0.38%로 약해 갭 상승이 종가까지 버티는지와 외국인 매수를 본다.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-11-30T08:30:27+09:00",
+  "attempted_at_utc": "2026-11-29T23:30:27Z",
+  "workflow_run_id": 46323668354
 }
