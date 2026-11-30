@@ -1,6 +1,6 @@
 {
   "report_id": "us-pre-2026-11-30",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-11-30T23:07:09+09:00",
   "queued_at_utc": "2026-11-30T14:07:09Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-11-30/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 46435181049,
   "deployment_conclusion": "success",
   "kakao_summary": "미국 장전: 11/27 나스닥 +2.31%·반도체 +4.69% 마감. 오늘 나스닥100 선물 +0.69%. 엔비디아 장전 −2.32%(12/3 청문회), 테슬라 +3.29%(스페이스X 결합 보도). 12/1 마벨 실적, 12/4 고용.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-11-30T23:07:18+09:00",
   "attempted_at_utc": "2026-11-30T14:07:18Z",
-  "workflow_run_id": 46435417537
+  "workflow_run_id": 46435417537,
+  "message_length": 192,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-11-30T23:07:22+09:00",
+  "result_recorded_at_utc": "2026-11-30T14:07:22Z"
 }
