@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-pre-2026-11-30",
+  "latest_id": "us-close-2026-11-30",
   "reports": [
+    {
+      "id": "us-close-2026-11-30",
+      "is_test": false,
+      "market": "US",
+      "session": "close",
+      "market_date": "2026-11-30",
+      "title": "11월 30일 미국장 마감 브리핑",
+      "summary": "나스닥 +1.45%, 반도체 +2.74%… 보안주 10% 안팎 급등, 방어주 약세",
+      "as_of": "2026-12-01T06:00:00+09:00",
+      "queried_at": "2026-12-01T06:18:23+09:00",
+      "path": "reports/us-close-2026-11-30/"
+    },
     {
       "id": "us-pre-2026-11-30",
       "is_test": false,

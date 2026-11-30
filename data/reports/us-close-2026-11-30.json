@@ -1,0 +1,1012 @@
+{
+  "id": "us-close-2026-11-30",
+  "title": "11월 30일 미국장 마감 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-11-30 09:30~16:00 EST 정규장(2026-11-30 23:30 ~ 12-01 06:00 KST)",
+  "market_date": "2026-11-30",
+  "session": "close",
+  "as_of": "2026-12-01T06:00:00+09:00",
+  "queried_at": "2026-12-01T06:18:23+09:00",
+  "is_test": false,
+  "summary": "나스닥 +1.45%, 반도체 +2.74%… 보안주 10% 안팎 급등, 방어주 약세",
+  "summary_detail": "11/30 정규장 S&P500 7,344.73(+0.65%), 나스닥 24,479.21(+1.45%), 다우 50,823.73(+0.10%), 필라델피아 반도체 9,438.71(+2.74%)로 마감했다(잠정). 팰로앨토 +10.14%, 크라우드스트라이크 +8.31% 등 보안주와 마이크론 +6.73%, 시게이트 +10.58% 등 메모리·저장장치가 강했다. 앤트로픽 +15.86%, 서밋 +92.00%. 필수소비재 XLP −1.64%. 11월 월간은 나스닥 −3.8%, S&P −3.1%(CNBC). VIX 22.13, 10년물 4.923%.",
+  "interpretation": "지난주 반등이 정상 거래일인 월말에도 이어졌고, 반도체에서 보안 소프트웨어로 넓어졌다. 방어주가 빠진 것은 돈이 성장주로 옮겨 간 장면으로 보이지만 거래 주체 자료로 확인한 것은 아니다. 11월 전체로는 하락이며, 이번 주 엔비디아 의회 면담·마벨 실적·고용보고서가 반등의 지속을 시험한다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "7,344.73",
+      "unit": "pt",
+      "delta": "+47.24",
+      "percent": "+0.65",
+      "direction": "up",
+      "source": "yf_gspc",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-01T06:00:00+09:00",
+      "session": "2026-11-30 정규장 종가(16:00 EST = 12/1 06:00 KST) · 11/27 조기 폐장 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 11월 월간 −3.1%(CNBC)",
+      "range": {
+        "open": "7,328.27",
+        "high": "7,372.70",
+        "low": "7,304.94",
+        "prev_close": "7,297.49"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "24,479.21",
+      "unit": "pt",
+      "delta": "+349.71",
+      "percent": "+1.45",
+      "direction": "up",
+      "source": "yf_ixic",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-01T06:00:00+09:00",
+      "session": "2026-11-30 정규장 종가(16:00 EST = 12/1 06:00 KST) · 11/27 조기 폐장 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 11월 월간 −3.8%(CNBC)",
+      "range": {
+        "open": "24,263.16",
+        "high": "24,573.59",
+        "low": "24,238.25",
+        "prev_close": "24,129.50"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "50,823.73",
+      "unit": "pt",
+      "delta": "+48.79",
+      "percent": "+0.10",
+      "direction": "up",
+      "source": "yf_dji",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-01T06:00:00+09:00",
+      "session": "2026-11-30 정규장 종가(16:00 EST = 12/1 06:00 KST) · 11/27 조기 폐장 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 11월 월간 −1.8%(CNBC) · 시가보다 낮게 마감",
+      "range": {
+        "open": "51,012.51",
+        "high": "51,073.18",
+        "low": "50,754.22",
+        "prev_close": "50,774.94"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,751.26",
+      "unit": "pt",
+      "delta": "+0.96",
+      "percent": "+0.04",
+      "direction": "up",
+      "source": "yf_rut",
+      "additional_sources": [],
+      "as_of": "2026-12-01T06:00:00+09:00",
+      "session": "2026-11-30 정규장 종가(16:00 EST = 12/1 06:00 KST) · 11/27 조기 폐장 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "range": {
+        "open": "2,756.03",
+        "high": "2,765.75",
+        "low": "2,738.27",
+        "prev_close": "2,750.30"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "9,438.71",
+      "unit": "pt",
+      "delta": "+252.00",
+      "percent": "+2.74",
+      "direction": "up",
+      "source": "yf_sox",
+      "additional_sources": [],
+      "as_of": "2026-12-01T06:00:00+09:00",
+      "session": "2026-11-30 정규장 종가(16:00 EST = 12/1 06:00 KST) · 11/27 조기 폐장 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 이틀 연속 상승",
+      "range": {
+        "open": "9,346.04",
+        "high": "9,569.36",
+        "low": "9,321.94",
+        "prev_close": "9,186.71"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "22.13",
+      "unit": "pt",
+      "delta": "−1.68",
+      "percent": "−7.06",
+      "direction": "down",
+      "source": "yf_vix",
+      "additional_sources": [],
+      "as_of": "2026-12-01T06:03:00+09:00",
+      "session": "2026-11-30 16:03 EST(12/1 06:03 KST) Yahoo 값 · 11/27 값 23.81 기준 · 잠정",
+      "range": {
+        "open": "23.26",
+        "high": "24.08",
+        "low": "21.49",
+        "prev_close": "23.81"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "11월 마지막 날, 기술주 주도 상승",
+      "fact": "11/30 정규장에서 S&P500 7,344.73(+47.24, +0.65%), 나스닥 24,479.21(+349.71, +1.45%), 다우 50,823.73(+48.79, +0.10%), 러셀2000 2,751.26(+0.04%)으로 마감했다(Yahoo 잠정, CNBC 종가 표기와 일치). 다우는 시가 51,012.51보다 낮게 끝났다. CNBC는 11월 한 달 나스닥 −3.8%, S&P500 −3.1%, 다우 −1.8%로 세 지수 모두 월중 조정 영역에 들어갔다고 전했다. 미 원유는 11월 약 21% 내려 2020년 3월 이후 최대 월간 하락이었다(CNBC).",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "yf_gspc",
+        "yf_ixic",
+        "yf_dji",
+        "yf_rut"
+      ]
+    },
+    {
+      "title": "보안주 급등: 팰로앨토 +10.14%",
+      "fact": "팰로앨토 403.96USD(+10.14%), 클라우드플레어 331.55USD(+11.71%), 크라우드스트라이크 235.24USD(+8.31%), 지스케일러 260.46USD(+8.76%)로 마감했다(Yahoo). CNBC는 보안주 랠리로 옥타 +6%, BUG ETF +4%를 함께 전했다(정오 무렵). 크라우드스트라이크는 11/23 지스케일러를 1주당 1.135주 교환의 전량 주식 방식(기업가치 약 439억USD, 11/20 기준 주당 약 260.41USD·프리미엄 약 34%)으로 인수한다고 발표했다(SEC 8-K). 이날 보안주 전체 상승의 개별 원인은 이번 실행에서 확인하지 못했다.",
+      "source": "cnbc_movers",
+      "additional_sources": [
+        "sec_zs",
+        "yf_panw",
+        "yf_net",
+        "yf_crwd",
+        "yf_zs"
+      ]
+    },
+    {
+      "title": "반도체 +2.74%, 메모리·저장장치 이틀째 강세",
+      "fact": "필라델피아 반도체지수는 9,438.71(+252.00, +2.74%)로 마감했다. 마이크론 690.46USD(+6.73%), 웨스턴디지털 321.63USD(+10.11%), 시게이트 563.59USD(+10.58%), 마벨 144.93USD(+3.12%)다(Yahoo). CNBC는 아시아장에서 SK하이닉스 +8.83%, 삼성전자 +5.03%였다고 전했다. 엔비디아는 시가 147.32USD(−2.11%), 저가 146.88USD(−2.40%) 뒤 152.55USD(+1.37%)로 끝났다.",
+      "source": "yf_sox",
+      "additional_sources": [
+        "cnbc_live",
+        "yf_mu",
+        "yf_wdc",
+        "yf_stx",
+        "yf_mrvl",
+        "yf_nvda"
+      ]
+    },
+    {
+      "title": "앤트로픽 +15.86%, ‘속도 제한’ 계획",
+      "fact": "앤트로픽은 106.45USD(+14.57, +15.86%)로 마감했다(Yahoo). CNBC는 CEO가 새 프런티어 모델을 더 강한 AI 개발에 쓰기 전 14일 대기 기간을 두는 ‘속도 제한’ 계획을 발표한 뒤 올랐다고 전했다. CNBC는 상장 직후 고점 약 115USD보다는 아직 낮다고 썼다.",
+      "source": "cnbc_movers",
+      "additional_sources": [
+        "cnbc_live",
+        "yf_ant"
+      ]
+    },
+    {
+      "title": "엔비디아, 이번 주 의회 출석",
+      "fact": "알자지라(11/17)에 따르면 11/12 CEO에서 물러난 젠슨 황은 12/1 여러 하원 위원회의 녹취 면담에 응하기로 했고, 엔비디아 법무책임자 팀 티터는 12/2 출석한다. CNBC는 이번 주 출석이 '험악할 수 있다'는 CIBC 시각을 전했다. 엔비디아는 이날 +1.37%, 지난주 약 20% 반등(CNBC)했다.",
+      "source": "aljazeera_huang",
+      "additional_sources": [
+        "cnbc_live",
+        "yf_nvda"
+      ]
+    },
+    {
+      "title": "서밋 +92.00%, 폐암 3상 결과",
+      "fact": "서밋 테라퓨틱스는 20.41USD(+9.78, +92.00%)로 마감했다(Yahoo, 시가 17.12USD). 회사 11/30 발표를 인용한 Pharmacally 기사에 따르면 HARMONi-3 편평 코호트에서 이보네시맙+항암제는 펨브롤리주맙(키트루다)+항암제 대비 PFS 위험비 0.70, 중앙 PFS 4.0개월 개선을 보였다. 중간 전체 생존은 유리한 경향(수치 미공개)이고, 중대한 치료 관련 이상반응은 30.6% vs 23.1%다. 회사는 FDA 등과 논의할 계획이다.",
+      "source": "pharmacally_smmt",
+      "additional_sources": [
+        "cnbc_movers",
+        "yf_smmt"
+      ]
+    },
+    {
+      "title": "방어주·소매주 약세",
+      "fact": "필수소비재 ETF(XLP)는 91.16USD(−1.64%), 월마트 130.03USD(−2.33%)였다(Yahoo). CNBC는 방어주에서 기술주로 돈이 옮겨 가며 필수소비재가 S&P500 업종 중 가장 약했고, 블랙프라이데이 뒤 배스앤바디웍스·딕스가 7% 넘게 내렸다고 전했다. 어도비 집계 블랙프라이데이 온라인 지출은 131억USD(+11.1%), 사이버먼데이 전망은 152억~157억USD다(CNBC).",
+      "source": "cnbc_movers",
+      "additional_sources": [
+        "cnbc_live",
+        "yf_xlp",
+        "yf_wmt"
+      ]
+    },
+    {
+      "title": "테슬라 +3.43%, 스페이스X 합병 보도",
+      "fact": "테슬라는 413.73USD(+13.73, +3.43%)로 마감했다(Yahoo). CNBC는 WSJ가 테슬라와 스페이스X가 전량 주식 합병에 가까워졌다고 보도했다고 전했다. 회사 발표는 이번 실행에서 확인하지 못했다.",
+      "source": "cnbc_movers",
+      "additional_sources": [
+        "cnbc_live",
+        "yf_tsla"
+      ]
+    },
+    {
+      "title": "금리 인상은 이미 가격에, VIX 22.13",
+      "fact": "미 10년물 금리는 4.923%로 11/27(4.936%)보다 1.3bp 낮다(Yahoo 14:59 EST 값). CNBC는 12/9 0.25%p 인상이 대부분 반영됐다는 CIBC 시각과 금요일 고용(예상 8.6만 명)을 전했다. VIX는 16:03 EST 기준 22.13으로 11/27(23.81)보다 1.68포인트 낮다(Yahoo).",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "yf_tnx",
+        "yf_vix",
+        "bls"
+      ]
+    },
+    {
+      "title": "11/27 기준 배경: 반도체 20일 SPY 대비 −16.39%p",
+      "fact": "11/27 일별 자료(11/30 움직임 미반영, 11/30 자료는 아직 제공되지 않음) 기준 SPY 20거래일 −5.33%, QQQ −9.00%, DIA −2.89%, IWM −3.60%로 넷 다 20·60일 평균 아래 하락 추세 조건이었다(ETF 대용치이며 지수 값 아님). 11/27 거래량은 직전 5거래일 평균의 0.41~0.46배로 얇았다. 업종 ETF의 20거래일 SPY 대비 상대 수익률은 커뮤니케이션 +11.53%p, 필수소비재 +10.44%p, 경기소비재 +8.58%p가 앞섰고 반도체(SOXX) −16.39%p, 정보기술 −9.81%p, 에너지 −4.91%p가 가장 약했다. 관찰 종목 20거래일 가격수익률은 마벨 −35.63%, 서밋 −34.38%, 마이크론 −30.75%, 엔비디아 −29.57%, 크라우드스트라이크 −16.83%, 팰로앨토 −3.63%, 지스케일러 −3.36%다. OTC 제외 전체 증권(ETF·우선주 등 포함) 중 11/27 상승 비율은 76.82%다. 분할 보정 가격수익률이며 거래량은 순매수를 뜻하지 않는다.",
+      "source": "massive_run",
+      "additional_sources": []
+    }
+  ],
+  "stocks": [
+    {
+      "name": "팰로앨토 네트웍스",
+      "ticker": "PANW",
+      "price": "403.96",
+      "currency": "USD",
+      "delta": "+37.20",
+      "percent": "+10.14",
+      "direction": "up",
+      "source": "yf_panw",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-01T06:00:00+09:00",
+      "session": "2026-11-30 정규장 종가(16:00 EST = 12/1 06:00 KST) · 11/27 조기 폐장 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 시가 379.01USD(+3.34%) · 고가 411.85USD",
+      "reason": "보안주가 함께 급등했다. CNBC는 팰로앨토 +11%(정오), 클라우드플레어 약 +10%, 옥타 +6%를 전했다. 이날 팰로앨토만의 개별 발표는 이번 실행에서 확인하지 못했다.",
+      "watch": "개별 재료 없이 오른 업종 랠리가 다음 날에도 400USD 위에서 유지되는지 본다.",
+      "reason_sources": [
+        "cnbc_movers",
+        "yf_net"
+      ],
+      "range": {
+        "open": "379.01",
+        "high": "411.85",
+        "low": "378.01",
+        "prev_close": "366.76"
+      }
+    },
+    {
+      "name": "크라우드스트라이크",
+      "ticker": "CRWD",
+      "price": "235.24",
+      "currency": "USD",
+      "delta": "+18.04",
+      "percent": "+8.31",
+      "direction": "up",
+      "source": "yf_crwd",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-01T06:00:00+09:00",
+      "session": "2026-11-30 정규장 종가(16:00 EST = 12/1 06:00 KST) · 11/27 조기 폐장 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 고가 236.07USD 부근 마감",
+      "reason": "11/23 발표한 지스케일러 전량 주식 인수(기업가치 약 439억USD)를 안고 보안주 랠리에 올라탔다. 인수 비용이 주식이라 크라우드스트라이크 주가가 곧 인수 가격이다.",
+      "watch": "지스케일러 주주 승인·규제 심사 일정과 보안주 랠리 지속을 본다.",
+      "reason_sources": [
+        "sec_zs",
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "222.40",
+        "high": "236.07",
+        "low": "221.01",
+        "prev_close": "217.20"
+      }
+    },
+    {
+      "name": "지스케일러",
+      "ticker": "ZS",
+      "price": "260.46",
+      "currency": "USD",
+      "delta": "+20.97",
+      "percent": "+8.76",
+      "direction": "up",
+      "source": "yf_zs",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-01T06:00:00+09:00",
+      "session": "2026-11-30 정규장 종가(16:00 EST = 12/1 06:00 KST) · 11/27 조기 폐장 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 교환비율 1.135 × CRWD 235.24 = 약 267.0USD 대비 약 2.4% 낮음(직접 계산)",
+      "reason": "인수 대가가 크라우드스트라이크 1.135주라 CRWD와 함께 움직였다. 종가 260.46USD는 오늘 CRWD 종가 기준 교환가치(약 267.0USD)보다 약 2.4% 낮다(직접 계산).",
+      "watch": "교환가치와의 차이가 줄어드는지(거래 완료 기대)를 본다.",
+      "reason_sources": [
+        "sec_zs",
+        "cnbc_movers",
+        "yf_crwd"
+      ],
+      "range": {
+        "open": "244.73",
+        "high": "261.52",
+        "low": "244.50",
+        "prev_close": "239.49"
+      }
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "690.46",
+      "currency": "USD",
+      "delta": "+43.51",
+      "percent": "+6.73",
+      "direction": "up",
+      "source": "yf_mu",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-01T06:00:00+09:00",
+      "session": "2026-11-30 정규장 종가(16:00 EST = 12/1 06:00 KST) · 11/27 조기 폐장 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 장중 고가 703.50USD · 저가도 전일 종가 위(+3.54%)",
+      "reason": "메모리 반등이 이틀째 이어졌다. 같은 날 아시아장에서 SK하이닉스 +8.83%, 삼성전자 +5.03%였고(CNBC), 미국에서는 웨스턴디지털 +10.11%, 시게이트 +10.58%가 더 크게 올랐다.",
+      "watch": "12/1 한국장 메모리주가 이틀 연속 강세를 이어받는지, 700USD 부근 고가를 넘는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "yf_wdc",
+        "yf_stx"
+      ],
+      "range": {
+        "open": "674.75",
+        "high": "703.50",
+        "low": "669.84",
+        "prev_close": "646.95"
+      }
+    },
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "152.55",
+      "currency": "USD",
+      "delta": "+2.06",
+      "percent": "+1.37",
+      "direction": "up",
+      "source": "yf_nvda",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-01T06:00:00+09:00",
+      "session": "2026-11-30 정규장 종가(16:00 EST = 12/1 06:00 KST) · 11/27 조기 폐장 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 시가 147.32USD(−2.11%) · 장중 저가 146.88USD(−2.40%)",
+      "reason": "장 초반 −2.40%까지 밀렸다가 +1.37%로 끝났다. 젠슨 황 전 CEO가 12/1 하원 위원회 비공개 녹취 면담, 법무책임자가 12/2 출석한다(알자지라). 반도체지수(+2.74%)보다는 덜 올랐다.",
+      "watch": "12/1~2 의회 면담 내용 보도와 146.88USD 저가 지지를 본다.",
+      "reason_sources": [
+        "aljazeera_huang",
+        "cnbc_live",
+        "yf_sox"
+      ],
+      "range": {
+        "open": "147.32",
+        "high": "153.47",
+        "low": "146.88",
+        "prev_close": "150.49"
+      }
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "106.45",
+      "currency": "USD",
+      "delta": "+14.57",
+      "percent": "+15.86",
+      "direction": "up",
+      "source": "yf_ant",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-01T06:00:00+09:00",
+      "session": "2026-11-30 정규장 종가(16:00 EST = 12/1 06:00 KST) · 11/27 조기 폐장 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 시가 96.62USD(+5.16%) · 고가 108.99USD",
+      "reason": "CEO가 새 프런티어 모델을 더 강한 AI 개발에 쓰기 전 14일 대기 기간을 두는 ‘속도 제한’ 계획을 밝힌 뒤 올랐다(CNBC). CNBC는 상장 직후 고점(약 115USD)보다는 아직 낮다고 전했다.",
+      "watch": "상장 초기 종목이라 변동이 크다. 115USD 부근 고점 접근과 거래 지속을 본다.",
+      "reason_sources": [
+        "cnbc_movers",
+        "cnbc_live"
+      ],
+      "range": {
+        "open": "96.62",
+        "high": "108.99",
+        "low": "95.66",
+        "prev_close": "91.88"
+      }
+    },
+    {
+      "name": "서밋 테라퓨틱스",
+      "ticker": "SMMT",
+      "price": "20.41",
+      "currency": "USD",
+      "delta": "+9.78",
+      "percent": "+92.00",
+      "direction": "up",
+      "source": "yf_smmt",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-01T06:00:00+09:00",
+      "session": "2026-11-30 정규장 종가(16:00 EST = 12/1 06:00 KST) · 11/27 조기 폐장 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 시가 17.12USD(+61.05%) · 고가 20.60USD",
+      "reason": "폐암 3상(HARMONi-3 편평 코호트)에서 이보네시맙+항암제가 키트루다+항암제보다 진행·사망 위험을 30% 낮췄다(위험비 0.70). 다만 중대한 치료 관련 이상반응은 30.6% vs 23.1%로 더 많았고 전체 생존은 중간 경향만 나왔다.",
+      "watch": "규제기관 논의 결과와 회사 원문 자료(군별 중앙 PFS)를 확인한다.",
+      "reason_sources": [
+        "pharmacally_smmt",
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "17.12",
+        "high": "20.60",
+        "low": "16.30",
+        "prev_close": "10.63"
+      }
+    },
+    {
+      "name": "마벨",
+      "ticker": "MRVL",
+      "price": "144.93",
+      "currency": "USD",
+      "delta": "+4.39",
+      "percent": "+3.12",
+      "direction": "up",
+      "source": "yf_mrvl",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-01T06:00:00+09:00",
+      "session": "2026-11-30 정규장 종가(16:00 EST = 12/1 06:00 KST) · 11/27 조기 폐장 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 고가 148.22USD에서 밀려 시가 부근 마감",
+      "reason": "12/1(현지) 실적 발표를 앞두고 반도체 반등에 함께 올랐다. 고가 148.22USD에서 밀려 시가 부근에서 끝났다.",
+      "watch": "12/1 실적·가이던스와 시간외 반응, 다음 정규장 반응을 나눠 본다.",
+      "reason_sources": [
+        "mrvl_ir",
+        "yf_sox"
+      ],
+      "range": {
+        "open": "144.70",
+        "high": "148.22",
+        "low": "141.78",
+        "prev_close": "140.54"
+      }
+    },
+    {
+      "name": "월마트",
+      "ticker": "WMT",
+      "price": "130.03",
+      "currency": "USD",
+      "delta": "−3.10",
+      "percent": "−2.33",
+      "direction": "down",
+      "source": "yf_wmt",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-01T06:00:00+09:00",
+      "session": "2026-11-30 정규장 종가(16:00 EST = 12/1 06:00 KST) · 11/27 조기 폐장 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 장중 저가 128.75USD(−3.29%)",
+      "reason": "기술주로 돈이 옮겨 가며 필수소비재가 S&P500 업종 중 가장 약했다(CNBC, XLP −1.64%). 블랙프라이데이 뒤 소매주도 약세였다.",
+      "watch": "방어주 약세가 하루로 끝나는지, 소매 판매 집계가 주가에 어떻게 반영되는지 본다.",
+      "reason_sources": [
+        "cnbc_movers",
+        "yf_xlp"
+      ],
+      "range": {
+        "open": "132.97",
+        "high": "133.00",
+        "low": "128.75",
+        "prev_close": "133.13"
+      }
+    }
+  ],
+  "fx": {
+    "label": "원·달러 환율(글로벌 호가)",
+    "value": "1,325.44",
+    "unit": "원",
+    "delta": "−7.99원",
+    "direction": "down",
+    "source": "yf_krw",
+    "additional_sources": [
+      "yf_tnx"
+    ],
+    "as_of": "2026-12-01T05:58:00+09:00",
+    "session": "Yahoo KRW=X 2026-11-30 15:58 EST(12/1 05:58 KST) 글로벌 호가 · 지난 마감 회차가 11/27 16:16 EST에 기록한 1,333.43원 대비 계산 · 서울 외환시장 종가 아님. 참고: 미 10년물 4.923%(14:59 EST, 11/27 4.936% 대비 −1.3bp)"
+  },
+  "next_checks": [
+    {
+      "label": "2026-12-01 09:00 KST",
+      "title": "한국장 개장(화)",
+      "detail": "미국 메모리·저장장치 강세(마이크론 +6.73%)가 전날 크게 오른 SK하이닉스·삼성전자에 개장 초와 종가로 각각 어떻게 이어지는지 본다."
+    },
+    {
+      "label": "2026-12-01~02 (현지)",
+      "title": "젠슨 황·엔비디아 법무책임자 하원 면담",
+      "detail": "12/1 황 전 CEO, 12/2 법무책임자 출석(비공개, 시각 미확인) 뒤 나오는 보도와 엔비디아 반응을 본다."
+    },
+    {
+      "label": "2026-12-02 06:30 KST",
+      "title": "마벨 3분기 실적 컨퍼런스콜(12/1 13:30 PT)",
+      "detail": "실적·가이던스와 시간외 반응을 본다(실적 공개 정확한 시각은 확인 순서)."
+    },
+    {
+      "label": "확인 순서",
+      "title": "사이버먼데이 집계",
+      "detail": "어도비 전망(152억~157억USD) 대비 실제 집계와 소매주 반응을 확인한다."
+    },
+    {
+      "label": "2026-12-04 22:30 KST",
+      "title": "11월 고용보고서(08:30 EST)",
+      "detail": "예상 8.6만 명(CNBC) 대비 결과가 12월 인상 기대를 바꾸는지 본다(BLS 일정)."
+    },
+    {
+      "label": "2026-12-08~09 (현지)",
+      "title": "12월 FOMC",
+      "detail": "0.25%p 인상 여부와 이후 경로 신호를 확인한다(결정 발표 시각은 확인 순서)."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://www.nyse.com/markets/hours-calendars",
+    "market_date": "2026-11-30",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-01T06:20:00+09:00",
+    "note": "NYSE 공식 페이지를 이번 실행에서 WebFetch로 직접 열어 2026 휴장 목록(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)과 조기 폐장 목록(11/27·12/24 13:00 ET)에 11/30(월)이 없음을 확인했다. 정규 거래일: 09:30~16:00 EST = 2026-11-30 23:30 ~ 12-01 06:00 KST. 11/1 서머타임 종료 뒤 EST(UTC−5). 직전 거래일 11/27(금, 조기 폐장)."
+  },
+  "calculation_notes": "Yahoo 차트 API 일봉(2026-12-01 06:16~06:18 KST 조회)의 11/30 정규장 값과 11/27 종가로 계산: S&P 500 7,344.73−7,297.49=+47.24(+0.647%); 나스닥 24,479.207−24,129.500=+349.707(+1.449%); 다우 50,823.73−50,774.94=+48.79(+0.096%); 러셀 2,751.264−2,750.300=+0.964(+0.035%); SOX 9,438.709−9,186.710=+251.999(+2.743%); VIX 22.13−23.81=−1.68(−7.056%); 10년물 4.923−4.936=−1.3bp; 원·달러 1,325.44−1,333.43(지난 회차 기록)=−7.99원; XLP 91.16/92.68−1=−1.640%; PANW 403.96−366.76=+37.20(+10.143%), 시가 379.005/366.76−1=+3.34%; CRWD 235.24−217.20=+18.04(+8.306%); ZS 260.46−239.49=+20.97(+8.756%), 교환가치 1.135×235.24=267.00, 260.46/267.00−1=−2.45%; MU 690.46−646.95=+43.51(+6.725%), 저가 669.84/646.95−1=+3.54%; NVDA 152.55−150.49=+2.06(+1.369%), 시가 147.32/150.49−1=−2.11%, 저가 146.88/150.49−1=−2.40%; ANT 106.45−91.88=+14.57(+15.858%), 시가 +5.16%; SMMT 20.41−10.63=+9.78(+92.004%), 시가 17.12/10.63−1=+61.05%; MRVL 144.93−140.54=+4.39(+3.124%); WMT 130.03−133.13=−3.10(−2.329%), 저가 128.75/133.13−1=−3.29%; WDC 321.63−292.11=+29.52(+10.106%); STX 563.59−509.66=+53.93(+10.582%); NET 331.55−296.79=+34.76(+11.712%); TSLA 413.73−400.00=+13.73(+3.433%).",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE · 거래시간·휴장일",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "note": "이번 실행(2026-12-01 06:20 KST 무렵) WebFetch로 원문 열람. 2026 휴장 1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25; 조기 폐장 11/27·12/24 13:00 ET. 11/30(월)은 목록에 없어 정규 거래일(09:30~16:00 ET)."
+    },
+    {
+      "id": "cnbc_live",
+      "label": "CNBC · 11/30 증시 라이브",
+      "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+      "note": "이번 실행 열람(16:13 EST 갱신분). 다우 50,823.73(+48.79, +0.1%), S&P500 7,344.73(+0.65%), 나스닥 24,479.21(+1.45%). 11월 나스닥 −3.8%, S&P −3.1%, 다우 −1.8%, 세 지수 모두 월중 조정 영역 진입. 미 원유 11월 약 −21%(2020년 3월 이후 최대 월간 하락). 앤트로픽 약 16% 상승, 고점 약 115USD 아래. 테슬라·스페이스X 각 3% 넘게(WSJ 합병 임박 보도). 팰로앨토 정오 11%. 엔비디아 +1%, 지난주 약 20% 반등, 황 이번 주 의회 출석(CIBC '험악할 수 있다'). 마이크론 약 +6%, SK하이닉스 +8.83%, 삼성전자 +5.03%(아시아장). 블랙프라이데이 온라인 131억USD(+11.1%, 어도비), 사이버먼데이 152억~157억USD 전망. 마스터카드 블랙프라이데이 판매 +5.8%. 12/9 0.25%p 인상 대부분 반영(CIBC), 레이먼드제임스 인상 폭 25bp 제한 예상. 금요일 고용 8.6만 명 예상."
+    },
+    {
+      "id": "cnbc_movers",
+      "label": "CNBC · 11/30 특징주",
+      "url": "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html",
+      "note": "이번 실행 열람(12:34 EST 갱신분). 팰로앨토 +11%, 크라우드스트라이크 +7%, 클라우드플레어 약 +10%, 옥타 +6%, 지스케일러 +7.9%, BUG ETF +4%(보안주 랠리). 넷리스트 약 +30%(나스닥 글로벌셀렉트 상장 승인). 배스앤바디웍스·딕스 −7% 넘게, 벌링턴·어반아웃피터스 −4%(블랙프라이데이 뒤 소매 약세), 쇼피파이 약 −3%(가맹점 블랙프라이데이 76억USD, +21%). XLP −1.7%(방어주→기술주 이동), 제너럴밀스·케이시스 −4% 넘게, 큐리그닥터페퍼 −5%. 앤트로픽: CEO가 새 프런티어 모델을 더 강한 AI 개발에 쓰기 전 14일 대기 기간(‘속도 제한’ 계획) 발표 뒤 상승. 서밋 70% 넘게(3상 PFS 통계적 유의 개선). 아마존 +1.5%. 테슬라 +2%(WSJ 스페이스X 전량 주식 합병 임박 보도). 골드만 +1%(UBS 상향), 리오틴토 약 +2%. 수치는 각 업데이트 시점 값."
+    },
+    {
+      "id": "sec_zs",
+      "label": "SEC · 크라우드스트라이크-지스케일러 합병 발표(8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm",
+      "note": "이번 실행 WebFetch 열람. 2026-11-23 보도자료: 지스케일러 1주당 크라우드스트라이크 1.135주, 11/20 종가 기준 주당 약 260.41USD·프리미엄 약 34%, 기업가치 약 439억USD, 합병 뒤 지분 84.1%/15.9%, 크라우드스트라이크 회계연도 2028 하반기 종결 예상, 지스케일러 주주·규제 승인 필요, 차우드리 측(약 34%) 찬성 의결 약정."
+    },
+    {
+      "id": "aljazeera_huang",
+      "label": "알자지라 · 젠슨 황 하원 출석 일정",
+      "url": "https://www.aljazeera.com/economy/2026/11/17/jensen-huang-to-testify-before-us-house-committees-next-month",
+      "note": "이번 실행 WebFetch 열람(2026-11-17 기사). 황(전 CEO)이 12/1 여러 하원 위원회 녹취 면담에 응하기로, 대면 여부 불명. 엔비디아 법무책임자 팀 티터 12/2 출석. 황은 이사회가 원하면 CEO 복귀 의사."
+    },
+    {
+      "id": "pharmacally_smmt",
+      "label": "Pharmacally · 서밋 HARMONi-3 편평 코호트",
+      "url": "https://pharmacally.com/summit-ivonescimab-phase-3-squamous-nsclc-pfs",
+      "note": "이번 실행 WebFetch 열람(2026-11-30 기사, 서밋 11/30 보도자료 인용). PFS 위험비 0.70(30% 감소), 중앙 PFS 4.0개월 개선(군별 중앙값 미공개), 중간 OS 유리한 경향(수치 없음), 중대한 치료 관련 이상반응 30.6% vs 23.1%(펨브롤리주맙), 치료 관련 사망 5.1% vs 4.1%. FDA 등 규제기관과 논의 계획. 회사 원문은 이번 실행에서 직접 열람하지 못함."
+    },
+    {
+      "id": "mrvl_ir",
+      "label": "마벨 · 3분기 실적 컨퍼런스콜 안내",
+      "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results",
+      "note": "이번 실행 검색 결과로 확인: 2027 회계연도 3분기 실적 발표 뒤 2026-12-01(화) 13:30 PT(16:30 EST = 12/2 06:30 KST) 컨퍼런스콜. 실적 공개 정확한 시각은 원문에서 확인하지 못함."
+    },
+    {
+      "id": "bls",
+      "label": "BLS · 고용보고서 일정",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "note": "이번 실행 WebFetch 열람. 2026년 11월 고용보고서 2026-12-04 08:30(ET) 발표."
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P 500",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥 종합",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/%5EDJI/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀 2000",
+      "url": "https://finance.yahoo.com/quote/%5ERUT/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/%5ESOX/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/%5EVIX/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미 10년물",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_krw",
+      "label": "Yahoo Finance · 원·달러",
+      "url": "https://finance.yahoo.com/quote/KRW=X/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_xlp",
+      "label": "Yahoo Finance · 필수소비재 ETF(XLP)",
+      "url": "https://finance.yahoo.com/quote/XLP/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_mu",
+      "label": "Yahoo Finance · 마이크론",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_wdc",
+      "label": "Yahoo Finance · 웨스턴디지털",
+      "url": "https://finance.yahoo.com/quote/WDC/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_stx",
+      "label": "Yahoo Finance · 시게이트",
+      "url": "https://finance.yahoo.com/quote/STX/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_panw",
+      "label": "Yahoo Finance · 팰로앨토",
+      "url": "https://finance.yahoo.com/quote/PANW/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_crwd",
+      "label": "Yahoo Finance · 크라우드스트라이크",
+      "url": "https://finance.yahoo.com/quote/CRWD/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_zs",
+      "label": "Yahoo Finance · 지스케일러",
+      "url": "https://finance.yahoo.com/quote/ZS/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_net",
+      "label": "Yahoo Finance · 클라우드플레어",
+      "url": "https://finance.yahoo.com/quote/NET/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_ant",
+      "label": "Yahoo Finance · 앤트로픽",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_smmt",
+      "label": "Yahoo Finance · 서밋 테라퓨틱스",
+      "url": "https://finance.yahoo.com/quote/SMMT/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_mrvl",
+      "label": "Yahoo Finance · 마벨",
+      "url": "https://finance.yahoo.com/quote/MRVL/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_tsla",
+      "label": "Yahoo Finance · 테슬라",
+      "url": "https://finance.yahoo.com/quote/TSLA/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_wmt",
+      "label": "Yahoo Finance · 월마트",
+      "url": "https://finance.yahoo.com/quote/WMT/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_amzn",
+      "label": "Yahoo Finance · 아마존",
+      "url": "https://finance.yahoo.com/quote/AMZN/",
+      "note": "이번 실행(2026-12-01 06:16~06:18 KST) Yahoo 차트 API 일봉으로 11/30 정규장 시가·고가·저가·종가와 11/27 종가를 조회. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석 요청(GitHub Actions)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/46514988853",
+      "show_public": false,
+      "note": "요청 커밋 e7c8e99b905b95d6bcec095ce124a3650ebe1c22(end_date 2026-11-30, watch NVDA·MU·CRWD·ZS·PANW·SMMT·MRVL)의 Collect US briefing inputs 실행 성공(run 46514988853). artifact us-analysis-46514988853을 gh api로 받아 sha256 지문이 digest와 일치함을 확인. requested_end_date 2026-11-30, 반환 data_date 2026-11-27(11/30 자료 미제공), queried_at 2026-12-01T06:24:57+09:00, 39개 요청. 관찰 종목 7개의 11/27 정규장 종가가 Yahoo 전일 종가와 일치. 이전 거래일 배경으로만 사용, 확률 없음(forecast_probability null, not_validated)."
+    }
+  ],
+  "reading": {
+    "headline": "보안·메모리 급등, 나스닥 +1.45%",
+    "summary_points": [
+      "나스닥 +1.45%, 반도체 +2.74%로 월말 마감.",
+      "보안주 10% 안팎, 메모리·저장장치 이틀째 강세.",
+      "방어주는 빠졌고 11월 전체로는 하락 마감."
+    ],
+    "notices": [
+      "지수·종목은 장 마감 직후 Yahoo로 확인한 잠정 종가다. VIX는 16:03 EST 값이다. 특징주 기사 수치는 장중 시점 값이라 종가와 다를 수 있다.",
+      "보안주 전체 급등과 팰로앨토의 개별 원인은 확인하지 못했다. 테슬라·스페이스X 합병은 WSJ 보도이며 회사 발표가 아니다. 서밋 임상 수치는 회사 발표를 인용한 기사로 확인했다. 원·달러는 서울 종가가 아닌 글로벌 호가다. 업종·추세 배경은 11/27 일별 자료다(11/30 자료는 아직 제공되지 않음)."
+    ],
+    "issues": [
+      {
+        "title": "월말, 기술주 주도 상승",
+        "preview": "S&P +0.65%, 다우 +0.10%.",
+        "points": [
+          "11월 한 달 나스닥 −3.8%, S&P −3.1%(CNBC).",
+          "다우는 시가보다 낮게 끝났다."
+        ],
+        "meaning": "지난주 반등이 월말까지 이어졌지만 월간 손실은 남았다."
+      },
+      {
+        "title": "보안주 급등",
+        "preview": "팰로앨토 +10.14%, 클라우드플레어 +11.71%.",
+        "points": [
+          "크라우드스트라이크 +8.31%, 지스케일러 +8.76%.",
+          "11/23 발표한 439억USD 인수가 배경."
+        ],
+        "meaning": "AI 다음 수혜처로 보안 소프트웨어에 돈이 몰렸다."
+      },
+      {
+        "title": "반도체 +2.74%, 메모리 이틀째",
+        "preview": "마이크론 +6.73%, 시게이트 +10.58%.",
+        "points": [
+          "아시아장 SK하이닉스 +8.83%(CNBC).",
+          "엔비디아는 장 초반 −2.40% 뒤 +1.37%."
+        ],
+        "meaning": "지난주 가장 많이 빠진 메모리 쪽 회복이 이어졌다."
+      },
+      {
+        "title": "앤트로픽 +15.86%",
+        "preview": "‘속도 제한’ 계획 발표 뒤 급등.",
+        "points": [
+          "14일 대기 기간 도입(CNBC).",
+          "상장 직후 고점 약 115USD보다는 낮다."
+        ],
+        "meaning": "AI 대표주에 대한 관심이 다시 살아났다."
+      },
+      {
+        "title": "엔비디아, 이번 주 의회 출석",
+        "preview": "12/1 황 전 CEO, 12/2 법무책임자.",
+        "points": [
+          "비공개 녹취 면담이다(알자지라).",
+          "CIBC는 '험악할 수 있다'고 봤다(CNBC)."
+        ],
+        "meaning": "대장주에는 아직 일정 리스크가 남아 있다."
+      },
+      {
+        "title": "서밋 +92.00%, 폐암 3상",
+        "preview": "키트루다 병용 대비 위험 30% 감소.",
+        "points": [
+          "중대한 이상반응은 30.6% vs 23.1%.",
+          "전체 생존은 중간 경향만."
+        ],
+        "meaning": "개별 임상 재료로 시장 흐름과 무관하다."
+      },
+      {
+        "title": "방어주·소매주 약세",
+        "preview": "XLP −1.64%, 월마트 −2.33%.",
+        "points": [
+          "필수소비재가 업종 최하위(CNBC).",
+          "블랙프라이데이 온라인 131억USD(+11.1%)."
+        ],
+        "meaning": "안전한 곳에서 성장주로 돈이 옮겨 갔다."
+      },
+      {
+        "title": "테슬라 +3.43%, 합병 보도",
+        "preview": "WSJ: 스페이스X 전량 주식 합병 임박.",
+        "points": [
+          "회사 발표는 확인하지 못했다."
+        ],
+        "meaning": "보도만으로 오른 값이라 사실 확인이 필요하다."
+      },
+      {
+        "title": "금리 인상은 이미 가격에",
+        "preview": "10년물 4.923%, VIX 22.13.",
+        "points": [
+          "12/9 0.25%p 인상 대부분 반영(CIBC).",
+          "금요일 고용 예상 8.6만 명."
+        ],
+        "meaning": "금리는 멈춰 있고 공포 지표는 더 내려왔다."
+      },
+      {
+        "title": "11/27 기준 배경: 한 달은 방어주 우위",
+        "preview": "필수소비재 SPY 대비 +10.44%p, 반도체 −16.39%p.",
+        "points": [
+          "SPY·QQQ·DIA·IWM 모두 하락 추세 조건.",
+          "마이크론·엔비디아 20일 −30% 안팎."
+        ],
+        "meaning": "오늘 방어주 약세·반도체 강세는 한 달 흐름을 되돌리는 쪽이다."
+      }
+    ],
+    "interpretation_points": [
+      "보안·메모리 강세가 하루 더 이어지는지 본다.",
+      "엔비디아 의회 일정 뒤 반응을 본다.",
+      "고용보고서 전까지 금리 변화를 함께 본다."
+    ],
+    "stocks": {
+      "PANW": {
+        "reason": "보안주 랠리, +10.14%.",
+        "watch": "400USD 위 유지."
+      },
+      "CRWD": {
+        "reason": "인수 진행 속 보안주 강세, +8.31%.",
+        "watch": "주주·규제 승인 일정."
+      },
+      "ZS": {
+        "reason": "인수 대상, CRWD와 동행 +8.76%.",
+        "watch": "교환가치와 차이."
+      },
+      "MU": {
+        "reason": "메모리 이틀째 강세, +6.73%.",
+        "watch": "한국 메모리주 반응."
+      },
+      "NVDA": {
+        "reason": "장 초반 약세 뒤 +1.37%.",
+        "watch": "12/1~2 의회 면담 보도."
+      },
+      "ANT": {
+        "reason": "‘속도 제한’ 발표 뒤 +15.86%.",
+        "watch": "115USD 부근 고점."
+      },
+      "SMMT": {
+        "reason": "폐암 3상 결과, +92.00%.",
+        "watch": "규제기관 논의 결과."
+      },
+      "MRVL": {
+        "reason": "실적 앞두고 +3.12%.",
+        "watch": "12/1 실적·시간외 반응."
+      },
+      "WMT": {
+        "reason": "방어주 약세, −2.33%.",
+        "watch": "방어주 약세 지속 여부."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "한국장 개장(화)",
+        "detail": "메모리주 개장 초와 종가를 나눠 본다."
+      },
+      {
+        "title": "젠슨 황·엔비디아 법무책임자 하원 면담",
+        "detail": "면담 뒤 보도와 엔비디아 반응을 본다."
+      },
+      {
+        "title": "마벨 3분기 실적 컨퍼런스콜",
+        "detail": "가이던스와 시간외 반응을 본다."
+      },
+      {
+        "title": "사이버먼데이 집계",
+        "detail": "전망 대비 실제와 소매주 반응."
+      },
+      {
+        "title": "11월 고용보고서(08:30 EST)",
+        "detail": "12월 인상 기대 변화를 본다."
+      },
+      {
+        "title": "12월 FOMC",
+        "detail": "인상 여부와 이후 경로 신호."
+      }
+    ],
+    "source_labels": {
+      "nyse": "NYSE · 거래시간·휴장일",
+      "cnbc_live": "CNBC · 11/30 증시 라이브",
+      "cnbc_movers": "CNBC · 11/30 특징주",
+      "sec_zs": "SEC · 크라우드스트라이크-지스케일러 합병 발표(8-K)",
+      "aljazeera_huang": "알자지라 · 젠슨 황 하원 출석 일정",
+      "pharmacally_smmt": "Pharmacally · 서밋 HARMONi-3 편평 코호트",
+      "mrvl_ir": "마벨 · 3분기 실적 컨퍼런스콜 안내",
+      "bls": "BLS · 고용보고서 일정",
+      "yf_gspc": "Yahoo Finance · S&P 500",
+      "yf_ixic": "Yahoo Finance · 나스닥 종합",
+      "yf_dji": "Yahoo Finance · 다우",
+      "yf_rut": "Yahoo Finance · 러셀 2000",
+      "yf_sox": "Yahoo Finance · 필라델피아 반도체",
+      "yf_vix": "Yahoo Finance · VIX",
+      "yf_tnx": "Yahoo Finance · 미 10년물",
+      "yf_krw": "Yahoo Finance · 원·달러",
+      "yf_xlp": "Yahoo Finance · 필수소비재 ETF(XLP)",
+      "yf_nvda": "Yahoo Finance · 엔비디아",
+      "yf_mu": "Yahoo Finance · 마이크론",
+      "yf_wdc": "Yahoo Finance · 웨스턴디지털",
+      "yf_stx": "Yahoo Finance · 시게이트",
+      "yf_panw": "Yahoo Finance · 팰로앨토",
+      "yf_crwd": "Yahoo Finance · 크라우드스트라이크",
+      "yf_zs": "Yahoo Finance · 지스케일러",
+      "yf_net": "Yahoo Finance · 클라우드플레어",
+      "yf_ant": "Yahoo Finance · 앤트로픽",
+      "yf_smmt": "Yahoo Finance · 서밋 테라퓨틱스",
+      "yf_mrvl": "Yahoo Finance · 마벨",
+      "yf_tsla": "Yahoo Finance · 테슬라",
+      "yf_wmt": "Yahoo Finance · 월마트",
+      "yf_amzn": "Yahoo Finance · 아마존",
+      "massive_run": "Massive · 미국 일별 분석 요청(GitHub Actions)"
+    },
+    "key_figure": {
+      "value": "+10.14%",
+      "label": "팰로앨토 네트웍스",
+      "note": "잠정",
+      "detail": "보안주 동반 급등 · XLP는 −1.64%",
+      "direction": "up"
+    },
+    "view": {
+      "headline": "반등이 월말까지 이어지며 보안·메모리로 넓어졌어요. 다만 11월 손실을 다 메우진 못했고 이번 주 일정이 많아요.",
+      "mood": {
+        "level": "relief",
+        "note": "11/27 마감과 같은 '안도'예요. 정상 거래량에서도 반등이 이어져 한 걸음 단단해졌지만, 들뜬 분위기로 보긴 일러요."
+      },
+      "drivers": [
+        {
+          "title": "반등이 다른 업종으로 번졌다.",
+          "text": "반도체(+2.74%)에 이어 보안주가 10% 안팎 올랐어요. 한두 종목이 아니라 여러 업종이 함께 오른 날이라, 시장은 '반등이 넓어졌다'로 받아들이기 쉬워요. 보안주가 왜 한꺼번에 올랐는지는 확인하지 못했어요.",
+          "sources": [
+            "cnbc_movers",
+            "yf_sox",
+            "yf_panw"
+          ]
+        },
+        {
+          "title": "안전한 곳에서 돈이 빠졌다.",
+          "text": "필수소비재가 업종 최하위(XLP −1.64%)였고 월마트도 −2.33%였어요. 11/27까지 한 달간 SPY보다 10%p 넘게 강했던 피난처에서 성장주로 옮겨 가는 장면으로 보여요. 누가 팔고 샀는지는 거래 주체 자료로 확인한 것이 아니에요.",
+          "sources": [
+            "cnbc_movers",
+            "yf_xlp",
+            "yf_wmt",
+            "massive_run"
+          ]
+        },
+        {
+          "title": "엔비디아는 아침에 흔들렸다.",
+          "text": "개장 직후 −2.40%까지 밀렸다가 +1.37%로 끝났어요. 이번 주 의회 면담을 앞두고 장 초반 불안이 먼저 나오고, 업종 강세가 뒤에 받쳐 준 흐름으로 보여요.",
+          "sources": [
+            "yf_nvda",
+            "aljazeera_huang",
+            "cnbc_live"
+          ]
+        },
+        {
+          "title": "금리 걱정은 멈춰 있다.",
+          "text": "10년물은 4.92%대로 거의 그대로이고, 12월 인상은 이미 가격에 들어 있다는 분석이 많아요. 금요일 고용이 예상(8.6만 명)과 크게 다르면 이 균형이 흔들릴 수 있어요.",
+          "sources": [
+            "yf_tnx",
+            "cnbc_live",
+            "bls"
+          ]
+        }
+      ],
+      "history": [],
+      "paths": {
+        "good": "화요일(12/1 23:30 KST 개장) 보안·메모리주가 오늘 고가 부근을 지키고, 엔비디아가 면담 뒤에도 146.88USD 저가 위에서 버티면 반등이 넓어지는 흐름이 이어지는 장면이에요. 12/1 마벨 실적 뒤 시간외 반응이 차분하면 반도체 회복에 힘이 실려요.",
+        "caution": "오늘 크게 오른 보안·저장장치주가 개장 초 되돌리거나, 의회 면담 뒤 엔비디아가 다시 장 초반 저가를 깨면 월말 반등이 일시적이었다는 해석이 힘을 얻어요. 종가 방향과 별개로 개장 직후 되돌림이 클 수 있어요. 12/4 고용보고서와 12/8~9 FOMC 전까지 금리 변수가 남아 있어요."
+      },
+      "estimated_at": "2026-12-01T06:18:23+09:00",
+      "input_cutoff": "2026-12-01T06:18:23+09:00",
+      "added_later": false
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-11-30T16:15:00-05:00",
+      "kst": "2026-12-01T06:15:00+09:00",
+      "utc": "2026-11-30T21:15:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-11-30T16:15:36-05:00",
+      "kst": "2026-12-01T06:15:36+09:00",
+      "utc": "2026-11-30T21:15:36Z"
+    },
+    "start_offset_seconds": 36,
+    "delay_seconds": 36,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, gh api, WebSearch·WebFetch(NYSE·CNBC·SEC·알자지라·Pharmacally·BLS 열람 성공, Fierce Pharma·Benzinga·Axios는 403), Yahoo Finance 차트 API. 체크아웃 /home/user/cost, 로컬 main이 원격 main과 다른 이력이라 origin/main으로 맞춘 뒤 작업.",
+    "model_setting": "not_verified",
+    "request_commit": "e7c8e99b905b95d6bcec095ce124a3650ebe1c22",
+    "analysis_run_id": 46514988853,
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-close-2026-11-30.json",
+    "analysis_status": "success (artifact us-analysis-46514988853 지문 일치, 요청 2026-11-30·반환 data_date 2026-11-27, 이전 거래일 배경 분석으로 사용)",
+    "analysis_artifact": "us-analysis-46514988853",
+    "analysis_digest_match": true,
+    "analysis_data_date": "2026-11-27"
+  }
+}
