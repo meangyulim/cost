@@ -1,0 +1,843 @@
+{
+ "id": "us-pre-2026-11-30",
+ "title": "11월 30일 미국장 시작 전 브리핑",
+ "market": "US",
+ "venue": "NYSE·Nasdaq · 2026-11-30 09:30~16:00 EST 정규장(2026-11-30 23:30~12-01 06:00 KST)",
+ "market_date": "2026-11-30",
+ "session": "pre",
+ "as_of": "2026-11-28T03:00:00+09:00",
+ "queried_at": "2026-11-30T23:10:00+09:00",
+ "is_test": false,
+ "summary": "AI주 진정 속 선물 소폭 상승… 엔비디아 장전 −2.32%, 테슬라 +3.29%",
+ "summary_detail": "11/27 13:00 EST 조기 폐장 종가는 S&P500 7,297.49(+1.60%), 나스닥 24,129.50(+2.31%), 다우 50,774.94(+1.18%), 필라델피아 반도체 9,186.71(+4.69%)다. 오늘 08:51 EST 선물은 나스닥100 +0.69%, S&P500 +0.32%, 다우 +0.14%. 장전 마이크론 +3.33%, 테슬라 +3.29%(스페이스X 결합 보도), 엔비디아 −2.32%(황 CEO 12/1 면담·12/3 청문회). 블랙프라이데이 온라인 131억USD(+11%). 12/1 마벨, 12/2 세일즈포스 실적, 12/4 고용보고서, 12/8~9 FOMC.",
+ "interpretation": "지난주 칩주 반등이 이어지는 출발이지만 선물 오름폭은 새벽보다 줄었다. 엔비디아는 의회 일정이라는 개별 불확실성을 지고 있고, 12월 인상이 이미 반영된 금리와 금요일 고용보고서가 이번 주 배경이다. 장전 값과 선물은 개장 뒤 바뀔 수 있고 매수 주체·옵션 포지션은 확인한 자료가 아니다.",
+ "indices": [
+  {
+   "name": "S&P 500",
+   "value": "7,297.49",
+   "unit": "pt",
+   "delta": "+114.71",
+   "percent": "+1.60",
+   "direction": "up",
+   "source": "yf_gspc",
+   "additional_sources": [],
+   "as_of": "2026-11-28T03:00:00+09:00",
+   "session": "2026-11-27 정규장 종가(13:00 EST 조기 폐장 = 11/28 03:00 KST) · 11/25 종가 기준 · 08:51 EST S&P500 선물 +0.32%",
+   "range": {
+    "open": "7,262.61",
+    "high": "7,304.10",
+    "low": "7,211.46",
+    "prev_close": "7,182.78"
+   }
+  },
+  {
+   "name": "나스닥 종합",
+   "value": "24,129.50",
+   "unit": "pt",
+   "delta": "+543.70",
+   "percent": "+2.31",
+   "direction": "up",
+   "source": "yf_ixic",
+   "additional_sources": [],
+   "as_of": "2026-11-28T03:00:00+09:00",
+   "session": "2026-11-27 정규장 종가(13:00 EST 조기 폐장 = 11/28 03:00 KST) · 11/25 종가 기준 · 08:51 EST 나스닥100 선물 +0.69%",
+   "range": {
+    "open": "23,958.46",
+    "high": "24,149.09",
+    "low": "23,690.60",
+    "prev_close": "23,585.80"
+   }
+  },
+  {
+   "name": "다우존스 산업",
+   "value": "50,774.94",
+   "unit": "pt",
+   "delta": "+591.99",
+   "percent": "+1.18",
+   "direction": "up",
+   "source": "yf_dji",
+   "additional_sources": [],
+   "as_of": "2026-11-28T03:00:00+09:00",
+   "session": "2026-11-27 정규장 종가(13:00 EST 조기 폐장 = 11/28 03:00 KST) · 11/25 종가 기준",
+   "range": {
+    "open": "50,458.86",
+    "high": "50,830.19",
+    "low": "50,398.29",
+    "prev_close": "50,182.95"
+   }
+  },
+  {
+   "name": "러셀 2000",
+   "value": "2,750.30",
+   "unit": "pt",
+   "delta": "+46.24",
+   "percent": "+1.71",
+   "direction": "up",
+   "source": "yf_rut",
+   "additional_sources": [],
+   "as_of": "2026-11-28T03:00:00+09:00",
+   "session": "2026-11-27 정규장 종가(13:00 EST 조기 폐장 = 11/28 03:00 KST) · 11/25 종가 기준",
+   "range": {
+    "open": "2,721.39",
+    "high": "2,751.42",
+    "low": "2,721.39",
+    "prev_close": "2,704.06"
+   }
+  },
+  {
+   "name": "필라델피아 반도체",
+   "value": "9,186.71",
+   "unit": "pt",
+   "delta": "+411.85",
+   "percent": "+4.69",
+   "direction": "up",
+   "source": "yf_sox",
+   "additional_sources": [],
+   "as_of": "2026-11-28T03:00:00+09:00",
+   "session": "2026-11-27 정규장 종가(13:00 EST 조기 폐장 = 11/28 03:00 KST) · 11/25 종가 기준",
+   "range": {
+    "open": "9,036.29",
+    "high": "9,213.64",
+    "low": "8,789.31",
+    "prev_close": "8,774.86"
+   }
+  },
+  {
+   "name": "VIX",
+   "value": "23.80",
+   "unit": "pt",
+   "delta": "−0.01",
+   "percent": "−0.04",
+   "direction": "down",
+   "source": "yf_vix",
+   "additional_sources": [],
+   "as_of": "2026-11-30T22:46:00+09:00",
+   "session": "2026-11-30 08:46 EST(22:46 KST) Yahoo 갱신값 · 11/27 일봉 종가 23.81 대비(11/27 종가는 11/25 28.29보다 −4.48) · 장전 시간대 값"
+  },
+  {
+   "name": "나스닥100 선물",
+   "value": "26,948.50",
+   "unit": "pt",
+   "delta": "+183.50",
+   "percent": "+0.69",
+   "direction": "up",
+   "source": "yf_fut",
+   "additional_sources": [
+    "reuters_pre"
+   ],
+   "as_of": "2026-11-30T22:51:00+09:00",
+   "session": "2026-11-30 08:51 EST(22:51 KST) Yahoo NQ=F(약 10분 지연) · 11/27 일봉 종가 26,765.00 대비 · 장전 구간"
+  },
+  {
+   "name": "S&P500 선물",
+   "value": "7,332.00",
+   "unit": "pt",
+   "delta": "+23.75",
+   "percent": "+0.32",
+   "direction": "up",
+   "source": "yf_fut",
+   "additional_sources": [
+    "reuters_pre"
+   ],
+   "as_of": "2026-11-30T22:51:00+09:00",
+   "session": "2026-11-30 08:51 EST(22:51 KST) Yahoo ES=F(약 10분 지연) · 11/27 일봉 종가 7,308.25 대비 · 장전 구간"
+  },
+  {
+   "name": "다우 선물",
+   "value": "50,891",
+   "unit": "pt",
+   "delta": "+70",
+   "percent": "+0.14",
+   "direction": "up",
+   "source": "yf_fut",
+   "additional_sources": [],
+   "as_of": "2026-11-30T22:51:00+09:00",
+   "session": "2026-11-30 08:51 EST(22:51 KST) Yahoo YM=F(약 10분 지연) · 11/27 일봉 종가 50,821 대비 · 장전 구간"
+  },
+  {
+   "name": "러셀2000 선물",
+   "value": "2,759.90",
+   "unit": "pt",
+   "delta": "+5.50",
+   "percent": "+0.20",
+   "direction": "up",
+   "source": "yf_fut",
+   "additional_sources": [],
+   "as_of": "2026-11-30T22:51:00+09:00",
+   "session": "2026-11-30 08:51 EST(22:51 KST) Yahoo RTY=F(약 10분 지연) · 11/27 일봉 종가 2,754.40 대비 · 장전 구간"
+  }
+ ],
+ "issues": [
+  {
+   "title": "선물 소폭 상승, 나스닥100 +0.69%",
+   "fact": "Yahoo 08:51 EST(약 10분 지연) 기준 나스닥100 선물 26,948.50(+0.69%), S&P500 선물 7,332.00(+0.32%), 다우 선물 50,891(+0.14%), 러셀2000 선물 2,759.90(+0.20%)다(11/27 일봉 종가 대비). 로이터는 08:24 ET 나스닥100 E-mini +214(+0.8%), S&P +29.75(+0.41%), 다우 +106(+0.21%)로 전했다. 인베스팅닷컴은 03:10 ET 나스닥100 +1.1%로 전해 새벽보다 상승 폭이 줄었다. VIX는 08:46 EST 23.80으로 11/27 종가 23.81과 거의 같다.",
+   "source": "yf_fut",
+   "additional_sources": [
+    "reuters_pre",
+    "inv_pre",
+    "yf_vix"
+   ]
+  },
+  {
+   "title": "11/27 반일장: 나스닥 +2.31%, 반도체 +4.69%",
+   "fact": "11/27(금) 13:00 EST 조기 폐장 종가는 S&P500 7,297.49(+1.60%), 나스닥 24,129.50(+2.31%), 다우 50,774.94(+1.18%), 러셀2000 2,750.30(+1.71%), 필라델피아 반도체 9,186.71(+4.69%)다(11/25 종가 대비). 로이터는 그래도 세 지수가 이달 초 조정 진입을 확인한 뒤 큰 월간 손실로 11월을 마칠 경로라고 했고, 야후는 S&P500이 2025년 4월 이후 최고의 주를 보냈다고 전했다.",
+   "source": "yf_gspc",
+   "additional_sources": [
+    "yf_ixic",
+    "yf_dji",
+    "yf_rut",
+    "yf_sox",
+    "reuters_pre",
+    "yf_live"
+   ]
+  },
+  {
+   "title": "황 CEO 의회 일정, 엔비디아 장전 −2.32%",
+   "fact": "엔비디아는 09:01 EST 장전 147.00USD(−2.32%)다. 인베스팅닷컴에 따르면 황 CEO는 화요일(12/1) 의원들과 비공개 면담, 목요일(12/3) 상원 은행위원회 공개 출석이 잡혀 있고, 핵심 쟁점은 중국 수출 통제 위반 여부다. 황 CEO는 11월 초 사임했다가 1주일여 뒤 복귀했다. 로이터는 개발자 회의가 오늘 워싱턴에서 시작된다고 전했다.",
+   "source": "inv_pre",
+   "additional_sources": [
+    "reuters_pre",
+    "yf_nvda"
+   ]
+  },
+  {
+   "title": "테슬라·스페이스X 결합 협상 보도",
+   "fact": "WSJ는 일요일 스페이스X와 테슬라가 전액 주식 결합을 논의했고 연말이나 직후 합의할 수 있다고 보도했다(인베스팅닷컴 인용). 테슬라는 09:01 EST 장전 413.16USD(+3.29%), 로이터는 스페이스X −2.3%로 전했다. 회사 공식 발표·조건은 확인되지 않았다.",
+   "source": "inv_pre",
+   "additional_sources": [
+    "reuters_pre",
+    "yf_tsla"
+   ]
+  },
+  {
+   "title": "블랙프라이데이 131억USD, 전망 넘어",
+   "fact": "로이터에 따르면 어도비 집계 블랙프라이데이 온라인 지출은 +11% 131억USD로 사상 최대이자 어도비 전망(129억USD, +9.2%)을 넘었다. 오늘 사이버먼데이는 7~10% 증가가 예상된다(로이터). 어도비 9월 사전 전망은 사이버먼데이 151억USD(+6.2%)다.",
+   "source": "reuters_pre",
+   "additional_sources": [
+    "adobe"
+   ]
+  },
+  {
+   "title": "12월 FOMC 인상 반영, 금요일 고용",
+   "fact": "로이터는 다음 주 연준 결정에서 0.25%p 인상이 완전히 가격에 반영돼 있다고 전했다. 연준 공식 일정상 12월 회의는 12/8~9다. 11월 고용보고서는 12/4(금) 08:30 ET(22:30 KST) 발표다(BLS). 10년물은 08:46 EST 4.936%로 11/27과 같다.",
+   "source": "reuters_pre",
+   "additional_sources": [
+    "fomc",
+    "bls",
+    "yf_tnx"
+   ]
+  },
+  {
+   "title": "이번 주 실적: 마벨·세일즈포스",
+   "fact": "마벨은 12/1(화) 장 마감 뒤 3분기 실적, 13:30 PT 콜(회사 공지). 가이던스는 매출 31.5억USD±5%, 조정 EPS 1.10±0.05USD(8-K). 세일즈포스는 12/2(수) 장 마감 뒤 3분기(회계 2027) 실적, 14:00 PT 웹캐스트(회사 공지). 로이터는 달러제너럴도 이번 주 발표한다고 전했다.",
+   "source": "mrvl_ir",
+   "additional_sources": [
+    "mrvl_8k",
+    "crm_ir",
+    "reuters_pre"
+   ]
+  },
+  {
+   "title": "유가 +1.48%, 비트코인 약세",
+   "fact": "Yahoo 08:51 EST WTI 1월물 84.31USD(11/27 봉 83.08 대비 +1.23, +1.48%), 금 선물 3,657.0USD다. 인베스팅닷컴은 OPEC+가 쿼터·생산능력 결정을 2027년으로 미뤘고, 유가는 6월 이후 첫 월간 하락 경로라고 전했다. 비트코인은 09:01 EST 59,011.89USD다. 원·달러는 09:01 EST 1,328.84원(글로벌 호가)이다.",
+   "source": "yf_cmd",
+   "additional_sources": [
+    "inv_pre",
+    "yf_krw"
+   ]
+  }
+ ],
+ "stocks": [
+  {
+   "name": "엔비디아",
+   "ticker": "NVDA",
+   "price": "150.49",
+   "currency": "USD",
+   "delta": "+1.19",
+   "percent": "+0.80",
+   "direction": "up",
+   "source": "yf_nvda",
+   "additional_sources": [],
+   "venue": "Nasdaq",
+   "as_of": "2026-11-28T03:00:00+09:00",
+   "session": "2026-11-27 정규장 종가(13:00 EST 조기 폐장 = 11/28 03:00 KST) · 11/25 종가 기준 149.30USD · 시가 151.90USD·고가 151.98USD·저가 145.39USD · 2026-11-30 09:01 EST(KST 같은 날 23:01) 장전 147.00USD(−3.49, −2.32%) · 장전 값은 Yahoo 1분봉 마지막 체결(별도 구간·얇은 체결, 11/27 종가 대비)",
+   "reason": "11/27 +0.80%로 소폭 반등했지만 오늘 장전 −2.32%(로이터 −2.4%)로 AI주 가운데 홀로 약하다. 화요일 의원 비공개 면담, 목요일 상원 은행위원회 공개 청문회가 잡혀 있고, 쟁점은 중국 수출 통제 위반 여부다(인베스팅닷컴). 로이터는 10월 최고가보다 약 37% 낮고 경영진 혼란이 이어진다고 전했다. 오늘 워싱턴에서 개발자 회의가 시작된다.",
+   "watch": "11/27 저가 145.39USD를 지키는지, 12/3(목) 청문회 전후 중국 매출 관련 발언을 본다.",
+   "reason_sources": [
+    "reuters_pre",
+    "inv_pre"
+   ],
+   "range": {
+    "open": "151.90",
+    "high": "151.98",
+    "low": "145.39",
+    "prev_close": "149.30"
+   }
+  },
+  {
+   "name": "테슬라",
+   "ticker": "TSLA",
+   "price": "400.00",
+   "currency": "USD",
+   "delta": "+19.86",
+   "percent": "+5.22",
+   "direction": "up",
+   "source": "yf_tsla",
+   "additional_sources": [],
+   "venue": "Nasdaq",
+   "as_of": "2026-11-28T03:00:00+09:00",
+   "session": "2026-11-27 정규장 종가(13:00 EST 조기 폐장 = 11/28 03:00 KST) · 11/25 종가 기준 380.14USD · 시가 391.34USD·고가 401.18USD·저가 384.66USD · 2026-11-30 09:01 EST(KST 같은 날 23:01) 장전 413.16USD(+13.16, +3.29%) · 장전 값은 Yahoo 1분봉 마지막 체결(별도 구간·얇은 체결, 11/27 종가 대비)",
+   "reason": "WSJ가 일요일 스페이스X와 전액 주식 결합을 논의 중이며 연말이나 그 직후 합의할 수 있다고 보도해 장전 +3.29%(로이터 +3.9%)다. 10월 머스크가 두 회사의 특별위원회 구성을 확인했다(인베스팅닷컴). 합의·조건 발표는 아직 없다. 로이터는 스페이스X 주가가 장전 −2.3%라고 전했다.",
+   "watch": "회사 공식 발표·SEC 공시가 나오는지, 장전 상승이 정규장 첫 1시간을 버티는지 본다.",
+   "reason_sources": [
+    "reuters_pre",
+    "inv_pre"
+   ],
+   "range": {
+    "open": "391.34",
+    "high": "401.18",
+    "low": "384.66",
+    "prev_close": "380.14"
+   }
+  },
+  {
+   "name": "마이크론",
+   "ticker": "MU",
+   "price": "646.95",
+   "currency": "USD",
+   "delta": "+45.70",
+   "percent": "+7.60",
+   "direction": "up",
+   "source": "yf_mu",
+   "additional_sources": [],
+   "venue": "Nasdaq",
+   "as_of": "2026-11-28T03:00:00+09:00",
+   "session": "2026-11-27 정규장 종가(13:00 EST 조기 폐장 = 11/28 03:00 KST) · 11/25 종가 기준 601.25USD · 시가 630.13USD·고가 654.44USD·저가 607.27USD · 2026-11-30 09:01 EST(KST 같은 날 23:01) 장전 668.49USD(+21.54, +3.33%) · 장전 값은 Yahoo 1분봉 마지막 체결(별도 구간·얇은 체결, 11/27 종가 대비)",
+   "reason": "11/27 +7.60%에 이어 장전 +3.33%(로이터 +4.5%)다. 로이터는 AMD·브로드컴 +2.2% 이상, 샌디스크·델 등도 오른다며 AI주가 진정되는 흐름이라고 전했다.",
+   "watch": "11/23 종가 707.70USD까지의 하락폭을 얼마나 되찾는지, 장 초반 상승분을 지키는지 본다.",
+   "reason_sources": [
+    "reuters_pre"
+   ],
+   "range": {
+    "open": "630.13",
+    "high": "654.44",
+    "low": "607.27",
+    "prev_close": "601.25"
+   }
+  },
+  {
+   "name": "마벨 테크놀로지",
+   "ticker": "MRVL",
+   "price": "140.54",
+   "currency": "USD",
+   "delta": "+9.61",
+   "percent": "+7.34",
+   "direction": "up",
+   "source": "yf_mrvl",
+   "additional_sources": [],
+   "venue": "Nasdaq",
+   "as_of": "2026-11-28T03:00:00+09:00",
+   "session": "2026-11-27 정규장 종가(13:00 EST 조기 폐장 = 11/28 03:00 KST) · 11/25 종가 기준 130.93USD · 시가 139.46USD·고가 141.82USD·저가 132.32USD · 2026-11-30 09:01 EST(KST 같은 날 23:01) 장전 143.40USD(+2.86, +2.04%) · 장전 값은 Yahoo 1분봉 마지막 체결(별도 구간·얇은 체결, 11/27 종가 대비)",
+   "reason": "12/1(화) 장 마감 뒤 3분기(회계 2027) 실적을 발표한다(회사 공지, 콜 13:30 PT). 회사 가이던스는 매출 31.5억USD±5%, 조정 EPS 1.10±0.05USD다. 11/27 +7.34%, 장전 +2.04%로 발표 전 반등 중이다.",
+   "watch": "실적이 가이던스 중간값을 넘는지, 발표 직후 시간외와 다음 날 장 초반 반응을 구분해 본다.",
+   "reason_sources": [
+    "mrvl_ir",
+    "mrvl_8k"
+   ],
+   "range": {
+    "open": "139.46",
+    "high": "141.82",
+    "low": "132.32",
+    "prev_close": "130.93"
+   }
+  },
+  {
+   "name": "아마존",
+   "ticker": "AMZN",
+   "price": "254.12",
+   "currency": "USD",
+   "delta": "+9.69",
+   "percent": "+3.96",
+   "direction": "up",
+   "source": "yf_amzn",
+   "additional_sources": [],
+   "venue": "Nasdaq",
+   "as_of": "2026-11-28T03:00:00+09:00",
+   "session": "2026-11-27 정규장 종가(13:00 EST 조기 폐장 = 11/28 03:00 KST) · 11/25 종가 기준 244.43USD · 시가 250.45USD·고가 255.28USD·저가 248.45USD · 2026-11-30 09:01 EST(KST 같은 날 23:01) 장전 256.26USD(+2.14, +0.84%) · 장전 값은 Yahoo 1분봉 마지막 체결(별도 구간·얇은 체결, 11/27 종가 대비)",
+   "reason": "어도비 집계 블랙프라이데이 온라인 매출이 131억USD(+11%)로 사전 전망 129억USD를 넘었다(로이터). 오늘 사이버먼데이 지출은 7~10% 증가 예상이다. 장전 +0.84%, 로이터는 알파벳·메타·아마존·오라클 +1~1.8%로 전했다.",
+   "watch": "사이버먼데이 실제 집계가 사전 전망 151억USD를 넘는지 본다.",
+   "reason_sources": [
+    "reuters_pre",
+    "adobe"
+   ],
+   "range": {
+    "open": "250.45",
+    "high": "255.28",
+    "low": "248.45",
+    "prev_close": "244.43"
+   }
+  }
+ ],
+ "fx": {
+  "label": "미국 10년물 국채수익률",
+  "value": "4.936",
+  "unit": "%",
+  "delta": "0.0bp",
+  "direction": "flat",
+  "source": "yf_tnx",
+  "additional_sources": [
+   "yf_krw"
+  ],
+  "as_of": "2026-11-30T22:46:00+09:00",
+  "session": "2026-11-30 08:46 EST(22:46 KST) Yahoo ^TNX 값 · 11/27 일봉 4.936% 대비 · 확정값 아님. 참고: 원·달러 1,328.84원(Yahoo KRW=X 글로벌 호가, 09:01 EST, 서울 외환시장 종가 아님)"
+ },
+ "next_checks": [
+  {
+   "label": "2026-11-30 23:30 KST",
+   "title": "정규장 개장(09:30 EST)",
+   "detail": "선물 상승이 유지되는지, 엔비디아 장전 약세가 반도체 전체로 번지는지 본다."
+  },
+  {
+   "label": "확인 순서",
+   "title": "마벨 실적(12/1 장 마감 뒤)",
+   "detail": "12/1(화) 장 마감 뒤 발표, 콜 13:30 PT(12/2 06:30 KST). 가이던스 매출 31.5억USD±5%, 조정 EPS 1.10±0.05USD 대비 결과를 본다."
+  },
+  {
+   "label": "확인 순서",
+   "title": "황 CEO 의회 일정(12/1 비공개·12/3 공개)",
+   "detail": "인베스팅닷컴 보도 기준 일정이며 시각은 미확인. 중국 매출 관련 발언을 본다."
+  },
+  {
+   "label": "2026-12-03 07:00 KST",
+   "title": "세일즈포스 실적 웹캐스트(12/2 14:00 PT)",
+   "detail": "12/2 장 마감 뒤 발표. AI 소프트웨어 수익화 설명과 시간외 반응을 본다."
+  },
+  {
+   "label": "2026-12-04 22:30 KST",
+   "title": "11월 고용보고서(08:30 EST)",
+   "detail": "12/8~9 FOMC 인상 예상을 굳힐지 흔들지 확인한다(BLS 일정)."
+  }
+ ],
+ "calendar_evidence": {
+  "url": "https://www.nyse.com/trade/hours-calendars",
+  "market_date": "2026-11-30",
+  "is_trading_day": true,
+  "early_close": false,
+  "checked_at": "2026-11-30T23:02:30+09:00",
+  "note": "NYSE 공식 페이지를 이번 실행에서 WebFetch로 직접 열어 2026 휴장 목록(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)과 조기 폐장 목록(11/27·12/24, 13:00 ET)에 11/30(월)이 없음을 확인했다. 정상 거래일: 정규장 09:30~16:00 EST = 2026-11-30 23:30 ~ 12-01 06:00 KST. 11/1 서머타임 종료 뒤 EST(UTC−5). 직전 거래일은 11/27(금, 13:00 ET 조기 폐장)."
+ },
+ "calculation_notes": "Yahoo 차트 API(2026-11-30 23:01:40 KST 조회) 일봉의 11/27·11/25 정규장 종가와 11/30 장전 1분봉으로 계산: S&P 500 7,297.49−7,182.78=+114.71(+1.60%); 나스닥 종합 24,129.50−23,585.80=+543.70(+2.31%); 다우존스 산업 50,774.94−50,182.95=+591.99(+1.18%); 러셀 2000 2,750.30−2,704.06=+46.24(+1.71%); 필라델피아 반도체 9,186.71−8,774.86=+411.85(+4.69%); VIX 장전 23.80−23.81=−0.01(−0.04%); VIX 11/27 23.81−28.29=−4.48; 나스닥100 선물 26,948.50−26,765.00=+183.50(+0.69%); S&P500 선물 7,332.00−7,308.25=+23.75(+0.32%); 다우 선물 50,891−50,821=+70(+0.14%); 러셀2000 선물 2,759.90−2,754.40=+5.50(+0.20%); NVDA 150.49−149.30=+1.19(+0.80%), 장전 147.00−150.49=−3.49(−2.32%); TSLA 400.00−380.14=+19.86(+5.22%), 장전 413.16−400.00=+13.16(+3.29%); MU 646.95−601.25=+45.70(+7.60%), 장전 668.49−646.95=+21.54(+3.33%); MRVL 140.54−130.93=+9.61(+7.34%), 장전 143.40−140.54=+2.86(+2.04%); AMZN 254.12−244.43=+9.69(+3.96%), 장전 256.26−254.12=+2.14(+0.84%); WTI 84.31−83.08=+1.23(+1.48%); 10년물 4.936−4.936=0.0bp. 로이터·인베스팅닷컴 선물 수치는 다른 시각·기준값이라 직접 비교하지 않는다.",
+ "sources": [
+  {
+   "id": "nyse",
+   "label": "NYSE · 거래시간·휴장일",
+   "url": "https://www.nyse.com/trade/hours-calendars",
+   "note": "이번 실행(2026-11-30 23:01~23:10 KST) WebFetch로 원문 열람. 2026 휴장: 1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25. 조기 폐장: 11/27·12/24 13:00 ET. 11/30(월)은 둘 다 아님."
+  },
+  {
+   "id": "reuters_pre",
+   "label": "야후 파이낸스(로이터) · AI주 진정에 상승 출발 예상",
+   "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-rise-ai-103406009.html",
+   "note": "이번 실행(2026-11-30 23:01~23:10 KST) 열람. 2026-11-30 08:43 ET 게시. 08:24 ET 다우 E-mini +106(+0.21%), S&P +29.75(+0.41%), 나스닥100 +214(+0.8%). 앤트로픽 +6.4%, 엔비디아 −2.4%(10월 최고가 대비 약 37% 낮음, 경영진 혼란), 마이크론 +4.5%, AMD·브로드컴 +2.2% 이상, 알파벳·메타·아마존·오라클 +1~1.8%, 테슬라 +3.9%, 스페이스X −2.3%, 린드블래드 +24%, 골드만삭스 +1.5%. 엔비디아 개발자 회의 오늘 워싱턴 시작. 다음 주 연준 0.25%p 인상 완전 반영. 어도비 블랙프라이데이 +11% 131억USD(전망 상회), 사이버먼데이 7~10% 증가 예상. 이번 주 마벨·세일즈포스·달러제너럴 실적. 11월 고용 금요일."
+  },
+  {
+   "id": "inv_pre",
+   "label": "인베스팅닷컴(야후) · 오늘 시장 움직이는 것",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/futures-rise-amid-renewed-ai-093841231.html",
+   "note": "이번 실행(2026-11-30 23:01~23:10 KST) 열람. 04:38 ET 게시. 03:10 ET 다우 +176(+0.4%), S&P +54(+0.7%), 나스닥100 +298(+1.1%). 황 CEO 11월 초 사임 뒤 1주일여 만에 복귀, 화요일 비공개 면담·목요일 상원 은행위 공개 출석, 쟁점 중국 수출 통제 위반 여부. WSJ 일요일 보도: 스페이스X·테슬라 전액 주식 결합 논의, 연말 또는 직후 합의 가능. 10월 머스크 특별위원회 확인. OPEC+ 결정 2027년으로 연기, 유가 6월 이후 첫 월간 하락 경로. 스페인 총선."
+  },
+  {
+   "id": "yf_live",
+   "label": "야후 파이낸스 · 11/30 시장 라이브",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html",
+   "note": "이번 실행(2026-11-30 23:01~23:10 KST) 열람(07:39 CST 갱신). S&P500 2025년 4월 이후 최고의 주. 이번 주 일정: 시카고 PMI·댈러스 연은 제조업(월), 구인·감원·민간고용, 금요일 11월 고용. 이번 주 실적 루브릭(월), 마벨·세일즈포스·옥타."
+  },
+  {
+   "id": "adobe",
+   "label": "어도비 · 2026 연말 온라인 쇼핑 전망",
+   "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+   "note": "2026-09-28 사전 전망(검색 결과로 확인): 블랙프라이데이 129억USD(+9.2%), 사이버먼데이 151억USD(+6.2%), 사이버위크 475억USD(+7.4%)."
+  },
+  {
+   "id": "mrvl_ir",
+   "label": "마벨 IR · 3분기 실적 콜 공지",
+   "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results",
+   "note": "2026-11-06 공지(검색 결과로 확인). 12/1(화) 장 마감 뒤 회계 2027 3분기 실적, 13:30 PT 콜."
+  },
+  {
+   "id": "mrvl_8k",
+   "label": "마벨 · 2분기 실적 8-K(3분기 가이던스)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001835632/000183563226000022/q227_8kx812026ex-991.htm",
+   "note": "검색 결과로 확인한 3분기 가이던스: 매출 31.5억USD±5%, 조정 희석 EPS 1.10±0.05USD."
+  },
+  {
+   "id": "crm_ir",
+   "label": "세일즈포스 IR · 3분기 실적 발표일",
+   "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx",
+   "note": "2026-11-10 공지(검색 결과로 확인). 12/2 장 마감 뒤 발표, 14:00 PT/17:00 ET 웹캐스트."
+  },
+  {
+   "id": "fomc",
+   "label": "연준 · FOMC 일정",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "note": "이번 실행(2026-11-30 23:01~23:10 KST) 열람. 2026년 12월 회의 12/8~9(경제전망 포함)."
+  },
+  {
+   "id": "bls",
+   "label": "BLS · 고용보고서 발표 일정",
+   "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "note": "이번 실행(2026-11-30 23:01~23:10 KST) 열람. 2026년 11월분 2026-12-04 08:30 ET."
+  },
+  {
+   "id": "yf_gspc",
+   "label": "Yahoo Finance · S&P 500",
+   "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+   "note": "이번 실행 Yahoo 차트 API 조회(2026-11-30 23:01:40 KST 완료). 11/27 정규장 시가·고가·저가·종가와 11/25 종가 사용."
+  },
+  {
+   "id": "yf_ixic",
+   "label": "Yahoo Finance · 나스닥 종합",
+   "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+   "note": "이번 실행 Yahoo 차트 API 조회(2026-11-30 23:01:40 KST 완료). 11/27 정규장 시가·고가·저가·종가와 11/25 종가 사용."
+  },
+  {
+   "id": "yf_dji",
+   "label": "Yahoo Finance · 다우",
+   "url": "https://finance.yahoo.com/quote/%5EDJI/",
+   "note": "이번 실행 Yahoo 차트 API 조회(2026-11-30 23:01:40 KST 완료). 11/27 정규장 시가·고가·저가·종가와 11/25 종가 사용."
+  },
+  {
+   "id": "yf_rut",
+   "label": "Yahoo Finance · 러셀 2000",
+   "url": "https://finance.yahoo.com/quote/%5ERUT/",
+   "note": "이번 실행 Yahoo 차트 API 조회(2026-11-30 23:01:40 KST 완료). 11/27 정규장 시가·고가·저가·종가와 11/25 종가 사용."
+  },
+  {
+   "id": "yf_sox",
+   "label": "Yahoo Finance · 필라델피아 반도체",
+   "url": "https://finance.yahoo.com/quote/%5ESOX/",
+   "note": "이번 실행 Yahoo 차트 API 조회(2026-11-30 23:01:40 KST 완료). 11/27 정규장 시가·고가·저가·종가와 11/25 종가 사용."
+  },
+  {
+   "id": "yf_vix",
+   "label": "Yahoo Finance · VIX",
+   "url": "https://finance.yahoo.com/quote/%5EVIX/",
+   "note": "이번 실행 Yahoo 차트 API 조회(2026-11-30 23:01:40 KST 완료). 11/27 일봉 종가 23.81, 11/25 28.29, 11/30 08:46 EST 23.80."
+  },
+  {
+   "id": "yf_tnx",
+   "label": "Yahoo Finance · 미 10년물",
+   "url": "https://finance.yahoo.com/quote/%5ETNX/",
+   "note": "이번 실행 Yahoo 차트 API 조회(2026-11-30 23:01:40 KST 완료). 11/27 일봉 4.936%, 11/30 08:46 EST 4.936%."
+  },
+  {
+   "id": "yf_krw",
+   "label": "Yahoo Finance · 원·달러",
+   "url": "https://finance.yahoo.com/quote/KRW%3DX/",
+   "note": "이번 실행 Yahoo 차트 API 조회(2026-11-30 23:01:40 KST 완료). 11/30 09:01 EST 1,328.84원(글로벌 호가, 서울 외환시장 종가 아님)."
+  },
+  {
+   "id": "yf_fut",
+   "label": "Yahoo Finance · 주가지수 선물",
+   "url": "https://finance.yahoo.com/quote/NQ%3DF/",
+   "note": "이번 실행 Yahoo 차트 API 조회(2026-11-30 23:01:40 KST 완료). ES=F·NQ=F·YM=F·RTY=F 일봉: 11/27 봉 종가와 11/30 08:51 EST 갱신값(약 10분 지연)."
+  },
+  {
+   "id": "yf_cmd",
+   "label": "Yahoo Finance · 원유·금 선물",
+   "url": "https://finance.yahoo.com/quote/CL%3DF/",
+   "note": "이번 실행 Yahoo 차트 API 조회(2026-11-30 23:01:40 KST 완료). CL=F 11/30 08:51 EST 84.31USD, 11/27 봉 83.08USD. GC=F 3,657.0USD. BTC-USD 09:01 EST 59,011.89USD."
+  },
+  {
+   "id": "yf_nvda",
+   "label": "Yahoo Finance · 엔비디아",
+   "url": "https://finance.yahoo.com/quote/NVDA/",
+   "note": "이번 실행 Yahoo 차트 API 조회(2026-11-30 23:01:40 KST 완료). 11/27 정규장 OHLC와 11/25 종가, 11/30 장전 1분봉."
+  },
+  {
+   "id": "yf_tsla",
+   "label": "Yahoo Finance · 테슬라",
+   "url": "https://finance.yahoo.com/quote/TSLA/",
+   "note": "이번 실행 Yahoo 차트 API 조회(2026-11-30 23:01:40 KST 완료). 11/27 정규장 OHLC와 11/25 종가, 11/30 장전 1분봉."
+  },
+  {
+   "id": "yf_mu",
+   "label": "Yahoo Finance · 마이크론",
+   "url": "https://finance.yahoo.com/quote/MU/",
+   "note": "이번 실행 Yahoo 차트 API 조회(2026-11-30 23:01:40 KST 완료). 11/27 정규장 OHLC와 11/25·11/23 종가, 11/30 장전 1분봉."
+  },
+  {
+   "id": "yf_mrvl",
+   "label": "Yahoo Finance · 마벨",
+   "url": "https://finance.yahoo.com/quote/MRVL/",
+   "note": "이번 실행 Yahoo 차트 API 조회(2026-11-30 23:01:40 KST 완료). 11/27 정규장 OHLC와 11/25 종가, 11/30 장전 1분봉."
+  },
+  {
+   "id": "yf_amzn",
+   "label": "Yahoo Finance · 아마존",
+   "url": "https://finance.yahoo.com/quote/AMZN/",
+   "note": "이번 실행 Yahoo 차트 API 조회(2026-11-30 23:01:40 KST 완료). 11/27 정규장 OHLC와 11/25 종가, 11/30 장전 1분봉."
+  },
+  {
+   "id": "massive_run",
+   "label": "Massive · 미국 일별 분석 요청(미확인)",
+   "url": "https://github.com/meangyulim/cost/actions/workflows/massive-analysis.yml",
+   "show_public": false,
+   "note": "요청 커밋 653e933 · Collect US briefing inputs 실행 46434342594. 이번 세션에 GitHub MCP 도구가 없고 gh CLI 인증이 실패해 artifact를 내려받지 못했다. 분석 수치는 보고서에 쓰지 않았다."
+  }
+ ],
+ "reading": {
+  "headline": "AI주 진정 속 강보합 출발",
+  "summary_points": [
+   "11/27 나스닥 +2.31%, 반도체 +4.69% 마감.",
+   "오늘 선물은 나스닥100 +0.69%로 오름폭 축소.",
+   "엔비디아 장전 −2.32%, 테슬라 +3.29%."
+  ],
+  "notices": [
+   "지수·종목 기본값은 11/27(금) 13:00 EST 조기 폐장 종가다. 선물(08:51 EST, 약 10분 지연)과 장전 값(09:01 EST)은 얇은 체결이라 개장 뒤 바뀔 수 있다.",
+   "테슬라·스페이스X 결합은 언론 보도이며 회사 발표가 없다. 미국 일별 분석 산출물은 이번 실행에서 내려받지 못해 쓰지 않았다."
+  ],
+  "issues": [
+   {
+    "title": "선물 소폭 상승",
+    "preview": "나스닥100 선물 +0.69%, S&P500 +0.32%(08:51 EST).",
+    "points": [
+     "새벽 +1.1%에서 오름폭이 줄었다.",
+     "VIX 23.80, 금요일과 비슷."
+    ],
+    "meaning": "지난주 반등 뒤 숨 고르기 출발이다."
+   },
+   {
+    "title": "금요일 반일장 강세",
+    "preview": "나스닥 +2.31%, 필라델피아 반도체 +4.69%.",
+    "points": [
+     "S&P500 2025년 4월 이후 최고의 주.",
+     "그래도 11월은 큰 월간 손실 경로."
+    ],
+    "meaning": "단기 반등이 하락한 달 안에서 나왔다."
+   },
+   {
+    "title": "황 CEO 의회 일정",
+    "preview": "엔비디아 장전 −2.32%, 12/1 면담·12/3 청문회.",
+    "points": [
+     "쟁점은 중국 수출 통제 위반 여부.",
+     "오늘 워싱턴 개발자 회의 시작."
+    ],
+    "meaning": "AI 반등 안에서 엔비디아만 따로 불확실성을 진다."
+   },
+   {
+    "title": "테슬라·스페이스X 결합 보도",
+    "preview": "WSJ 보도에 테슬라 장전 +3.29%.",
+    "points": [
+     "전액 주식 결합 논의, 합의 전."
+    ],
+    "meaning": "공식 발표 전까지 보도 기대감으로 움직이는 주가다."
+   },
+   {
+    "title": "블랙프라이데이 전망 상회",
+    "preview": "온라인 131억USD(+11%), 전망 129억USD.",
+    "points": [
+     "오늘 사이버먼데이 7~10% 증가 예상."
+    ],
+    "meaning": "소비 둔화 걱정을 덜어주는 자료다."
+   },
+   {
+    "title": "12월 인상 반영, 고용 대기",
+    "preview": "0.25%p 인상 완전 반영, 12/4 고용보고서.",
+    "points": [
+     "FOMC 12/8~9, 10년물 4.936%."
+    ],
+    "meaning": "금리 부담은 이번 주 내내 배경으로 남는다."
+   },
+   {
+    "title": "마벨·세일즈포스 실적",
+    "preview": "12/1 마벨, 12/2 세일즈포스 장 마감 뒤.",
+    "points": [
+     "마벨 가이던스 매출 31.5억USD±5%."
+    ],
+    "meaning": "AI 투자 수익 걱정을 실적으로 시험하는 주다."
+   },
+   {
+    "title": "유가 오르고 비트코인 약세",
+    "preview": "WTI 84.31USD(+1.48%), 비트코인 5.9만USD.",
+    "points": [
+     "OPEC+ 결정 2027년으로 연기."
+    ],
+    "meaning": "위험 선호는 주식 안에서도 고르게 퍼지지 않았다."
+   }
+  ],
+  "interpretation_points": [
+   "나스닥이 11/27 종가 24,129.50 위를 지키는지 본다.",
+   "엔비디아가 11/27 저가 145.39USD 위에 머무는지 본다.",
+   "테슬라 장전 상승이 정규장에서 유지되는지 본다."
+  ],
+  "stocks": {
+   "NVDA": {
+    "reason": "의회 일정 앞두고 장전 −2.32%.",
+    "watch": "11/27 저가 145.39USD 유지 여부."
+   },
+   "TSLA": {
+    "reason": "스페이스X 결합 보도에 장전 +3.29%.",
+    "watch": "회사 공식 발표 여부."
+   },
+   "MU": {
+    "reason": "금요일 +7.60% 뒤 장전 +3.33%.",
+    "watch": "장 초반 상승분 유지 여부."
+   },
+   "MRVL": {
+    "reason": "12/1 실적 앞두고 장전 +2.04%.",
+    "watch": "가이던스 대비 결과와 시간외 반응."
+   },
+   "AMZN": {
+    "reason": "블랙프라이데이 전망 상회, 장전 +0.84%.",
+    "watch": "사이버먼데이 실제 집계."
+   }
+  },
+  "next_checks": [
+   {
+    "title": "정규장 개장",
+    "detail": "선물 상승이 유지되고 엔비디아 약세가 지수로 번지지 않는지 본다."
+   },
+   {
+    "title": "마벨 실적",
+    "detail": "12/2 06:30 KST 콜. 가이던스 대비 결과와 시간외 반응을 본다."
+   },
+   {
+    "title": "황 CEO 의회 일정",
+    "detail": "12/1 비공개 면담 뒤 보도와 12/3 공개 청문회 발언을 본다."
+   },
+   {
+    "title": "세일즈포스 실적",
+    "detail": "AI 소프트웨어 수익화 설명을 본다."
+   },
+   {
+    "title": "11월 고용보고서",
+    "detail": "12/8~9 FOMC 인상 예상을 굳힐지 본다."
+   }
+  ],
+  "source_labels": {
+   "nyse": "NYSE · 거래시간·휴장일",
+   "reuters_pre": "야후 파이낸스(로이터) · AI주 진정에 상승 출발 예상",
+   "inv_pre": "인베스팅닷컴(야후) · 오늘 시장 움직이는 것",
+   "yf_live": "야후 파이낸스 · 11/30 시장 라이브",
+   "adobe": "어도비 · 2026 연말 온라인 쇼핑 전망",
+   "mrvl_ir": "마벨 IR · 3분기 실적 콜 공지",
+   "mrvl_8k": "마벨 · 2분기 실적 8-K(3분기 가이던스)",
+   "crm_ir": "세일즈포스 IR · 3분기 실적 발표일",
+   "fomc": "연준 · FOMC 일정",
+   "bls": "BLS · 고용보고서 발표 일정",
+   "yf_gspc": "Yahoo Finance · S&P 500",
+   "yf_ixic": "Yahoo Finance · 나스닥 종합",
+   "yf_dji": "Yahoo Finance · 다우",
+   "yf_rut": "Yahoo Finance · 러셀 2000",
+   "yf_sox": "Yahoo Finance · 필라델피아 반도체",
+   "yf_vix": "Yahoo Finance · VIX",
+   "yf_tnx": "Yahoo Finance · 미 10년물",
+   "yf_krw": "Yahoo Finance · 원·달러",
+   "yf_fut": "Yahoo Finance · 주가지수 선물",
+   "yf_cmd": "Yahoo Finance · 원유·금 선물",
+   "yf_nvda": "Yahoo Finance · 엔비디아",
+   "yf_tsla": "Yahoo Finance · 테슬라",
+   "yf_mu": "Yahoo Finance · 마이크론",
+   "yf_mrvl": "Yahoo Finance · 마벨",
+   "yf_amzn": "Yahoo Finance · 아마존",
+   "massive_run": "Massive · 미국 일별 분석 요청(미확인)"
+  },
+  "key_figure": {
+   "value": "+4.69%",
+   "label": "필라델피아 반도체",
+   "note": "11/27 반일장 종가",
+   "detail": "9,186.71 · 11/25 종가 대비",
+   "direction": "up"
+  },
+  "view": {
+   "headline": "지난주 반등의 안도는 남았지만, 엔비디아 일정과 금리가 '확인'을 미루게 해요.",
+   "mood": {
+    "level": "relief",
+    "note": "11/27 장전의 '안도'가 금요일 강세 마감으로 이어졌어요. 다만 오늘 선물 오름폭이 새벽보다 줄어 들뜬 분위기는 아니에요."
+   },
+   "drivers": [
+    {
+     "title": "깊게 빠진 칩주가 이어서 회복",
+     "text": "금요일 필라델피아 반도체 +4.69%, 오늘 장전 마이크론 +3%대예요. 로이터 표현대로 'AI주가 진정되는' 흐름이라 저가 매수가 아직 이어지는 것으로 보여요.",
+     "sources": [
+      "yf_sox",
+      "reuters_pre",
+      "yf_mu"
+     ]
+    },
+    {
+     "title": "엔비디아만 따로 불안",
+     "text": "황 CEO의 12/1 비공개 면담과 12/3 상원 청문회를 앞두고 장전 −2%대예요. 중국 수출 통제 위반 여부라는 쟁점이 풀리기 전엔 '대장주가 쉬어 가는' 구도로 받아들여지기 쉬워요.",
+     "sources": [
+      "inv_pre",
+      "reuters_pre",
+      "yf_nvda"
+     ]
+    },
+    {
+     "title": "소비는 예상보다 좋았다",
+     "text": "블랙프라이데이 온라인 지출이 131억USD로 전망을 넘었어요. 경기 둔화 걱정을 덜어주지만, 금리 인상 근거로도 읽힐 수 있어 양쪽으로 작용해요.",
+     "sources": [
+      "reuters_pre",
+      "adobe"
+     ]
+    },
+    {
+     "title": "12월 인상은 이미 가격에",
+     "text": "0.25%p 인상이 완전히 반영돼 있고 10년물은 4.9%대에 머물러요. 금요일 고용보고서가 '추가 인상' 쪽으로 기울면 반등의 발목을 잡을 수 있어요.",
+     "sources": [
+      "reuters_pre",
+      "fomc",
+      "bls",
+      "yf_tnx"
+     ]
+    },
+    {
+     "title": "큰 거래 기대감",
+     "text": "테슬라·스페이스X 결합 보도에 테슬라가 장전 +3%대예요. 조건이 나오기 전 보도만으로 오른 값이라 사실 확인 뒤 되돌림이 생기기 쉬운 구간이에요.",
+     "sources": [
+      "inv_pre",
+      "reuters_pre",
+      "yf_tsla"
+     ]
+    }
+   ],
+   "history": [],
+   "paths": {
+    "good": "개장 뒤 나스닥이 11/27 종가 24,129.50 위를 지키고 엔비디아가 145.39USD(11/27 저가) 위에서 버티면 '지난주 반등이 이어진다'로 볼 수 있어요. 12/1 마벨이 가이던스(매출 31.5억USD) 중간값을 넘고 시간외 반응이 차분하면 칩주 회복에 힘이 실려요.",
+    "caution": "엔비디아 약세가 반도체 전체로 번지거나 장 초반 상승이 꺼지면 반일장 반등이 '얇은 거래 효과'였다는 해석이 힘을 얻어요. 종가 방향과 별개로 개장 직후 되돌림이 가장 클 수 있어요. 12/3 청문회, 12/4 고용보고서가 이번 주 분위기를 다시 바꿀 수 있는 날이에요."
+   },
+   "estimated_at": "2026-11-30T23:10:00+09:00",
+   "input_cutoff": "2026-11-30T23:10:00+09:00",
+   "added_later": false
+  }
+ },
+ "execution": {
+  "scheduled_start": {
+   "new_york": "2026-11-30T08:59:00-05:00",
+   "kst": "2026-11-30T22:59:00+09:00",
+   "utc": "2026-11-30T13:59:00Z"
+  },
+  "actual_start": {
+   "new_york": "2026-11-30T09:00:12-05:00",
+   "kst": "2026-11-30T23:00:12+09:00",
+   "utc": "2026-11-30T14:00:12Z"
+  },
+  "start_offset_seconds": 72,
+  "delay_seconds": 72,
+  "early_seconds": 0,
+  "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, WebSearch·WebFetch(NYSE·연준·BLS·야후 로이터/인베스팅닷컴 기사 열람 성공, Forbes 403), Yahoo Finance 차트 API. GitHub MCP 도구 없음, gh CLI 인증 실패. 체크아웃 /home/user/cost, 오래된 로컬 main을 백업 브랜치로 남기고 main을 origin/main으로 맞춘 뒤 작업.",
+  "model_setting": "not_verified",
+  "request_commit": "653e933eee6db7adda4a57e4ecedbf09f80948bd",
+  "analysis_run_id": 46434342594,
+  "http_inspection": "not_performed",
+  "browser_inspection": "not_performed",
+  "mobile_zoom_inspection": "not_performed",
+  "dispatch_record": "dispatch/us-pre-2026-11-30.json",
+  "analysis_status": "artifact_not_downloaded (GitHub MCP 도구 부재·gh 인증 실패로 산출물 미확인, 보고서에 분석 수치 미사용)",
+  "analysis_artifact": null,
+  "analysis_digest_match": null,
+  "analysis_data_date": null
+ }
+}
