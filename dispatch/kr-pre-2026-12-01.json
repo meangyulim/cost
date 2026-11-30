@@ -1,6 +1,6 @@
 {
   "report_id": "kr-pre-2026-12-01",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-01T08:26:17+09:00",
   "queued_at_utc": "2026-11-30T23:26:17Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-01/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 46536467342,
   "deployment_conclusion": "success",
   "kakao_summary": "[장전 12/1] 코스피 5,221 고가 마감 뒤 美 반도체 +2.74%, 야간선물 +0.71%, NXT 하이닉스 +3.23%. 20일선 회복·60일선 아래. 오늘 11월 수출과 차익 매물 속 외국인 매수 지속을 본다.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-01T08:26:27+09:00",
   "attempted_at_utc": "2026-11-30T23:26:27Z",
-  "workflow_run_id": 46536615651
+  "workflow_run_id": 46536615651,
+  "message_length": 183,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-01T08:26:31+09:00",
+  "result_recorded_at_utc": "2026-11-30T23:26:31Z"
 }
