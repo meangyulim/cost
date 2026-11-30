@@ -1,6 +1,6 @@
 {
   "report_id": "us-close-2026-11-30",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-01T06:26:39+09:00",
   "queued_at_utc": "2026-11-30T21:26:39Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-11-30/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "미국 마감: 나스닥 +1.45%, 반도체 +2.74%. 팰로앨토 +10.14% 등 보안주 급등, 마이크론 +6.73%, 앤트로픽 +15.86%. 필수소비재 약세. 12/1 황 하원 면담·마벨 실적, 12/4 고용.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-01T06:26:50+09:00",
+  "attempted_at_utc": "2026-11-30T21:26:50Z",
+  "workflow_run_id": 46516802999
 }
