@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-close-2026-11-30",
+  "status": "queued",
+  "queued_at_kst": "2026-11-30T15:55:31+09:00",
+  "queued_at_utc": "2026-11-30T06:55:31Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-11-30/",
+  "deployment_commit": "f3b0b7a32f25823885c34b97bbd062a0769c36e4",
+  "deployment_run_id": 46369744990,
+  "deployment_conclusion": "success",
+  "kakao_summary": "코스피 +6.21% 5,221.17 고가 마감, 5,200선 회복. 증안펀드 10.76조 납입 개시·증액 합의, 외국인 +2.9조 순매수(잠정). 하이닉스 +11.44%, 삼성전자 +7.04%. 원·달러 1,324.8원.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
