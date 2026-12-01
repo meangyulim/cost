@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-pre-2026-12-01",
+  "latest_id": "kr-close-2026-12-01",
   "reports": [
+    {
+      "id": "kr-close-2026-12-01",
+      "is_test": false,
+      "market": "KR",
+      "session": "close",
+      "market_date": "2026-12-01",
+      "title": "12월 1일 한국장 마감",
+      "summary": "코스피 4일째 올라 5,284.58(+1.21%)… 장중 +3.29%서 되밀려, 코스닥은 하락",
+      "as_of": "2026-12-01T15:30:00+09:00",
+      "queried_at": "2026-12-01T15:58:00+09:00",
+      "path": "reports/kr-close-2026-12-01/"
+    },
     {
       "id": "kr-pre-2026-12-01",
       "is_test": false,
