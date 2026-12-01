@@ -1,6 +1,6 @@
 {
   "report_id": "kr-pre-2026-12-02",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-02T08:27:55+09:00",
   "queued_at_utc": "2026-12-01T23:27:55Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-02/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "[한국 장전 12/2] 美반도체 +4.71%·야간선물 +2.38%, 하이닉스 NXT +3.17%. 마벨 시간외 −5.75%·미 10년물 5.05%는 부담. 외국인 닷새째 매수와 코스피 5,284 위 마감을 본다.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-02T08:28:06+09:00",
+  "attempted_at_utc": "2026-12-01T23:28:06Z",
+  "workflow_run_id": 46770020813
 }
