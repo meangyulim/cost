@@ -1,6 +1,6 @@
 {
   "report_id": "us-close-2026-12-01",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-02T06:27:26+09:00",
   "queued_at_utc": "2026-12-01T21:27:26Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-01/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 46748864688,
   "deployment_conclusion": "success",
   "kakao_summary": "미국 12/1 마감: 나스닥 +1.31%, 반도체 +4.71%. 10년물 5.05%·유가 +4.9%에도 AMD +8.4%, 마이크론 +6.0%. 마벨은 실적 뒤 시간외 −4%. 12/3 황 청문회·12/4 고용 주목.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-02T06:27:38+09:00",
   "attempted_at_utc": "2026-12-01T21:27:38Z",
-  "workflow_run_id": 46749048282
+  "workflow_run_id": 46749048282,
+  "message_length": 184,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-02T06:27:41+09:00",
+  "result_recorded_at_utc": "2026-12-01T21:27:41Z"
 }
