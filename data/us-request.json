@@ -1,13 +1,13 @@
 {
-  "end_date": "2026-11-30",
+  "end_date": "2026-12-01",
   "watch": [
     "NVDA",
-    "RBRK",
-    "BE",
+    "AMD",
     "MRVL",
-    "MSTR",
-    "CRM",
-    "AMD"
+    "BE",
+    "MU",
+    "RBRK",
+    "PLTR"
   ],
-  "requested_at": "2026-12-01T23:00:37+09:00"
+  "requested_at": "2026-12-02T06:16:52+09:00"
 }
