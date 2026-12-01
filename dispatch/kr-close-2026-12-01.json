@@ -1,6 +1,6 @@
 {
   "report_id": "kr-close-2026-12-01",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-01T15:59:17+09:00",
   "queued_at_utc": "2026-12-01T06:59:17Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-01/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "코스피 4일째 상승 5,284.58(+1.21%), 장중 +3.29%서 되밀림. 코스닥 731.72(−0.66%). 외국인 나흘째 9,331억 매수(잠정)·삼성전자 집중. 11월 수출 1,216억달러 월 최대. 2일 06:30 마벨 실적·5,220선 지지 확인.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-01T15:59:28+09:00",
+  "attempted_at_utc": "2026-12-01T06:59:28Z",
+  "workflow_run_id": 46594722997
 }
