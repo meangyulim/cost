@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-close-2026-12-01",
+  "latest_id": "us-pre-2026-12-01",
   "reports": [
+    {
+      "id": "us-pre-2026-12-01",
+      "is_test": false,
+      "market": "US",
+      "session": "pre",
+      "market_date": "2026-12-01",
+      "title": "12월 1일 미국장 시작 전 브리핑",
+      "summary": "선물 상승 속 10년물 5% 재돌파… 엔비디아 장전 +3.70%, 루브릭 −15.70%",
+      "as_of": "2026-12-01T06:00:00+09:00",
+      "queried_at": "2026-12-01T23:09:55+09:00",
+      "path": "reports/us-pre-2026-12-01/"
+    },
     {
       "id": "kr-close-2026-12-01",
       "is_test": false,
