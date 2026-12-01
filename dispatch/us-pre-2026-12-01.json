@@ -1,6 +1,6 @@
 {
   "report_id": "us-pre-2026-12-01",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-01T23:11:07+09:00",
   "queued_at_utc": "2026-12-01T14:11:07Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-01/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "미국 장전: 11/30 나스닥 +1.45%·반도체 +2.74% 마감. 선물 나스닥100 +0.56%, 10년물 5.004% 재돌파. 엔비디아 장전 +3.70%, 루브릭 −15.70%. 오늘 JOLTS·ISM, 밤 마벨 실적.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-01T23:11:19+09:00",
+  "attempted_at_utc": "2026-12-01T14:11:19Z",
+  "workflow_run_id": 46664495344
 }
