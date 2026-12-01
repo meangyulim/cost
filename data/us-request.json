@@ -2,12 +2,12 @@
   "end_date": "2026-11-30",
   "watch": [
     "NVDA",
-    "MU",
-    "CRWD",
-    "ZS",
-    "PANW",
-    "SMMT",
-    "MRVL"
+    "RBRK",
+    "BE",
+    "MRVL",
+    "MSTR",
+    "CRM",
+    "AMD"
   ],
-  "requested_at": "2026-12-01T06:16:27+09:00"
+  "requested_at": "2026-12-01T23:00:37+09:00"
 }
