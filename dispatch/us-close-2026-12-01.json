@@ -1,0 +1,14 @@
+{
+  "report_id": "us-close-2026-12-01",
+  "status": "queued",
+  "queued_at_kst": "2026-12-02T06:27:26+09:00",
+  "queued_at_utc": "2026-12-01T21:27:26Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-01/",
+  "deployment_commit": "7ccd615269096404a2e529cae6e2172903610958",
+  "deployment_run_id": 46748864688,
+  "deployment_conclusion": "success",
+  "kakao_summary": "미국 12/1 마감: 나스닥 +1.31%, 반도체 +4.71%. 10년물 5.05%·유가 +4.9%에도 AMD +8.4%, 마이크론 +6.0%. 마벨은 실적 뒤 시간외 −4%. 12/3 황 청문회·12/4 고용 주목.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
