@@ -1,0 +1,14 @@
+{
+  "report_id": "us-close-2026-12-02",
+  "status": "queued",
+  "queued_at_kst": "2026-12-03T06:27:11+09:00",
+  "queued_at_utc": "2026-12-02T21:27:11Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-02/",
+  "deployment_commit": "5d9177e182ec12314a15278964d66a82115e5543",
+  "deployment_run_id": 46974317826,
+  "deployment_conclusion": "success",
+  "kakao_summary": "미국 12/2 마감: 다우 +0.63% 7연승, 나스닥 −0.45%, 반도체 −2.59%. 엔비디아 −3.16%(칩 중국 유입 증언). 세일즈포스는 4분기 전망 실망에 시간외 −10%대. 12/3 황 상원 청문회·12/4 고용 주목.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
