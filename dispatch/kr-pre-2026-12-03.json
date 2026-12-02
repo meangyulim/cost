@@ -1,6 +1,6 @@
 {
   "report_id": "kr-pre-2026-12-03",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-03T08:28:00+09:00",
   "queued_at_utc": "2026-12-02T23:28:00Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-03/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "美 반도체 −2.59%·엔비디아 −3.16%에 NXT 하이닉스 −1.16%. 야간선물 +0.39%, 세일즈포스 시간외 −10.76%. 닷새 +13.87% 뒤 코스피가 12.02 저가 5,307.91을 지키는지 본다.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-03T08:28:16+09:00",
+  "attempted_at_utc": "2026-12-02T23:28:16Z",
+  "workflow_run_id": 46994884624
 }
