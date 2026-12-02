@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-pre-2026-12-02",
+  "latest_id": "us-close-2026-12-02",
   "reports": [
+    {
+      "id": "us-close-2026-12-02",
+      "is_test": false,
+      "market": "US",
+      "session": "close",
+      "market_date": "2026-12-02",
+      "title": "12월 2일 미국장 마감 브리핑",
+      "summary": "다우 7연승, 나스닥 −0.45%… 엔비디아 −3.16%, 세일즈포스 시간외 −10%",
+      "as_of": "2026-12-03T06:00:00+09:00",
+      "queried_at": "2026-12-03T06:21:00+09:00",
+      "path": "reports/us-close-2026-12-02/"
+    },
     {
       "id": "us-pre-2026-12-02",
       "is_test": false,

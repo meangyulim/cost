@@ -1,0 +1,1099 @@
+{
+  "id": "us-close-2026-12-02",
+  "title": "12월 2일 미국장 마감 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-12-02 09:30~16:00 EST 정규장(2026-12-02 23:30 ~ 12-03 06:00 KST)",
+  "market_date": "2026-12-02",
+  "session": "close",
+  "as_of": "2026-12-03T06:00:00+09:00",
+  "queried_at": "2026-12-03T06:21:00+09:00",
+  "is_test": false,
+  "summary": "다우 7연승, 나스닥 −0.45%… 엔비디아 −3.16%, 세일즈포스 시간외 −10%",
+  "summary_detail": "12/2 정규장 S&P500 7,401.26(−0.04%), 나스닥 24,689.01(−0.45%), 다우 51,257.32(+0.63%), 필라델피아 반도체 9,626.80(−2.59%)로 마감했다(잠정). 엔비디아 −3.16%, 몽고DB −19.38%, 아스테라 −8.30%가 약했고 암젠 +3.38%, 유나이티드헬스 +2.47%가 다우를 이끌었다. 장 마감 뒤 세일즈포스는 4분기 전망 실망에 시간외 −10.76%, 스노우플레이크는 +8.74%(16:18 EST 잠정).",
+  "interpretation": "사흘 반등한 AI·반도체에서 돈이 빠져 헬스케어 등으로 옮겨 갔고, 엔비디아 칩 중국 유입 증언 공방이 부담을 더했다. 실적 뒤 장 초반 급락을 흡수한 마벨과 저가 부근에서 끝난 몽고DB처럼 종가 방향과 장중 흔들림은 달랐다. 세일즈포스 전망 실망, 12/3 황 상원 청문회, 12/4 고용보고서가 다음 시험이다. 거래 주체는 확인하지 않았다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "7,401.26",
+      "unit": "pt",
+      "delta": "−2.94",
+      "percent": "−0.04",
+      "direction": "down",
+      "source": "yf_gspc",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-03T06:00:00+09:00",
+      "session": "2026-12-02 정규장 종가(16:00 EST = 12/3 06:00 KST) · 12/1 종가 기준 · 장 마감 직후 Yahoo 잠정값 · CNBC 종가 표기(7,401.26, −0.04%)와 일치",
+      "range": {
+        "open": "7,390.68",
+        "high": "7,427.36",
+        "low": "7,381.75",
+        "prev_close": "7,404.20"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "24,689.01",
+      "unit": "pt",
+      "delta": "−111.04",
+      "percent": "−0.45",
+      "direction": "down",
+      "source": "yf_ixic",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-03T06:00:00+09:00",
+      "session": "2026-12-02 정규장 종가(16:00 EST = 12/3 06:00 KST) · 12/1 종가 기준 · 장 마감 직후 Yahoo 잠정값 · CNBC 종가 표기(24,689.01, −0.45%)와 일치",
+      "range": {
+        "open": "24,681.47",
+        "high": "24,782.67",
+        "low": "24,551.68",
+        "prev_close": "24,800.05"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "51,257.32",
+      "unit": "pt",
+      "delta": "+321.99",
+      "percent": "+0.63",
+      "direction": "up",
+      "source": "yf_dji",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-03T06:00:00+09:00",
+      "session": "2026-12-02 정규장 종가(16:00 EST = 12/3 06:00 KST) · 12/1 종가 기준 · 장 마감 직후 Yahoo 잠정값 · CNBC 종가 표기(51,257.32, +321.99)와 일치",
+      "range": {
+        "open": "50,952.09",
+        "high": "51,429.33",
+        "low": "50,952.09",
+        "prev_close": "50,935.33"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,781.23",
+      "unit": "pt",
+      "delta": "+15.17",
+      "percent": "+0.55",
+      "direction": "up",
+      "source": "yf_rut",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-03T06:00:00+09:00",
+      "session": "2026-12-02 정규장 종가(16:00 EST = 12/3 06:00 KST) · 12/1 종가 기준 · 장 마감 직후 Yahoo 잠정값 · CNBC는 +0.6%로 표기",
+      "range": {
+        "open": "2,765.97",
+        "high": "2,789.86",
+        "low": "2,765.11",
+        "prev_close": "2,766.06"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "9,626.80",
+      "unit": "pt",
+      "delta": "−256.39",
+      "percent": "−2.59",
+      "direction": "down",
+      "source": "yf_sox",
+      "additional_sources": [],
+      "as_of": "2026-12-03T06:00:00+09:00",
+      "session": "2026-12-02 정규장 종가(16:00 EST = 12/3 06:00 KST) · 12/1 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "range": {
+        "open": "9,694.20",
+        "high": "9,786.01",
+        "low": "9,498.89",
+        "prev_close": "9,883.19"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "18.31",
+      "unit": "pt",
+      "delta": "−0.95",
+      "percent": "−4.93",
+      "direction": "down",
+      "source": "yf_vix",
+      "additional_sources": [],
+      "as_of": "2026-12-03T06:15:00+09:00",
+      "session": "CBOE VIX 2026-12-02 장 마감 무렵 값(Yahoo, 16:15 EST 무렵) · 12/1 19.26 기준 · 잠정",
+      "range": {
+        "open": "19.86",
+        "high": "19.93",
+        "low": "18.19",
+        "prev_close": "19.26"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "다우 7연승, 나스닥은 AI주 매도에 하락",
+      "fact": "12/2 정규장에서 다우 51,257.32(+321.99, +0.63%)로 7거래일 연속 올랐고(2025년 5월 이후 최장, CNBC), S&P500 7,401.26(−2.94, −0.04%), 나스닥 24,689.01(−111.04, −0.45%)로 엇갈렸다. 러셀2000은 2,781.23(+0.55%). 필라델피아 반도체지수는 9,626.80(−2.59%)로 사흘 상승을 멈췄다. VIX 18.31(−4.93%). 미 10년물은 5.076%(14:59 EST)로 5% 위를 유지했다(Yahoo).",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "yf_gspc",
+        "yf_ixic",
+        "yf_dji",
+        "yf_rut",
+        "yf_sox",
+        "yf_vix",
+        "yf_tnx"
+      ]
+    },
+    {
+      "title": "세일즈포스, 실적 넘었지만 전망 실망에 시간외 −10%",
+      "fact": "장 마감 뒤 세일즈포스는 3분기 조정 EPS 4.14USD(LSEG 예상 3.44USD), 매출 116.3억USD(예상 114.7억USD)를 냈지만 4분기 EPS 가이던스 3.39~3.41USD(예상 3.55USD), 매출 121.4억~122.9억USD(예상 123.4억USD)가 기대에 못 미쳤다(CNBC). 시간외 171.68USD(16:18 EST, 정규장 종가 192.37USD 대비 −10.76%, Yahoo 잠정). 같은 시각 스노우플레이크는 제품 매출 +45%·연간 전망 상향(SEC) 뒤 시간외 324.86USD(+8.74%)였다.",
+      "source": "cnbc_crm",
+      "additional_sources": [
+        "crm_sec",
+        "snow_sec",
+        "yf_crm",
+        "yf_snow"
+      ]
+    },
+    {
+      "title": "엔비디아 −3.16%, 칩 중국 유입 증언 여파",
+      "fact": "엔비디아는 151.72USD(−4.95, −3.16%)로 마감했다(Yahoo). CNBC는 황 CEO가 12/1 하원 증언에서 일부 칩의 중국 유입을 인정했다는 의원들 발언 뒤 약 3% 내렸다고 전했고, 퀄컴·인텔·샌디스크·오라클도 약세였다. 황의 서면 진술은 다른 입장이며 녹취는 공개되지 않았다(포춘). 상원 은행위원회 공개 청문회가 12/3 열린다(데드라인).",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "yf_nvda",
+        "fortune_huang",
+        "deadline_huang"
+      ]
+    },
+    {
+      "title": "실적 뒤 장 초반 급락, 종가는 엇갈려",
+      "fact": "마벨은 시가 144.70USD·저가 144.00USD에서 153.92USD(+0.16%)로 회복 마감했다. 옥타도 장전 약 −8%(CNBC) 보도 뒤 저가 190.00USD에서 210.34USD(+1.97%)로 끝났다. 반면 몽고DB는 270.88USD(−19.38%)로 저가 부근, 아스테라는 207.54USD(−8.30%), 크리도는 113.02USD(−3.42%)로 마감했다(Yahoo).",
+      "source": "cnbc_movers",
+      "additional_sources": [
+        "yf_mrvl",
+        "yf_okta",
+        "yf_mdb",
+        "yf_alab",
+        "yf_crdo",
+        "techi_mdb"
+      ]
+    },
+    {
+      "title": "헬스케어·바이오로 이동",
+      "fact": "암젠 482.40USD(+3.38%, 웰스파고 비중확대 상향), 유나이티드헬스 359.25USD(+2.47%)가 다우를 끌어올렸고, 바이오 ETF IBB는 226.34USD(+3.11%)로 장중 사상 최고를 기록했다(CNBC·Yahoo). CNBC는 기술주에서 다른 업종으로의 이동으로 전했다.",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "yf_amgn",
+        "yf_unh",
+        "yf_ibb",
+        "cnbc_movers"
+      ]
+    },
+    {
+      "title": "ADP 고용 +7.6만명, 금리 5% 위 유지",
+      "fact": "ADP 11월 민간고용은 +7.6만명으로 예상보다 1천명 많았고 10월은 +6.7만명으로 수정됐다(CNBC). 미 10년물은 5.076%(12/1 5.054% 대비 +2.2bp), WTI 1월물은 87.41USD(+1.16%)였다(Yahoo).",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "yf_tnx",
+        "yf_cl"
+      ]
+    },
+    {
+      "title": "버핏 별세, 버크셔 주가는 차분",
+      "fact": "버크셔 해서웨이가 12/1 워런 버핏의 별세(96세)를 발표했다(CNBC). 12/2 버크셔 B주는 575.96USD(+0.39%)로 마감했다(Yahoo).",
+      "source": "cnbc_buffett",
+      "additional_sources": [
+        "yf_brkb",
+        "yf_buffett"
+      ]
+    },
+    {
+      "title": "배경(12/1 기준): 11월 낙폭 큰 AI·소프트웨어",
+      "fact": "12/1 기준 20거래일 가격수익률은 SPY −1.74%, 반도체 ETF SOXX −4.20%, 정보기술 XLK −4.98%, 커뮤니케이션 XLC +10.60%였다(단순 차감 SPY 대비 SOXX −2.47%p, XLK −3.25%p, XLC +12.34%p). 관찰 종목은 엔비디아 −22.46%, 크리도 −16.43%, 세일즈포스 −14.01%, 마이크론 −12.24%, 마벨 −10.35%였고 엔비디아·크리도·세일즈포스는 20·60일선 아래 하락 추세 조건이었다. 12/1 OTC 제외 전체 증권 가운데 상승 7,475·하락 4,775(상승 비율 59.94%, ETF·우선주 포함)였다. ETF 값은 지수가 아니며 분할 보정 가격수익률이다.",
+      "source": "massive_run",
+      "additional_sources": []
+    }
+  ],
+  "stocks": [
+    {
+      "name": "세일즈포스",
+      "ticker": "CRM",
+      "price": "192.37",
+      "currency": "USD",
+      "delta": "−2.12",
+      "percent": "−1.09",
+      "direction": "down",
+      "source": "yf_crm",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-03T06:00:00+09:00",
+      "session": "2026-12-02 정규장 종가(16:00 EST = 12/3 06:00 KST) · 12/1 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 실적은 장 마감 뒤 발표 · 시간외 171.68USD(16:18 EST = 12/3 06:18 KST, 정규장 종가 대비 −10.76%, Yahoo 1분봉 잠정)",
+      "reason": "3분기 조정 EPS 4.14USD(LSEG 예상 3.44USD)·매출 116.3억USD(예상 114.7억USD)로 모두 예상을 넘었지만, 4분기 가이던스(EPS 3.39~3.41USD, 매출 121.4억~122.9억USD)가 예상(3.55USD·123.4억USD)에 못 미쳤다(CNBC). 회사는 연간 매출 전망을 462.5억~464억USD로 제시했다(SEC 8-K). 정규장은 발표 전 −1.09%였다.",
+      "watch": "시간외 −10%대 하락이 12/3 개장 뒤 192.37USD에서 얼마나 벌어진 채 굳는지, 장중 되돌림이 있는지 나눠 본다.",
+      "reason_sources": [
+        "cnbc_crm",
+        "crm_sec"
+      ],
+      "range": {
+        "open": "193.96",
+        "high": "196.57",
+        "low": "191.01",
+        "prev_close": "194.49"
+      }
+    },
+    {
+      "name": "스노우플레이크",
+      "ticker": "SNOW",
+      "price": "298.75",
+      "currency": "USD",
+      "delta": "−0.97",
+      "percent": "−0.32",
+      "direction": "down",
+      "source": "yf_snow",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-03T06:00:00+09:00",
+      "session": "2026-12-02 정규장 종가(16:00 EST = 12/3 06:00 KST) · 12/1 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 실적은 장 마감 뒤 발표 · 시간외 324.86USD(16:18 EST = 12/3 06:18 KST, 정규장 종가 대비 +8.74%, Yahoo 1분봉 잠정)",
+      "reason": "3분기 제품 매출 16.817억USD(+45%)로 회사 가이던스(15.88억~15.93억USD)를 크게 넘었고, 연간 제품 매출 전망을 60.7억USD에서 62.32억USD로 올렸다(SEC 8-K). 정규장은 발표 전 −0.32%였다.",
+      "watch": "시간외 +8%대 상승이 개장 뒤 유지되는지, 세일즈포스 약세와 엇갈린 소프트웨어 반응을 본다.",
+      "reason_sources": [
+        "snow_sec"
+      ],
+      "range": {
+        "open": "295.28",
+        "high": "301.90",
+        "low": "291.25",
+        "prev_close": "299.72"
+      }
+    },
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "151.72",
+      "currency": "USD",
+      "delta": "−4.95",
+      "percent": "−3.16",
+      "direction": "down",
+      "source": "yf_nvda",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-03T06:00:00+09:00",
+      "session": "2026-12-02 정규장 종가(16:00 EST = 12/3 06:00 KST) · 12/1 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "CNBC는 황 CEO가 12/1 하원 비공개 증언에서 일부 칩의 중국 유입을 인정했다는 의원들 발언 뒤 약 3% 내렸다고 전했다. 황의 서면 진술은 '아는 한 우회 판매는 없었다'는 취지라 양쪽 설명이 엇갈린다(포춘).",
+      "watch": "12/3 상원 은행위원회 공개 청문회 발언 뒤 150USD 부근(오늘 저가 149.22USD)이 지켜지는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "fortune_huang"
+      ],
+      "range": {
+        "open": "153.10",
+        "high": "153.43",
+        "low": "149.22",
+        "prev_close": "156.67"
+      }
+    },
+    {
+      "name": "마벨 테크놀로지",
+      "ticker": "MRVL",
+      "price": "153.92",
+      "currency": "USD",
+      "delta": "+0.25",
+      "percent": "+0.16",
+      "direction": "up",
+      "source": "yf_mrvl",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-03T06:00:00+09:00",
+      "session": "2026-12-02 정규장 종가(16:00 EST = 12/3 06:00 KST) · 12/1 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 장 초반 저가 144.00USD는 일봉 저가(시각 미확인)",
+      "reason": "실적 다음 날 144.00USD까지 밀렸다가 153.92USD로 소폭 상승 마감했다(시가 144.70USD). CNBC 특징주는 장 초반 −6.7%로 전했다. 모건스탠리는 목표가를 196USD→210USD로 올렸고, CNBC는 분석 메모 6건 중 4건이 긍정적이라고 전했다.",
+      "watch": "개장 초 매도를 종가에 흡수한 흐름이 이어지는지, 12/1 종가 153.67USD 위를 지키는지 본다.",
+      "reason_sources": [
+        "cnbc_movers",
+        "cnbc_live",
+        "tv_mrvl"
+      ],
+      "range": {
+        "open": "144.70",
+        "high": "155.19",
+        "low": "144.00",
+        "prev_close": "153.67"
+      }
+    },
+    {
+      "name": "몽고DB",
+      "ticker": "MDB",
+      "price": "270.88",
+      "currency": "USD",
+      "delta": "−65.12",
+      "percent": "−19.38",
+      "direction": "down",
+      "source": "yf_mdb",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-03T06:00:00+09:00",
+      "session": "2026-12-02 정규장 종가(16:00 EST = 12/3 06:00 KST) · 12/1 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 저가 부근 마감",
+      "reason": "3분기 매출 7.817억USD(+24%)로 회사 예상 범위를 넘고 연간 전망을 올렸지만, 성장률이 직전 분기 +30%에서 낮아지고 신규 고객 증가가 약했다는 점이 부각됐다(테키·인베스팅닷컴).",
+      "watch": "270USD 부근(오늘 저가 270.27USD) 마감 뒤 추가 하락이 이어지는지 본다.",
+      "reason_sources": [
+        "techi_mdb",
+        "inv_mdb"
+      ],
+      "range": {
+        "open": "295.41",
+        "high": "304.00",
+        "low": "270.27",
+        "prev_close": "336.00"
+      }
+    },
+    {
+      "name": "아스테라 랩스",
+      "ticker": "ALAB",
+      "price": "207.54",
+      "currency": "USD",
+      "delta": "−18.79",
+      "percent": "−8.30",
+      "direction": "down",
+      "source": "yf_alab",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-03T06:00:00+09:00",
+      "session": "2026-12-02 정규장 종가(16:00 EST = 12/3 06:00 KST) · 12/1 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "마벨 CEO의 '전용 UALink 스위치 시장은 더 이상 없다'는 발언을 TD 코웬이 거론한 뒤 장 초반 10% 하락했다(CNBC).",
+      "watch": "발언이 실적 전망 하향으로 이어지는지, 194.02USD 저가를 지키는지 본다.",
+      "reason_sources": [
+        "cnbc_movers",
+        "cnbc_live"
+      ],
+      "range": {
+        "open": "205.18",
+        "high": "214.74",
+        "low": "194.02",
+        "prev_close": "226.33"
+      }
+    },
+    {
+      "name": "크리도 테크놀로지",
+      "ticker": "CRDO",
+      "price": "113.02",
+      "currency": "USD",
+      "delta": "−4.00",
+      "percent": "−3.42",
+      "direction": "down",
+      "source": "yf_crdo",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-03T06:00:00+09:00",
+      "session": "2026-12-02 정규장 종가(16:00 EST = 12/3 06:00 KST) · 12/1 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "12/1 장 마감 뒤 실적(분기 매출 5억4,020만USD, +101.5%) 다음 날 3.42% 내렸다. 장중 105.13USD까지 밀렸다 113.02USD로 낙폭을 줄였다(Yahoo). 하락 이유를 밝힌 원문은 이번 실행에서 확인하지 못했다.",
+      "watch": "실적 뒤 하락이 이어지는지, 반도체 네트워크주 약세와 함께 보는지 본다.",
+      "reason_sources": [
+        "techi"
+      ],
+      "range": {
+        "open": "109.15",
+        "high": "115.13",
+        "low": "105.13",
+        "prev_close": "117.02"
+      }
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "719.51",
+      "currency": "USD",
+      "delta": "−12.07",
+      "percent": "−1.65",
+      "direction": "down",
+      "source": "yf_mu",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-03T06:00:00+09:00",
+      "session": "2026-12-02 정규장 종가(16:00 EST = 12/3 06:00 KST) · 12/1 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "반도체지수 −2.59% 속 −1.65%. 장중 759.72USD까지 올랐다가 밀려 719.51USD로 마감했다(Yahoo). 개별 발표는 이번 실행에서 확인하지 못했다.",
+      "watch": "12/3 한국 메모리주 개장 반응과 고가 대비 되밀림이 이어지는지 본다.",
+      "reason_sources": [
+        "yf_mu",
+        "cnbc_live"
+      ],
+      "range": {
+        "open": "713.55",
+        "high": "759.72",
+        "low": "712.92",
+        "prev_close": "731.58"
+      }
+    },
+    {
+      "name": "암젠",
+      "ticker": "AMGN",
+      "price": "482.40",
+      "currency": "USD",
+      "delta": "+15.77",
+      "percent": "+3.38",
+      "direction": "up",
+      "source": "yf_amgn",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-03T06:00:00+09:00",
+      "session": "2026-12-02 정규장 종가(16:00 EST = 12/3 06:00 KST) · 12/1 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "웰스파고가 투자의견을 비중확대로 올리고 목표가 550USD를 제시했다(CNBC). 다우 상승을 이끈 종목으로 꼽혔다.",
+      "watch": "바이오 ETF(IBB) 사상 최고 흐름과 함께 헬스케어로의 이동이 이어지는지 본다.",
+      "reason_sources": [
+        "cnbc_movers",
+        "cnbc_live"
+      ],
+      "range": {
+        "open": "473.58",
+        "high": "485.94",
+        "low": "471.78",
+        "prev_close": "466.63"
+      }
+    },
+    {
+      "name": "버크셔 해서웨이 B",
+      "ticker": "BRK-B",
+      "price": "575.96",
+      "currency": "USD",
+      "delta": "+2.24",
+      "percent": "+0.39",
+      "direction": "up",
+      "source": "yf_brkb",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-03T06:00:00+09:00",
+      "session": "2026-12-02 정규장 종가(16:00 EST = 12/3 06:00 KST) · 12/1 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "버크셔가 워런 버핏의 별세(12/1, 96세)를 발표했다(CNBC). 12/2 정규장은 +0.39%로 마감해 큰 흔들림이 없었다(Yahoo). 시간외에서는 1% 안팎 내렸다는 보도가 있었다.",
+      "watch": "의결권 등 지분 처리 공시가 나오는지 본다.",
+      "reason_sources": [
+        "cnbc_buffett",
+        "yf_buffett"
+      ],
+      "range": {
+        "open": "569.73",
+        "high": "578.52",
+        "low": "567.13",
+        "prev_close": "573.72"
+      }
+    }
+  ],
+  "fx": {
+    "label": "원·달러 환율(글로벌 호가)",
+    "value": "1,325.87",
+    "unit": "원",
+    "delta": "+1.89원",
+    "direction": "up",
+    "source": "yf_krw",
+    "additional_sources": [
+      "yf_tnx",
+      "yf_cl"
+    ],
+    "as_of": "2026-12-03T06:18:00+09:00",
+    "session": "Yahoo KRW=X 2026-12-02 16:18 EST(12/3 06:18 KST) 글로벌 호가 · Yahoo 12/1 일봉 1,323.98원 대비 계산 · 서울 외환시장 종가 아님. 참고: 미 10년물 5.076%(14:59 EST = 12/3 04:59 KST, 12/1 5.054% 대비 +2.2bp, Yahoo), WTI 1월물 87.41USD(12/1 86.41USD 대비 +1.16%, Yahoo 16:07 EST 무렵)"
+  },
+  "next_checks": [
+    {
+      "label": "2026-12-03 07:00 KST",
+      "title": "세일즈포스 컨퍼런스콜",
+      "detail": "4분기 전망 설명 뒤 시간외 −10%대 흐름이 줄어드는지 본다(장전 회차에서 확인한 웹캐스트 시각)."
+    },
+    {
+      "label": "2026-12-03 09:00 KST",
+      "title": "한국장 개장(목)",
+      "detail": "미국 반도체 −2.59%·엔비디아 −3.16%가 한국 반도체주 개장 초와 종가에 어떻게 이어지는지 본다."
+    },
+    {
+      "label": "2026-12-03 (현지)",
+      "title": "젠슨 황 상원 은행위원회 청문회",
+      "detail": "공개 청문회 발언과 수출 규제 관련 추가 조치 여부(시각은 확인 순서)."
+    },
+    {
+      "label": "2026-12-03 23:30 KST",
+      "title": "미국 정규장 개장(목)",
+      "detail": "세일즈포스 시간외 하락이 소프트웨어 전반으로 번지는지, 스노우플레이크 상승이 유지되는지 본다."
+    },
+    {
+      "label": "2026-12-04 22:30 KST",
+      "title": "11월 고용보고서(08:30 EST)",
+      "detail": "고용이 강하면 금리 5% 위 부담이 커지는지 본다(BLS 일정)."
+    },
+    {
+      "label": "2026-12-08~09 (현지)",
+      "title": "12월 FOMC",
+      "detail": "인상 여부와 이후 경로(결정 발표 시각은 확인 순서)."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://www.nyse.com/markets/hours-calendars",
+    "market_date": "2026-12-02",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-03T06:17:00+09:00",
+    "note": "NYSE 공식 페이지를 이번 실행에서 WebFetch로 직접 열어 2026 휴장 목록(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)과 조기 폐장 목록(11/27·12/24 13:00 ET)에 12/2(수)가 없음을 확인했다. 정규장 09:30~16:00 EST(12/2 23:30 ~ 12/3 06:00 KST). 미국 동부는 2026-11-01부터 EST(UTC−5)."
+  },
+  "calculation_notes": "Yahoo 차트 API 일봉(2026-12-03 06:16~06:21 KST 조회)의 12/2 정규장 값과 12/1 종가로 계산: S&P 500 7,401.26−7,404.20=−2.94(−0.04%); 나스닥 종합 24,689.01−24,800.05=−111.04(−0.45%); 다우 51,257.32−50,935.33=+321.99(+0.63%); 러셀 2000 2,781.23−2,766.06=+15.17(+0.55%); 필라델피아 반도체 9,626.80−9,883.19=−256.39(−2.59%); CRM 192.37−194.49=−2.12(−1.09%); SNOW 298.75−299.72=−0.97(−0.32%); NVDA 151.72−156.67=−4.95(−3.16%); MRVL 153.92−153.67=+0.25(+0.16%); MDB 270.88−336.00=−65.12(−19.38%); ALAB 207.54−226.33=−18.79(−8.30%); CRDO 113.02−117.02=−4.00(−3.42%); MU 719.51−731.58=−12.07(−1.65%); AMGN 482.40−466.63=+15.77(+3.38%); BRK-B 575.96−573.72=+2.24(+0.39%); 세일즈포스 시간외 171.68/192.37−1=−10.76%; 스노우플레이크 시간외 324.86/298.75−1=+8.74%; 10년물 5.076−5.054=+2.2bp; 세일즈포스 2021-12-01 251.50/284.96−1=−11.74%, 12-02 261.20/251.50−1=+3.86%.",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE · 거래시간·휴장일",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "note": "이번 실행(2026-12-03 06:17 KST 무렵) WebFetch로 원문 열람. 2026 휴장 1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25; 조기 폐장 11/27·12/24 13:00 ET. 12/2(수)는 어느 목록에도 없음."
+    },
+    {
+      "id": "cnbc_live",
+      "label": "CNBC · 12/2 증시 라이브",
+      "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+      "note": "16:10 EST 업데이트: 다우 +321.99(+0.63%) 51,257.32, 7거래일 연속 상승(2025년 5월 이후 최장), S&P500 −0.04% 7,401.26, 나스닥 −0.45% 24,689.01. 엔비디아 약 −3%, 퀄컴 −2%대, 인텔 −3%, 샌디스크 −4%, 오라클 약 −2%. 암젠 +3%, 유나이티드헬스 +2%, 비자 약 +2%. 러셀2000 +0.6%. IBB 장중 사상 최고. ADP 11월 민간고용 +7.6만명(예상보다 1천명 많음, 10월 수정 +6.7만명). 어도비 블랙프라이데이 온라인 지출 131억USD(+11.1%), 사이버먼데이 156억USD(+9.5%). 엔화 160.71. 마벨 목표가 상향·애널리스트 메모 6건 중 4건 긍정. 버핏 12/1 별세."
+    },
+    {
+      "id": "cnbc_movers",
+      "label": "CNBC · 12/2 특징주",
+      "url": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html",
+      "note": "12:53 EST 업데이트 기준 장중 값. 마벨 −6.7%(장 초반), 아스테라 −10%(TD 코웬, 마벨 CEO 발언), 옥타 −8%(장전), 암젠 +1.8%(웰스파고 상향), 엔비디아 −1.5%, 메이시스 −14%, 뉴웰 +20%. 종가와 다를 수 있음."
+    },
+    {
+      "id": "cnbc_crm",
+      "label": "CNBC · 세일즈포스 실적",
+      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+      "note": "12/2 16:03 ET 게재. 조정 EPS 4.14USD(LSEG 3.44USD), 매출 116.3억USD(114.7억USD). 4분기 EPS 3.39~3.41USD(3.55USD), 매출 121.4억~122.9억USD(123.4억USD). 시간외 약 −10%."
+    },
+    {
+      "id": "crm_sec",
+      "label": "SEC · 세일즈포스 3분기 실적 발표(8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+      "note": "2026-12-02 발표. 매출 116.3억USD(+13%), 비GAAP EPS 4.14USD, cRPO 336억USD(+14%). 4분기 매출 121.4억~122.9억USD, 비GAAP EPS 3.39~3.41USD. 연간 매출 462.5억~464억USD(+11~12%)."
+    },
+    {
+      "id": "snow_sec",
+      "label": "SEC · 스노우플레이크 3분기 실적 발표(8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm",
+      "note": "2026-12-02 발표. 제품 매출 16.817억USD(+45%), 총매출 17.354억USD(+43%), RPO 95.7억USD(+21%), 순매출유지율 129%. 4분기 제품 매출 17.19억~17.24억USD(+40~41%), 연간 62.32억USD(+39%, 이전 60.7억USD)."
+    },
+    {
+      "id": "fortune_huang",
+      "label": "포춘 · 황 의회 증언",
+      "url": "https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/",
+      "note": "12/1 하원 비공개 증언 약 11시간. 믹스 의원: 황이 일부 칩의 중국 유입을 선서 아래 인정. 황 서면 진술은 메가스피드가 아는 한 우회하지 않았다는 취지. 녹취 비공개."
+    },
+    {
+      "id": "deadline_huang",
+      "label": "데드라인 · 황 상원 청문회",
+      "url": "https://deadline.com/2026/12/jensen-huang-nvidia-china-trump-1237238250/",
+      "note": "상원 은행위원회 공개 청문회 12/3(목) 예정. 시각은 이번 실행에서 확인하지 못함."
+    },
+    {
+      "id": "tv_mrvl",
+      "label": "트레이딩뷰 · 모건스탠리 마벨 목표가",
+      "url": "https://www.tradingview.com/news/tradingview:83ea9345cd840:0-morgan-stanley-maintains-marvell-technology-at-equal-weight-raises-price-target-to-210-from-196/",
+      "note": "모건스탠리 마벨 비중유지, 목표가 196→210USD."
+    },
+    {
+      "id": "techi_mdb",
+      "label": "테키 · 몽고DB 하락",
+      "url": "https://www.techi.com/mongodb-stock-falls-forecast-growth-slowing-atlas-customers-q3-fiscal-2027/",
+      "note": "매출 7.817억USD(+24%), 직전 분기 +30%. 4분기 전망이 성장률 약 17.5% 둔화를 뜻한다는 계산은 테키 계산(회사 수치 아님). 신규 고객 증가 약세."
+    },
+    {
+      "id": "inv_mdb",
+      "label": "Investing.com · 몽고DB 하락 이유",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-mongodb-stock-sliding-today-93CH-5059793",
+      "note": "검색 결과로 확인한 12/2 기사. 본문 수치는 이번 실행에서 직접 대조하지 않음."
+    },
+    {
+      "id": "techi",
+      "label": "테키 · 12/2 장전 AI 하드웨어주",
+      "url": "https://www.techi.com/premarket-ai-hardware-stocks-wednesday-marvell-results-credo-mongodb-nvidia/",
+      "note": "크리도 분기 매출 5억4,020만USD(+101.5%), 다음 분기 6억4,500만~6억5,500만USD(장전 회차에서 열람). 하락 이유 원문 없음."
+    },
+    {
+      "id": "cnbc_buffett",
+      "label": "CNBC · 버핏 별세",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "note": "12/1 18:01 EST 게재, 20:10 EST 갱신. 버크셔가 12/1(화) 별세 발표, 96세. 주가 수치 없음."
+    },
+    {
+      "id": "yf_buffett",
+      "label": "Yahoo Finance · 버핏 별세와 버크셔",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-dead-96-berkshire-005509928.html",
+      "note": "검색 결과 요약 기준 시간외 약 1% 하락 언급. 본문 직접 대조는 하지 않음."
+    },
+    {
+      "id": "cnbc_crm2021",
+      "label": "CNBC · 2021년 세일즈포스 급락",
+      "url": "https://www.cnbc.com/amp/2021/12/01/salesforce-stock-has-worst-day-since-march-2020-on-earnings-forecast.html",
+      "note": "2021-12-01 하루 12% 하락(2020년 3월 이후 최대). 4분기 EPS 가이던스 0.72~0.73USD < 예상 0.81USD(Refinitiv), 3분기는 예상 상회."
+    },
+    {
+      "id": "yf_crm_hist",
+      "label": "Yahoo Finance · 세일즈포스 2021년 12월 일봉",
+      "url": "https://finance.yahoo.com/quote/CRM/history/",
+      "note": "이번 실행 Yahoo 차트 API 조회. 2021-11-30 284.96, 12-01 251.50(−11.74%), 12-02 261.20(+3.86%), 12월 범위 247.21~266.99, 12-31 254.13USD(분할 보정 종가)."
+    },
+    {
+      "id": "bls",
+      "label": "BLS · 고용보고서 일정",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "note": "11월 고용보고서 2026-12-04 08:30 ET(장전 회차 확인 일정)."
+    },
+    {
+      "id": "fomc",
+      "label": "연준 · FOMC 일정",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "note": "12월 회의 12/8~9."
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P 500",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥 종합",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/%5EDJI/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀 2000",
+      "url": "https://finance.yahoo.com/quote/%5ERUT/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/%5ESOX/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/%5EVIX/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미 10년물",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_krw",
+      "label": "Yahoo Finance · 원·달러",
+      "url": "https://finance.yahoo.com/quote/KRW%3DX/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_cl",
+      "label": "Yahoo Finance · WTI 원유 선물",
+      "url": "https://finance.yahoo.com/quote/CL%3DF/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_ibb",
+      "label": "Yahoo Finance · 바이오 ETF(IBB)",
+      "url": "https://finance.yahoo.com/quote/IBB/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_unh",
+      "label": "Yahoo Finance · 유나이티드헬스",
+      "url": "https://finance.yahoo.com/quote/UNH/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_okta",
+      "label": "Yahoo Finance · 옥타",
+      "url": "https://finance.yahoo.com/quote/OKTA/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_amd",
+      "label": "Yahoo Finance · AMD",
+      "url": "https://finance.yahoo.com/quote/AMD/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_crm",
+      "label": "Yahoo Finance · 세일즈포스",
+      "url": "https://finance.yahoo.com/quote/CRM/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가. 시간외 1분봉 포함."
+    },
+    {
+      "id": "yf_snow",
+      "label": "Yahoo Finance · 스노우플레이크",
+      "url": "https://finance.yahoo.com/quote/SNOW/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가. 시간외 1분봉 포함."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_mrvl",
+      "label": "Yahoo Finance · 마벨 테크놀로지",
+      "url": "https://finance.yahoo.com/quote/MRVL/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_mdb",
+      "label": "Yahoo Finance · 몽고DB",
+      "url": "https://finance.yahoo.com/quote/MDB/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_alab",
+      "label": "Yahoo Finance · 아스테라 랩스",
+      "url": "https://finance.yahoo.com/quote/ALAB/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_crdo",
+      "label": "Yahoo Finance · 크리도 테크놀로지",
+      "url": "https://finance.yahoo.com/quote/CRDO/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_mu",
+      "label": "Yahoo Finance · 마이크론",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_amgn",
+      "label": "Yahoo Finance · 암젠",
+      "url": "https://finance.yahoo.com/quote/AMGN/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "yf_brkb",
+      "label": "Yahoo Finance · 버크셔 해서웨이 B",
+      "url": "https://finance.yahoo.com/quote/BRK-B/",
+      "note": "이번 실행 Yahoo 차트 API 조회(2026-12-03 06:16~06:21 KST). 12/2 정규장 OHLC와 12/1 종가."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석 요청(GitHub Actions)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/46972603434",
+      "show_public": false,
+      "note": "요청 커밋 4c4cdf58a96b37111ee93dfaa6af38d2f2cbc0b1(end_date 2026-12-02, watch MRVL·NVDA·MDB·ALAB·CRDO·MU·CRM)의 Collect US briefing inputs 실행 성공(run 46972603434). artifact us-analysis-46972603434를 gh api로 받아 sha256 지문이 digest와 일치함을 확인. requested_end_date 2026-12-02, 반환 data_date 2026-12-01(12/2 자료 미제공), queried_at 2026-12-03T06:25:15+09:00, 39개 요청. 관찰 종목 7개의 12/1 정규장 종가가 Yahoo 전일 종가와 일치. ETF는 지수 값 아님, 분할 보정 가격수익률(배당 재투자 아님). 시장 폭은 OTC 제외 전체 증권(ETF·우선주·워런트 포함). 이전 거래일 배경으로만 사용, 확률 없음(forecast_probability null, not_validated)."
+    }
+  ],
+  "reading": {
+    "headline": "다우 7연승, 나스닥은 AI주에 발목",
+    "summary_points": [
+      "다우 +0.63% 7연승, 나스닥 −0.45%, 반도체 −2.59%.",
+      "엔비디아 −3.16%, 칩 중국 유입 증언이 부담이 됐다.",
+      "세일즈포스는 전망 실망에 시간외 −10%대."
+    ],
+    "notices": [
+      "지수·종목은 장 마감 직후 Yahoo로 확인한 잠정 종가다. 10년물은 14:59 EST, VIX는 마감 무렵 값이다. 세일즈포스·스노우플레이크 시간외 가격(16:18 EST)은 거래가 적은 시간대의 잠정값이다. 특징주 기사 수치는 장중 시점 값이라 종가와 다를 수 있다.",
+      "황 CEO 증언 내용은 의원 발언과 본인 서면 진술이 엇갈리고 녹취가 공개되지 않았다. 원·달러는 서울 종가가 아닌 글로벌 호가다. 업종·추세 배경은 12/1 일별 자료다(12/2 자료는 아직 제공되지 않음). ETF는 지수 대용치이며 수익률은 분할 보정 가격 기준이다."
+    ],
+    "issues": [
+      {
+        "title": "다우 7연승, 나스닥 하락",
+        "preview": "다우 +0.63%, S&P −0.04%, 반도체 −2.59%.",
+        "points": [
+          "다우 2025년 5월 이후 최장 연승(CNBC).",
+          "VIX 18.31로 하락, 10년물 5.076%."
+        ],
+        "meaning": "지수는 버텼지만 돈이 AI주에서 다른 업종으로 옮겨 갔다."
+      },
+      {
+        "title": "세일즈포스 시간외 −10%대",
+        "preview": "실적은 예상 위, 4분기 전망은 예상 아래.",
+        "points": [
+          "4분기 EPS 3.39~3.41USD, 예상 3.55USD.",
+          "스노우플레이크는 시간외 +8.74%."
+        ],
+        "meaning": "소프트웨어는 실적보다 다음 분기 전망으로 갈렸다."
+      },
+      {
+        "title": "엔비디아 −3.16%",
+        "preview": "칩 중국 유입 증언 공방, 12/3 상원 청문회.",
+        "points": [
+          "의원 주장과 황 서면 진술이 엇갈린다.",
+          "녹취는 공개되지 않았다."
+        ],
+        "meaning": "규제 위험이 AI 대장주의 부담으로 돌아왔다."
+      },
+      {
+        "title": "실적 뒤 초반 급락, 종가 엇갈림",
+        "preview": "마벨·옥타 회복, 몽고DB −19.38%.",
+        "points": [
+          "마벨 저가 144.00→종가 153.92USD.",
+          "몽고DB는 저가 부근 마감."
+        ],
+        "meaning": "성장 둔화가 보인 종목만 끝까지 밀렸다."
+      },
+      {
+        "title": "헬스케어·바이오로 이동",
+        "preview": "암젠 +3.38%, IBB 장중 사상 최고.",
+        "points": [
+          "유나이티드헬스 +2.47%.",
+          "다우 상승을 헬스케어가 이끌었다."
+        ],
+        "meaning": "기술주 대신 방어 업종으로 돈이 옮겨 갔다."
+      },
+      {
+        "title": "ADP·금리",
+        "preview": "ADP +7.6만명, 10년물 5.076%.",
+        "points": [
+          "예상과 거의 같은 고용 증가.",
+          "WTI 87.41USD(+1.16%)."
+        ],
+        "meaning": "금리 5% 위 부담은 그대로 남았다."
+      },
+      {
+        "title": "버핏 별세",
+        "preview": "버크셔 B주 +0.39%로 차분.",
+        "points": [
+          "버크셔가 12/1 별세를 발표했다."
+        ],
+        "meaning": "시장 전체 영향은 제한적이었다."
+      },
+      {
+        "title": "배경: 11월 낙폭(12/1 기준)",
+        "preview": "엔비디아 20거래일 −22.46%, 세일즈포스 −14.01%.",
+        "points": [
+          "SOXX 20일 −4.20%, SPY −1.74%(ETF 대용치).",
+          "전체 증권 상승 비율 59.94%(ETF 포함)."
+        ],
+        "meaning": "이미 많이 빠진 종목도 실망 재료엔 다시 밀렸다."
+      }
+    ],
+    "interpretation_points": [
+      "세일즈포스 시간외 약세가 소프트웨어 전반으로 번지는지 본다.",
+      "엔비디아 상원 청문회 뒤 반도체 반응을 본다.",
+      "고용보고서 전까지 금리 5% 위 부담이 남아 있다."
+    ],
+    "stocks": {
+      "CRM": {
+        "reason": "실적은 넘었지만 전망 실망, 시간외 −10.76%.",
+        "watch": "개장 뒤 낙폭이 굳는지."
+      },
+      "SNOW": {
+        "reason": "제품 매출 +45%, 시간외 +8.74%.",
+        "watch": "개장 뒤 상승 유지."
+      },
+      "NVDA": {
+        "reason": "칩 중국 유입 증언 공방, −3.16%.",
+        "watch": "12/3 상원 청문회 뒤 150USD 부근."
+      },
+      "MRVL": {
+        "reason": "장 초반 144USD까지 밀린 뒤 소폭 상승 마감.",
+        "watch": "153.67USD 위 유지."
+      },
+      "MDB": {
+        "reason": "성장 둔화 부각, −19.38%.",
+        "watch": "저가 부근 마감 뒤 추가 하락."
+      },
+      "ALAB": {
+        "reason": "마벨 CEO 발언 여파, −8.30%.",
+        "watch": "194.02USD 저가 유지."
+      },
+      "CRDO": {
+        "reason": "실적 다음 날 −3.42%, 장중 낙폭 축소.",
+        "watch": "하락 지속 여부."
+      },
+      "MU": {
+        "reason": "고가 759.72USD에서 밀려 −1.65%.",
+        "watch": "한국 메모리주 반응."
+      },
+      "AMGN": {
+        "reason": "웰스파고 상향, +3.38%.",
+        "watch": "헬스케어 이동 지속."
+      },
+      "BRK-B": {
+        "reason": "버핏 별세에도 +0.39%.",
+        "watch": "지분 처리 공시."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "세일즈포스 컨퍼런스콜",
+        "detail": "4분기 전망 설명 뒤 시간외 −10%대 흐름이 줄어드는지 본다(장전 회차에서 확인한 웹캐스트 시각)."
+      },
+      {
+        "title": "한국장 개장(목)",
+        "detail": "미국 반도체 −2.59%·엔비디아 −3.16%가 한국 반도체주 개장 초와 종가에 어떻게 이어지는지 본다."
+      },
+      {
+        "title": "젠슨 황 상원 은행위원회 청문회",
+        "detail": "공개 청문회 발언과 수출 규제 관련 추가 조치 여부(시각은 확인 순서)."
+      },
+      {
+        "title": "미국 정규장 개장(목)",
+        "detail": "세일즈포스 시간외 하락이 소프트웨어 전반으로 번지는지, 스노우플레이크 상승이 유지되는지 본다."
+      },
+      {
+        "title": "11월 고용보고서(08:30 EST)",
+        "detail": "고용이 강하면 금리 5% 위 부담이 커지는지 본다(BLS 일정)."
+      },
+      {
+        "title": "12월 FOMC",
+        "detail": "인상 여부와 이후 경로(결정 발표 시각은 확인 순서)."
+      }
+    ],
+    "source_labels": {
+      "nyse": "NYSE · 거래시간·휴장일",
+      "cnbc_live": "CNBC · 12/2 증시 라이브",
+      "cnbc_movers": "CNBC · 12/2 특징주",
+      "cnbc_crm": "CNBC · 세일즈포스 실적",
+      "crm_sec": "SEC · 세일즈포스 3분기 실적 발표(8-K)",
+      "snow_sec": "SEC · 스노우플레이크 3분기 실적 발표(8-K)",
+      "fortune_huang": "포춘 · 황 의회 증언",
+      "deadline_huang": "데드라인 · 황 상원 청문회",
+      "tv_mrvl": "트레이딩뷰 · 모건스탠리 마벨 목표가",
+      "techi_mdb": "테키 · 몽고DB 하락",
+      "inv_mdb": "Investing.com · 몽고DB 하락 이유",
+      "techi": "테키 · 12/2 장전 AI 하드웨어주",
+      "cnbc_buffett": "CNBC · 버핏 별세",
+      "yf_buffett": "Yahoo Finance · 버핏 별세와 버크셔",
+      "cnbc_crm2021": "CNBC · 2021년 세일즈포스 급락",
+      "yf_crm_hist": "Yahoo Finance · 세일즈포스 2021년 12월 일봉",
+      "bls": "BLS · 고용보고서 일정",
+      "fomc": "연준 · FOMC 일정",
+      "yf_gspc": "Yahoo Finance · S&P 500",
+      "yf_ixic": "Yahoo Finance · 나스닥 종합",
+      "yf_dji": "Yahoo Finance · 다우",
+      "yf_rut": "Yahoo Finance · 러셀 2000",
+      "yf_sox": "Yahoo Finance · 필라델피아 반도체",
+      "yf_vix": "Yahoo Finance · VIX",
+      "yf_tnx": "Yahoo Finance · 미 10년물",
+      "yf_krw": "Yahoo Finance · 원·달러",
+      "yf_cl": "Yahoo Finance · WTI 원유 선물",
+      "yf_ibb": "Yahoo Finance · 바이오 ETF(IBB)",
+      "yf_unh": "Yahoo Finance · 유나이티드헬스",
+      "yf_okta": "Yahoo Finance · 옥타",
+      "yf_amd": "Yahoo Finance · AMD",
+      "yf_crm": "Yahoo Finance · 세일즈포스",
+      "yf_snow": "Yahoo Finance · 스노우플레이크",
+      "yf_nvda": "Yahoo Finance · 엔비디아",
+      "yf_mrvl": "Yahoo Finance · 마벨 테크놀로지",
+      "yf_mdb": "Yahoo Finance · 몽고DB",
+      "yf_alab": "Yahoo Finance · 아스테라 랩스",
+      "yf_crdo": "Yahoo Finance · 크리도 테크놀로지",
+      "yf_mu": "Yahoo Finance · 마이크론",
+      "yf_amgn": "Yahoo Finance · 암젠",
+      "yf_brkb": "Yahoo Finance · 버크셔 해서웨이 B",
+      "massive_run": "Massive · 미국 일별 분석 요청(GitHub Actions)"
+    },
+    "key_figure": {
+      "value": "−10.76%",
+      "label": "세일즈포스 시간외",
+      "note": "16:18 EST · 잠정",
+      "detail": "실적은 예상 위 · 4분기 전망은 예상 아래",
+      "direction": "down"
+    },
+    "view": {
+      "headline": "지수는 버텼지만 AI주에서 돈이 빠졌어요. 세일즈포스 전망 실망과 황 청문회가 남아 있어요.",
+      "mood": {
+        "level": "caution",
+        "note": "12/1의 '안도'에서 '경계'로 한 걸음 물러났어요. VIX는 내렸지만 AI·반도체가 다시 밀리고 소프트웨어 실적 반응이 엇갈려 들뜬 분위기는 사라졌어요."
+      },
+      "drivers": [
+        {
+          "title": "사흘 반등 뒤 AI주 차익 실현",
+          "text": "반도체지수가 사흘 오른 뒤 −2.59%로 꺾였고, 그 사이 다우는 7연승했어요. 시장은 AI주 반등분을 일부 거두고 헬스케어 같은 다른 업종으로 옮겨 간 것으로 보여요. 거래 주체는 확인한 자료가 아니에요.",
+          "sources": [
+            "cnbc_live",
+            "yf_sox",
+            "yf_dji"
+          ]
+        },
+        {
+          "title": "엔비디아 규제 위험 재부각",
+          "text": "황 CEO 증언을 두고 의원 주장과 본인 서면 진술이 엇갈린 채 주가가 3.16% 내렸어요. 공개 청문회 전까지 투자자들은 결론보다 '추가 규제가 나올까'를 걱정하기 쉬워요.",
+          "sources": [
+            "cnbc_live",
+            "fortune_huang",
+            "yf_nvda"
+          ]
+        },
+        {
+          "title": "실적은 넘어도 '다음 분기'가 기준",
+          "text": "세일즈포스는 3분기 EPS·매출이 예상을 넘었는데 4분기 전망이 예상에 못 미쳐 시간외 −10%대예요. 연초 대비 주가가 이미 많이 빠진 상태라 기대가 낮았는데도 전망이 그 기대마저 못 채운 것으로 받아들여진 것으로 보여요. 반면 스노우플레이크는 가이던스를 크게 넘겨 시간외 +8%대라, 소프트웨어 안에서도 성장 속도에 따라 갈렸어요.",
+          "sources": [
+            "cnbc_crm",
+            "crm_sec",
+            "snow_sec",
+            "yf_crm",
+            "yf_snow"
+          ]
+        },
+        {
+          "title": "초반 급락을 흡수한 종목과 못 한 종목",
+          "text": "마벨은 실적 다음 날 개장 초 144USD까지 밀렸다가 소폭 상승으로 끝났고, 몽고DB는 저가 부근인 −19.38%로 끝났어요. 종가 방향과 장 초반 흔들림이 다를 수 있다는 걸 보여준 하루예요. 분봉·거래 주체 자료는 확인하지 않았어요.",
+          "sources": [
+            "yf_mrvl",
+            "yf_mdb",
+            "cnbc_movers"
+          ]
+        },
+        {
+          "title": "금리 5% 위는 그대로",
+          "text": "ADP 고용은 예상과 거의 같았고 10년물은 5.076%로 소폭 올랐어요. 금리 부담이 줄지 않은 채 고용보고서(12/4)를 기다리는 구도예요.",
+          "sources": [
+            "cnbc_live",
+            "yf_tnx"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "title": "2021년 12월 1일, 세일즈포스 하루 −12%",
+          "then": "3분기 실적은 예상을 넘었지만 4분기 EPS 가이던스(0.72~0.73USD)가 예상(0.81USD)에 못 미쳐 하루 12% 내렸어요(2020년 3월 이후 최대).",
+          "next": "다음 거래일(12/2)에는 261.20USD로 +3.86% 되올랐어요.",
+          "after": "그 뒤 12월 내내 247~267USD에 머물며 발표 전 284.96USD를 회복하지 못했고, 12/31 254.13USD로 끝났어요.",
+          "difference": "이번엔 매출 가이던스도 예상 아래이고, 주가가 발표 전에 이미 많이 내려와 있었어요. 시간외 낙폭이 정규장에서 그대로 이어질지는 아직 몰라요.",
+          "sources": [
+            "cnbc_crm2021",
+            "yf_crm_hist"
+          ]
+        }
+      ],
+      "paths": {
+        "good": "목요일(12/3 23:30 KST 개장) 세일즈포스 낙폭이 시간외 −10%대보다 줄고, 스노우플레이크 상승이 유지되면 소프트웨어 충격은 종목 문제로 그칠 수 있어요. 엔비디아가 청문회 뒤 150USD 부근(오늘 저가 149.22USD)을 지키면 반도체 차익 실현이 하루로 끝나는 장면이에요.",
+        "caution": "세일즈포스 하락이 다른 소프트웨어주로 번지거나, 청문회에서 추가 규제 이야기가 나오면 AI주 약세가 이어질 수 있어요. 개장 직후 흔들림이 종가 방향과 다를 수 있어요. 12/4 고용보고서(22:30 KST)가 강하면 금리 5% 위 부담이 더 커질 수 있어요."
+      },
+      "estimated_at": "2026-12-03T06:21:00+09:00",
+      "input_cutoff": "2026-12-03T06:21:00+09:00",
+      "added_later": false
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-12-02T16:15:00-05:00",
+      "kst": "2026-12-03T06:15:00+09:00",
+      "utc": "2026-12-02T21:15:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-12-02T16:16:08-05:00",
+      "kst": "2026-12-03T06:16:08+09:00",
+      "utc": "2026-12-02T21:16:08Z"
+    },
+    "start_offset_seconds": 68,
+    "delay_seconds": 68,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, gh api(REST), WebSearch·WebFetch(NYSE·CNBC·SEC 열람 성공), Yahoo Finance 차트 API. 체크아웃 /home/user/cost, main으로 전환해 origin/main fast-forward 후 작업.",
+    "model_setting": "not_verified",
+    "request_commit": "4c4cdf58a96b37111ee93dfaa6af38d2f2cbc0b1",
+    "analysis_run_id": 46972603434,
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-close-2026-12-02.json",
+    "analysis_status": "success (artifact us-analysis-46972603434 지문 일치, 요청 2026-12-02·반환 data_date 2026-12-01, 이전 거래일 배경 분석으로 사용)",
+    "analysis_artifact": "us-analysis-46972603434",
+    "analysis_digest_match": true,
+    "analysis_data_date": "2026-12-01"
+  }
+}
