@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-close-2026-12-02",
+  "latest_id": "us-pre-2026-12-02",
   "reports": [
+    {
+      "id": "us-pre-2026-12-02",
+      "is_test": false,
+      "market": "US",
+      "session": "pre",
+      "market_date": "2026-12-02",
+      "title": "12월 2일 미국장 시작 전 브리핑",
+      "summary": "실적 좋아도 AI주 장전 급락… 마벨 −5.97%, 나스닥100 선물 −0.39%",
+      "as_of": "2026-12-02T06:00:00+09:00",
+      "queried_at": "2026-12-02T23:09:00+09:00",
+      "path": "reports/us-pre-2026-12-02/"
+    },
     {
       "id": "kr-close-2026-12-02",
       "is_test": false,
