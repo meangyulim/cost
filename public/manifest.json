@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-pre-2026-12-02",
+  "latest_id": "kr-close-2026-12-02",
   "reports": [
+    {
+      "id": "kr-close-2026-12-02",
+      "is_test": false,
+      "market": "KR",
+      "session": "close",
+      "market_date": "2026-12-02",
+      "title": "12월 2일 한국장 마감",
+      "summary": "코스피 닷새째 올라 5,348.86(+1.22%)… 장중 +3.34%서 또 2% 되밀려, 외국인 닷새째 매수",
+      "as_of": "2026-12-02T15:30:00+09:00",
+      "queried_at": "2026-12-02T15:52:43+09:00",
+      "path": "reports/kr-close-2026-12-02/"
+    },
     {
       "id": "kr-pre-2026-12-02",
       "is_test": false,
