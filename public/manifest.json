@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-close-2026-12-02",
+  "latest_id": "kr-pre-2026-12-03",
   "reports": [
+    {
+      "id": "kr-pre-2026-12-03",
+      "is_test": false,
+      "market": "KR",
+      "session": "pre",
+      "market_date": "2026-12-03",
+      "title": "12월 3일 한국장 시작 전 브리핑",
+      "summary": "美 반도체 −2.59%·엔비디아 −3.16%… 야간선물 +0.39%, 코스피 엿새째 시험대",
+      "as_of": "2026-12-03T08:24:34+09:00",
+      "queried_at": "2026-12-03T08:25:00+09:00",
+      "path": "reports/kr-pre-2026-12-03/"
+    },
     {
       "id": "us-close-2026-12-02",
       "is_test": false,
