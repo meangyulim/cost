@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-pre-2026-12-03",
+  "latest_id": "us-close-2026-12-03",
   "reports": [
+    {
+      "id": "us-close-2026-12-03",
+      "is_test": false,
+      "market": "US",
+      "session": "close",
+      "market_date": "2026-12-03",
+      "title": "12월 3일 미국장 마감 브리핑",
+      "summary": "다우 7연승 멈춤, 반도체 +3.90%… AI 암호 경고에 보안주 급등·비트코인 급락",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "queried_at": "2026-12-04T06:26:00+09:00",
+      "path": "reports/us-close-2026-12-03/"
+    },
     {
       "id": "us-pre-2026-12-03",
       "is_test": false,

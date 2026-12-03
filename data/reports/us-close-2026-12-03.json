@@ -1,0 +1,976 @@
+{
+  "id": "us-close-2026-12-03",
+  "title": "12월 3일 미국장 마감 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-12-03 09:30~16:00 EST 정규장(2026-12-03 23:30 ~ 12-04 06:00 KST)",
+  "market_date": "2026-12-03",
+  "session": "close",
+  "as_of": "2026-12-04T06:00:00+09:00",
+  "queried_at": "2026-12-04T06:26:00+09:00",
+  "is_test": false,
+  "summary": "다우 7연승 멈춤, 반도체 +3.90%… AI 암호 경고에 보안주 급등·비트코인 급락",
+  "summary_detail": "12/3 정규장 S&P500 7,405.98(+0.06%), 나스닥 24,773.02(+0.34%), 다우 51,156.87(−0.20%), 필라델피아 반도체 10,002.29(+3.90%)로 마감했다(잠정). NSA의 암호 업그레이드 촉구에 팔로알토 +14.17%·크라우드스트라이크 +13.53%가 급등했고 비트코인은 2024년 8월 이후 최저로 밀려 스트래티지 −15.49%. 엔비디아는 황 CEO 청문회 뒤 −0.76%, 세일즈포스는 −4.93%로 장 초반 낙폭을 줄였다.",
+  "interpretation": "AI 암호 경고는 가상자산·금융·일부 빅테크에 부담을 줬지만 반도체 강세가 지수를 받쳤다. 엔비디아·세일즈포스처럼 장 초반 급락을 크게 줄인 종목과 스노우플레이크처럼 장전 상승이 꺾인 종목이 갈렸다. 실업수당 1969년 이후 최저와 12/9 인상 반영 약 92%가 겹쳐 12/4 고용보고서가 다음 시험이다. 거래 주체는 확인하지 않았다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "7,405.98",
+      "unit": "pt",
+      "delta": "+4.72",
+      "percent": "+0.06",
+      "direction": "up",
+      "source": "yf_gspc",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 장 마감 직후 Yahoo 잠정값 · CNBC 종가 표기(+0.06%, 7,405.97~7,405.98)와 일치",
+      "range": {
+        "open": "7,356.76",
+        "high": "7,421.78",
+        "low": "7,345.47",
+        "prev_close": "7,401.26"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "24,773.02",
+      "unit": "pt",
+      "delta": "+84.01",
+      "percent": "+0.34",
+      "direction": "up",
+      "source": "yf_ixic",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 장 마감 직후 Yahoo 잠정값 · CNBC 종가 표기(24,773.02, +0.34%)와 일치",
+      "range": {
+        "open": "24,566.87",
+        "high": "24,865.43",
+        "low": "24,506.62",
+        "prev_close": "24,689.01"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "51,156.87",
+      "unit": "pt",
+      "delta": "−100.45",
+      "percent": "−0.20",
+      "direction": "down",
+      "source": "yf_dji",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 장 마감 직후 Yahoo 잠정값 · CNBC 종가 표기(51,156.87, −100.45)와 일치 · 7거래일 연속 상승 중단",
+      "range": {
+        "open": "50,853.10",
+        "high": "51,245.97",
+        "low": "50,736.04",
+        "prev_close": "51,257.32"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,778.71",
+      "unit": "pt",
+      "delta": "−2.53",
+      "percent": "−0.09",
+      "direction": "down",
+      "source": "yf_rut",
+      "additional_sources": [
+        "yahoo_live"
+      ],
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 장 마감 직후 Yahoo 잠정값 · Yahoo 라이브 표기(−2.53, −0.09%)와 일치",
+      "range": {
+        "open": "2,770.10",
+        "high": "2,781.13",
+        "low": "2,750.11",
+        "prev_close": "2,781.24"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "10,002.29",
+      "unit": "pt",
+      "delta": "+375.49",
+      "percent": "+3.90",
+      "direction": "up",
+      "source": "yf_sox",
+      "additional_sources": [],
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "range": {
+        "open": "9,708.29",
+        "high": "10,093.44",
+        "low": "9,669.74",
+        "prev_close": "9,626.80"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "18.36",
+      "unit": "pt",
+      "delta": "−0.02",
+      "percent": "−0.11",
+      "direction": "down",
+      "source": "yf_vix",
+      "additional_sources": [
+        "yahoo_live"
+      ],
+      "as_of": "2026-12-04T06:01:00+09:00",
+      "session": "CBOE VIX 2026-12-03 장 마감 무렵 값(Yahoo 16:01 EST 무렵) · 12/2 18.38 기준 · 장중 고가 21.87 · 잠정",
+      "range": {
+        "open": "18.61",
+        "high": "21.87",
+        "low": "18.06",
+        "prev_close": "18.38"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "다우 7연승 멈춤, 나스닥은 반도체로 상승",
+      "fact": "12/3 정규장에서 다우 51,156.87(−100.45, −0.20%)로 7거래일 연속 상승을 멈췄고, S&P500 7,405.98(+4.72, +0.06%), 나스닥 24,773.02(+84.01, +0.34%)였다. 러셀2000 2,778.71(−0.09%). 필라델피아 반도체지수는 10,002.29(+375.49, +3.90%)로 10,000선 위에서 마감했다. 메타 약 −3%, 마이크로소프트 약 −2%, 아마존 −1%, 뱅크오브아메리카 약 −2%, JP모건 약 −1%(CNBC). VIX는 장중 21.87까지 올랐다가 18.36(−0.02)으로 마감했다(Yahoo).",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "yf_gspc",
+        "yf_ixic",
+        "yf_dji",
+        "yf_rut",
+        "yf_sox",
+        "yf_vix"
+      ]
+    },
+    {
+      "title": "AI 암호 경고: 보안·양자주 급등, 비트코인 급락",
+      "fact": "NSA가 AI 기업들이 일부 현재 암호에 영향을 주는 '최근 발견'을 알려 왔다며 정부·민간에 암호 체계 업그레이드를 촉구했다(Yahoo 라이브). CNBC는 앤트로픽이 내부 Claude 모델이 암호 키 수학 문제를 푸는 방법을 찾았다고 밝혔다고 전했다. 아마존·앤트로픽·애플·클라우드플레어·구글·마이크로소프트·오픈AI·오라클은 공동 성명으로 NSA 지침을 지지했다. 팔로알토 +14.17%, 크라우드스트라이크 +13.53%, 클라우드플레어 +13.28%(Yahoo 종가 계산), 퀀티뉴엄 +25%·아이온큐 +19%(CNBC, 장중). 비트코인은 장중 50,910.18USD로 2024년 8월 이후 최저(CNBC), 21:17 UTC 52,221USD로 UTC 기준 전일 대비 −11.29%(Yahoo). 스트래티지 −15.49%, 코인베이스 −9.92%.",
+      "source": "yahoo_live",
+      "additional_sources": [
+        "cnbc_live",
+        "cnbc_movers",
+        "yf_btc",
+        "yf_panw",
+        "yf_crwd",
+        "yf_net",
+        "yf_mstr",
+        "yf_coin"
+      ]
+    },
+    {
+      "title": "젠슨 황 청문회, 엔비디아 낙폭 축소",
+      "fact": "황 CEO는 12/3 상원 은행위원회 공개 청문회에서 칩 밀수 차단을 약속하고 최고준법책임자·글로벌 정보 담당 부사장·수출통제 감독위원회 신설을 제시했다. 자사 칩이 든 컴퓨터가 밀수되고 있음을 처음 인정했지만 언론 보도로 알았다고 말했다. 청문회는 18:41 UTC(13:41 EST = 12/4 03:41 KST)에 끝났다(Yahoo 라이브). 엔비디아는 장전 −4% 넘게, 개장 146.17USD(−3.66%)에서 150.57USD(−0.76%)로 마감했다.",
+      "source": "yahoo_live",
+      "additional_sources": [
+        "senate_hearing",
+        "cnbc_live",
+        "yf_nvda"
+      ]
+    },
+    {
+      "title": "반도체 +3.90%, 엔비디아 빼고 강세",
+      "fact": "AMD +7.14%, 인텔 +4.23%(Yahoo 종가 계산), 마이크론 거의 +6%·마벨 +4%(CNBC). 골드만삭스는 D램 수급을 근거로 마이크론을 매수로 올렸다(CNBC 특징주). 브로드컴 344.08USD(+1.09%, Yahoo).",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "cnbc_movers",
+        "yf_sox",
+        "yf_amd",
+        "yf_intc",
+        "yf_avgo"
+      ]
+    },
+    {
+      "title": "실적주: 장전 반응과 종가가 달랐다",
+      "fact": "세일즈포스는 장전 −10%대·개장 172.44USD에서 182.88USD(−4.93%)로 낙폭을 줄였다. 스노우플레이크는 연간 제품 매출 전망 상향에 장전 +6%였지만 283.61USD(−5.07%)로 하락 마감했다. 옥타 +15% 이상(52주 최고 244.99USD), 호멜 푸드 −14%(2027 회계연도 전망 실망), 바이오젠 +15%(루푸스 3상), C3.ai 장전 −19%(CNBC·CNBC 특징주). 도큐사인·센티넬원은 장 마감 뒤 실적 발표 예정이었다.",
+      "source": "cnbc_movers",
+      "additional_sources": [
+        "cnbc_live",
+        "yahoo_live",
+        "yf_crm",
+        "yf_snow"
+      ]
+    },
+    {
+      "title": "실업수당 1969년 이후 최저, 금리 인상 부담",
+      "fact": "11/28로 끝난 주 신규 실업수당 청구 18.1만건(예상 19.6만건)으로 1969년 5월 이후 최저, 계속 청구는 4.4만건 늘어난 173만건이었다. 11월 ISM 서비스업 55.8(예상 54.7, 고용 48.9·가격 68.5·신규 주문 61.9). 챌린저 11월 감원 발표 7.5만건 이상(전년 대비 +6%, Yahoo). 연방기금 선물은 12/9 0.25%p 인상을 약 92% 반영했다(CNBC, 현재 3.75~4%). 미 10년물 5.076%(14:59 EST, 12/2와 같은 수준, Yahoo).",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "yahoo_live",
+        "yf_tnx",
+        "fomc"
+      ]
+    },
+    {
+      "title": "금 +2.35%, 유가 −3.16%",
+      "fact": "금 2월물 3,765.80USD(+86.30, +2.35%), WTI 1월물 84.24USD(−2.75, −3.16%)(Yahoo 16:07 EST 무렵). Yahoo는 이란의 호르무즈 해협 공격 재개에도 유가가 내렸다고 전했다. 원·달러 글로벌 호가 1,318.50원(−8.98원).",
+      "source": "yahoo_live",
+      "additional_sources": [
+        "yf_gc",
+        "yf_cl",
+        "yf_krw"
+      ]
+    },
+    {
+      "title": "배경: 급락 업종의 반등(12/2 기준)",
+      "fact": "12/2 일별 자료 기준 20거래일 가격수익률은 반도체 ETF SOXX −8.93%(5거래일 +9.75%), 정보기술 XLK −7.05%로 SPY(−2.05%)보다 약했고 커뮤니케이션 XLC는 SPY 대비 +11.05%p로 가장 강했다. 엔비디아 20거래일 −26.60%, 스트래티지 −38.09%, 코인베이스 −25.68%, 세일즈포스 −13.42%로 모두 20일·60일 평균 아래 하락 추세 조건이었다. 팔로알토는 20거래일 +15.53%로 이미 오른 상태였다. 전체 증권(OTC 제외, ETF 포함) 상승 비율 57.4%. ETF는 지수 대용치이며 분할 보정 가격수익률이다.",
+      "source": "massive_run",
+      "additional_sources": []
+    }
+  ],
+  "stocks": [
+    {
+      "name": "팔로알토 네트웍스",
+      "ticker": "PANW",
+      "price": "461.91",
+      "currency": "USD",
+      "delta": "+57.33",
+      "percent": "+14.17",
+      "direction": "up",
+      "source": "yf_panw",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "NSA가 AI가 일부 현재 암호에 영향을 줄 수 있다며 기업·정부에 암호 체계 업그레이드를 촉구하자 보안주가 일제히 올랐다(CNBC·Yahoo). 주문·실적으로 확인된 수요가 아니라 기대가 먼저 반영된 가격이다.",
+      "watch": "하루 +14%대 급등분을 12/4 장 초반에 지키는지, 개장 가격 446.39USD 위에서 버티는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "yahoo_live",
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "446.39",
+        "high": "474.28",
+        "low": "444.91",
+        "prev_close": "404.58"
+      }
+    },
+    {
+      "name": "크라우드스트라이크",
+      "ticker": "CRWD",
+      "price": "271.62",
+      "currency": "USD",
+      "delta": "+32.37",
+      "percent": "+13.53",
+      "direction": "up",
+      "source": "yf_crwd",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "같은 암호 경고로 클라우드플레어(+13.28%)와 함께 급등했다. 사이버보안 ETF(HACK)는 거의 +10%(CNBC).",
+      "watch": "급등 이튿날 개장 가격 260.75USD 부근까지 되밀리는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "yahoo_live"
+      ],
+      "range": {
+        "open": "260.75",
+        "high": "278.37",
+        "low": "260.00",
+        "prev_close": "239.25"
+      }
+    },
+    {
+      "name": "스트래티지",
+      "ticker": "MSTR",
+      "price": "70.96",
+      "currency": "USD",
+      "delta": "−13.01",
+      "percent": "−15.49",
+      "direction": "down",
+      "source": "yf_mstr",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "비트코인이 장중 50,910USD 부근까지 밀려 2024년 8월 이후 최저를 기록하자(CNBC) 비트코인 보유 기업인 스트래티지가 크게 내렸다. 거래량 약 9,341만주로 전일(약 1,343만주)의 약 7배(Yahoo).",
+      "watch": "비트코인이 저점 위에서 안정되는지와 장중 저가 69.32USD가 지켜지는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "yahoo_live",
+        "yf_btc"
+      ],
+      "range": {
+        "open": "73.22",
+        "high": "75.40",
+        "low": "69.32",
+        "prev_close": "83.97"
+      }
+    },
+    {
+      "name": "코인베이스",
+      "ticker": "COIN",
+      "price": "97.38",
+      "currency": "USD",
+      "delta": "−10.72",
+      "percent": "−9.92",
+      "direction": "down",
+      "source": "yf_coin",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "가상자산 시장 전체가 약 1,700억USD 줄었다(CoinMarketCap 인용, Yahoo). 브라이언 암스트롱 CEO는 암호 업그레이드를 최우선 과제(Code Red)로 선언했다.",
+      "watch": "100USD 아래 마감 뒤 반등 여부와 가상자산 거래 기업들의 공식 대응을 본다.",
+      "reason_sources": [
+        "yahoo_live",
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "97.95",
+        "high": "101.69",
+        "low": "95.43",
+        "prev_close": "108.10"
+      }
+    },
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "150.57",
+      "currency": "USD",
+      "delta": "−1.15",
+      "percent": "−0.76",
+      "direction": "down",
+      "source": "yf_nvda",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 개장가 146.17USD는 전일 종가 대비 −3.66%(계산)",
+      "reason": "젠슨 황 CEO가 상원 은행위원회 공개 청문회에서 자사 칩이 든 컴퓨터가 밀수되고 있다고 처음 인정하며 \"더 조심했어야 했다\"고 말했다. 최고준법책임자 신설 등 새 통제 조치를 제시했다(Yahoo 라이브). 장 초반 약 −4%에서 −0.76%로 낙폭을 줄였다(CNBC).",
+      "watch": "청문회 뒤 의회·정부의 추가 수출 통제 조치가 나오는지, 장중 저가 146.10USD가 지켜지는지 본다.",
+      "reason_sources": [
+        "yahoo_live",
+        "cnbc_live",
+        "senate_hearing"
+      ],
+      "range": {
+        "open": "146.17",
+        "high": "152.33",
+        "low": "146.10",
+        "prev_close": "151.72"
+      }
+    },
+    {
+      "name": "AMD",
+      "ticker": "AMD",
+      "price": "490.43",
+      "currency": "USD",
+      "delta": "+32.68",
+      "percent": "+7.14",
+      "direction": "up",
+      "source": "yf_amd",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "엔비디아가 약한 날에도 반도체가 크게 올랐다. 마이크론 약 +6%(골드만삭스 매수 상향, 메모리 수급), 인텔 +4.23%가 함께 올랐다(CNBC·Yahoo). 상승 이유가 AMD 개별 발표로 확인되지는 않았다.",
+      "watch": "반도체지수 10,000선 위 마감이 12/4 한국 반도체주로 이어지는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "cnbc_movers",
+        "yf_sox"
+      ],
+      "range": {
+        "open": "465.13",
+        "high": "492.69",
+        "low": "465.03",
+        "prev_close": "457.75"
+      }
+    },
+    {
+      "name": "세일즈포스",
+      "ticker": "CRM",
+      "price": "182.88",
+      "currency": "USD",
+      "delta": "−9.49",
+      "percent": "−4.93",
+      "direction": "down",
+      "source": "yf_crm",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 개장가 172.44USD는 전일 종가 대비 −10.36%(계산), 장중 저가 167.88USD",
+      "reason": "3분기는 예상을 넘었지만 4분기 가이던스(매출 121.4억~122.9억USD, EPS 3.39~3.41USD)가 예상(123.4억USD·3.56USD)에 못 미쳤다(Yahoo 라이브). 장전 −10%대에서 출발해 낙폭을 절반 넘게 줄여 마감했다.",
+      "watch": "장중 저가 167.88USD 위를 유지하며 낙폭을 더 줄이는지, 다시 저가 쪽으로 밀리는지 본다.",
+      "reason_sources": [
+        "yahoo_live",
+        "cnbc_live",
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "172.44",
+        "high": "183.14",
+        "low": "167.88",
+        "prev_close": "192.37"
+      }
+    },
+    {
+      "name": "스노우플레이크",
+      "ticker": "SNOW",
+      "price": "283.61",
+      "currency": "USD",
+      "delta": "−15.14",
+      "percent": "−5.07",
+      "direction": "down",
+      "source": "yf_snow",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 개장가 306.61USD는 전일 종가 대비 +2.63%(계산)",
+      "reason": "연간 제품 매출 전망을 올려 장전 +6%였지만(CNBC) 소프트웨어 매도 속에 고가 307.98USD에서 밀려 하락 마감했다. 조정 EPS는 예상에 못 미쳤다(CNBC).",
+      "watch": "실적 호재가 하루 만에 꺾인 뒤 전일 종가 298.75USD를 되찾는지 본다.",
+      "reason_sources": [
+        "cnbc_movers",
+        "cnbc_live"
+      ],
+      "range": {
+        "open": "306.61",
+        "high": "307.98",
+        "low": "280.55",
+        "prev_close": "298.75"
+      }
+    }
+  ],
+  "fx": {
+    "label": "원·달러 환율(글로벌 호가)",
+    "value": "1,318.50",
+    "unit": "원",
+    "delta": "−8.98원",
+    "direction": "down",
+    "source": "yf_krw",
+    "additional_sources": [
+      "yf_tnx",
+      "yf_cl",
+      "yf_gc"
+    ],
+    "as_of": "2026-12-04T06:17:00+09:00",
+    "session": "Yahoo KRW=X 2026-12-03 16:17 EST(12/4 06:17 KST) 글로벌 호가 · Yahoo 12/2 일봉 1,327.48원 대비 계산 · 서울 외환시장 종가 아님. 참고: 미 10년물 5.076%(14:59 EST = 12/4 04:59 KST, 12/2 5.076%와 같음, Yahoo), WTI 1월물 84.24USD(−3.16%), 금 3,765.80USD(+2.35%)(Yahoo 16:07 EST 무렵)"
+  },
+  "next_checks": [
+    {
+      "label": "확인 순서",
+      "title": "도큐사인·센티넬원 실적(12/3 장 마감 뒤)",
+      "detail": "소프트웨어 매도 속 실적과 시간외 반응. 이번 회차에서 결과는 미확인(CNBC 특징주 일정)."
+    },
+    {
+      "label": "2026-12-04 09:00 KST",
+      "title": "한국장 개장(금)",
+      "detail": "미국 반도체 +3.90%와 가상자산 급락 중 어느 쪽이 한국 반도체·가상자산 관련주에 더 반영되는지 본다."
+    },
+    {
+      "label": "2026-12-04 22:30 KST",
+      "title": "11월 고용보고서(08:30 EST)",
+      "detail": "실업수당이 매우 낮게 나온 뒤라 고용이 강하면 12/9 인상 우려가 커지는지 본다(BLS 일정)."
+    },
+    {
+      "label": "2026-12-04 23:30 KST",
+      "title": "미국 정규장 개장(금)",
+      "detail": "보안주 급등분 유지 여부와 비트코인 50,910USD 저점 위 안정 여부를 본다."
+    },
+    {
+      "label": "2026-12-09 (현지)",
+      "title": "12월 FOMC 결정(12/8~9 회의)",
+      "detail": "0.25%p 인상 반영 약 92%(CNBC). 결정 발표 시각은 확인 순서(연준 일정)."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://www.nyse.com/markets/hours-calendars",
+    "market_date": "2026-12-03",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-04T06:16:00+09:00",
+    "note": "NYSE 공식 페이지를 이번 실행에서 WebFetch로 직접 열어 2026 휴장 목록(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)과 조기 폐장 목록(11/27·12/24 13:00 ET)에 12/3(목)이 없음을 확인했다. 정규장 09:30~16:00 EST(12/3 23:30 ~ 12/4 06:00 KST). 미국 동부는 2026-11-01부터 EST(UTC−5)."
+  },
+  "calculation_notes": "Yahoo 차트 API 일봉(2026-12-04 06:16~06:18 KST 조회)의 12/3 정규장 값과 12/2 종가로 계산: S&P 500 7,405.98−7,401.26=+4.72(+0.06%); 나스닥 24,773.02−24,689.01=+84.01(+0.34%); 다우 51,156.87−51,257.32=−100.45(−0.20%); 러셀 2000 2,778.71−2,781.24=−2.53(−0.09%); 필라델피아 반도체 10,002.29−9,626.80=+375.49(+3.90%); VIX 18.36−18.38=−0.02(−0.11%); PANW 461.91−404.58=+57.33(+14.17%); CRWD 271.62−239.25=+32.37(+13.53%); NET 373.79−329.98=+43.81(+13.28%); MSTR 70.96−83.97=−13.01(−15.49%); COIN 97.38−108.10=−10.72(−9.92%); NVDA 150.57−151.72=−1.15(−0.76%), 개장 146.17/151.72−1=−3.66%; AMD 490.43−457.75=+32.68(+7.14%); INTC 63.06−60.50=+2.56(+4.23%); AVGO 344.08/340.36−1=+1.09%; CRM 182.88−192.37=−9.49(−4.93%), 개장 172.44/192.37−1=−10.36%; SNOW 283.61−298.75=−15.14(−5.07%), 개장 306.61/298.75−1=+2.63%; 비트코인 52,221.22/58,867.99−1=−11.29%(UTC 일봉); 원·달러 1,318.50−1,327.48=−8.98원; WTI 84.24−86.99=−2.75(−3.16%); 금 3,765.80−3,679.50=+86.30(+2.35%); 10년물 5.076−5.076=0.0bp; MSTR 거래량 93,405,507/13,429,500≈6.96배. 2021년 세일즈포스: 12-01 251.50/284.96−1=−11.74%, 12-02 261.20/251.50−1=+3.86%.",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE · 거래시간·휴장일",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "note": "이번 실행(2026-12-04 06:16 KST 무렵) WebFetch로 원문 열람. 2026 휴장 1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25; 조기 폐장 11/27·12/24 13:00 ET. 12/3(목)은 어느 목록에도 없음."
+    },
+    {
+      "id": "cnbc_live",
+      "label": "CNBC · 12/3 증시 라이브",
+      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+      "note": "16:14 EST 업데이트 기준 열람. S&P500 +0.06% 7,405.97(다른 항목 7,405.98), 나스닥 +0.34% 24,773.02, 다우 −100.45(−0.2%) 51,156.87, 7연승 중단. 엔비디아 −0.8%(개장 약 −4%). 마이크론 거의 +6%, AMD 거의 +7%, 마벨·인텔 +4%. 클라우드플레어·크라우드스트라이크 +13%, 팔로알토 +14%, HACK 거의 +10%. 퀀티뉴엄 +25%, 아이온큐 +19%, IBM +6%(장중). 메타 거의 −3%, MSFT 약 −2%, 아마존 −1%, BofA 거의 −2%, JPM 약 −1%. 세일즈포스 거의 −5%(장전 −10% 넘게). 호멜 −14%, 옥타 +15% 이상(52주 최고 244.99USD), 바이오젠 +15%, 스트래티지 약 −12%. NSA 경고·앤트로픽 내부 Claude 모델 암호 키 문제 풀이 언급. 비트코인 장중 저점 50,910.18USD(2024년 8월 이후 최저), 하락률은 13%·8% 두 표기. 실업수당 18.1만(예상 19.6만, 1969년 5월 이후 최저), 계속 청구 +4.4만 173만. ISM 서비스 55.8(예상 54.7), 고용 48.9, 가격 68.5, 신규 주문 61.9. 12/9 0.25%p 인상 약 92% 반영, 현재 3.75~4%."
+    },
+    {
+      "id": "yahoo_live",
+      "label": "Yahoo Finance · 12/3 증시 라이브",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
+      "note": "이번 실행 WebFetch 열람(장 마감 후 스냅샷). S&P500 7,405.98(+4.72), 다우 51,156.87(−100.45), 나스닥 24,773.02(+84.01), 러셀2000 2,778.71(−2.53), VIX 18.36(−0.02). 황 CEO 상원 은행위원회 공개 청문회: 밀수 차단 약속, 최고준법책임자·글로벌 정보 VP·국가안보·수출통제 감독위원회, 칩이 든 컴퓨터 밀수 처음 인정(언론 보도로 인지), 'I should have been more careful', 18:41 UTC 휴회. NVDA 장전 −4% 넘게. NSA 암호 업그레이드 촉구, 가상자산 시장 약 1,700억USD 감소(CoinMarketCap), 코인베이스 CEO 'Code Red', 아마존·앤트로픽·애플·클라우드플레어·구글·MS·오픈AI·오라클 공동 성명. 실업수당 18.1만(이전 18.9만), ISM 비제조업 고용 48.9, 챌린저 11월 감원 7.5만건 이상(+6% YoY). 세일즈포스 4분기 매출 가이던스 121.4억~122.9억USD·EPS 3.39~3.41USD vs 예상 123.4억USD·3.56USD. 금 +2.35%, WTI −3.15%, 이란 호르무즈 공격 재개 언급."
+    },
+    {
+      "id": "cnbc_movers",
+      "label": "CNBC · 12/3 특징주",
+      "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
+      "note": "12:52 EST 업데이트 기준 장중·장전 값(종가와 다를 수 있음). 세일즈포스 장전 −10%, 스노우플레이크 장전 +6%(연간 제품 매출 전망 62.32억USD로 상향, 조정 EPS 예상 하회), 파이브 빌로우 장전 +8%, 골드만삭스 마이크론 매수 상향, C3.ai 장전 −19%, 호멜 −14%, 옥타 +15%, 바이오젠 +15%, F5 +18%, 도큐사인·센티넬원 장 마감 뒤 실적 발표 예정, 가상자산주 급락(MSTR·COIN·HOOD·MARA 등)."
+    },
+    {
+      "id": "senate_hearing",
+      "label": "미 상원 은행위원회 · 청문회 공지",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "note": "장전 회차(us-pre-2026-12-03)에서 확인한 위원회 공지 링크. 이번 실행에서는 다시 열지 않았고, 청문회 내용은 Yahoo 라이브로 확인."
+    },
+    {
+      "id": "bls",
+      "label": "BLS · 고용보고서 일정",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "note": "이번 실행 WebFetch 열람. 2026년 11월분 고용보고서 2026-12-04 08:30(ET) 발표."
+    },
+    {
+      "id": "fomc",
+      "label": "연준 · FOMC 일정",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "note": "이번 실행 WebFetch 열람. 2026년 12월 회의 12/8~9(경제전망 포함)."
+    },
+    {
+      "id": "cnbc_crm2021",
+      "label": "CNBC · 2021년 세일즈포스 급락",
+      "url": "https://www.cnbc.com/amp/2021/12/01/salesforce-stock-has-worst-day-since-march-2020-on-earnings-forecast.html",
+      "note": "이번 실행 WebFetch 열람. 2021-12-01 하루 12% 하락(2020-03-16 이후 최악), 4분기 EPS 가이던스 0.72~0.73USD < 예상 0.81USD(Refinitiv)."
+    },
+    {
+      "id": "yf_crm_hist",
+      "label": "Yahoo Finance · 세일즈포스 2021년 12월 일봉",
+      "url": "https://finance.yahoo.com/quote/CRM/history/",
+      "note": "이번 실행 Yahoo 차트 API 조회. 2021-11-30 284.96, 12-01 251.50(−11.74%), 12-02 261.20(+3.86%), 12월 종가 범위 247.21(12/20)~266.99(12/7), 12-31 254.13USD(분할 보정 종가)."
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P 500",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥 종합",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/%5EDJI/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀 2000",
+      "url": "https://finance.yahoo.com/quote/%5ERUT/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/%5ESOX/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/%5EVIX/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미 10년물",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_krw",
+      "label": "Yahoo Finance · 원·달러",
+      "url": "https://finance.yahoo.com/quote/KRW%3DX/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_cl",
+      "label": "Yahoo Finance · WTI 원유 선물",
+      "url": "https://finance.yahoo.com/quote/CL%3DF/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_gc",
+      "label": "Yahoo Finance · 금 선물",
+      "url": "https://finance.yahoo.com/quote/GC%3DF/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_btc",
+      "label": "Yahoo Finance · 비트코인",
+      "url": "https://finance.yahoo.com/quote/BTC-USD/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값. 비트코인은 24시간 거래, UTC 일봉 기준 21:17 UTC 값."
+    },
+    {
+      "id": "yf_panw",
+      "label": "Yahoo Finance · 팔로알토 네트웍스",
+      "url": "https://finance.yahoo.com/quote/PANW/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_crwd",
+      "label": "Yahoo Finance · 크라우드스트라이크",
+      "url": "https://finance.yahoo.com/quote/CRWD/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_net",
+      "label": "Yahoo Finance · 클라우드플레어",
+      "url": "https://finance.yahoo.com/quote/NET/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_mstr",
+      "label": "Yahoo Finance · 스트래티지",
+      "url": "https://finance.yahoo.com/quote/MSTR/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_coin",
+      "label": "Yahoo Finance · 코인베이스",
+      "url": "https://finance.yahoo.com/quote/COIN/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_amd",
+      "label": "Yahoo Finance · AMD",
+      "url": "https://finance.yahoo.com/quote/AMD/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_intc",
+      "label": "Yahoo Finance · 인텔",
+      "url": "https://finance.yahoo.com/quote/INTC/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_avgo",
+      "label": "Yahoo Finance · 브로드컴",
+      "url": "https://finance.yahoo.com/quote/AVGO/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_crm",
+      "label": "Yahoo Finance · 세일즈포스",
+      "url": "https://finance.yahoo.com/quote/CRM/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_snow",
+      "label": "Yahoo Finance · 스노우플레이크",
+      "url": "https://finance.yahoo.com/quote/SNOW/",
+      "note": "이번 실행 2026-12-04 06:16~06:18 KST Yahoo 차트 API(일봉 range=5d) 조회. 12/3 시가·고가·저가·종가와 12/2 종가 사용, 장 마감 직후 잠정값."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석 요청(GitHub Actions)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/47204961092",
+      "show_public": false,
+      "note": "요청 커밋 e0bdba5f1069c228f6d1c4a6d2044f74cc4384d2(end_date 2026-12-03, watch CRM·NVDA·CRWD·PANW·MSTR·COIN·AMD)의 Collect US briefing inputs 실행 성공(run 47204961092). artifact us-analysis-47204961092를 gh api로 받아 sha256 지문이 digest와 일치함을 확인. requested_end_date 2026-12-03, 반환 data_date 2026-12-02(12/3 자료 미제공), queried_at 2026-12-04T06:25:28+09:00, 39개 요청. 관찰 종목 12/2 정규장 종가가 Yahoo 전일 종가와 일치. ETF는 지수 값 아님, 분할 보정 가격수익률(배당 재투자 아님). 시장 폭은 OTC 제외 전체 증권(ETF·우선주·워런트 포함) 12,467개 중 상승 7,156(57.4%). 이전 거래일 배경으로만 사용, 확률 없음(forecast_probability null, not_validated)."
+    }
+  ],
+  "reading": {
+    "headline": "암호 공포는 코인에, 반도체가 지수 방어",
+    "summary_points": [
+      "다우 7연승 멈춤, 나스닥 +0.34%, 반도체 +3.90%.",
+      "AI 암호 경고에 보안주 +13~14%, 비트코인 −11%.",
+      "엔비디아·세일즈포스는 장 초반 급락을 크게 줄였다."
+    ],
+    "notices": [
+      "지수·종목은 장 마감 직후 Yahoo로 확인한 잠정 종가다. VIX는 마감 무렵, 10년물은 14:59 EST 값이다. 비트코인은 24시간 거래라 21:17 UTC 시점 값이며 CNBC 기사 안에서도 하락률 표기(13%·8%)가 엇갈린다.",
+      "NSA 경고의 구체적 대상 암호와 시급성은 공개 자료로 확인하지 못했다. 특징주 기사 수치는 장중·장전 시점 값이다. 원·달러는 서울 종가가 아닌 글로벌 호가다. 도큐사인·센티넬원 장 마감 뒤 실적은 이번 회차에서 확인하지 않았다. 업종·추세 배경은 12/2 일별 자료다(12/3 자료는 아직 제공되지 않음). ETF는 지수 대용치이며 수익률은 분할 보정 가격 기준이다."
+    ],
+    "issues": [
+      {
+        "title": "다우 7연승 멈춤",
+        "preview": "다우 −0.20%, 나스닥 +0.34%, 반도체 +3.90%.",
+        "points": [
+          "메타·MS·은행주 약세가 다우를 눌렀다.",
+          "VIX 장중 21.87 → 18.36 마감."
+        ],
+        "meaning": "충격은 컸지만 지수는 반도체 덕에 거의 제자리였다."
+      },
+      {
+        "title": "AI 암호 경고",
+        "preview": "보안주 +13~14%, 비트코인 2024년 8월 이후 최저.",
+        "points": [
+          "NSA가 암호 체계 업그레이드를 촉구했다.",
+          "스트래티지 −15.49%, 코인베이스 −9.92%."
+        ],
+        "meaning": "같은 뉴스가 수혜주와 피해주를 정반대로 갈랐다."
+      },
+      {
+        "title": "황 청문회",
+        "preview": "밀수 인정·통제 강화 약속, 엔비디아 −0.76%.",
+        "points": [
+          "장 초반 −3.66%에서 낙폭 축소.",
+          "추가 규제 여부는 아직 모른다."
+        ],
+        "meaning": "시장은 청문회를 '최악은 아니었다'로 받아들였다."
+      },
+      {
+        "title": "반도체 +3.90%",
+        "preview": "AMD +7.14%, 마이크론 약 +6%, 인텔 +4.23%.",
+        "points": [
+          "골드만삭스 마이크론 매수 상향.",
+          "필라델피아 반도체 10,000선 위 마감."
+        ],
+        "meaning": "AI 반도체 매수가 엔비디아 밖으로 넓어졌다."
+      },
+      {
+        "title": "실적주 장전≠종가",
+        "preview": "세일즈포스 −10%→−4.93%, 스노우 +6%→−5.07%.",
+        "points": [
+          "옥타 +15%, 호멜 −14%.",
+          "도큐사인·센티넬원은 장 마감 뒤 발표."
+        ],
+        "meaning": "장전 실적 반응이 종가까지 이어지지 않았다."
+      },
+      {
+        "title": "고용 강세·금리",
+        "preview": "실업수당 18.1만, 1969년 이후 최저.",
+        "points": [
+          "ISM 서비스 55.8, 예상 54.7 상회.",
+          "12/9 인상 반영 약 92%(CNBC)."
+        ],
+        "meaning": "강한 경기는 금리 인상 부담으로 읽힌다."
+      },
+      {
+        "title": "금 +2.35%, 유가 −3.16%",
+        "preview": "금 3,765.80USD, WTI 84.24USD.",
+        "points": [
+          "원·달러 글로벌 호가 1,318.50원."
+        ],
+        "meaning": "안전자산 선호는 금에 나타났다."
+      },
+      {
+        "title": "배경: 11월 낙폭(12/2 기준)",
+        "preview": "SOXX 20일 −8.93%, 엔비디아 −26.60%.",
+        "points": [
+          "스트래티지 20일 −38.09%, 하락 추세 조건.",
+          "팔로알토는 20일 +15.53%로 이미 강세."
+        ],
+        "meaning": "가상자산주는 약한 상태에서 다시 큰 충격을 받았다."
+      }
+    ],
+    "interpretation_points": [
+      "비트코인 급락이 금융·빅테크로 번지는지 본다.",
+      "보안·양자주 급등이 하루 기대에 그치는지 본다.",
+      "고용보고서가 12/9 인상 우려를 키우는지 본다."
+    ],
+    "stocks": {
+      "PANW": {
+        "reason": "AI 암호 경고 수혜 기대, +14.17%.",
+        "watch": "급등분 유지."
+      },
+      "CRWD": {
+        "reason": "같은 경고에 +13.53%.",
+        "watch": "260USD대 개장가 지지."
+      },
+      "MSTR": {
+        "reason": "비트코인 급락에 −15.49%.",
+        "watch": "69.32USD 저가."
+      },
+      "COIN": {
+        "reason": "가상자산 시장 위축, −9.92%.",
+        "watch": "100USD 회복 여부."
+      },
+      "NVDA": {
+        "reason": "청문회 뒤 장 초반 낙폭 축소, −0.76%.",
+        "watch": "추가 수출 통제."
+      },
+      "AMD": {
+        "reason": "반도체 강세 선두, +7.14%.",
+        "watch": "한국 반도체주 반응."
+      },
+      "CRM": {
+        "reason": "전망 실망, 장전 −10%대 → −4.93%.",
+        "watch": "167.88USD 저가 위 유지."
+      },
+      "SNOW": {
+        "reason": "장전 +6% → 종가 −5.07%.",
+        "watch": "298.75USD 회복."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "도큐사인·센티넬원 실적",
+        "detail": "장 마감 뒤 발표, 결과는 이번 회차 미확인."
+      },
+      {
+        "title": "한국장 개장(금)",
+        "detail": "반도체 강세와 가상자산 급락 중 어느 쪽이 더 반영되는지 본다."
+      },
+      {
+        "title": "11월 고용보고서",
+        "detail": "강하면 12/9 인상 우려가 커지는지 본다."
+      },
+      {
+        "title": "미국 정규장 개장(금)",
+        "detail": "보안주 급등분과 비트코인 저점을 본다."
+      },
+      {
+        "title": "12월 FOMC",
+        "detail": "인상 반영 약 92%, 발표 시각은 확인 순서."
+      }
+    ],
+    "source_labels": {
+      "nyse": "NYSE · 거래시간·휴장일",
+      "cnbc_live": "CNBC · 12/3 증시 라이브",
+      "yahoo_live": "Yahoo Finance · 12/3 증시 라이브",
+      "cnbc_movers": "CNBC · 12/3 특징주",
+      "senate_hearing": "미 상원 은행위원회 · 청문회 공지",
+      "bls": "BLS · 고용보고서 일정",
+      "fomc": "연준 · FOMC 일정",
+      "cnbc_crm2021": "CNBC · 2021년 세일즈포스 급락",
+      "yf_crm_hist": "Yahoo Finance · 세일즈포스 2021년 12월 일봉",
+      "yf_gspc": "Yahoo Finance · S&P 500",
+      "yf_ixic": "Yahoo Finance · 나스닥 종합",
+      "yf_dji": "Yahoo Finance · 다우",
+      "yf_rut": "Yahoo Finance · 러셀 2000",
+      "yf_sox": "Yahoo Finance · 필라델피아 반도체",
+      "yf_vix": "Yahoo Finance · VIX",
+      "yf_tnx": "Yahoo Finance · 미 10년물",
+      "yf_krw": "Yahoo Finance · 원·달러",
+      "yf_cl": "Yahoo Finance · WTI 원유 선물",
+      "yf_gc": "Yahoo Finance · 금 선물",
+      "yf_btc": "Yahoo Finance · 비트코인",
+      "yf_panw": "Yahoo Finance · 팔로알토 네트웍스",
+      "yf_crwd": "Yahoo Finance · 크라우드스트라이크",
+      "yf_net": "Yahoo Finance · 클라우드플레어",
+      "yf_mstr": "Yahoo Finance · 스트래티지",
+      "yf_coin": "Yahoo Finance · 코인베이스",
+      "yf_nvda": "Yahoo Finance · 엔비디아",
+      "yf_amd": "Yahoo Finance · AMD",
+      "yf_intc": "Yahoo Finance · 인텔",
+      "yf_avgo": "Yahoo Finance · 브로드컴",
+      "yf_crm": "Yahoo Finance · 세일즈포스",
+      "yf_snow": "Yahoo Finance · 스노우플레이크",
+      "massive_run": "Massive · 미국 일별 분석 요청(GitHub Actions)"
+    },
+    "key_figure": {
+      "value": "+3.90%",
+      "label": "필라델피아 반도체",
+      "note": "잠정 종가",
+      "detail": "10,002.29 · 엔비디아는 −0.76%",
+      "direction": "up"
+    },
+    "view": {
+      "headline": "AI 암호 공포는 코인에 머물렀고 반도체가 지수를 받쳤어요. 내일 밤 고용보고서가 다음 시험이에요.",
+      "mood": {
+        "level": "caution",
+        "note": "장전 회차의 '불안'에서 '경계'로 한 칸 올라왔어요. VIX가 장중 21.87까지 뛰었다가 18.36으로 돌아왔지만, 비트코인은 회복하지 못했어요."
+      },
+      "drivers": [
+        {
+          "title": "공포가 번지지 않고 좁혀졌다.",
+          "text": "비트코인이 2024년 8월 이후 최저까지 밀리고 스트래티지가 −15.49% 빠졌지만 S&P500은 +0.06%로 끝났어요. 시장이 정체가 불분명한 암호 경고를 일단 '가상자산 문제'로 좁혀 받아들인 것으로 보여요.",
+          "sources": [
+            "cnbc_live",
+            "yahoo_live",
+            "yf_btc",
+            "yf_mstr",
+            "yf_vix"
+          ]
+        },
+        {
+          "title": "같은 뉴스의 수혜주는 기대가 먼저.",
+          "text": "보안주가 하루에 13~14% 올랐어요. 방어 수요가 늘 거라는 기대가 주문·실적보다 먼저 들어간 가격이라, 다음 날 장 초반 되돌림이 클 수 있어요.",
+          "sources": [
+            "cnbc_live",
+            "yf_panw",
+            "yf_crwd",
+            "yf_net"
+          ]
+        },
+        {
+          "title": "청문회는 '최악은 아니었다'.",
+          "text": "황 CEO가 밀수를 처음 인정하면서도 통제 강화를 약속하자 엔비디아는 개장 −3.66%에서 −0.76%로 낙폭을 줄였어요. 장 초반 매도를 흡수한 모습이지만 의회·정부의 후속 조치는 아직 나오지 않았어요.",
+          "sources": [
+            "yahoo_live",
+            "yf_nvda",
+            "senate_hearing"
+          ]
+        },
+        {
+          "title": "실적 반응은 장전과 종가가 달랐다.",
+          "text": "세일즈포스는 3분기가 예상을 넘고 4분기 전망이 모자라 장전 −10%대였는데, 저가 167.88USD 뒤 −4.93%로 마쳤어요. 스노우플레이크는 전망 상향에 장전 +6%였지만 소프트웨어 매도 속에 −5.07%로 끝났어요. 장전 가격만으로 실적 결론을 내리기 어려운 날이었어요.",
+          "sources": [
+            "yahoo_live",
+            "cnbc_movers",
+            "yf_crm",
+            "yf_snow"
+          ]
+        },
+        {
+          "title": "강한 고용은 금리 부담.",
+          "text": "실업수당이 1969년 이후 최저, ISM 서비스업도 예상 위였어요. 12/9 금리 인상 반영이 약 92%(CNBC)라, 좋은 경기 지표가 성장주에는 부담으로 읽히기 쉬워요.",
+          "sources": [
+            "cnbc_live",
+            "yf_tnx",
+            "fomc"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "title": "2021년 12월 1일, 세일즈포스 하루 −12%",
+          "then": "3분기는 예상을 넘었지만 4분기 EPS 가이던스(0.72~0.73USD)가 예상(0.81USD)에 못 미쳐 하루 12% 내렸어요(2020년 3월 16일 이후 최악).",
+          "next": "다음 거래일(12/2)에는 261.20USD로 +3.86% 되올랐어요.",
+          "after": "12월 종가는 247.21~266.99USD에 머물며 발표 전 284.96USD를 되찾지 못했고, 12/31 254.13USD로 끝났어요.",
+          "difference": "2021년엔 발표 다음 날 −11.74%로 마감했지만 이번엔 장전 −10%대에서 −4.93%로 낙폭을 절반 넘게 줄였어요. 매출 가이던스도 예상 아래였어요.",
+          "sources": [
+            "cnbc_crm2021",
+            "yf_crm_hist"
+          ]
+        }
+      ],
+      "paths": {
+        "good": "금요일 한국장(12/4 09:00 KST)에서 반도체가 미국 반도체 +3.90%를 따라가고, 미국 개장(12/4 23:30 KST) 뒤 비트코인이 50,910USD 저점 위에서 버티면 암호 공포가 가상자산 안에 머문 장면이에요. 고용보고서(22:30 KST) 뒤 10년물이 5% 초반에서 크게 뛰지 않으면 금리 부담도 덜해요.",
+        "caution": "비트코인이 저점을 다시 깨고 금융·빅테크 매도가 커지면 불안이 번질 수 있어요. 보안주는 하루 급등분을 장 초반에 반납할 위험이 있어요. 고용이 강하게 나오면 12/9 FOMC 인상 우려가 커질 수 있고, 개장 직후 흔들림과 종가 방향은 다를 수 있어요."
+      },
+      "estimated_at": "2026-12-04T06:26:00+09:00",
+      "input_cutoff": "2026-12-04T06:26:00+09:00",
+      "added_later": false
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-12-03T16:15:00-05:00",
+      "kst": "2026-12-04T06:15:00+09:00",
+      "utc": "2026-12-03T21:15:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-12-03T16:15:31-05:00",
+      "kst": "2026-12-04T06:15:31+09:00",
+      "utc": "2026-12-03T21:15:31Z"
+    },
+    "start_offset_seconds": 31,
+    "delay_seconds": 31,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, gh api(REST), WebSearch·WebFetch(NYSE·BLS·연준·CNBC·Yahoo 라이브 열람 성공), Yahoo Finance 차트 API. 체크아웃 /home/user/cost. 원격 main 이력이 재작성되어 있어(로컬 main과 공통 조상 없음) 로컬 main을 origin/main으로 맞춘 뒤 작업(로컬 고유 파일 없음 확인).",
+    "model_setting": "not_verified",
+    "request_commit": "e0bdba5f1069c228f6d1c4a6d2044f74cc4384d2",
+    "analysis_run_id": 47204961092,
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-close-2026-12-03.json",
+    "analysis_status": "success (artifact us-analysis-47204961092 지문 일치, 요청 2026-12-03·반환 data_date 2026-12-02, 이전 거래일 배경 분석으로 사용)",
+    "analysis_artifact": "us-analysis-47204961092",
+    "analysis_digest_match": true,
+    "analysis_data_date": "2026-12-02"
+  }
+}
