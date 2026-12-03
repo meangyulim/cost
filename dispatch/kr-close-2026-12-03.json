@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-close-2026-12-03",
+  "status": "queued",
+  "queued_at_kst": "2026-12-03T15:53:50+09:00",
+  "queued_at_utc": "2026-12-03T06:53:50Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-03/",
+  "deployment_commit": "fb06f4be2b66e7c2c9441dda7f6ae2db3c480f16",
+  "deployment_run_id": 47053435915,
+  "deployment_conclusion": "success",
+  "kakao_summary": "코스피 6일째 올라 5,518.27(+3.17%) 5,500선 회복. 이번엔 고점 근처 마감. 외국인·기관 매수, 개인 2.4조 매도(잠정). 전력기기·핀테크 급등. 4일 새벽 젠슨 황 청문회 확인.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
