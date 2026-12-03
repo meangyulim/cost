@@ -1,6 +1,6 @@
 {
   "report_id": "us-close-2026-12-03",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-04T06:27:34+09:00",
   "queued_at_utc": "2026-12-03T21:27:34Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-03/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "미국장 12/3 마감: 다우 −0.20% 7연승 멈춤, 나스닥 +0.34%, 반도체 +3.90%. AI 암호 경고에 보안주 +13~14%, 비트코인 2024년 8월 이후 최저·스트래티지 −15.49%. 엔비디아 −0.76%, 세일즈포스 −4.93%.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-04T06:27:45+09:00",
+  "attempted_at_utc": "2026-12-03T21:27:45Z",
+  "workflow_run_id": 47206842451
 }
