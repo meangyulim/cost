@@ -1,13 +1,12 @@
 {
   "end_date": "2026-12-02",
   "watch": [
-    "MRVL",
-    "NVDA",
-    "MDB",
-    "ALAB",
-    "CRDO",
-    "MU",
-    "CRM"
+    "CRM",
+    "SNOW",
+    "CRWD",
+    "ZS",
+    "FIVE",
+    "NVDA"
   ],
-  "requested_at": "2026-12-03T06:16:44+09:00"
+  "requested_at": "2026-12-03T23:01:01+09:00"
 }
