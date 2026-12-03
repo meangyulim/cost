@@ -1,6 +1,6 @@
 {
   "report_id": "us-pre-2026-12-03",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-03T23:10:32+09:00",
   "queued_at_utc": "2026-12-03T14:10:32Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-03/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 47123520666,
   "deployment_conclusion": "success",
   "kakao_summary": "미국장 전 12/3: AI 암호 경고에 비트코인 −13%, 선물 −0.8%. 보안주 장전 +8%, 코인베이스 −10%, 세일즈포스 −9%. 오늘 밤 0시 황 청문회, 내일 고용보고서.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-03T23:10:52+09:00",
   "attempted_at_utc": "2026-12-03T14:10:52Z",
-  "workflow_run_id": 47123712067
+  "workflow_run_id": 47123712067,
+  "message_length": 163,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-03T23:10:55+09:00",
+  "result_recorded_at_utc": "2026-12-03T14:10:55Z"
 }
