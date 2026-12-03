@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-pre-2026-12-04",
+  "status": "queued",
+  "queued_at_kst": "2026-12-04T08:27:02+09:00",
+  "queued_at_utc": "2026-12-03T23:27:02Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-04/",
+  "deployment_commit": "0ffeb56fa98ffd2297ec3135c65b07b255d13cd5",
+  "deployment_run_id": 47227286588,
+  "deployment_conclusion": "success",
+  "kakao_summary": "美 반도체 +3.90%·하이닉스 ADR +6.9%에 야간선물 +1.15%, NXT 하이닉스 +4.19%·삼성 +3.23%. 비트코인 급락·보안주 급등. 6일 +17% 뒤 종가 5,518.27 유지와 밤 고용지표를 본다.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
