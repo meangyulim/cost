@@ -1,12 +1,13 @@
 {
-  "end_date": "2026-12-02",
+  "end_date": "2026-12-03",
   "watch": [
     "CRM",
-    "SNOW",
+    "NVDA",
     "CRWD",
-    "ZS",
-    "FIVE",
-    "NVDA"
+    "PANW",
+    "MSTR",
+    "COIN",
+    "AMD"
   ],
-  "requested_at": "2026-12-03T23:01:01+09:00"
+  "requested_at": "2026-12-04T06:16:59+09:00"
 }
