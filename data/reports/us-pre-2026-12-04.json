@@ -1,0 +1,894 @@
+{
+  "id": "us-pre-2026-12-04",
+  "title": "12월 4일 미국장 시작 전 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-12-04 09:30~16:00 EST 정규장(2026-12-04 23:30~12-05 06:00 KST)",
+  "market_date": "2026-12-04",
+  "session": "pre",
+  "as_of": "2026-12-04T06:00:00+09:00",
+  "queried_at": "2026-12-04T23:10:00+09:00",
+  "is_test": false,
+  "summary": "OpenAI 매출 부진 보도에 나스닥 선물 −1.5%… 엔비디아 장전 −7%, 11월 고용 −6천명",
+  "summary_detail": "12/3 정규장 S&P500 7,405.98(+0.06%), 나스닥 24,773.02(+0.34%), 다우 51,156.87(−0.20%), 필라델피아 반도체 10,002.29(+3.90%). WSJ의 OpenAI 4분기 매출 목표 미달 보도(CNBC 인용)로 12/4 장전 엔비디아 −7.02%, Arm −8.21%, 코어위브 −8.37%, 오라클 −6.31%(Yahoo 09:01 EST). 11월 비농업 고용 −6,000명(예상 +86,000), 실업률 4.0%. 08:51 EST 선물은 나스닥100 −1.49%, S&P500 −0.38%, 다우 +0.31%.",
+  "interpretation": "AI 투자 사슬의 최대 고객 중 하나인 OpenAI의 매출 부진 보도가 반도체·AI 인프라주를 장전부터 끌어내렸고, 고용 둔화와 금리 하락이 다우·소형주를 받치는 엇갈린 출발이다. 12/3 반도체 +3.90% 반등분의 반납 정도와 장 초반 낙폭이 종가까지 이어지는지를 구분해 본다. 고용 둔화에도 12/9 인상 반영은 약 92%로 남아 있다. 거래 주체·옵션 자료는 확인하지 않았다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "7,405.98",
+      "unit": "pt",
+      "delta": "+4.72",
+      "percent": "+0.06",
+      "direction": "up",
+      "source": "yf_gspc",
+      "additional_sources": [
+        "yf_fut"
+      ],
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · S&P500 선물 12/4 08:51 EST(22:51 KST) 7,387.00(−28.50, −0.38%)",
+      "range": {
+        "open": "7,356.76",
+        "high": "7,421.78",
+        "low": "7,345.47",
+        "prev_close": "7,401.26"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "24,773.02",
+      "unit": "pt",
+      "delta": "+84.01",
+      "percent": "+0.34",
+      "direction": "up",
+      "source": "yf_ixic",
+      "additional_sources": [
+        "yf_fut"
+      ],
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 나스닥100 선물 12/4 08:51 EST 27,243.75(−412.75, −1.49%)",
+      "range": {
+        "open": "24,566.87",
+        "high": "24,865.43",
+        "low": "24,506.61",
+        "prev_close": "24,689.01"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "51,156.87",
+      "unit": "pt",
+      "delta": "−100.45",
+      "percent": "−0.20",
+      "direction": "down",
+      "source": "yf_dji",
+      "additional_sources": [
+        "yf_fut"
+      ],
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 다우 선물 12/4 08:51 EST 51,395(+157, +0.31%)",
+      "range": {
+        "open": "50,853.10",
+        "high": "51,245.97",
+        "low": "50,736.04",
+        "prev_close": "51,257.32"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,778.70",
+      "unit": "pt",
+      "delta": "−2.54",
+      "percent": "−0.09",
+      "direction": "down",
+      "source": "yf_rut",
+      "additional_sources": [
+        "yf_fut"
+      ],
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 러셀2000 선물 12/4 08:51 EST 2,785.70(+3.10, +0.11%)",
+      "range": {
+        "open": "2,770.10",
+        "high": "2,781.13",
+        "low": "2,750.11",
+        "prev_close": "2,781.24"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "10,002.29",
+      "unit": "pt",
+      "delta": "+375.49",
+      "percent": "+3.90",
+      "direction": "up",
+      "source": "yf_sox",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 12/4 장전 반도체 ETF SOXX −4~5%(CNBC)",
+      "range": {
+        "open": "9,708.29",
+        "high": "10,093.44",
+        "low": "9,669.74",
+        "prev_close": "9,626.80"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "18.46",
+      "unit": "pt",
+      "delta": "+0.08",
+      "percent": "+0.44",
+      "direction": "up",
+      "source": "yf_vix",
+      "additional_sources": [],
+      "as_of": "2026-12-04T06:15:00+09:00",
+      "session": "CBOE VIX 2026-12-03 종가(Yahoo 일봉, 12/3 마감 회차 잠정 18.36에서 확정 갱신) · 12/2 18.38 기준 · 12/4 08:45 EST(22:45 KST) 19.15",
+      "range": {
+        "open": "18.61",
+        "high": "21.87",
+        "low": "18.06",
+        "prev_close": "18.38"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "OpenAI 매출 목표 미달 보도에 AI주 장전 급락",
+      "fact": "CNBC는 월스트리트저널이 12/3 늦게 소식통을 인용해 OpenAI가 4분기 내부 매출 목표를 맞추는 데 어려움을 겪고 있다고 보도했다고 전했다. 장전 엔비디아·브로드컴·AMD 약 −4%(이후 AMD −5% 넘게), Arm 약 −9%, 마벨 −6.3%(05:22 EST), 인텔·램리서치 −5% 넘게, 반도체 ETF SOXX −4~5%, 코어위브 약 −8%, 네비우스 −7%, 아이렌 −5%(CNBC 08:44~08:53 EST). Yahoo 09:01 EST 1분봉 기준 엔비디아 140.00USD(−7.02%), 브로드컴 328.44USD(−4.55%), 오라클 100.89USD(−6.31%). 아시아에서 소프트뱅크 −7% 넘게, 도쿄일렉트론 −6.9%, 삼성전자·SK하이닉스 각각 −6% 넘게. OpenAI의 공식 반응과 WSJ 원문은 이번 실행에서 직접 확인하지 못했다.",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "cnbc_movers",
+        "yf_nvda",
+        "yf_avgo",
+        "yf_orcl",
+        "yf_arm",
+        "yf_crwv"
+      ]
+    },
+    {
+      "title": "11월 고용 −6,000명, 실업률 4.0%",
+      "fact": "BLS는 12/4 08:30 EST(22:30 KST) 11월 비농업 고용이 −6,000명으로 사실상 변화가 없었다고 발표했다(다우존스 예상 +86,000, CNBC). 실업률 4.0%(예상 4.1%, 10월 4.1%). 9월은 +60,000→+3,000, 10월은 +165,000→+144,000으로 두 달 합계 78,000명 하향 수정. 평균 시간당 임금 38.10USD(+0.2% 전월 대비, +3.0% 전년 대비), 주당 근로시간 34.4시간. 발표 뒤 S&P500 선물은 낙폭을 줄였다는 보도가 있으며, Yahoo 08:51 EST 기준 S&P500 선물 −0.38%, 나스닥100 선물 −1.49%, 다우 선물 +0.31%. 10년물 5.042%(−3.4bp).",
+      "source": "bls_jobs",
+      "additional_sources": [
+        "cnbc_live",
+        "yf_fut",
+        "yf_tnx"
+      ]
+    },
+    {
+      "title": "12/9 FOMC 0.25%p 인상 반영 약 92%",
+      "fact": "CME FedWatch 기준 12/9 결정에서 0.25%p 인상 확률 약 92%(CNBC), 현재 목표 범위 3.75~4.00%. 야누스 헨더슨의 마이클 콘토풀로스는 이번 고용보고서가 12월 연준 결정에 큰 변화를 주지 않는다고 봤다(CNBC 요약). 인도중앙은행은 기준금리를 0.50%p 올려 6%로 했다(예상 0.25%p).",
+      "source": "cnbc_live",
+      "additional_sources": []
+    },
+    {
+      "title": "실적: 전망이 주가를 갈랐다",
+      "fact": "12/3 장 마감 뒤 센티넬원은 3분기 조정 EPS 0.11USD(예상 0.09), 매출 3.147억USD(예상 3.102억)로 넘고 연간 매출 전망 12.1억USD(예상 12.0억)를 제시해 시간외 약 +14%, 장전 +8.48%(09:00 EST). 도큐사인은 EPS 1.25USD(예상 1.18), 매출 8.968억USD(예상 8.890억)로 장전 +9.95%. 비바는 3분기 매출 9.534억USD(+18%)였지만 4분기 매출 가이던스 9.50억~9.53억USD로 장전 −8.03%. 유아이패스 시간외 약 −9%(4분기 매출 가이던스 5.02억~5.07억USD vs 예상 5.206억), 가이드와이어 약 −15%, 울타 뷰티 약 +1%(연간 EPS 전망 29.05~29.25USD로 상향, 예상 29.38 미만). 예상치는 Investing.com 표기(LSEG 여부 미확인).",
+      "source": "inv_ah",
+      "additional_sources": [
+        "cnbc_movers",
+        "yahoo_veev",
+        "yf_s",
+        "yf_docu",
+        "yf_veev"
+      ]
+    },
+    {
+      "title": "GE 버노바 하향, 테슬라·비트코인 약세",
+      "fact": "로스차일드 레드번은 GE 버노바를 중립으로 낮추고 목표가를 807USD에서 590USD로 내렸다(장전 −4% 넘게, Yahoo 09:01 EST 806.11USD −4.19%). 테슬라는 연례 주총에서 머스크 CEO의 로보택시(사이버캡) 승객 관련 발언 뒤 약 −2%. 비트코인은 12/3 약 10~12% 급락 뒤 12/4 오전 약 −1.7%, 약 51,524USD(CNBC). 무디스는 나이키 신용등급을 A3로 한 단계 내렸다.",
+      "source": "cnbc_movers",
+      "additional_sources": [
+        "cnbc_live",
+        "yf_gev"
+      ]
+    },
+    {
+      "title": "배경(12/3 일별): 엔비디아만 하락 추세",
+      "fact": "12/3 기준 일별 자료(ETF 대용치, 분할 보정 가격수익률): 20거래일 수익률 SPY −3.6032%, QQQ −2.86%. SPY 대비 20거래일 상대 수익률은 커뮤니케이션 XLC +7.0998%p, 유틸리티 XLU +5.988%p, 산업재 XLI +5.2791%p가 앞서고 정보기술 XLK −1.7282%p, 금융 XLF −0.7887%p가 뒤처졌다. 반도체 SOXX는 12/3 +4.3497%로 20거래일 상대 +1.7138%p. 엔비디아는 20거래일 −24.7639%, 20일선 159.22USD·60일선 200.31USD 아래로 '하락 추세 조건 충족'. 시장 폭(OTC 제외 전체 증권, ETF·우선주 포함)은 상승 6,098·하락 6,041(상승 비율 48.76%)로 엇비슷했다. 거래량은 순매수나 기관 수급이 아니다.",
+      "source": "massive_run",
+      "additional_sources": []
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "150.57",
+      "currency": "USD",
+      "delta": "−1.15",
+      "percent": "−0.76",
+      "direction": "down",
+      "source": "yf_nvda",
+      "additional_sources": [
+        "massive_run"
+      ],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 2026-12-04 09:01 EST(23:01 KST) 장전 140.00USD(−10.57, −7.02%) · Yahoo 1분봉 마지막 체결, 별도 장전 구간·체결 규모 미확인, 12/3 정규장 종가 대비",
+      "reason": "WSJ가 OpenAI의 4분기 내부 매출 목표 미달을 보도했고(CNBC 인용), 12/3 상원 청문회에서 양당의 강한 질문을 받은 뒤 장전 낙폭이 커졌다. 12/3 정규장은 장전 −4%대에서 −0.76%로 줄였다.",
+      "watch": "개장 뒤 장전 140USD대에서 낙폭을 줄이는지, 12/3 저가 146.10USD 아래에 머무는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "146.17",
+        "high": "152.33",
+        "low": "146.10",
+        "prev_close": "151.72"
+      }
+    },
+    {
+      "name": "AMD",
+      "ticker": "AMD",
+      "price": "490.43",
+      "currency": "USD",
+      "delta": "+32.68",
+      "percent": "+7.14",
+      "direction": "up",
+      "source": "yf_amd",
+      "additional_sources": [
+        "massive_run"
+      ],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 2026-12-04 09:01 EST 장전 463.47USD(−26.96, −5.50%) · Yahoo 1분봉 마지막 체결, 별도 장전 구간·체결 규모 미확인, 12/3 정규장 종가 대비",
+      "reason": "12/3 반도체 반등을 이끌며 +7.14%였지만 OpenAI 보도로 장전 −5%대다. OpenAI는 AMD의 주요 AI 칩 고객이라는 점에서 직접 노출이 큰 종목으로 거론됐다(CNBC).",
+      "watch": "전날 상승분(+32.68USD)을 얼마나 반납하는지, 반도체 전체와 같이 움직이는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "465.13",
+        "high": "492.77",
+        "low": "464.72",
+        "prev_close": "457.75"
+      }
+    },
+    {
+      "name": "Arm 홀딩스",
+      "ticker": "ARM",
+      "price": "179.63",
+      "currency": "USD",
+      "delta": "+5.81",
+      "percent": "+3.34",
+      "direction": "up",
+      "source": "yf_arm",
+      "additional_sources": [
+        "massive_run"
+      ],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 2026-12-04 09:01 EST 장전 164.88USD(−14.75, −8.21%) · Yahoo 1분봉 마지막 체결, 별도 장전 구간·체결 규모 미확인, 12/3 정규장 종가 대비",
+      "reason": "OpenAI 보도에 칩주 가운데 장전 낙폭이 가장 크다(CNBC 약 −9%). 소프트뱅크가 아시아장에서 7% 넘게 하락했다.",
+      "watch": "−8%대 갭이 개장 뒤 메워지는지, 12/3 저가 174.11USD를 회복하는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "174.62",
+        "high": "185.87",
+        "low": "174.11",
+        "prev_close": "173.82"
+      }
+    },
+    {
+      "name": "코어위브",
+      "ticker": "CRWV",
+      "price": "54.62",
+      "currency": "USD",
+      "delta": "+2.51",
+      "percent": "+4.82",
+      "direction": "up",
+      "source": "yf_crwv",
+      "additional_sources": [
+        "massive_run"
+      ],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 2026-12-04 09:01 EST 장전 50.05USD(−4.57, −8.37%) · Yahoo 1분봉 마지막 체결, 별도 장전 구간·체결 규모 미확인, 12/3 정규장 종가 대비",
+      "reason": "OpenAI 매출 목표 미달 보도가 AI 클라우드 임대(네오클라우드)주에 직접 부담으로 작용했다. 네비우스 −7%, 아이렌 −5%(CNBC 장전).",
+      "watch": "AI 수요 둔화 우려가 데이터센터 임대주에서 하루 이상 이어지는지 본다.",
+      "reason_sources": [
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "52.68",
+        "high": "56.93",
+        "low": "51.53",
+        "prev_close": "52.11"
+      }
+    },
+    {
+      "name": "센티넬원",
+      "ticker": "S",
+      "price": "26.58",
+      "currency": "USD",
+      "delta": "+0.95",
+      "percent": "+3.71",
+      "direction": "up",
+      "source": "yf_s",
+      "additional_sources": [
+        "massive_run"
+      ],
+      "venue": "NYSE",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 2026-12-04 09:00 EST 장전 28.83USD(+2.25, +8.48%) · Yahoo 1분봉 마지막 체결, 별도 장전 구간·체결 규모 미확인, 12/3 정규장 종가 대비",
+      "reason": "12/3 장 마감 뒤 3분기 조정 EPS 0.11USD(예상 0.09), 매출 3.147억USD(예상 3.102억)로 넘었고 연간 가이던스를 올렸다(Investing.com). 12/3 정규장은 AI 암호 경고로 보안주가 오를 때 함께 +3.71%였다.",
+      "watch": "보안주 테마와 실적이 겹친 상승이 정규장에서 유지되는지, 시간외 +14%에서 줄어든 폭이 더 줄지 본다.",
+      "reason_sources": [
+        "inv_ah",
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "27.17",
+        "high": "27.66",
+        "low": "26.45",
+        "prev_close": "25.63"
+      }
+    },
+    {
+      "name": "도큐사인",
+      "ticker": "DOCU",
+      "price": "76.72",
+      "currency": "USD",
+      "delta": "−4.38",
+      "percent": "−5.40",
+      "direction": "down",
+      "source": "yf_docu",
+      "additional_sources": [
+        "massive_run"
+      ],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 2026-12-04 09:01 EST 장전 84.35USD(+7.63, +9.95%) · Yahoo 1분봉 마지막 체결, 별도 장전 구간·체결 규모 미확인, 12/3 정규장 종가 대비",
+      "reason": "12/3 장 마감 뒤 3분기 조정 EPS 1.25USD(예상 1.18), 매출 8.968억USD(예상 8.890억)를 넘었다(Investing.com). 연간 가이던스 세부는 이번 실행에서 원문으로 확인하지 못했다. 실적 발표 전 정규장은 −5.40%였다.",
+      "watch": "실적 전 하락분을 되찾은 장전 상승이 정규장에서 유지되는지 본다.",
+      "reason_sources": [
+        "inv_ah"
+      ],
+      "range": {
+        "open": "79.23",
+        "high": "79.59",
+        "low": "75.38",
+        "prev_close": "81.10"
+      }
+    },
+    {
+      "name": "비바 시스템즈",
+      "ticker": "VEEV",
+      "price": "267.48",
+      "currency": "USD",
+      "delta": "−4.72",
+      "percent": "−1.73",
+      "direction": "down",
+      "source": "yf_veev",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 2026-12-04 08:59 EST 장전 246.00USD(−21.48, −8.03%) · Yahoo 1분봉 마지막 체결, 별도 장전 구간·체결 규모 미확인, 12/3 정규장 종가 대비",
+      "reason": "3분기 매출 9.534억USD(+18%)로 예상을 넘었지만 4분기 매출 가이던스 9.50억~9.53억USD가 3분기와 거의 같아 성장 둔화로 읽혔다(Yahoo·Investing.com).",
+      "watch": "'숫자는 좋은데 다음 분기 전망이 약한' 실적에 대한 매도가 장중 이어지는지 본다.",
+      "reason_sources": [
+        "yahoo_veev",
+        "inv_ah"
+      ],
+      "range": {
+        "open": "265.92",
+        "high": "269.96",
+        "low": "264.22",
+        "prev_close": "272.20"
+      }
+    },
+    {
+      "name": "GE 버노바",
+      "ticker": "GEV",
+      "price": "841.39",
+      "currency": "USD",
+      "delta": "+22.11",
+      "percent": "+2.70",
+      "direction": "up",
+      "source": "yf_gev",
+      "additional_sources": [
+        "massive_run"
+      ],
+      "venue": "NYSE",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 2026-12-04 09:01 EST 장전 806.11USD(−35.28, −4.19%) · Yahoo 1분봉 마지막 체결, 별도 장전 구간·체결 규모 미확인, 12/3 정규장 종가 대비",
+      "reason": "로스차일드 레드번이 중립으로 낮추고 목표가를 807USD에서 590USD로 내렸다. 2030년대까지 가스터빈 '상당한 공급 과잉'을 예상했다(CNBC).",
+      "watch": "AI 전력 수요 기대주에 대한 첫 경고가 다른 전력 설비주로 번지는지 본다.",
+      "reason_sources": [
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "830.03",
+        "high": "869.93",
+        "low": "830.03",
+        "prev_close": "819.28"
+      }
+    },
+    {
+      "name": "오라클",
+      "ticker": "ORCL",
+      "price": "107.69",
+      "currency": "USD",
+      "delta": "+0.50",
+      "percent": "+0.47",
+      "direction": "up",
+      "source": "yf_orcl",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-04T06:00:00+09:00",
+      "session": "2026-12-03 정규장 종가(16:00 EST = 12/4 06:00 KST) · 12/2 종가 기준 · 2026-12-04 09:01 EST 장전 100.89USD(−6.80, −6.31%) · Yahoo 1분봉 마지막 체결, 별도 장전 구간·체결 규모 미확인, 12/3 정규장 종가 대비",
+      "reason": "OpenAI 보도 이후 장전 −6%대다. 오라클의 장전 하락 원인은 CNBC 원문에 따로 명시되지 않았으며, OpenAI 관련 데이터센터 노출과의 연결은 작성자 해석이다.",
+      "watch": "100USD선 아래로 밀리는지, AI 인프라 투자주 전반의 낙폭과 같이 가는지 본다.",
+      "reason_sources": [
+        "cnbc_live"
+      ],
+      "range": {
+        "open": "105.65",
+        "high": "110.13",
+        "low": "104.59",
+        "prev_close": "107.19"
+      }
+    }
+  ],
+  "fx": {
+    "label": "미국 10년물 국채수익률",
+    "value": "5.042",
+    "unit": "%",
+    "delta": "−3.4bp",
+    "direction": "down",
+    "source": "yf_tnx",
+    "additional_sources": [
+      "yf_cmd",
+      "cnbc_live"
+    ],
+    "as_of": "2026-12-04T22:46:00+09:00",
+    "session": "2026-12-04 08:46 EST(22:46 KST) Yahoo ^TNX 값 · 12/3 일봉 5.076% 대비 · 고용보고서(08:30 EST) 뒤 값 · 확정값 아님. 참고(Yahoo 08:51 EST, 12/3 일봉 대비): 달러지수 104.832(−0.208, −0.20%), WTI 원유 선물 82.34USD/배럴(−2.02, −2.39%), 금 선물 3,726.6USD/온스(−44.3, −1.17%). 비트코인 약 51,524USD(약 −1.7%, CNBC 12/4 오전 표기, 집계 시각 미표기)"
+  },
+  "next_checks": [
+    {
+      "label": "2026-12-04 23:30 KST",
+      "title": "정규장 개장(09:30 EST)",
+      "detail": "나스닥100 선물 −1.5%가 개장 뒤 커지는지, 반도체·AI 인프라주 장전 낙폭이 줄어드는지 본다."
+    },
+    {
+      "label": "2026-12-05 06:00 KST",
+      "title": "정규장 마감(16:00 EST)",
+      "detail": "12/3 +3.90% 오른 필라델피아 반도체지수가 상승분을 얼마나 반납하는지, 다우 선물 강세가 유지되는지 본다."
+    },
+    {
+      "label": "확인 순서",
+      "title": "OpenAI·관련 기업 반응",
+      "detail": "OpenAI 공식 해명이나 엔비디아·오라클·코어위브 등 노출 기업의 추가 발언이 나오는지 본다(시각 미확인)."
+    },
+    {
+      "label": "2026-12-07 KST",
+      "title": "한국장 개장(월)",
+      "detail": "12/4 코스피 −5.01%(5,241.55) 급락 뒤 미국 반도체 약세가 추가 반영되는지 본다."
+    },
+    {
+      "label": "2026-12-09 EST",
+      "title": "12월 FOMC 결정",
+      "detail": "0.25%p 인상 반영 약 92%. 고용 둔화를 이유로 기대가 바뀌는지 본다(발표 시각은 이번 실행에서 미확인)."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://www.nyse.com/markets/hours-calendars",
+    "market_date": "2026-12-04",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-04T22:59:50+09:00",
+    "note": "NYSE 공식 페이지를 이번 실행에서 WebFetch로 직접 열어 2026 휴장 목록(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)과 조기 폐장 목록(11/27·12/24 13:00 ET)에 12/4(금)이 없음을 확인했다. 정규 거래일: 09:30~16:00 EST = 2026-12-04 23:30 ~ 12-05 06:00 KST. 11/1 서머타임 종료 뒤 EST(UTC−5). 직전 거래일 12/3(목)."
+  },
+  "calculation_notes": "Yahoo 차트 API(2026-12-04 23:01 KST 조회) 일봉의 12/3·12/2 정규장 종가와 12/4 장전 1분봉으로 계산: S&P 500 7,405.98−7,401.26=+4.72(+0.06%); 나스닥 종합 24,773.02−24,689.01=+84.01(+0.34%); 다우 51,156.87−51,257.32=−100.45(−0.20%); 러셀 2000 2,778.70−2,781.24=−2.54(−0.09%); 필라델피아 반도체 10,002.29−9,626.80=+375.49(+3.90%); VIX 18.46−18.38=+0.08(+0.44%); S&P500 선물 7,387.00−7,415.50=−28.50(−0.38%); 나스닥100 선물 27,243.75−27,656.50=−412.75(−1.49%); 다우 선물 51,395−51,238=+157(+0.31%); 러셀2000 선물 2,785.70−2,782.60=+3.10(+0.11%); 10년물 5.042−5.076=−3.4bp; 달러지수 104.832−105.04=−0.208(−0.20%); WTI 82.34−84.36=−2.02(−2.39%); 금 3,726.6−3,770.9=−44.3(−1.17%); NVDA 150.57−151.72=−1.15(−0.76%), 장전 140.00−150.57=−10.57(−7.02%); AMD 490.43−457.75=+32.68(+7.14%), 장전 463.47−490.43=−26.96(−5.50%); ARM 179.63−173.82=+5.81(+3.34%), 장전 164.88−179.63=−14.75(−8.21%); CRWV 54.62−52.11=+2.51(+4.82%), 장전 50.05−54.62=−4.57(−8.37%); S 26.58−25.63=+0.95(+3.71%), 장전 28.8333−26.58=+2.2533(+8.48%); DOCU 76.72−81.10=−4.38(−5.40%), 장전 84.35−76.72=+7.63(+9.95%); VEEV 267.48−272.20=−4.72(−1.73%), 장전 246.00−267.48=−21.48(−8.03%); GEV 841.39−819.28=+22.11(+2.70%), 장전 806.114−841.39=−35.276(−4.19%); ORCL 107.69−107.19=+0.50(+0.47%), 장전 100.89−107.69=−6.80(−6.31%); AVGO 장전 328.44−344.08=−15.64(−4.55%). 소수 둘째 자리 반올림. 장전 1분봉은 Yahoo가 거래량 0으로 표기해 체결 규모를 확인하지 못했다. VIX 12/3 종가는 12/3 마감 회차 잠정값 18.36이 아닌 확정 일봉 18.46을 썼다. 일별 분석(Massive, 기준일 2026-12-03): 상대 수익률 = 업종 ETF 20거래일 수익률 − SPY 20거래일 수익률(−3.6032%). XLC 3.4966−(−3.6032)=+7.0998%p; XLU 2.3848−(−3.6032)=+5.988%p; XLI 1.6759−(−3.6032)=+5.2791%p(소수점 반올림 차 0.0001); SOXX −1.8894−(−3.6032)=+1.7138%p; XLK −5.3314−(−3.6032)=−1.7282%p; XLF −4.3919−(−3.6032)=−0.7887%p. 시장 폭 6,098/12,507=48.76%(보합 368 포함 분모).",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE · 거래시간·휴장일",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "note": "이번 실행(2026-12-04 22:59 KST) WebFetch로 원문 열람. 2026 휴장·조기 폐장 목록에 12/4(금) 없음."
+    },
+    {
+      "id": "bls_jobs",
+      "label": "BLS · 고용상황 보고서(2026년 11월)",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "note": "이번 실행(2026-12-04 23:03 KST 무렵) 열람. 12/4 08:30 ET 발표. 비농업 −6,000, 실업률 4.0%, 9월 +60,000→+3,000, 10월 +165,000→+144,000, 시간당 임금 +0.2%(38.10USD)·전년 +3.0%, 주당 34.4시간, 참가율 61.8%."
+    },
+    {
+      "id": "cnbc_live",
+      "label": "CNBC · 12/4 증시 라이브",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "note": "이번 실행(2026-12-04 23:01 KST) 열람. 08:53 EST 갱신. 나스닥100 선물 −1.4%, S&P500 −0.4%, 다우 +112. 비농업 −6,000(예상 +86,000), 실업률 4%(예상 4.1%), 10월 144,000으로 하향. WSJ: OpenAI 4분기 내부 매출 목표 달성 난항. 엔비디아·브로드컴·AMD 약 −4%, Arm −6.8%·마벨 −6.3%(05:22 ET), SOXX −4~5%, 코어위브 −6~6.7%. FedWatch 12/9 0.25%p 인상 약 92%, 현재 3.75~4%. 비트코인 약 −1.7% 51,524USD, 이더 1,559.17USD. RBI 0.50%p 인상 6%. 무디스 나이키 A3. 코스피 항목 두 값(−2.35%, 5% 넘게 하락 5,241.55)이 상충해 쓰지 않음."
+    },
+    {
+      "id": "cnbc_movers",
+      "label": "CNBC · 12/4 장전 주요 종목",
+      "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
+      "note": "이번 실행(2026-12-04 23:02 KST) 열람. 08:44 EST 갱신. 코어위브 약 −8%, 네비우스 −7% 넘게, 아이렌 −5%, Arm 약 −9%, AMD −5%, 앤트로픽 −2.5% 넘게, 엔비디아 −4% 넘게(청문회), GE 버노바 −4% 넘게(레드번 중립·목표가 807→590USD), 빅토리아시크릿 +4% 넘게(UBS 매수), 포드·비스테온 소폭 상승(모건스탠리 비중확대), 테슬라 약 −2%, 센티넬원 +10.5% 넘게(EPS 0.11 vs 0.09, 매출 3.15억 vs 3.10억)."
+    },
+    {
+      "id": "inv_ah",
+      "label": "Investing.com · 12/3 시간외 주요 종목",
+      "url": "https://in.investing.com/news/stock-market-news/afterhours-movers-s-docu-path-veev-gwre-iot-ulta-432SI-5738886",
+      "note": "이번 실행 열람. 센티넬원 약 +14%(EPS 0.11 vs 0.09, 매출 3.147억 vs 3.1017억, 연간 매출 12.1억 vs 12.0억), 도큐사인 약 +3%(EPS 1.25 vs 1.18, 매출 8.968억 vs 8.8902억), 유아이패스 약 −9%, 비바 약 −7%(EPS 2.40 vs 2.34, 매출 9.534억 vs 9.3521억), 가이드와이어 약 −15%, 샘사라 약 −2%, 울타 약 +1%(EPS 5.90 vs 5.63, 연간 EPS 29.05~29.25 vs 29.38). 예상치 출처(LSEG 여부) 미표기."
+    },
+    {
+      "id": "yahoo_veev",
+      "label": "Yahoo Finance · 비바 시간외 하락",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/veeva-stock-falls-7-hours-214949922.html",
+      "note": "이번 실행 열람. 12/3 15:49 CST 게재. 3분기 매출 9.534억USD(+18%), 구독 7.922억(+16%), 4분기 매출 9.50억~9.53억USD(3분기와 비슷), 조정 영업이익 약 4.15억USD로 감소 예상. 시간외 7% 넘게 하락."
+    },
+    {
+      "id": "yf_fut",
+      "label": "Yahoo Finance · 주가지수 선물",
+      "url": "https://finance.yahoo.com/quote/ES=F/",
+      "note": "Yahoo 차트 API(2026-12-04 23:01 KST 조회) ES=F/NQ=F/YM=F/RTY=F 1분봉 마지막 값 08:51 EST, 12/3 일봉 종가 대비. 약 10분 지연 가능."
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P 500",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "note": "Yahoo 차트 API 일봉, 12/3·12/2 종가."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥 종합",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "note": "Yahoo 차트 API 일봉."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/%5EDJI/",
+      "note": "Yahoo 차트 API 일봉."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀 2000",
+      "url": "https://finance.yahoo.com/quote/%5ERUT/",
+      "note": "Yahoo 차트 API 일봉. 12/3 종가 2,778.70(1분봉 2,778.6965)."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/%5ESOX/",
+      "note": "Yahoo 차트 API 일봉."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/%5EVIX/",
+      "note": "Yahoo 차트 API 일봉 12/3 종가 18.46, 12/4 08:45 EST 19.15."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미국 10년물",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/",
+      "note": "Yahoo 차트 API 1분봉 08:46 EST 5.042, 12/3 일봉 5.076."
+    },
+    {
+      "id": "yf_cmd",
+      "label": "Yahoo Finance · 달러·원유·금",
+      "url": "https://finance.yahoo.com/quote/CL=F/",
+      "note": "Yahoo 차트 API DX-Y.NYB, CL=F, GC=F 1분봉 08:51 EST와 12/3 일봉."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "Yahoo 차트 API(2026-12-04 23:01 KST 조회) 12/3·12/2 일봉 종가와 12/4 장전 1분봉 마지막 체결."
+    },
+    {
+      "id": "yf_amd",
+      "label": "Yahoo Finance · AMD",
+      "url": "https://finance.yahoo.com/quote/AMD/",
+      "note": "Yahoo 차트 API(2026-12-04 23:01 KST 조회) 12/3·12/2 일봉 종가와 12/4 장전 1분봉 마지막 체결."
+    },
+    {
+      "id": "yf_arm",
+      "label": "Yahoo Finance · Arm",
+      "url": "https://finance.yahoo.com/quote/ARM/",
+      "note": "Yahoo 차트 API(2026-12-04 23:01 KST 조회) 12/3·12/2 일봉 종가와 12/4 장전 1분봉 마지막 체결."
+    },
+    {
+      "id": "yf_crwv",
+      "label": "Yahoo Finance · 코어위브",
+      "url": "https://finance.yahoo.com/quote/CRWV/",
+      "note": "Yahoo 차트 API(2026-12-04 23:01 KST 조회) 12/3·12/2 일봉 종가와 12/4 장전 1분봉 마지막 체결."
+    },
+    {
+      "id": "yf_s",
+      "label": "Yahoo Finance · 센티넬원",
+      "url": "https://finance.yahoo.com/quote/S/",
+      "note": "Yahoo 차트 API(2026-12-04 23:01 KST 조회) 12/3·12/2 일봉 종가와 12/4 장전 1분봉 마지막 체결."
+    },
+    {
+      "id": "yf_docu",
+      "label": "Yahoo Finance · 도큐사인",
+      "url": "https://finance.yahoo.com/quote/DOCU/",
+      "note": "Yahoo 차트 API(2026-12-04 23:01 KST 조회) 12/3·12/2 일봉 종가와 12/4 장전 1분봉 마지막 체결."
+    },
+    {
+      "id": "yf_veev",
+      "label": "Yahoo Finance · 비바 시스템즈",
+      "url": "https://finance.yahoo.com/quote/VEEV/",
+      "note": "Yahoo 차트 API(2026-12-04 23:01 KST 조회) 12/3·12/2 일봉 종가와 12/4 장전 1분봉 마지막 체결."
+    },
+    {
+      "id": "yf_gev",
+      "label": "Yahoo Finance · GE 버노바",
+      "url": "https://finance.yahoo.com/quote/GEV/",
+      "note": "Yahoo 차트 API(2026-12-04 23:01 KST 조회) 12/3·12/2 일봉 종가와 12/4 장전 1분봉 마지막 체결."
+    },
+    {
+      "id": "yf_orcl",
+      "label": "Yahoo Finance · 오라클",
+      "url": "https://finance.yahoo.com/quote/ORCL/",
+      "note": "Yahoo 차트 API(2026-12-04 23:01 KST 조회) 12/3·12/2 일봉 종가와 12/4 장전 1분봉 마지막 체결."
+    },
+    {
+      "id": "yf_avgo",
+      "label": "Yahoo Finance · 브로드컴",
+      "url": "https://finance.yahoo.com/quote/AVGO/",
+      "note": "Yahoo 차트 API(2026-12-04 23:01 KST 조회) 12/3·12/2 일봉 종가와 12/4 장전 1분봉 마지막 체결."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석 요청(GitHub Actions)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/47349390521",
+      "note": "요청 커밋 11157c9ee1e159a01cb1c795bd43b9dd78098b2f의 Collect US briefing inputs 실행 47349390521 성공. artifact us-analysis-47349390521 지문 일치. requested_end_date 2026-12-03, data_date 2026-12-03, queried_at 2026-12-04T23:08:55+09:00, 39개 요청. 제공업체 Massive; SPY/QQQ/DIA/IWM ETF·업종 ETF 12개·관찰 종목 7개(NVDA·AMD·ARM·CRWV·S·DOCU·GEV) 65거래일 분할 보정 일봉과 별도 정규장 종가. 정규장 종가는 Yahoo 값과 일치. 사용자 표시 지시에 따라 화면 출처 목록에서 생략(show_public=false), 공개 게시 제한 해소 아님.",
+      "show_public": false
+    }
+  ],
+  "reading": {
+    "headline": "OpenAI 충격에 AI주 장전 급락",
+    "summary_points": [
+      "OpenAI 매출 부진 보도에 나스닥 선물 −1.5%.",
+      "엔비디아 −7%, Arm·코어위브 −8%대 장전 급락.",
+      "11월 고용 −6천명, 금리 내려 다우 선물은 강세."
+    ],
+    "notices": [
+      "장전 가격은 Yahoo 1분봉 마지막 체결(08:59~09:01 EST)로 거래가 얇고 개장 뒤 바뀔 수 있다. 선물은 08:51 EST 값(약 10분 지연 가능)이며 CNBC 08:53 EST 표기(나스닥100 −1.4%, S&P500 −0.4%)와 시각이 다르다.",
+      "OpenAI 보도는 CNBC가 전한 WSJ 보도로, WSJ 원문과 OpenAI 반응은 직접 확인하지 못했다. 실적 예상치는 Investing.com 표기(LSEG 여부 미확인). ETF는 지수 대용치이며 업종 배경은 12/3 일별 자료(분할 보정 가격수익률)다."
+    ],
+    "issues": [
+      {
+        "title": "OpenAI 보도에 AI주 급락",
+        "preview": "엔비디아 −7%, Arm −8%, 코어위브 −8%(장전).",
+        "points": [
+          "WSJ: OpenAI 4분기 내부 매출 목표 달성 난항(CNBC 인용).",
+          "소프트뱅크 −7%, 삼성전자·SK하이닉스 −6% 넘게."
+        ],
+        "meaning": "AI 투자의 '최종 수요'에 대한 의심이 칩·클라우드 임대주로 번졌다."
+      },
+      {
+        "title": "11월 고용 −6,000명",
+        "preview": "예상 +8.6만 크게 밑돌고 실업률은 4.0%.",
+        "points": [
+          "9·10월도 합계 7.8만명 하향 수정.",
+          "임금 +0.2%(전년 +3.0%), 10년물 5.042%(−3.4bp)."
+        ],
+        "meaning": "고용 둔화로 금리가 내려 다우·소형주 선물은 버티는 모습이다."
+      },
+      {
+        "title": "12/9 인상 반영 약 92%",
+        "preview": "고용 둔화에도 인상 기대는 그대로.",
+        "points": [
+          "현재 목표 범위 3.75~4.00%(CNBC).",
+          "인도 0.50%p 인상(예상 0.25%p)."
+        ],
+        "meaning": "성장 둔화와 긴축이 함께 오는 조합이 성장주에 부담이다."
+      },
+      {
+        "title": "실적: 전망이 갈랐다",
+        "preview": "도큐사인 +10%, 센티넬원 +8%, 비바 −8%.",
+        "points": [
+          "도큐사인·센티넬원 EPS·매출 예상 상회.",
+          "비바는 4분기 매출이 3분기와 비슷한 가이던스."
+        ],
+        "meaning": "지난 분기보다 다음 분기 성장 속도가 주가를 정했다."
+      },
+      {
+        "title": "GE 버노바 하향 등",
+        "preview": "목표가 807→590USD, 장전 −4%.",
+        "points": [
+          "레드번: 가스터빈 2030년대 공급 과잉 예상.",
+          "테슬라 약 −2%, 비트코인 약 −1.7%."
+        ],
+        "meaning": "AI 전력 수요 기대주에도 첫 경고가 나왔다."
+      },
+      {
+        "title": "배경: 엔비디아만 하락 추세",
+        "preview": "20거래일 엔비디아 −24.8%, 기술 ETF 상대 약세.",
+        "points": [
+          "12/3 일별: XLC·XLU·XLI가 SPY보다 강했다.",
+          "시장 폭 상승 48.76%로 엇비슷(전체 증권)."
+        ],
+        "meaning": "AI 대장주는 이미 약한 흐름에서 이번 악재를 맞았다."
+      }
+    ],
+    "interpretation_points": [
+      "개장 뒤 반도체·AI 인프라주 낙폭이 줄어드는지 본다.",
+      "다우 선물 강세가 정규장에서도 유지되는지 본다.",
+      "OpenAI·노출 기업의 공식 반응이 나오는지 본다."
+    ],
+    "stocks": {
+      "NVDA": {
+        "reason": "OpenAI 보도·청문회 여파, 장전 −7.02%.",
+        "watch": "146USD(12/3 저가) 회복 여부."
+      },
+      "AMD": {
+        "reason": "전날 +7.14% 뒤 장전 −5.50%.",
+        "watch": "전날 상승분 반납 폭."
+      },
+      "ARM": {
+        "reason": "칩주 중 장전 낙폭 최대 −8.21%.",
+        "watch": "갭 하락이 장중 메워지는지."
+      },
+      "CRWV": {
+        "reason": "AI 클라우드 임대주 직격, 장전 −8.37%.",
+        "watch": "네오클라우드 약세가 이어지는지."
+      },
+      "S": {
+        "reason": "실적·연간 전망 상회, 장전 +8.48%.",
+        "watch": "보안주 강세와 함께 유지되는지."
+      },
+      "DOCU": {
+        "reason": "EPS·매출 예상 상회, 장전 +9.95%.",
+        "watch": "실적 전 하락분 회복 유지 여부."
+      },
+      "VEEV": {
+        "reason": "4분기 가이던스 정체, 장전 −8.03%.",
+        "watch": "장중 매도 지속 여부."
+      },
+      "GEV": {
+        "reason": "레드번 하향·목표가 590USD, 장전 −4.19%.",
+        "watch": "전력 설비주로 번지는지."
+      },
+      "ORCL": {
+        "reason": "OpenAI 보도 뒤 장전 −6.31%.",
+        "watch": "100USD선 유지 여부."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "정규장 개장",
+        "detail": "나스닥 선물 −1.5%가 커지는지 줄어드는지."
+      },
+      {
+        "title": "정규장 마감",
+        "detail": "반도체 12/3 +3.90% 반납 정도."
+      },
+      {
+        "title": "OpenAI·관련 기업 반응",
+        "detail": "공식 해명이나 추가 발언(시각 미확인)."
+      },
+      {
+        "title": "한국장 개장(월)",
+        "detail": "코스피 −5.01% 뒤 추가 반영 여부."
+      },
+      {
+        "title": "12월 FOMC",
+        "detail": "인상 기대가 고용 둔화로 바뀌는지."
+      }
+    ],
+    "key_figure": {
+      "value": "−6,000명",
+      "label": "11월 비농업 고용",
+      "note": "BLS 1차 발표, 수정 가능",
+      "detail": "예상 +86,000 · 실업률 4.0% · 9·10월 −7.8만 수정",
+      "direction": "down"
+    },
+    "view": {
+      "headline": "AI의 '돈 버는 쪽'에 첫 의심이 생겼어요. 오늘은 반도체가 얼마나 버티는지가 관건이에요.",
+      "mood": {
+        "level": "fear",
+        "note": "12/3 마감의 '경계'에서 다시 '불안' 쪽이에요. 전날 반도체가 4% 가까이 올라 안도했는데, 밤사이 OpenAI 보도로 그 기대의 바탕이 흔들렸어요. 다만 다우 선물이 오르는 등 시장 전체가 무너진 분위기는 아니에요."
+      },
+      "drivers": [
+        {
+          "title": "고객의 지갑이 의심받았다.",
+          "text": "엔비디아·AMD·오라클·코어위브의 AI 투자 이야기는 OpenAI 같은 큰 고객이 계속 돈을 쓴다는 전제 위에 있어요. 그 고객의 매출이 목표에 못 미친다는 보도는 이 전제 자체를 흔드는 뉴스로 받아들여지기 쉬워요.",
+          "sources": [
+            "cnbc_live",
+            "cnbc_movers"
+          ]
+        },
+        {
+          "title": "전날 많이 오른 만큼 더 민감하다.",
+          "text": "12/3 필라델피아 반도체지수는 +3.90%로 10,000선을 넘었고 AMD는 +7.14%였어요. 하루 만에 쌓인 기대가 큰 만큼 장전 되돌림도 크게 나타나는 것으로 보여요.",
+          "sources": [
+            "yf_sox",
+            "yf_amd",
+            "yf_arm"
+          ]
+        },
+        {
+          "title": "고용 둔화는 양날의 칼.",
+          "text": "11월 고용이 −6,000명으로 예상(+8.6만)을 크게 밑돌았고 금리가 내려갔어요. 경기에는 걱정이지만 금리 부담이 줄어 다우·소형주 선물은 오르는 쪽으로 반응해, 시장이 하나의 방향으로 쏠리지는 않았어요.",
+          "sources": [
+            "bls_jobs",
+            "yf_fut",
+            "yf_tnx"
+          ]
+        },
+        {
+          "title": "실적은 '다음 분기'로 판정.",
+          "text": "도큐사인·센티넬원은 예상을 넘어 장전 +8~10%, 비바는 숫자는 좋았지만 4분기 전망이 정체돼 −8%예요. 투자자가 지난 분기보다 앞으로의 성장 속도에 돈을 거는 흐름이 이어지고 있어요.",
+          "sources": [
+            "inv_ah",
+            "yahoo_veev",
+            "cnbc_movers"
+          ]
+        }
+      ],
+      "history": [],
+      "paths": {
+        "good": "개장(23:30 KST) 뒤 엔비디아가 12/3 저가 146.10USD 쪽으로 낙폭을 줄이고, 필라델피아 반도체지수가 12/3 상승분(+375포인트)의 일부만 반납한 채 마감하면 하루짜리 충격으로 볼 수 있어요. OpenAI나 주요 고객사의 해명이 나오면 진정 재료가 될 수 있어요.",
+        "caution": "장 초반 반등이 있어도 오후에 반도체·AI 인프라주가 다시 저점을 낮추면 의심이 다음 주까지 이어질 수 있어요. 종가 방향과 별개로 개장 직후 흔들림이 클 수 있고, 12/9 FOMC에서 인상이 나오면 고용 둔화와 긴축이 겹치는 부담이 커져요. 월요일(12/7) 한국장은 12/4 코스피 −5.01% 뒤라 미국 반도체 종가에 민감할 수 있어요."
+      },
+      "estimated_at": "2026-12-04T23:10:00+09:00",
+      "input_cutoff": "2026-12-04T23:10:00+09:00",
+      "added_later": false
+    },
+    "source_labels": {
+      "nyse": "NYSE · 거래시간·휴장일",
+      "bls_jobs": "BLS · 고용상황 보고서(2026년 11월)",
+      "cnbc_live": "CNBC · 12/4 증시 라이브",
+      "cnbc_movers": "CNBC · 12/4 장전 주요 종목",
+      "inv_ah": "Investing.com · 12/3 시간외 주요 종목",
+      "yahoo_veev": "Yahoo Finance · 비바 시간외 하락",
+      "yf_fut": "Yahoo Finance · 주가지수 선물",
+      "yf_gspc": "Yahoo Finance · S&P 500",
+      "yf_ixic": "Yahoo Finance · 나스닥 종합",
+      "yf_dji": "Yahoo Finance · 다우",
+      "yf_rut": "Yahoo Finance · 러셀 2000",
+      "yf_sox": "Yahoo Finance · 필라델피아 반도체",
+      "yf_vix": "Yahoo Finance · VIX",
+      "yf_tnx": "Yahoo Finance · 미국 10년물",
+      "yf_cmd": "Yahoo Finance · 달러·원유·금",
+      "yf_nvda": "Yahoo Finance · 엔비디아",
+      "yf_amd": "Yahoo Finance · AMD",
+      "yf_arm": "Yahoo Finance · Arm",
+      "yf_crwv": "Yahoo Finance · 코어위브",
+      "yf_s": "Yahoo Finance · 센티넬원",
+      "yf_docu": "Yahoo Finance · 도큐사인",
+      "yf_veev": "Yahoo Finance · 비바 시스템즈",
+      "yf_gev": "Yahoo Finance · GE 버노바",
+      "yf_orcl": "Yahoo Finance · 오라클",
+      "yf_avgo": "Yahoo Finance · 브로드컴",
+      "massive_run": "Massive · 일별 분석"
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-12-04T08:59:00-05:00",
+      "kst": "2026-12-04T22:59:00+09:00",
+      "utc": "2026-12-04T13:59:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-12-04T08:59:30-05:00",
+      "kst": "2026-12-04T22:59:30+09:00",
+      "utc": "2026-12-04T13:59:30Z"
+    },
+    "start_offset_seconds": 30,
+    "delay_seconds": 30,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, gh api(REST), WebSearch·WebFetch(NYSE·BLS·CNBC·Investing.com·Yahoo 기사 열람 성공, Benzinga·Kalkine 403), Yahoo Finance 차트 API. 체크아웃 /home/user/cost, 얕은 복제를 unshallow 후 main을 origin/main으로 fast-forward. Actions 산출물은 gh api(REST) artifact zip으로 받아 digest 대조.",
+    "model_setting": "not_verified",
+    "request_commit": "11157c9ee1e159a01cb1c795bd43b9dd78098b2f",
+    "analysis_run_id": 47349390521,
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-pre-2026-12-04.json",
+    "analysis_status": "artifact_downloaded_digest_matched",
+    "analysis_artifact": "us-analysis-47349390521",
+    "analysis_digest_match": true,
+    "analysis_data_date": "2026-12-03"
+  }
+}
