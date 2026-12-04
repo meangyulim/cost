@@ -1,6 +1,6 @@
 {
   "report_id": "us-pre-2026-12-04",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-04T23:10:59+09:00",
   "queued_at_utc": "2026-12-04T14:10:59Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-04/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 47351065613,
   "deployment_conclusion": "success",
   "kakao_summary": "OpenAI 매출 목표 미달 보도에 나스닥 선물 −1.5%. 엔비디아 장전 −7%, Arm·코어위브 −8%대. 11월 고용 −6천명(예상 +8.6만), 실업률 4.0%. 다우 선물은 +0.3%.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-04T23:11:08+09:00",
   "attempted_at_utc": "2026-12-04T14:11:08Z",
-  "workflow_run_id": 47351231880
+  "workflow_run_id": 47351231880,
+  "message_length": 169,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-04T23:11:12+09:00",
+  "result_recorded_at_utc": "2026-12-04T14:11:12Z"
 }
