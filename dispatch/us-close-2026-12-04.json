@@ -1,0 +1,14 @@
+{
+  "report_id": "us-close-2026-12-04",
+  "status": "queued",
+  "queued_at_kst": "2026-12-05T06:27:39+09:00",
+  "queued_at_utc": "2026-12-04T21:27:39Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-04/",
+  "deployment_commit": "0dd02b17488297ea7c804315737de72271e85dc9",
+  "deployment_run_id": 47428691235,
+  "deployment_conclusion": "success",
+  "kakao_summary": "미국장 12/4 마감: 나스닥 −2.37%, S&P500 −1.47%, 반도체 −6.40%. OpenAI 매출 부진 보도에 코어위브 −12.23%, 엔비디아 10-Q 지연 보도에 −7.81%. 11월 고용 −6천 명.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
