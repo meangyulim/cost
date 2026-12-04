@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-close-2026-12-04",
+  "status": "queued",
+  "queued_at_kst": "2026-12-04T15:56:07+09:00",
+  "queued_at_utc": "2026-12-04T06:56:07Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-04/",
+  "deployment_commit": "e25b813fde52ee7fe701578938767311ddc81019",
+  "deployment_run_id": 47285081051,
+  "deployment_conclusion": "success",
+  "kakao_summary": "코스피 5,241.55(−5.01%), 코스닥 711.39(−5.92%). 장중 +2.98%서 WSJ '오픈AI 매출 정체' 보도 뒤 뒤집혀 양 시장 매도 사이드카. 외국인 −9,265억(잠정), 하이닉스 집중 매도. 7일 저가 5,226.87 지지 확인.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
