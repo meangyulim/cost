@@ -1,13 +1,13 @@
 {
-  "end_date": "2026-12-03",
+  "end_date": "2026-12-04",
   "watch": [
     "NVDA",
-    "AMD",
-    "ARM",
     "CRWV",
+    "AVGO",
+    "AMD",
+    "MU",
     "S",
-    "DOCU",
-    "GEV"
+    "DOCU"
   ],
-  "requested_at": "2026-12-04T23:00:26+09:00"
+  "requested_at": "2026-12-05T06:16:31+09:00"
 }
