@@ -1,6 +1,6 @@
 {
   "report_id": "us-close-2026-12-04",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-05T06:27:39+09:00",
   "queued_at_utc": "2026-12-04T21:27:39Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-04/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 47428691235,
   "deployment_conclusion": "success",
   "kakao_summary": "미국장 12/4 마감: 나스닥 −2.37%, S&P500 −1.47%, 반도체 −6.40%. OpenAI 매출 부진 보도에 코어위브 −12.23%, 엔비디아 10-Q 지연 보도에 −7.81%. 11월 고용 −6천 명.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-05T06:27:51+09:00",
   "attempted_at_utc": "2026-12-04T21:27:51Z",
-  "workflow_run_id": 47428832483
+  "workflow_run_id": 47428832483,
+  "message_length": 184,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-05T06:27:54+09:00",
+  "result_recorded_at_utc": "2026-12-04T21:27:54Z"
 }
