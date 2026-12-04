@@ -1,0 +1,863 @@
+{
+  "id": "us-close-2026-12-04",
+  "title": "12월 4일 미국장 마감 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-12-04 09:30~16:00 EST 정규장(2026-12-04 23:30 ~ 12-05 06:00 KST)",
+  "market_date": "2026-12-04",
+  "session": "close",
+  "as_of": "2026-12-05T06:00:00+09:00",
+  "queried_at": "2026-12-05T06:25:44+09:00",
+  "is_test": false,
+  "summary": "OpenAI 매출 부진·엔비디아 10-Q 지연 보도에 나스닥 −2.37%, 반도체 −6.40%",
+  "summary_detail": "12/4 정규장 S&P500 7,297.07(−1.47%), 나스닥 24,186.78(−2.37%), 다우 50,760.79(−0.77%), 필라델피아 반도체 9,362.48(−6.40%)로 마감했다(잠정). WSJ의 OpenAI 4분기 매출 목표 미달 보도에 코어위브 −12.23%·오라클 −9.53%, Semafor의 10-Q 지연 보도에 엔비디아 −7.81%. 11월 고용은 −6천 명이었지만 12/9 인상 반영은 약 95%. 센티넬원 +19.98%·도큐사인 +15.07%는 실적으로 올랐다.",
+  "interpretation": "AI 투자의 최종 고객(OpenAI) 매출 우려와 대장주 엔비디아의 공시 불확실성이 겹쳐 AI 인프라·반도체가 집중적으로 팔렸다. 고용 둔화에도 인상 기대가 유지돼 금리 쪽 완충도 없었다. 실적이 확인된 소프트웨어·소비재는 반대로 올랐다. 거래 주체는 확인하지 않았다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "7,297.07",
+      "unit": "pt",
+      "delta": "−108.91",
+      "percent": "−1.47",
+      "direction": "down",
+      "source": "yf_gspc",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 장 마감 직후 Yahoo 잠정값 · CNBC 종가 표기(−1.47%, 7,297.07)와 일치",
+      "range": {
+        "open": "7,351.69",
+        "high": "7,372.14",
+        "low": "7,269.20",
+        "prev_close": "7,405.98"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "24,186.78",
+      "unit": "pt",
+      "delta": "−586.24",
+      "percent": "−2.37",
+      "direction": "down",
+      "source": "yf_ixic",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 장 마감 직후 Yahoo 잠정값 · CNBC 종가 표기(−2.37%, 24,186.78)와 일치",
+      "range": {
+        "open": "24,379.66",
+        "high": "24,531.22",
+        "low": "24,063.13",
+        "prev_close": "24,773.02"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "50,760.79",
+      "unit": "pt",
+      "delta": "−396.08",
+      "percent": "−0.77",
+      "direction": "down",
+      "source": "yf_dji",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 장 마감 직후 Yahoo 잠정값 · CNBC 종가 표기(−396.08, 50,760.79)와 일치",
+      "range": {
+        "open": "51,143.43",
+        "high": "51,372.54",
+        "low": "50,641.45",
+        "prev_close": "51,156.87"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,772.91",
+      "unit": "pt",
+      "delta": "−5.79",
+      "percent": "−0.21",
+      "direction": "down",
+      "source": "yf_rut",
+      "additional_sources": [],
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 장 마감 직후 Yahoo 잠정값 · Yahoo 21:00 UTC 값 · CNBC 장중 기사는 +0.2%로 적어 마감 무렵 하락 전환으로 보임 · 12/3 종가는 Yahoo 현재 기록 2,778.70(지난 회차 잠정 2,778.71)",
+      "range": {
+        "open": "2,780.63",
+        "high": "2,791.60",
+        "low": "2,766.57",
+        "prev_close": "2,778.70"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "9,362.48",
+      "unit": "pt",
+      "delta": "−639.81",
+      "percent": "−6.40",
+      "direction": "down",
+      "source": "yf_sox",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 10,000선 하루 만에 반납",
+      "range": {
+        "open": "9,478.19",
+        "high": "9,539.64",
+        "low": "9,278.78",
+        "prev_close": "10,002.29"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "21.85",
+      "unit": "pt",
+      "delta": "+3.39",
+      "percent": "+18.36",
+      "direction": "up",
+      "source": "yf_vix",
+      "additional_sources": [],
+      "as_of": "2026-12-05T06:01:00+09:00",
+      "session": "CBOE VIX 2026-12-04 장 마감 무렵 값(Yahoo 16:01 EST 무렵) · 12/3 종가 18.46(Yahoo 현재 기록, 지난 회차 잠정 18.36) 기준 · 장중 고가 22.42 · 잠정",
+      "range": {
+        "open": "21.49",
+        "high": "22.42",
+        "low": "18.98",
+        "prev_close": "18.46"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "나스닥 −2.37%, 반도체 −6.40%",
+      "fact": "12/4 정규장에서 S&P500 7,297.07(−108.91, −1.47%), 나스닥 24,186.78(−586.24, −2.37%), 다우 50,760.79(−396.08, −0.77%)로 마감했다. 필라델피아 반도체지수는 9,362.48(−639.81, −6.40%)로 12/3 회복한 10,000선을 하루 만에 내줬다. 러셀2000은 CNBC 장중 기사에서 +0.2%였으나 Yahoo 마감 값은 2,772.91(−0.21%)이다. VIX는 21.85(+3.39)로 올랐다(Yahoo). CNBC에 따르면 이번 주 S&P500·다우는 소폭 하락, 나스닥은 +0.2%였다.",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "yf_gspc",
+        "yf_ixic",
+        "yf_dji",
+        "yf_rut",
+        "yf_sox",
+        "yf_vix"
+      ]
+    },
+    {
+      "title": "OpenAI 매출 목표 미달 보도",
+      "fact": "WSJ가 12/3 늦게 OpenAI가 내부 4분기 매출 목표 달성에 어려움을 겪고 있다고 보도했다(CNBC 인용). 아시아·유럽·미국에서 AI·반도체주가 함께 밀렸고 소프트뱅크는 도쿄에서 7% 넘게 내렸다. 미국에서는 코어위브 −12.23%, 오라클 −9.53%, AMD −8.01%, 브로드컴 −7.82%로 마감했다(Yahoo 종가). CNBC 특징주는 네비우스 7% 넘게, Arm 약 9%, 아이렌 5% 하락을 전했다(장중).",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "cnbc_movers",
+        "yf_crwv",
+        "yf_orcl",
+        "yf_amd",
+        "yf_avgo"
+      ]
+    },
+    {
+      "title": "엔비디아 10-Q 지연 보도",
+      "fact": "Semafor는 엔비디아가 10-Q 제출을 미룰 것으로 보인다고 보도했고 주가는 −7.81%(138.81USD)로 마감했다(CNBC·Yahoo). 이번 실행의 SEC EDGAR 회사 공시 목록에는 마지막 공시가 12/2 Form 3이며 10-Q·NT 10-Q는 없었다. 11/18 실적 발표 때 회사는 10-Q를 몇 주 안에 내겠다고 했고, 내부 조사와 관련한 추가 위험 공시 검토가 거론됐다(디지털투데이). 지연의 공식 사유와 제출 기한은 원문으로 확인하지 못했다.",
+      "source": "cnbc_movers",
+      "additional_sources": [
+        "cnbc_live",
+        "edgar_nvda",
+        "digitaltoday_nvda",
+        "yf_nvda"
+      ]
+    },
+    {
+      "title": "11월 고용 −6천 명",
+      "fact": "BLS에 따르면 11월 비농업 고용은 −6,000명으로 사실상 변화가 없었고(CNBC 인용 예상 +8.6만), 실업률은 4.0%(예상 4.1%)였다. 9월은 +6만→+3천, 10월은 +16.5만→+14.4만으로 두 달 합계 7.8만 명 하향 수정됐다. 시간당 평균임금은 전월 대비 +0.2%(38.10USD), 1년 전 대비 +3.0%였다. CNBC는 CME FedWatch 기준 12/9 0.25%p 인상 가능성을 약 95%로 전했다(현재 3.75~4%).",
+      "source": "bls",
+      "additional_sources": [
+        "cnbc_live"
+      ]
+    },
+    {
+      "title": "실적주는 따로 올랐다",
+      "fact": "센티넬원은 조정 EPS 0.11USD(예상 0.09)·매출 3억1,470만USD(예상 3억1,017만)와 연간 전망 상향에 +19.98%, 도큐사인은 조정 EPS 1.25USD(예상 1.18)·매출 8억9,680만USD(예상 8억8,902만)에 +15.07%로 마감했다(Investing.com·Yahoo). 얼타는 실적·연간 전망 상향에 6% 넘게 올랐고, 기술주에서 필수소비재로 옮기는 흐름 속 크로거 4% 넘게, XLP 1% 넘게 올랐다(CNBC 특징주, 장중).",
+      "source": "investing_ah",
+      "additional_sources": [
+        "cnbc_movers",
+        "yf_s",
+        "yf_docu"
+      ]
+    },
+    {
+      "title": "비트코인 5만 달러 붕괴",
+      "fact": "CNBC는 비트코인이 2년 만에 처음 5만USD 아래로 내려가 49,639.30USD(−5%, CoinMetrics)에 거래됐다고 전했다. Yahoo 기준 21:16 UTC 무렵 48,195.47USD로 12/3 일봉 52,760.89 대비 −8.65%다(24시간 거래, 시점 값). 금 선물은 3,807.50USD(+0.97%)로 올랐다.",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "yf_btc",
+        "yf_gc"
+      ]
+    },
+    {
+      "title": "배경: 급락 직전 5일 반등(12/3 기준)",
+      "fact": "12/3까지 일별 자료(분할 보정 가격수익률, 배당 재투자 아님)로 직전 5거래일 수익률은 코어위브 +28.31%, 마이크론 +26.59%, AMD +20.79%, 브로드컴 +14.37%, QQQ +6.03%, SPY +3.14%였다. 엔비디아는 5거래일 +0.85%, 20거래일 −24.76%로 20일·60일 이동평균 아래 하락 추세 조건이었다. 12/3 OTC 제외 전체 증권(ETF·우선주·워런트 포함, 보통주만의 시장 폭 아님) 12,507개 중 상승 6,098개(48.76%). ETF는 지수 값이 아니다. 12/4 자료는 아직 제공되지 않아 이전 거래일 배경으로만 쓴다.",
+      "source": "massive_run",
+      "additional_sources": []
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "138.81",
+      "currency": "USD",
+      "delta": "−11.76",
+      "percent": "−7.81",
+      "direction": "down",
+      "source": "yf_nvda",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "Semafor가 엔비디아가 분기보고서(10-Q) 제출을 미룰 가능성이 크다고 보도하자 장전부터 6% 넘게 밀렸고(CNBC), 개장가 140.05USD(−6.99%)에서 더 내려 마감했다. 이번 실행의 SEC EDGAR 조회(12/5 06:2x KST)에서 10-Q와 지연 통지(NT 10-Q)는 아직 보이지 않았다. 11/18 실적 발표 때 회사는 10-Q를 '몇 주 안에' 내겠다고 했고, 내부 조사와 추가 위험 공시 검토가 거론됐다(디지털투데이). 지연 이유를 회사가 공식 확인한 것은 아니다.",
+      "watch": "EDGAR에 NT 10-Q 또는 10-Q가 올라오는지, 그리고 12/7 장 초반 136.51USD 저가를 지키는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "cnbc_movers",
+        "edgar_nvda",
+        "digitaltoday_nvda"
+      ],
+      "range": {
+        "open": "140.05",
+        "high": "141.18",
+        "low": "136.51",
+        "prev_close": "150.57"
+      }
+    },
+    {
+      "name": "코어위브",
+      "ticker": "CRWV",
+      "price": "47.94",
+      "currency": "USD",
+      "delta": "−6.68",
+      "percent": "−12.23",
+      "direction": "down",
+      "source": "yf_crwv",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "WSJ가 OpenAI가 내부 4분기 매출 목표 달성에 어려움을 겪고 있다고 보도하자 OpenAI 의존도가 큰 AI 클라우드주가 가장 크게 밀렸다(CNBC). 회사 실적이 바뀐 것은 아니고 최대 고객 우려가 가격에 먼저 반영된 것이다.",
+      "watch": "OpenAI나 코어위브의 공식 대응이 나오는지, 12/4 저가 46.98USD 아래로 밀리는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "50.52",
+        "high": "50.83",
+        "low": "46.98",
+        "prev_close": "54.62"
+      }
+    },
+    {
+      "name": "오라클",
+      "ticker": "ORCL",
+      "price": "97.43",
+      "currency": "USD",
+      "delta": "−10.26",
+      "percent": "−9.53",
+      "direction": "down",
+      "source": "yf_orcl",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "같은 OpenAI 보도에 100USD 아래로 내려가 2023년 5월 이후 최저로 떨어졌고 5년 CDS(부도 위험 보험료)가 사상 최고를 기록했다(CNBC 특징주). 주가와 회사채 위험 지표가 함께 나빠진 점이 다른 AI 종목과 다르다.",
+      "watch": "100USD 회복 여부와 CDS 추가 상승 보도를 본다. 실적 발표 일정은 이번 실행에서 확인하지 않았다.",
+      "reason_sources": [
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "101.47",
+        "high": "102.50",
+        "low": "96.66",
+        "prev_close": "107.69"
+      }
+    },
+    {
+      "name": "브로드컴",
+      "ticker": "AVGO",
+      "price": "317.18",
+      "currency": "USD",
+      "delta": "−26.90",
+      "percent": "−7.82",
+      "direction": "down",
+      "source": "yf_avgo",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "OpenAI 보도로 AI 반도체가 함께 팔리며 약 8% 내렸다(CNBC). 12/3 반도체 반등(+3.90%)을 하루 만에 모두 반납했다.",
+      "watch": "실적 발표 날짜는 이번 실행에서 확인하지 못했다. 312.81USD 저가를 지키는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "328.02",
+        "high": "328.92",
+        "low": "312.81",
+        "prev_close": "344.08"
+      }
+    },
+    {
+      "name": "AMD",
+      "ticker": "AMD",
+      "price": "451.14",
+      "currency": "USD",
+      "delta": "−39.29",
+      "percent": "−8.01",
+      "direction": "down",
+      "source": "yf_amd",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "12/3 +7.14% 올랐던 상승분을 OpenAI 보도 뒤 대부분 내줬다(CNBC). AMD는 OpenAI와 공급 계약이 있다고 알려진 종목이라 보도에 더 민감했던 것으로 보인다(해석).",
+      "watch": "441.35USD 저가와 12/3 개장가 465USD대 사이에서 어디에 자리 잡는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "465.19",
+        "high": "465.25",
+        "low": "441.35",
+        "prev_close": "490.43"
+      }
+    },
+    {
+      "name": "센티넬원",
+      "ticker": "S",
+      "price": "31.89",
+      "currency": "USD",
+      "delta": "+5.31",
+      "percent": "+19.98",
+      "direction": "up",
+      "source": "yf_s",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "3분기 조정 EPS 0.11USD(예상 0.09), 매출 3억1,470만USD(예상 3억1,017만)로 기대를 넘고 연간 매출 전망을 12.1억USD로 올렸다(Investing.com). 기술주 급락 속에서도 실적 발표 뒤 상승이 정규장 종가까지 유지됐다.",
+      "watch": "다음 거래일에 급등분을 지키는지, 개장가 29.21USD 위에서 버티는지 본다.",
+      "reason_sources": [
+        "investing_ah",
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "29.21",
+        "high": "32.30",
+        "low": "28.65",
+        "prev_close": "26.58"
+      }
+    },
+    {
+      "name": "도큐사인",
+      "ticker": "DOCU",
+      "price": "88.28",
+      "currency": "USD",
+      "delta": "+11.56",
+      "percent": "+15.07",
+      "direction": "up",
+      "source": "yf_docu",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "3분기 조정 EPS 1.25USD(예상 1.18), 매출 8억9,680만USD(예상 8억8,902만)로 예상을 넘었다(Investing.com). 기사 본문은 시간외 +3%로 적었지만 정규장 종가는 +15.07%로 훨씬 크게 올랐다. 다음 분기 전망은 이번 실행에서 원문 확인하지 못했다.",
+      "watch": "장중 고가 93.34USD에서 밀린 만큼 다음 거래일 되돌림이 커지는지 본다.",
+      "reason_sources": [
+        "investing_ah"
+      ],
+      "range": {
+        "open": "87.69",
+        "high": "93.34",
+        "low": "86.21",
+        "prev_close": "76.72"
+      }
+    }
+  ],
+  "fx": {
+    "label": "원·달러 환율(글로벌 호가)",
+    "value": "1,316.99",
+    "unit": "원",
+    "delta": "−8.59원",
+    "direction": "down",
+    "source": "yf_krw",
+    "additional_sources": [
+      "yf_tnx",
+      "yf_cl",
+      "yf_gc"
+    ],
+    "as_of": "2026-12-05T06:16:00+09:00",
+    "session": "Yahoo KRW=X 2026-12-04 16:16 EST(12/5 06:16 KST) 글로벌 호가 · Yahoo 12/3 일봉 1,325.58원 대비 계산 · 서울 외환시장 종가 아님. 참고: 미 10년물 5.022%(14:59 EST = 12/5 04:59 KST, 12/3 5.076% 대비 −0.054%p, Yahoo), WTI 1월물 83.10USD(−1.49%), 금 3,807.50USD(+0.97%)(Yahoo 16:06 EST 무렵)"
+  },
+  "next_checks": [
+    {
+      "label": "확인 순서",
+      "title": "엔비디아 10-Q·NT 10-Q 공시",
+      "detail": "SEC EDGAR에 10-Q 또는 지연 통지가 올라오는지, 사유에 무엇이 적히는지 본다(시각 미확인)."
+    },
+    {
+      "label": "2026-12-07 09:00 KST",
+      "title": "한국장 개장(월)",
+      "detail": "미국 반도체 −6.40%가 12/4 코스피 급락 뒤 한국 반도체주에 추가로 반영되는지 본다."
+    },
+    {
+      "label": "2026-12-07 23:30 KST",
+      "title": "미국 정규장 개장(월)",
+      "detail": "엔비디아 136.51USD·코어위브 46.98USD 저가를 지키는지, 오라클이 100USD를 회복하는지 본다."
+    },
+    {
+      "label": "확인 순서",
+      "title": "OpenAI·관련 기업 대응",
+      "detail": "OpenAI 공식 해명이나 오라클·코어위브의 추가 발언이 나오는지 본다."
+    },
+    {
+      "label": "2026-12-09 (현지)",
+      "title": "12월 FOMC 결정(12/8~9 회의)",
+      "detail": "고용 −6천 명에도 인상 반영 약 95%. 발표 시각은 이번 실행에서 미확인(연준 일정)."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://www.nyse.com/markets/hours-calendars",
+    "market_date": "2026-12-04",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-05T06:16:00+09:00",
+    "note": "NYSE 공식 페이지를 이번 실행에서 WebFetch로 직접 열어 2026 휴장 목록(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)과 조기 폐장 목록(11/27·12/24 13:00 ET)에 12/4(금)이 없음을 확인했다. 정규장 09:30~16:00 EST(12/4 23:30 ~ 12/5 06:00 KST). 미국 동부는 2026-11-01부터 EST(UTC−5)."
+  },
+  "calculation_notes": "Yahoo 차트 API 일봉(2026-12-05 06:16~06:18 KST 조회)의 12/4 정규장 값과 12/3 종가로 계산: S&P 500 7,297.07−7,405.98=−108.91(−1.47%); 나스닥 24,186.78−24,773.02=−586.24(−2.37%); 다우 50,760.79−51,156.87=−396.08(−0.77%); 러셀 2000 2,772.91−2,778.70=−5.79(−0.21%); 필라델피아 반도체 9,362.48−10,002.29=−639.81(−6.40%); VIX 21.85−18.46=+3.39(+18.36%); NVDA 138.81−150.57=−11.76(−7.81%), 개장 140.05/150.57−1=−6.99%; CRWV 47.94−54.62=−6.68(−12.23%); ORCL 97.43−107.69=−10.26(−9.53%); AVGO 317.18−344.08=−26.90(−7.82%); AMD 451.14−490.43=−39.29(−8.01%); S 31.89−26.58=+5.31(+19.98%); DOCU 88.28−76.72=+11.56(+15.07%); KRW=X 1,316.99−1,325.58=−8.59(−0.65%); 10년물 5.022−5.076=−0.054%p; WTI 83.10−84.36=−1.26(−1.49%); 금 3,807.50−3,770.90=+36.60(+0.97%); 비트코인 48,195.47/52,760.89−1=−8.65%. 반올림은 소수 둘째 자리.",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE · 거래시간·휴장일",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "note": "이번 실행(2026-12-05 06:16 KST 무렵) WebFetch로 원문 열람. 2026 휴장 1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25; 조기 폐장 11/27·12/24 13:00 ET. 12/4(금)은 어느 목록에도 없음. 정규장 09:30~16:00 ET."
+    },
+    {
+      "id": "cnbc_live",
+      "label": "CNBC · 12/4 증시 라이브",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "note": "16:14 EST 업데이트 기준 열람. S&P500 −1.47% 7,297.07, 나스닥 −2.37% 24,186.78, 다우 −396.08(−0.77%) 50,760.79. 엔비디아 거의 −8%(Semafor 10-Q 지연 보도), 코어위브 −12%, 브로드컴·AMD 각 약 −8%, 마이크론 −4%, SOXX −6%, 러셀2000 +0.2%(장중 항목). WSJ: OpenAI 4분기 내부 매출 목표 달성 어려움, 소프트뱅크 도쿄 −7% 이상. 11월 고용 −6천(다우존스 예상 +8.6만), 10월 14.4만으로 하향, 실업률 4%(예상 4.1%). FedWatch 12월 0.25%p 인상 약 95%, 현재 3.75~4%. 주간 S&P500·다우 소폭 하락, 나스닥 +0.2%. 비트코인 2년 만에 5만USD 아래 49,639.30USD(−5%, CoinMetrics), 금 3,700USD 위."
+    },
+    {
+      "id": "cnbc_movers",
+      "label": "CNBC · 12/4 특징주",
+      "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
+      "note": "12:29 EST 업데이트 기준 열람(장중 수치). 얼타 +6% 이상(실적·연간 전망 상향), 크로거 +4% 이상, 맥코믹 +3%, 스머커 +2%, XLP +1% 이상(기술→필수소비재), 프리덤 홀딩 −25% 이상(SEC 사기 혐의), 오라클 −8%(100USD 아래, 2023년 5월 이후 최저, 5년 CDS 사상 최고), 트레이드데스크 +6%, 테라울프 −5% 이상, GE 버노바 −4% 이상(장초), 테슬라 약 −2%, 센티넬원 장전 +10.5% 이상(EPS 0.11 vs 0.09, 매출 3.15억 vs 3.10억), 엔비디아 −6% 이상(Semafor 10-Q 지연 보도), 코어위브 약 −8%, 네비우스 −7% 이상, 아이렌 −5%, Arm 약 −9%, AMD −5%(OpenAI 보도)."
+    },
+    {
+      "id": "investing_ah",
+      "label": "Investing.com · 12/3 시간외 특징주",
+      "url": "https://in.investing.com/news/stock-market-news/afterhours-movers-s-docu-path-veev-gwre-iot-ulta-432SI-5738886",
+      "note": "이번 실행 WebFetch 열람, 2026-12-04 03:10(사이트 표기). 센티넬원 조정 EPS 0.11(예상 0.09), 매출 3억1,470만(예상 3억1,017만), 연간 EPS 0.34·매출 12.1억으로 상향, 본문 시간외 +14%. 도큐사인 조정 EPS 1.25(예상 1.18), 매출 8억9,680만(예상 8억8,902만), 본문 시간외 +3%. 페이지 상단 시세 표시(+19.98%, +15.07%)는 정규장 종가 변동으로 보이며 본문과 시점이 다름. 도큐사인 가이던스는 기사에 없음."
+    },
+    {
+      "id": "bls",
+      "label": "BLS · 11월 고용보고서",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "note": "이번 실행 WebFetch 열람. 2026-12-04 08:30 ET 공개. 비농업 고용 −6,000, 실업률 4.0%, 시간당 평균임금 +8센트(+0.2%) 38.10USD, 12개월 +3.0%. 9월 +60,000→+3,000(−57,000), 10월 +165,000→+144,000(−21,000), 합계 −78,000 수정."
+    },
+    {
+      "id": "edgar_nvda",
+      "label": "SEC EDGAR · 엔비디아 공시 목록",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-Q&dateb=&owner=include&count=40",
+      "note": "이번 실행 2026-12-05 06:2x KST에 data.sec.gov submissions JSON(CIK 0001045810) 조회. 최근 공시: Form 3(2026-12-02 접수), Form 4(11/23), 8-K(11/23, 11/17, 11/12) 등. 10-Q·NT 10-Q 없음. 이후 공시 여부는 미확인."
+    },
+    {
+      "id": "digitaltoday_nvda",
+      "label": "디지털투데이 · 엔비디아 10-Q 지연",
+      "url": "https://www.digitaltoday.co.kr/en/view/127763/nvidia-delays-quarterly-report-filing-sparking-wall-street-focus-on-risk-disclosures",
+      "note": "이번 실행 WebFetch 열람. 2026-11-19 게재(12/5 06:10 KST 갱신 표기). 11/18 실적 발표에서 콜레트 크레스(임시 CEO 겸 CFO로 표기)가 10-Q를 몇 주 안에 제출 예정이라고 밝힘, 구체적 사유 미제시. 경영진이 내부 조사 관련 추가 위험 요인 공시 필요성을 검토 중이라고 보도. WSJ 11/18 보도로 SEC가 공시 적정성을 조사 중이라고 인용."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석 요청(GitHub Actions)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/47426997557",
+      "show_public": false,
+      "note": "요청 커밋 ea6f7416ef78872cf5bddfb24a0ec99b1fcae58f(end_date 2026-12-04, watch NVDA·CRWV·AVGO·AMD·MU·S·DOCU)의 Collect US briefing inputs 실행 성공(run 47426997557). artifact us-analysis-47426997557을 gh api로 받아 sha256 지문이 digest와 일치함을 확인. requested_end_date 2026-12-04, 반환 data_date 2026-12-03(12/4 자료 미제공), queried_at 2026-12-05T06:25:02+09:00, 39개 요청. 관찰 종목 12/3 정규장 종가가 Yahoo 전일 종가와 일치(NVDA 150.57, CRWV 54.62, AVGO 344.08, AMD 490.43, S 26.58, DOCU 76.72). ETF는 지수 값 아님, 분할 보정 가격수익률(배당 재투자 아님). 시장 폭은 OTC 제외 전체 증권(ETF·우선주·워런트 포함) 12,507개 중 상승 6,098(48.76%). 이전 거래일 배경으로만 사용, 확률 없음(forecast_probability null, not_validated)."
+    },
+    {
+      "id": "fomc",
+      "label": "연준 · FOMC 일정",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "note": "지난 회차(us-close-2026-12-03)에서 12/8~9 회의 일정 확인. 이번 실행에서는 재열람하지 않음. 발표 시각 미확인."
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P 500",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥 종합",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/%5EDJI/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀 2000",
+      "url": "https://finance.yahoo.com/quote/%5ERUT/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/%5ESOX/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/%5EVIX/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미 10년물",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_krw",
+      "label": "Yahoo Finance · 원·달러",
+      "url": "https://finance.yahoo.com/quote/KRW=X/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_cl",
+      "label": "Yahoo Finance · WTI 원유 선물",
+      "url": "https://finance.yahoo.com/quote/CL=F/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_gc",
+      "label": "Yahoo Finance · 금 선물",
+      "url": "https://finance.yahoo.com/quote/GC=F/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_btc",
+      "label": "Yahoo Finance · 비트코인",
+      "url": "https://finance.yahoo.com/quote/BTC-USD/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_crwv",
+      "label": "Yahoo Finance · 코어위브",
+      "url": "https://finance.yahoo.com/quote/CRWV/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_orcl",
+      "label": "Yahoo Finance · 오라클",
+      "url": "https://finance.yahoo.com/quote/ORCL/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_avgo",
+      "label": "Yahoo Finance · 브로드컴",
+      "url": "https://finance.yahoo.com/quote/AVGO/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_amd",
+      "label": "Yahoo Finance · AMD",
+      "url": "https://finance.yahoo.com/quote/AMD/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_s",
+      "label": "Yahoo Finance · 센티넬원",
+      "url": "https://finance.yahoo.com/quote/S/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_docu",
+      "label": "Yahoo Finance · 도큐사인",
+      "url": "https://finance.yahoo.com/quote/DOCU/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-05 06:16~06:18 KST. 장 마감 직후 잠정값."
+    }
+  ],
+  "reading": {
+    "headline": "OpenAI·엔비디아 악재에 반도체 −6.40%",
+    "summary_points": [
+      "나스닥 −2.37%, 반도체지수 10,000선 반납.",
+      "OpenAI 매출 부진 보도에 코어위브 −12.23%.",
+      "엔비디아 10-Q 지연 보도에 −7.81%."
+    ],
+    "notices": [
+      "지수·종목은 장 마감 직후 Yahoo로 확인한 잠정 종가다. VIX는 마감 무렵, 10년물은 14:59 EST 값이다. 비트코인은 24시간 거래라 21:16 UTC 시점 값이다. 러셀2000은 CNBC 장중 표기(+0.2%)와 Yahoo 마감 값(−0.21%)이 다르다.",
+      "엔비디아 10-Q 지연의 공식 사유·기한과 OpenAI 보도의 세부 수치는 원문으로 확인하지 못했다. 특징주 기사 수치는 장중 값이다. 원·달러는 서울 종가가 아닌 글로벌 호가다. 업종·추세 배경은 12/3 일별 자료다(12/4 자료는 아직 제공되지 않음). ETF는 지수 대용치이며 수익률은 분할 보정 가격 기준이다."
+    ],
+    "issues": [
+      {
+        "title": "나스닥 −2.37%",
+        "preview": "S&P500 −1.47%, 반도체 −6.40%, VIX 21.85.",
+        "points": [
+          "반도체지수가 하루 만에 10,000선을 내줬다.",
+          "다우는 −0.77%로 덜 빠졌다."
+        ],
+        "meaning": "12/3 반도체 반등이 하루짜리였다."
+      },
+      {
+        "title": "OpenAI 매출 목표 미달 보도",
+        "preview": "코어위브 −12.23%, 오라클 −9.53%.",
+        "points": [
+          "WSJ: 4분기 내부 매출 목표 달성 어려움.",
+          "AMD −8.01%, 브로드컴 −7.82%."
+        ],
+        "meaning": "AI 투자 대금을 누가 낼지가 다시 문제가 됐다."
+      },
+      {
+        "title": "엔비디아 10-Q 지연 보도",
+        "preview": "엔비디아 −7.81%, 138.81USD.",
+        "points": [
+          "EDGAR 조회 시점 10-Q·지연 통지 없음.",
+          "공식 지연 사유는 확인되지 않았다."
+        ],
+        "meaning": "실적이 아니라 공시·지배구조 불확실성이 가격에 실렸다."
+      },
+      {
+        "title": "11월 고용 −6천 명",
+        "preview": "실업률 4.0%, 9·10월 7.8만 하향.",
+        "points": [
+          "임금 전월 +0.2%, 1년 +3.0%.",
+          "12/9 인상 반영 약 95%(CNBC)."
+        ],
+        "meaning": "고용 둔화에도 인상 기대는 꺾이지 않았다."
+      },
+      {
+        "title": "실적주는 따로 상승",
+        "preview": "센티넬원 +19.98%, 도큐사인 +15.07%.",
+        "points": [
+          "둘 다 EPS·매출 예상 상회.",
+          "필수소비재로 자금 이동(장중)."
+        ],
+        "meaning": "AI 밖 실적이 확인된 종목엔 매수가 들어왔다."
+      },
+      {
+        "title": "비트코인 5만 달러 아래",
+        "preview": "2년 만에 처음, 금은 +0.97%.",
+        "points": [
+          "Yahoo 21:16 UTC 48,195.47USD."
+        ],
+        "meaning": "위험자산 회피가 가상자산에서도 이어졌다."
+      },
+      {
+        "title": "배경: 급락 직전 5일 반등",
+        "preview": "코어위브 5일 +28.31%, AMD +20.79%(12/3 기준).",
+        "points": [
+          "엔비디아는 20일 −24.76%, 하락 추세 조건.",
+          "12/4 자료 미제공, 전일 배경."
+        ],
+        "meaning": "직전에 많이 오른 AI 종목일수록 크게 되돌렸다."
+      }
+    ],
+    "interpretation_points": [
+      "엔비디아 공시가 나오기 전까지 AI 반도체 변동성이 클 수 있다.",
+      "OpenAI 노출 종목의 저가 지지를 본다.",
+      "FOMC 인상이 기정사실이 된 상태에서 성명 문구를 본다."
+    ],
+    "stocks": {
+      "NVDA": {
+        "reason": "10-Q 지연 보도, −7.81%.",
+        "watch": "EDGAR 공시와 136.51USD 저가."
+      },
+      "CRWV": {
+        "reason": "OpenAI 보도 직격, −12.23%.",
+        "watch": "46.98USD 저가 지지."
+      },
+      "ORCL": {
+        "reason": "100USD 아래, CDS 사상 최고(CNBC).",
+        "watch": "100USD 회복 여부."
+      },
+      "AVGO": {
+        "reason": "AI 반도체 동반 매도, −7.82%.",
+        "watch": "312.81USD 저가."
+      },
+      "AMD": {
+        "reason": "전날 +7.14%를 반납, −8.01%.",
+        "watch": "441.35USD 저가."
+      },
+      "S": {
+        "reason": "실적·전망 상향, +19.98%.",
+        "watch": "급등분 유지."
+      },
+      "DOCU": {
+        "reason": "실적 예상 상회, +15.07%.",
+        "watch": "고가 93.34USD 뒤 되돌림."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "엔비디아 10-Q·NT 10-Q",
+        "detail": "EDGAR 공시와 지연 사유를 본다."
+      },
+      {
+        "title": "한국장 개장(월)",
+        "detail": "미국 반도체 급락이 추가 반영되는지 본다."
+      },
+      {
+        "title": "미국 정규장 개장(월)",
+        "detail": "엔비디아·코어위브 저가와 오라클 100USD."
+      },
+      {
+        "title": "OpenAI·관련 기업 대응",
+        "detail": "공식 해명이나 파트너 발언을 본다."
+      },
+      {
+        "title": "12월 FOMC",
+        "detail": "인상 반영 약 95%, 발표 시각은 확인 순서."
+      }
+    ],
+    "source_labels": {
+      "nyse": "NYSE · 거래시간·휴장일",
+      "cnbc_live": "CNBC · 12/4 증시 라이브",
+      "cnbc_movers": "CNBC · 12/4 특징주",
+      "investing_ah": "Investing.com · 12/3 시간외 특징주",
+      "bls": "BLS · 11월 고용보고서",
+      "edgar_nvda": "SEC EDGAR · 엔비디아 공시 목록",
+      "digitaltoday_nvda": "디지털투데이 · 엔비디아 10-Q 지연",
+      "massive_run": "Massive · 미국 일별 분석 요청(GitHub Actions)",
+      "fomc": "연준 · FOMC 일정",
+      "yf_gspc": "Yahoo Finance · S&P 500",
+      "yf_ixic": "Yahoo Finance · 나스닥 종합",
+      "yf_dji": "Yahoo Finance · 다우",
+      "yf_rut": "Yahoo Finance · 러셀 2000",
+      "yf_sox": "Yahoo Finance · 필라델피아 반도체",
+      "yf_vix": "Yahoo Finance · VIX",
+      "yf_tnx": "Yahoo Finance · 미 10년물",
+      "yf_krw": "Yahoo Finance · 원·달러",
+      "yf_cl": "Yahoo Finance · WTI 원유 선물",
+      "yf_gc": "Yahoo Finance · 금 선물",
+      "yf_btc": "Yahoo Finance · 비트코인",
+      "yf_nvda": "Yahoo Finance · 엔비디아",
+      "yf_crwv": "Yahoo Finance · 코어위브",
+      "yf_orcl": "Yahoo Finance · 오라클",
+      "yf_avgo": "Yahoo Finance · 브로드컴",
+      "yf_amd": "Yahoo Finance · AMD",
+      "yf_s": "Yahoo Finance · 센티넬원",
+      "yf_docu": "Yahoo Finance · 도큐사인"
+    },
+    "key_figure": {
+      "value": "−6.40%",
+      "label": "필라델피아 반도체",
+      "note": "잠정 종가",
+      "detail": "9,362.48 · 전날 +3.90% 반납",
+      "direction": "down"
+    },
+    "view": {
+      "headline": "AI 대금 걱정과 엔비디아 공시 불안이 겹친 하루예요. 공시가 나오기 전까지는 흔들림이 이어질 수 있어요.",
+      "mood": {
+        "level": "fear",
+        "note": "전 회차 '경계'에서 '불안'으로 내려왔어요. 하루 만에 반도체 반등을 다 내줬고 VIX도 21.85까지 올랐어요."
+      },
+      "drivers": [
+        {
+          "title": "돈을 낼 고객이 흔들렸다.",
+          "text": "OpenAI가 매출 목표에 못 미친다는 보도에 코어위브·오라클처럼 OpenAI에 기대는 회사가 가장 크게 빠졌어요. 시장은 'AI 설비 투자 대금을 정말 다 낼 수 있나'를 다시 의심하기 시작한 것으로 보여요.",
+          "sources": [
+            "cnbc_live",
+            "cnbc_movers",
+            "yf_crwv",
+            "yf_orcl"
+          ]
+        },
+        {
+          "title": "대장주의 공시 공백.",
+          "text": "엔비디아가 10-Q를 늦출 수 있다는 보도는 실적 숫자가 아니라 '무엇이 공시될지 모른다'는 불안이에요. 이번 조회 시점 EDGAR에는 아직 아무 서류도 없어서, 공시가 나올 때까지 추측이 가격을 흔들기 쉬워요.",
+          "sources": [
+            "cnbc_movers",
+            "edgar_nvda",
+            "digitaltoday_nvda",
+            "yf_nvda"
+          ]
+        },
+        {
+          "title": "많이 오른 만큼 크게 되돌렸다.",
+          "text": "12/3까지 5거래일 동안 코어위브 +28.31%, AMD +20.79%처럼 반등이 컸던 종목이 이번 보도에 가장 크게 빠졌어요. 반등 기대가 이미 가격에 들어가 있던 터라 작은 악재에도 차익 실현이 몰리기 쉬웠던 것으로 보여요(거래 주체는 확인하지 않음).",
+          "sources": [
+            "massive_run",
+            "yf_crwv",
+            "yf_amd"
+          ]
+        },
+        {
+          "title": "고용 둔화도 위안이 안 됐다.",
+          "text": "11월 고용이 −6천 명으로 약했지만 12/9 인상 반영은 약 95%로 그대로였어요. 경기가 식어도 금리는 오른다는 조합이라 기술주에 이중 부담으로 받아들여지기 쉬워요.",
+          "sources": [
+            "bls",
+            "cnbc_live"
+          ]
+        },
+        {
+          "title": "실적이 확인된 곳엔 돈이 갔다.",
+          "text": "센티넬원·도큐사인은 예상보다 나은 실적에 15~20% 올랐고, 필수소비재로 옮기는 움직임도 보였어요(장중). 무조건 팔기보다는 AI 기대에 기댄 종목만 골라 줄인 하루로 보여요.",
+          "sources": [
+            "investing_ah",
+            "cnbc_movers",
+            "yf_s",
+            "yf_docu"
+          ]
+        }
+      ],
+      "history": [],
+      "paths": {
+        "good": "엔비디아가 EDGAR에 10-Q나 지연 사유를 내고 그 내용이 예상보다 가볍게 받아들여지면, 12/7 장에서 136.51USD 저가 위 회복과 반도체지수의 낙폭 축소가 보일 수 있어요. OpenAI나 파트너가 수요를 공식 확인하는 것도 안도 재료예요.",
+        "caution": "공시가 계속 늦거나 새 위험 요인이 붙으면 엔비디아·코어위브 저가가 깨질 수 있어요. 12/7 한국장은 12/4 코스피 급락 뒤라 반도체주 추가 약세에 더 예민할 수 있고, 12/9 FOMC 전까지 개장 직후 흔들림과 종가 방향은 다를 수 있어요."
+      },
+      "estimated_at": "2026-12-05T06:25:44+09:00",
+      "input_cutoff": "2026-12-05T06:25:44+09:00",
+      "added_later": false
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-12-04T16:15:00-05:00",
+      "kst": "2026-12-05T06:15:00+09:00",
+      "utc": "2026-12-04T21:15:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-12-04T16:15:39-05:00",
+      "kst": "2026-12-05T06:15:39+09:00",
+      "utc": "2026-12-04T21:15:39Z"
+    },
+    "start_offset_seconds": 39,
+    "delay_seconds": 39,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, gh api(REST), WebSearch·WebFetch(NYSE·BLS·CNBC·Investing.com 열람 성공), Yahoo Finance 차트 API, SEC EDGAR submissions JSON. 체크아웃 /home/user/cost, main 브랜치.",
+    "model_setting": "not_verified",
+    "request_commit": "ea6f7416ef78872cf5bddfb24a0ec99b1fcae58f",
+    "analysis_run_id": 47426997557,
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-close-2026-12-04.json",
+    "analysis_status": "success (artifact us-analysis-47426997557 지문 일치, 요청 2026-12-04·반환 data_date 2026-12-03, 이전 거래일 배경 분석으로 사용)",
+    "analysis_artifact": "us-analysis-47426997557",
+    "analysis_digest_match": true,
+    "analysis_data_date": "2026-12-03"
+  }
+}
