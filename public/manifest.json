@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-close-2026-12-04",
+  "latest_id": "kr-pre-2026-12-07",
   "reports": [
+    {
+      "id": "kr-pre-2026-12-07",
+      "is_test": false,
+      "market": "KR",
+      "session": "pre",
+      "market_date": "2026-12-07",
+      "title": "12월 7일 한국장 시작 전 브리핑",
+      "summary": "'오픈AI 충격' 뒤 첫날… 美 반도체 −6.40%에도 야간선물 +1.57%·NXT 하이닉스 +2.31%",
+      "as_of": "2026-12-04T15:30:00+09:00",
+      "queried_at": "2026-12-07T08:24:30+09:00",
+      "path": "reports/kr-pre-2026-12-07/"
+    },
     {
       "id": "us-close-2026-12-04",
       "is_test": false,
