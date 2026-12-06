@@ -1,6 +1,6 @@
 {
   "report_id": "kr-pre-2026-12-07",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-07T08:29:12+09:00",
   "queued_at_utc": "2026-12-06T23:29:12Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-07/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 47716398674,
   "deployment_conclusion": "success",
   "kakao_summary": "코스피 4일 −5.01% 뒤 美 반도체 −6.40%·하이닉스 ADR −5.77%. 그래도 야간선물 +1.57%, NXT 하이닉스 +2.31%·삼성 +2.17%. 4일 저가 5,226.87 지지와 외국인 매도, 10일 FOMC를 본다.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-07T08:29:21+09:00",
   "attempted_at_utc": "2026-12-06T23:29:21Z",
-  "workflow_run_id": 47716482981
+  "workflow_run_id": 47716482981,
+  "message_length": 191,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-07T08:29:25+09:00",
+  "result_recorded_at_utc": "2026-12-06T23:29:25Z"
 }
