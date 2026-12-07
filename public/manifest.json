@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-pre-2026-12-07",
+  "latest_id": "kr-close-2026-12-07",
   "reports": [
+    {
+      "id": "kr-close-2026-12-07",
+      "is_test": false,
+      "market": "KR",
+      "session": "close",
+      "market_date": "2026-12-07",
+      "title": "12월 7일 한국장 마감",
+      "summary": "코스피 +1.90% 출발 뒤 반도체 매도에 −0.34% 5,223.94… 대만 −5.07%, LG엔솔 생산 중단",
+      "as_of": "2026-12-07T15:30:00+09:00",
+      "queried_at": "2026-12-07T15:53:00+09:00",
+      "path": "reports/kr-close-2026-12-07/"
+    },
     {
       "id": "kr-pre-2026-12-07",
       "is_test": false,
