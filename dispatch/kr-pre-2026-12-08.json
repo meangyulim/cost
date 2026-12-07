@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-pre-2026-12-08",
+  "status": "queued",
+  "queued_at_kst": "2026-12-08T08:28:23+09:00",
+  "queued_at_utc": "2026-12-07T23:28:23Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-08/",
+  "deployment_commit": "96d8a1e6b7d5c113e8ca88b7b839386aa7963e69",
+  "deployment_run_id": 47944581082,
+  "deployment_conclusion": "success",
+  "kakao_summary": "번스타인 '메모리 정점' 경고에 美 반도체 −3.96%, 야간선물 −1.63%, NXT 하이닉스 −2.59%. LG엔솔 15곳 중 10곳 재가동, 코오롱티슈진 3상 미충족. 7일 저가 5,128.12와 10일 FOMC·동시 만기를 본다.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
