@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-close-2026-12-07",
+  "status": "queued",
+  "queued_at_kst": "2026-12-07T15:54:23+09:00",
+  "queued_at_utc": "2026-12-07T06:54:23Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-07/",
+  "deployment_commit": "88325c74e7091a9478db97b3f479a129a2392266",
+  "deployment_run_id": 47767378927,
+  "deployment_conclusion": "success",
+  "kakao_summary": "코스피 +1.90% 출발 뒤 반도체 매도에 −0.34% 5,223.94 마감. 외국인·기관 하이닉스 8,126억 매도(잠정), 대만 −5.07%. LG엔솔 랜섬웨어로 전 공장 생산 중단. 8일 저가 5,128 지지 확인.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
