@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-pre-2026-12-07",
+  "latest_id": "us-close-2026-12-07",
   "reports": [
+    {
+      "id": "us-close-2026-12-07",
+      "is_test": false,
+      "market": "US",
+      "session": "close",
+      "market_date": "2026-12-07",
+      "title": "12월 7일 미국장 마감 브리핑",
+      "summary": "테슬라 −10.36%·엔비디아 −5.72%… 나스닥 −1.49%, 반도체 −3.96%로 이틀째 AI 매도",
+      "as_of": "2026-12-08T06:00:00+09:00",
+      "queried_at": "2026-12-08T06:26:00+09:00",
+      "path": "reports/us-close-2026-12-07/"
+    },
     {
       "id": "us-pre-2026-12-07",
       "is_test": false,
