@@ -1,6 +1,6 @@
 {
   "report_id": "us-close-2026-12-07",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-08T06:28:29+09:00",
   "queued_at_utc": "2026-12-07T21:28:29Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-07/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 47923124681,
   "deployment_conclusion": "success",
   "kakao_summary": "미국장 12/7 마감: 나스닥 −1.49%, S&P500 −1.02%, 반도체 −3.96%. SpaceX 합병 무산에 테슬라 −10.36%, 공시 불안 엔비디아 −5.72%, 하향에 마이크론 −6.73%. FOMC·CPI 대기.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-08T06:28:46+09:00",
   "attempted_at_utc": "2026-12-07T21:28:46Z",
-  "workflow_run_id": 47923305392
+  "workflow_run_id": 47923305392,
+  "message_length": 190,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-08T06:28:51+09:00",
+  "result_recorded_at_utc": "2026-12-07T21:28:51Z"
 }
