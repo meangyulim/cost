@@ -1,0 +1,848 @@
+{
+  "id": "us-pre-2026-12-07",
+  "title": "12월 7일 미국장 시작 전 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-12-07 09:30~16:00 EST 정규장(2026-12-07 23:30~12-08 06:00 KST)",
+  "market_date": "2026-12-07",
+  "session": "pre",
+  "as_of": "2026-12-05T06:00:00+09:00",
+  "queried_at": "2026-12-07T23:12:00+09:00",
+  "is_test": false,
+  "summary": "테슬라·SpaceX 합병 무산에 테슬라 장전 −9.7%… 엔비디아 −5.5%, 나스닥 선물 −1.2%",
+  "summary_detail": "12/4 정규장 S&P500 7,297.07(−1.47%), 나스닥 24,186.78(−2.37%), 다우 50,760.79(−0.77%), 필라델피아 반도체 9,362.48(−6.40%). 12/7 테슬라가 SpaceX와의 합병 협상 종료를 공시해 장전 371.02USD(−9.65%), 10-Q 지연·내부통제 취약점을 공시한 엔비디아 131.16USD(−5.51%), 번스타인 하향의 마이크론 −5.79%(Yahoo 09:01 EST). 08:51 EST 선물은 나스닥100 −1.24%, S&P500 −0.51%, 다우 −0.03%. 이번 주 FOMC(12/8~9)와 11월 CPI(12/10)가 남아 있다.",
+  "interpretation": "지난주 OpenAI 보도로 시작된 AI 인프라 매도가 엔비디아 공시 불확실성, 마이크론·GE 버노바 하향, 코어위브 증자 가능성으로 이어지고 있고 여기에 테슬라 합병 무산이 더해진 출발이다. 다우·소형주 선물은 거의 보합이라 시장 전체보다 대형 기술주에 압력이 몰린 모습이다. 장 초반 낙폭과 종가를 구분해 보며, 인상이 반영된 FOMC와 CPI가 남아 금리 쪽 완충은 크지 않다. 거래 주체·옵션 자료는 확인하지 않았다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "7,297.07",
+      "unit": "pt",
+      "delta": "−108.91",
+      "percent": "−1.47",
+      "direction": "down",
+      "source": "yf_gspc",
+      "additional_sources": [
+        "cnbc_live",
+        "yf_fut"
+      ],
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · S&P500 선물 12/7 08:51 EST(22:51 KST) 7,268.00(−37.00, −0.51%)",
+      "range": {
+        "open": "7,351.69",
+        "high": "7,372.14",
+        "low": "7,269.20",
+        "prev_close": "7,405.98"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "24,186.78",
+      "unit": "pt",
+      "delta": "−586.24",
+      "percent": "−2.37",
+      "direction": "down",
+      "source": "yf_ixic",
+      "additional_sources": [
+        "cnbc_live",
+        "yf_fut"
+      ],
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 나스닥100 선물 12/7 08:51 EST 26,602.50(−335.25, −1.24%)",
+      "range": {
+        "open": "24,379.66",
+        "high": "24,531.22",
+        "low": "24,063.13",
+        "prev_close": "24,773.02"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "50,760.79",
+      "unit": "pt",
+      "delta": "−396.08",
+      "percent": "−0.77",
+      "direction": "down",
+      "source": "yf_dji",
+      "additional_sources": [
+        "cnbc_live",
+        "yf_fut"
+      ],
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 다우 선물 12/7 08:51 EST 50,794(−15, −0.03%)",
+      "range": {
+        "open": "51,143.43",
+        "high": "51,372.54",
+        "low": "50,641.45",
+        "prev_close": "51,156.87"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,772.91",
+      "unit": "pt",
+      "delta": "−5.79",
+      "percent": "−0.21",
+      "direction": "down",
+      "source": "yf_rut",
+      "additional_sources": [
+        "yf_fut"
+      ],
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 러셀2000 선물 12/7 08:51 EST 2,764.0(−9.5, −0.34%)",
+      "range": {
+        "open": "2,780.63",
+        "high": "2,791.60",
+        "low": "2,766.57",
+        "prev_close": "2,778.70"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "9,362.48",
+      "unit": "pt",
+      "delta": "−639.81",
+      "percent": "−6.40",
+      "direction": "down",
+      "source": "yf_sox",
+      "additional_sources": [],
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준",
+      "range": {
+        "open": "9,478.19",
+        "high": "9,539.64",
+        "low": "9,278.78",
+        "prev_close": "10,002.29"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "21.67",
+      "unit": "pt",
+      "delta": "+3.21",
+      "percent": "+17.39",
+      "direction": "up",
+      "source": "yf_vix",
+      "additional_sources": [],
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 12/7 08:45 EST(22:45 KST) 22.87",
+      "range": {
+        "open": "21.49",
+        "high": "22.42",
+        "low": "18.98",
+        "prev_close": "18.46"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "테슬라·SpaceX 합병 협상 종료",
+      "fact": "테슬라는 12/7 SEC 공시에서 양사 특별위원회가 가치 평가 등 조건에 합의하지 못해 합병 협상을 끝냈고 자사 특별위원회를 해산했다고 밝혔다. SpaceX도 별도 공시에서 '가격'을 합의하지 못한 조건으로 들고 독자 전략에 집중한다고 했다. CNBC(06:59 EST 게재)는 이르면 이번 주 거래가 나올 것으로 예상됐다고 전했다. 테슬라 장전 −8.7~−9%(CNBC), Yahoo 09:01 EST 371.02USD(−9.65%). SpaceX(SPCX)는 CNBC 08:45 EST 기준 +0.45%, 무버스 기사에서는 거의 +4%로 표기가 엇갈린다.",
+      "source": "cnbc_tsla",
+      "additional_sources": [
+        "cnbc_movers",
+        "yf_tsla"
+      ]
+    },
+    {
+      "title": "엔비디아 10-Q 지연·내부통제 취약점",
+      "fact": "엔비디아는 12/4 장 마감 뒤 NT 10-Q를 제출하고 재무보고 내부통제의 중대한 취약점(고위 경영진의 관계 미보고, '경영진의 윤리 기조 실패')을 공시했다. 직전 연차보고서의 내부통제 평가와 PwC 의견, 4·7월 분기 공시통제 결론은 더 이상 신뢰하지 말라고 했고, 이미 공표한 재무제표 오류는 없다고 했다. 10-Q는 연장 기한인 12/9(수)까지 제출 계획. 12/4 정규장 −7.81%, 시간외 추가 −2.7%(17:44 EST, Stock Analysis). CNBC에 따르면 12/6 토드 블랜치 법무장관은 범죄 증거는 없지만 수출 관련 조사는 계속된다고 했다. Yahoo 09:01 EST 장전 131.16USD(−5.51%).",
+      "source": "sa_nvda",
+      "additional_sources": [
+        "cnbc_live",
+        "yf_nvda"
+      ]
+    },
+    {
+      "title": "AI 인프라주 하향·증자 부담 이어져",
+      "fact": "CNBC 장전 주요 종목(08:57 EST 갱신): 번스타인의 마이크론 하향(목표가 1,300→760USD, 메모리 가격 정점·둔화 가능성)으로 약 −5%, JP모건의 GE 버노바 하향(비중확대→중립, 목표가 1,000→950USD)으로 −5%, 코어위브는 금액 미공개 혼합 증권 선반 등록 뒤 거의 −7%. 12/4 필라델피아 반도체지수는 −6.40%였다. Yahoo 09:01 EST 장전 마이크론 −5.79%, GE 버노바 −6.13%, AMD 424.98USD(−5.80%), 오라클 94.80USD(−2.79%).",
+      "source": "cnbc_movers",
+      "additional_sources": [
+        "cnbc_live",
+        "inv_crwv",
+        "yf_mu",
+        "yf_gev",
+        "yf_crwv",
+        "yf_sox"
+      ]
+    },
+    {
+      "title": "이번 주 FOMC·CPI, 인상 반영",
+      "fact": "연준 일정상 12월 FOMC는 12/8~9(경제전망 포함 회의). CNBC는 수요일 0.25%p 인상(4.00~4.25%) 가능성이 압도적으로 반영돼 있다고 전했고, 트럼프 대통령은 일요일 '대폭' 금리 인하를 요구했다. 11월 CPI는 12/10 08:30 EST(22:30 KST) 발표(BLS 일정). 10년물 5.012%(Yahoo 08:46 EST, 12/4 대비 −1.0bp). 독일 10월 공장 수주 −3.1%(예상 +1%).",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "fed_cal",
+        "bls_cpi",
+        "yf_tnx"
+      ]
+    },
+    {
+      "title": "일라이 릴리, 젭바운드 넘은 3상 결과",
+      "fact": "릴리는 12/7 레타트루타이드(최대 12mg)가 3상 TRIUMPH-5(863명, 80주)에서 젭바운드(최대 15mg)보다 큰 체중 감소를 보였다고 발표했다: 전체 25.7% 대 20.3%, 비당뇨 28.9% 대 23.5%, 당뇨 22.8% 대 17.3%(효능 추정치). 부작용으로 인한 중단 7.9% 대 3.9%, 감각 이상 9.1% 대 2.6%. FDA 신청은 2027년 1분기까지 계획. 장전 약 +2%(CNBC), Yahoo 09:01 EST +1.26%.",
+      "source": "lilly_pr",
+      "additional_sources": [
+        "cnbc_movers",
+        "yf_lly"
+      ]
+    },
+    {
+      "title": "인수·업그레이드 등 개별 재료",
+      "fact": "CNBC 장전 주요 종목: 블룸버그의 삼성 약 150억USD 인수 임박 보도에 모덱서스 솔루션스 +53% 넘게(Yahoo 09:00 EST +46.57%), 뱅크오브아메리카 상향(목표가 48→80USD)에 로블록스 +6%, 브라이트하우스 파이낸셜은 아쿠아리안 합병 종료·매각 추진에 −13% 넘게, 비트코인 반등(48,000USD 위)에 스트래티지 약 +2%. 유럽 베스타스는 해상 풍력 블레이드 파손에 −15% 넘게.",
+      "source": "cnbc_movers",
+      "additional_sources": [
+        "yf_mod"
+      ]
+    },
+    {
+      "title": "배경(12/4 일별): 테슬라는 앞서 크게 올랐다",
+      "fact": "12/4 기준 일별 자료(ETF 대용치, 분할 보정 가격수익률): 20거래일 수익률 SPY −0.6712%, QQQ +1.1375%, IWM +1.7787%. SPY·QQQ·DIA는 '하락 추세 조건 충족'(20·60일선 아래). SPY 대비 20거래일 상대 수익률은 산업재 XLI +5.706%p, 반도체 SOXX +4.9927%p(12/4 하루 −6.5852%), 커뮤니케이션 XLC +4.2077%p가 앞서고 금융 XLF −1.1549%p, 정보기술 XLK −0.2957%p가 뒤처졌다. 관찰 종목 20거래일: 테슬라 +19.4827%(상승 추세 조건 충족), 엔비디아 −23.5628%·오라클 −15.3178%(하락 추세 조건 충족). 엔비디아 거래량은 직전 5일 평균의 1.47배, 오라클 2.20배. 시장 폭(OTC 제외 전체 증권, ETF·우선주 포함)은 상승 4,638·하락 7,552(상승 비율 37.22%). 거래량은 순매수나 기관 수급이 아니다.",
+      "source": "massive_run",
+      "additional_sources": []
+    }
+  ],
+  "stocks": [
+    {
+      "name": "테슬라",
+      "ticker": "TSLA",
+      "price": "410.65",
+      "currency": "USD",
+      "delta": "−14.11",
+      "percent": "−3.32",
+      "direction": "down",
+      "source": "yf_tsla",
+      "additional_sources": [
+        "massive_run"
+      ],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 2026-12-07 09:01 EST(23:01 KST) 장전 371.02USD(−39.63, −9.65%) · Yahoo 1분봉 마지막 체결, 별도 장전 구간·체결 규모 미확인, 12/4 정규장 종가 대비",
+      "reason": "테슬라가 12/7 SEC 공시로 SpaceX와의 합병 협상 종료를 밝혔다. 양측 특별위원회가 가치 평가 등 조건에 합의하지 못했고 테슬라 특별위원회는 해산됐다(CNBC 06:59 EST 보도). CNBC는 장전 −8.7~−8.8%, 다른 갱신에서 거의 −9%로 표기했다.",
+      "watch": "개장 뒤 장전 낙폭(약 −9.7%)이 유지되는지, 12/4 저가 408.35USD를 크게 밑돈 채 마감하는지 본다.",
+      "reason_sources": [
+        "cnbc_tsla",
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "420.31",
+        "high": "424.57",
+        "low": "408.35",
+        "prev_close": "424.76"
+      }
+    },
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "138.81",
+      "currency": "USD",
+      "delta": "−11.76",
+      "percent": "−7.81",
+      "direction": "down",
+      "source": "yf_nvda",
+      "additional_sources": [
+        "massive_run"
+      ],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 2026-12-07 09:01 EST(23:01 KST) 장전 131.16USD(−7.65, −5.51%) · Yahoo 1분봉 마지막 체결, 별도 장전 구간·체결 규모 미확인, 12/4 정규장 종가 대비",
+      "reason": "12/4 장 마감 뒤 NT 10-Q(분기보고서 지연 통지)를 내고 내부통제의 중대한 취약점을 공시했다. 젠슨 황 CEO 관련 이사회 조사와 연결돼 있고, 12/9까지 10-Q 제출을 목표로 한다. 12/6 법무장관은 범죄 증거는 없다면서도 수출 관련 조사는 계속된다고 했다(CNBC).",
+      "watch": "12/9(수) 기한 안에 10-Q가 제출되는지, 장전 130USD대에서 12/4 저가 136.51USD를 회복하는지 본다.",
+      "reason_sources": [
+        "sa_nvda",
+        "cnbc_live"
+      ],
+      "range": {
+        "open": "140.05",
+        "high": "141.18",
+        "low": "136.51",
+        "prev_close": "150.57"
+      }
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "727.08",
+      "currency": "USD",
+      "delta": "−34.02",
+      "percent": "−4.47",
+      "direction": "down",
+      "source": "yf_mu",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 2026-12-07 09:01 EST(23:01 KST) 장전 685.00USD(−42.08, −5.79%) · Yahoo 1분봉 마지막 체결, 별도 장전 구간·체결 규모 미확인, 12/4 정규장 종가 대비",
+      "reason": "번스타인이 투자의견을 시장수익률로 낮추고 목표가를 1,300→760USD(−42%)로 내렸다. 메모리 가격의 정점·둔화 가능성을 이유로 들었다(CNBC 장전 −5% 안팎).",
+      "watch": "메모리 업황 하향 논리가 다른 반도체로 번지는지, 장전 685USD대에서 12/4 저가 705.61USD를 되찾는지 본다.",
+      "reason_sources": [
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "719.50",
+        "high": "743.43",
+        "low": "705.61",
+        "prev_close": "761.10"
+      }
+    },
+    {
+      "name": "코어위브",
+      "ticker": "CRWV",
+      "price": "47.94",
+      "currency": "USD",
+      "delta": "−6.68",
+      "percent": "−12.23",
+      "direction": "down",
+      "source": "yf_crwv",
+      "additional_sources": [
+        "massive_run"
+      ],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 2026-12-07 09:01 EST(23:01 KST) 장전 46.94USD(−1.00, −2.09%) · Yahoo 1분봉 마지막 체결, 별도 장전 구간·체결 규모 미확인, 12/4 정규장 종가 대비 · CNBC는 08:06 EST 무렵 장전 거의 −7%, Investing.com(08:15 게재)은 10% 넘게 하락으로 표기해 시각별 차이가 크다",
+      "reason": "금액을 밝히지 않은 혼합 증권(주식·채권·워런트 등) 선반 등록을 냈다. 실제 발행 가격·규모·일정은 아직 정해지지 않았다. 12/4에는 OpenAI 매출 부진 보도로 −12.23% 하락했다.",
+      "watch": "실제 발행(가격 결정) 공시가 나오는지, 12/4 저가 46.98USD 아래로 마감하는지 본다.",
+      "reason_sources": [
+        "cnbc_movers",
+        "inv_crwv"
+      ],
+      "range": {
+        "open": "50.52",
+        "high": "50.83",
+        "low": "46.98",
+        "prev_close": "54.62"
+      }
+    },
+    {
+      "name": "GE 버노바",
+      "ticker": "GEV",
+      "price": "785.17",
+      "currency": "USD",
+      "delta": "−56.22",
+      "percent": "−6.68",
+      "direction": "down",
+      "source": "yf_gev",
+      "additional_sources": [
+        "massive_run"
+      ],
+      "venue": "NYSE",
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 2026-12-07 09:01 EST(23:01 KST) 장전 737.00USD(−48.17, −6.13%) · Yahoo 1분봉 마지막 체결, 별도 장전 구간·체결 규모 미확인, 12/4 정규장 종가 대비",
+      "reason": "JP모건이 비중확대→중립으로 낮추고 목표가를 1,000→950USD로 내렸다(CNBC: AI 설비투자 정점 예상). 12/4 레드번 하향(목표가 590USD)에 이은 두 번째 하향이다.",
+      "watch": "AI 전력 설비주의 연이은 하향이 다른 전력·설비주로 번지는지, 12/4 저가 772.74USD 아래에서 머무는지 본다.",
+      "reason_sources": [
+        "cnbc_movers",
+        "cnbc_live"
+      ],
+      "range": {
+        "open": "802.98",
+        "high": "809.28",
+        "low": "772.74",
+        "prev_close": "841.39"
+      }
+    },
+    {
+      "name": "일라이 릴리",
+      "ticker": "LLY",
+      "price": "1424.07",
+      "currency": "USD",
+      "delta": "+33.12",
+      "percent": "+2.38",
+      "direction": "up",
+      "source": "yf_lly",
+      "additional_sources": [
+        "massive_run"
+      ],
+      "venue": "NYSE",
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 2026-12-07 09:01 EST(23:01 KST) 장전 1,441.97USD(+17.90, +1.26%) · Yahoo 1분봉 마지막 체결, 별도 장전 구간·체결 규모 미확인, 12/4 정규장 종가 대비",
+      "reason": "차세대 비만약 레타트루타이드가 3상 TRIUMPH-5에서 젭바운드보다 큰 체중 감소(80주 25.7% 대 20.3%, 효능 추정치)를 보였다고 발표했다. 부작용 중단은 7.9% 대 3.9%로 더 많았다. FDA 신청은 2027년 1분기 목표.",
+      "watch": "부작용(감각 이상 9.1% 대 2.6%) 해석과 함께 장전 상승이 정규장에서 유지되는지 본다.",
+      "reason_sources": [
+        "lilly_pr",
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "1,416.07",
+        "high": "1,436.99",
+        "low": "1,397.00",
+        "prev_close": "1,390.95"
+      }
+    },
+    {
+      "name": "모덱서스 솔루션스",
+      "ticker": "MOD",
+      "price": "142.59",
+      "currency": "USD",
+      "delta": "−5.42",
+      "percent": "−3.66",
+      "direction": "down",
+      "source": "yf_mod",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "session": "2026-12-04 정규장 종가(16:00 EST = 12/5 06:00 KST) · 12/3 종가 기준 · 2026-12-07 09:00 EST(23:00 KST) 장전 209.00USD(+66.41, +46.57%) · Yahoo 1분봉 마지막 체결, 별도 장전 구간·체결 규모 미확인, 12/4 정규장 종가 대비",
+      "reason": "블룸버그가 삼성이 약 150억USD에 회사 인수를 앞두고 있으며 이르면 다음 주 발표될 수 있다고 보도했다(CNBC 인용). 회사·삼성의 공식 확인은 이번 실행에서 보지 못했다.",
+      "watch": "회사·삼성의 공식 발표가 나오는지, 장전 급등이 정규장에서 유지되는지 본다.",
+      "reason_sources": [
+        "cnbc_movers"
+      ],
+      "range": {
+        "open": "143.37",
+        "high": "145.00",
+        "low": "137.38",
+        "prev_close": "148.01"
+      }
+    }
+  ],
+  "fx": {
+    "label": "미국 10년물 국채수익률",
+    "value": "5.012",
+    "unit": "%",
+    "delta": "−1.0bp",
+    "direction": "down",
+    "source": "yf_tnx",
+    "additional_sources": [
+      "yf_cmd",
+      "cnbc_live"
+    ],
+    "as_of": "2026-12-07T22:46:00+09:00",
+    "session": "2026-12-07 08:46 EST(22:46 KST) Yahoo ^TNX 값 · 12/4 일봉 5.022% 대비 · 확정값 아님. CNBC 표기 10년물 5.0238%·2년물 4.8044%(시각 미표기). 참고(Yahoo 08:51 EST, 12/4 일봉 대비): 달러지수 104.619(−0.281, −0.27%), WTI 원유 선물 83.36USD/배럴(+0.21, +0.25%), 금 선물 3,793.7USD/온스(+10.4, +0.27%), 원/달러 1,312.77원(09:00 EST). CNBC는 WTI 84.37USD(+1.77%)·브렌트 93.03USD(+1.67%)로 표기해 Yahoo 값과 시각·월물 차이가 있다. 비트코인 약 46,251USD(CNBC, 토요일 저점 약 40,900USD)."
+  },
+  "next_checks": [
+    {
+      "label": "2026-12-07 23:30 KST",
+      "title": "정규장 개장(09:30 EST)",
+      "detail": "나스닥100 선물 −1.24%가 개장 뒤 커지는지, 테슬라 −9%대·엔비디아 −5%대 장전 낙폭이 줄어드는지 본다."
+    },
+    {
+      "label": "2026-12-08 06:00 KST",
+      "title": "정규장 마감(16:00 EST)",
+      "detail": "12/4 −6.40%였던 필라델피아 반도체지수가 추가로 밀리는지, 다우가 상대적으로 버티는지 본다."
+    },
+    {
+      "label": "2026-12-08 09:00 KST",
+      "title": "한국장 개장(화)",
+      "detail": "12/7 코스피 −0.34%(5,223.94) 뒤 미국 반도체·마이크론 하향이 한국 메모리주에 반영되는지 본다."
+    },
+    {
+      "label": "2026-12-09 (현지)",
+      "title": "엔비디아 10-Q 제출 기한·FOMC 결정",
+      "detail": "엔비디아가 연장 기한 안에 10-Q를 내는지, FOMC(12/8~9)가 인상하는지 본다. 두 발표 시각은 이번 실행에서 미확인."
+    },
+    {
+      "label": "2026-12-10 22:30 KST",
+      "title": "11월 소비자물가(08:30 EST)",
+      "detail": "인상 뒤 물가가 추가 긴축 기대를 키우는지 본다."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://www.nyse.com/markets/hours-calendars",
+    "market_date": "2026-12-07",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-07T22:59:50+09:00",
+    "note": "NYSE 공식 페이지를 이번 실행에서 WebFetch로 직접 열어 2026 휴장 목록(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)과 조기 폐장 목록(11/27·12/24 13:00 ET)에 12/7(월)이 없음을 확인했다. 정규 거래일: 09:30~16:00 EST = 2026-12-07 23:30 ~ 12-08 06:00 KST. 11/1 서머타임 종료 뒤 EST(UTC−5). 직전 거래일 12/4(금)."
+  },
+  "calculation_notes": "Yahoo 차트 API(2026-12-07 22:59~23:02 KST 조회) 일봉의 12/4·12/3 정규장 종가와 12/7 장전 1분봉으로 계산: S&P 500 7,297.07−7,405.98=−108.91(−1.47%); 나스닥 종합 24,186.78−24,773.02=−586.24(−2.37%); 다우 50,760.79−51,156.87=−396.08(−0.77%); 러셀 2000 2,772.91−2,778.70=−5.79(−0.21%); 필라델피아 반도체 9,362.48−10,002.29=−639.81(−6.40%); VIX 21.67−18.46=+3.21(+17.39%); S&P500 선물 7,268.00−7,305.00=−37.00(−0.51%); 나스닥100 선물 26,602.50−26,937.75=−335.25(−1.24%); 다우 선물 50,794−50,809=−15(−0.03%); 러셀2000 선물 2,764.0−2,773.5=−9.5(−0.34%); 10년물 5.012−5.022=−1.0bp; 달러지수 104.619−104.900=−0.281(−0.27%); WTI 83.36−83.15=+0.21(+0.25%); 금 3,793.7−3,783.3=+10.4(+0.27%). 종목 정규장: TSLA 410.65−424.76=−14.11(−3.32%); NVDA 138.81−150.57=−11.76(−7.81%); MU 727.08−761.10=−34.02(−4.47%); CRWV 47.94−54.62=−6.68(−12.23%); GEV 785.17−841.39=−56.22(−6.68%); LLY 1,424.07−1,390.95=+33.12(+2.38%); MOD 142.59−148.01=−5.42(−3.66%). 장전(12/4 종가 대비): TSLA 371.02(−39.63, −9.65%); NVDA 131.16(−7.65, −5.51%); MU 685.00(−42.08, −5.79%); CRWV 46.94(−1.00, −2.09%); GEV 737.00(−48.17, −6.13%); LLY 1,441.97(+17.90, +1.26%); MOD 209.00(+66.41, +46.57%); AMD 424.98(451.14 대비 −26.16, −5.80%); ORCL 94.80(97.52 대비 −2.72, −2.79%). 등락률은 소수 둘째 자리 반올림.",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE · 거래시간·휴장일",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "note": "이번 실행(2026-12-07 22:59 KST) WebFetch로 원문 열람. 2026 휴장(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)·조기 폐장(11/27, 12/24 13:00 ET) 목록에 12/7(월) 없음."
+    },
+    {
+      "id": "cnbc_live",
+      "label": "CNBC · 12/7 증시 라이브",
+      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+      "note": "이번 실행(2026-12-07 23:00 KST 무렵) 열람, 08:41 EST 갱신. 나스닥100 선물 −1.2%, S&P500 −0.5%, 다우 −28. 12/4 종가 다우 50,760.79(−396.08), S&P500 7,297.07(−1.47%), 나스닥 24,186.78(−2.37%). 테슬라·SpaceX 협상 종료, 코어위브 −7%, GE 버노바 −5%, 릴리 +2%. 엔비디아 NT 10-Q, 블랜치 법무장관 12/6 발언. FOMC 0.25%p 인상(4.00~4.25%) 반영, 트럼프 대폭 인하 요구. 10년 5.0238%, 2년 4.8044%, 30년 5.3821%. 11월 CPI 목요일. 독일 공장 수주 −3.1%. 브렌트 93.03(+1.67%), WTI 84.37(+1.77%). 닛케이 −0.54%, 코스피 −0.34% 5,223.94. 비트코인 약 46,251USD."
+    },
+    {
+      "id": "cnbc_movers",
+      "label": "CNBC · 12/7 장전 주요 종목",
+      "url": "https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html",
+      "note": "이번 실행(2026-12-07 23:00 KST 무렵) 열람, 08:57 EST 갱신. 테슬라 거의 −9%, SpaceX 거의 +4%, 코어위브 거의 −7%, 로블록스 +6%(BofA 상향 80USD), GE 버노바 −5%(JP모건 중립, 950USD), 릴리 약 +2%, 도어대시 +1% 넘게, 스트래티지 약 +2%, 마이크론 약 −5%(번스타인 시장수익률, 760USD), 모덱서스 +53% 넘게(블룸버그 삼성 150억USD), 브라이트하우스 −13% 넘게, 베스타스 −15% 넘게."
+    },
+    {
+      "id": "cnbc_tsla",
+      "label": "CNBC · 테슬라·SpaceX 합병 협상 종료",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "note": "이번 실행 열람. 2026-12-07 06:59 EST 게재. 테슬라 SEC 공시: 특별위원회들이 가치 평가 등 조건 합의 실패. SpaceX 공시: '가격' 불합의, 독자 전략 집중. 테슬라 장전 −8.7%(요점)/−8.8%(본문). SpaceX 07:20 EST +1.5%, 08:45 EST +0.45%."
+    },
+    {
+      "id": "sa_nvda",
+      "label": "Stock Analysis · 엔비디아 10-Q 지연",
+      "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses",
+      "note": "이번 실행 열람. 2026-12-04 17:48 EST 기사. NT 10-Q, 중대한 취약점, 12/3 신뢰 철회 결론, 12/9까지 제출 계획, 11/8 시작 이사회 조사, 12/4 −7.8%·시간외 −2.7%(17:44 EST). SEC 원문은 이번 실행에서 직접 열지 않음."
+    },
+    {
+      "id": "inv_crwv",
+      "label": "Investing.com · 코어위브 혼합 선반 등록",
+      "url": "https://www.investing.com/news/stock-market-news/coreweave-stock-drops-after-mixed-shelf-offering-filing-93CH-5070944",
+      "note": "이번 실행 열람. 2026-12-07 08:15(시간대 미표기) 게재. 자동 혼합 증권 선반 등록(보통주·우선주·채권·워런트·청약권 등), 규모 미정·추후 투자설명서 보충, 자체 매각 대금은 일반 목적(채무 상환·설비투자 등), 기존 주주 매각분 대금은 회사 미수령. 장전 10% 넘게 하락 표기."
+    },
+    {
+      "id": "lilly_pr",
+      "label": "일라이 릴리 · TRIUMPH-5 보도자료",
+      "url": "https://www.biospace.com/press-releases/lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-zepbound-tirzepatide-in-head-to-head-phase-3-trial",
+      "note": "이번 실행 열람(BioSpace 게재 PR Newswire 원문, 2026-12-07 인디애나폴리스, 시각 미표기). 릴리 IR 원문(investor.lilly.com)은 403으로 열지 못함. 863명, 80주, 25.7% 대 20.3% 등, 중단 7.9% 대 3.9%, 감각 이상 9.1% 대 2.6%, BLA 2027년 1분기."
+    },
+    {
+      "id": "fed_cal",
+      "label": "연준 · FOMC 일정",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "note": "이번 실행 열람. 2026년 12월 8~9일 회의(경제전망 포함 표시). 발표 시각은 페이지에서 확인하지 못함."
+    },
+    {
+      "id": "bls_cpi",
+      "label": "BLS · CPI 발표 일정",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "note": "이번 실행 열람. 2026년 11월 CPI 발표 2026-12-10 08:30(ET)."
+    },
+    {
+      "id": "yf_fut",
+      "label": "Yahoo Finance · 주가지수 선물",
+      "url": "https://finance.yahoo.com/quote/ES%3DF/",
+      "note": "이번 실행(2026-12-07 22:59~23:02 KST) Yahoo 차트 API 일봉·1분봉(includePrePost) 조회. ES=F 7,268.00, NQ=F 26,602.50, YM=F 50,794, RTY=F 2,764.0(08:51 EST 1분봉, 약 10분 지연 가능); 12/4 일봉 7,305.00·26,937.75·50,809·2,773.5 대비."
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P 500",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "note": "이번 실행(2026-12-07 22:59~23:02 KST) Yahoo 차트 API 일봉·1분봉(includePrePost) 조회. 12/4 7,297.07, 12/3 7,405.98."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥 종합",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "note": "이번 실행(2026-12-07 22:59~23:02 KST) Yahoo 차트 API 일봉·1분봉(includePrePost) 조회. 12/4 24,186.78, 12/3 24,773.02."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/%5EDJI/",
+      "note": "이번 실행(2026-12-07 22:59~23:02 KST) Yahoo 차트 API 일봉·1분봉(includePrePost) 조회. 12/4 50,760.79, 12/3 51,156.87."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀 2000",
+      "url": "https://finance.yahoo.com/quote/%5ERUT/",
+      "note": "이번 실행(2026-12-07 22:59~23:02 KST) Yahoo 차트 API 일봉·1분봉(includePrePost) 조회. 12/4 2,772.91(일봉 2,772.9099), 12/3 2,778.70."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/%5ESOX/",
+      "note": "이번 실행(2026-12-07 22:59~23:02 KST) Yahoo 차트 API 일봉·1분봉(includePrePost) 조회. 12/4 9,362.48, 12/3 10,002.29."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/%5EVIX/",
+      "note": "이번 실행(2026-12-07 22:59~23:02 KST) Yahoo 차트 API 일봉·1분봉(includePrePost) 조회. 12/4 21.67, 12/3 18.46, 12/7 08:45 EST 22.87."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미국 10년물",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/",
+      "note": "이번 실행(2026-12-07 22:59~23:02 KST) Yahoo 차트 API 일봉·1분봉(includePrePost) 조회. 12/7 08:46 EST 5.012, 12/4 일봉 5.022."
+    },
+    {
+      "id": "yf_cmd",
+      "label": "Yahoo Finance · 달러·원유·금",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "note": "이번 실행(2026-12-07 22:59~23:02 KST) Yahoo 차트 API 일봉·1분봉(includePrePost) 조회. DX-Y.NYB 104.619(12/4 104.900), CL=F 83.36(12/4 83.15), GC=F 3,793.7(12/4 3,783.3), KRW=X 1,312.77(09:00 EST)."
+    },
+    {
+      "id": "yf_tsla",
+      "label": "Yahoo Finance · 테슬라",
+      "url": "https://finance.yahoo.com/quote/TSLA/",
+      "note": "이번 실행(2026-12-07 22:59~23:02 KST) Yahoo 차트 API 일봉·1분봉(includePrePost) 조회. 12/4 410.65, 12/3 424.76, 12/7 09:01 EST 371.02."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "이번 실행(2026-12-07 22:59~23:02 KST) Yahoo 차트 API 일봉·1분봉(includePrePost) 조회. 12/4 138.81, 12/3 150.57, 12/7 09:01 EST 131.16."
+    },
+    {
+      "id": "yf_mu",
+      "label": "Yahoo Finance · 마이크론",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "note": "이번 실행(2026-12-07 22:59~23:02 KST) Yahoo 차트 API 일봉·1분봉(includePrePost) 조회. 12/4 727.08, 12/3 761.10, 12/7 09:01 EST 685.00."
+    },
+    {
+      "id": "yf_crwv",
+      "label": "Yahoo Finance · 코어위브",
+      "url": "https://finance.yahoo.com/quote/CRWV/",
+      "note": "이번 실행(2026-12-07 22:59~23:02 KST) Yahoo 차트 API 일봉·1분봉(includePrePost) 조회. 12/4 47.94, 12/3 54.62, 12/7 09:01 EST 46.94(09:00 EST 46.85)."
+    },
+    {
+      "id": "yf_gev",
+      "label": "Yahoo Finance · GE 버노바",
+      "url": "https://finance.yahoo.com/quote/GEV/",
+      "note": "이번 실행(2026-12-07 22:59~23:02 KST) Yahoo 차트 API 일봉·1분봉(includePrePost) 조회. 12/4 785.17, 12/3 841.39, 12/7 09:01 EST 737.00."
+    },
+    {
+      "id": "yf_lly",
+      "label": "Yahoo Finance · 일라이 릴리",
+      "url": "https://finance.yahoo.com/quote/LLY/",
+      "note": "이번 실행(2026-12-07 22:59~23:02 KST) Yahoo 차트 API 일봉·1분봉(includePrePost) 조회. 12/4 1,424.07, 12/3 1,390.95, 12/7 09:01 EST 1,441.97."
+    },
+    {
+      "id": "yf_mod",
+      "label": "Yahoo Finance · 모덱서스 솔루션스",
+      "url": "https://finance.yahoo.com/quote/MOD/",
+      "note": "이번 실행(2026-12-07 22:59~23:02 KST) Yahoo 차트 API 일봉·1분봉(includePrePost) 조회. 12/4 142.59, 12/3 148.01, 12/7 09:00 EST 209.00."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석 요청(GitHub Actions)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/47836741309",
+      "note": "요청 커밋 c2010633f45e8f7c3a4f5f7d20c66219da173af9의 Collect US briefing inputs 실행 47836741309 성공. artifact us-analysis-47836741309 지문 일치. requested_end_date 2026-12-04, data_date 2026-12-04, queried_at 2026-12-07T23:08:39+09:00, 39개 요청. 제공업체 Massive; SPY/QQQ/DIA/IWM ETF·업종 ETF 12개·관찰 종목 7개(NVDA·CRWV·TSLA·GEV·LLY·ORCL·AMD) 65거래일 분할 보정 일봉과 별도 정규장 종가. 정규장 종가·전일 종가는 Yahoo 값과 일치. 사용자 표시 지시에 따라 화면 출처 목록에서 생략(show_public=false), 공개 게시 제한 해소 아님.",
+      "show_public": false
+    }
+  ],
+  "reading": {
+    "headline": "테슬라 합병 무산·엔비디아 공시에 기술주 약세 출발",
+    "summary_points": [
+      "테슬라, SpaceX 합병 협상 종료에 장전 −9.7%.",
+      "엔비디아 10-Q 지연 여파로 장전 −5.5%.",
+      "나스닥 선물 −1.2%, 다우 선물은 거의 보합."
+    ],
+    "notices": [
+      "장전 가격은 Yahoo 1분봉 마지막 체결(09:00~09:01 EST)로 거래가 얇고 개장 뒤 바뀔 수 있다. 선물은 08:51 EST 값(약 10분 지연 가능)이며 CNBC 표기(08:41 EST 나스닥100 −1.2%)와 시각이 다르다. 코어위브는 CNBC 08:06 EST 무렵 −7%, Yahoo 09:01 EST −2.09%로 차이가 크다.",
+      "엔비디아 공시 내용은 Stock Analysis 기사로 확인했고 SEC 원문은 직접 열지 않았다. 모덱서스 인수는 블룸버그 보도(CNBC 인용)로 공식 확인 전이다. ETF는 지수 대용치이며 업종 배경은 12/4 일별 자료(분할 보정 가격수익률)다."
+    ],
+    "issues": [
+      {
+        "title": "테슬라·SpaceX 합병 무산",
+        "preview": "가치 평가 합의 실패, 테슬라 장전 −9.7%.",
+        "points": [
+          "양사 특별위원회가 가격 등 조건에 합의 못 해.",
+          "테슬라 특별위원회 해산, SpaceX는 독자 전략."
+        ],
+        "meaning": "합병 기대가 주가를 받치던 부분이 한꺼번에 빠지는 모습이다."
+      },
+      {
+        "title": "엔비디아 10-Q 지연",
+        "preview": "내부통제 중대한 취약점, 장전 −5.5%.",
+        "points": [
+          "12/9까지 10-Q 제출 계획, 기존 재무제표 오류는 없다고 밝혀.",
+          "법무장관: 범죄 증거 없음, 수출 조사는 계속."
+        ],
+        "meaning": "AI 대장주에 실적이 아닌 '공시 신뢰' 문제가 더해졌다."
+      },
+      {
+        "title": "AI 인프라 하향·증자 부담",
+        "preview": "마이크론·GE 버노바 하향, 코어위브 선반 등록.",
+        "points": [
+          "마이크론 목표가 1,300→760USD(번스타인).",
+          "GE 버노바 중립·950USD(JP모건), 코어위브 증권 발행 길 열어."
+        ],
+        "meaning": "AI 투자 정점 논리가 칩에서 전력 설비까지 넓어지고 있다."
+      },
+      {
+        "title": "이번 주 FOMC·CPI",
+        "preview": "12/9 인상 반영, 12/10 물가 발표.",
+        "points": [
+          "0.25%p 인상(4.00~4.25%) 가능성 압도적 반영(CNBC).",
+          "트럼프 대통령은 대폭 인하 요구, 10년물 5.012%."
+        ],
+        "meaning": "금리 쪽 완충이 작아 성장주 낙폭을 받쳐 주기 어렵다."
+      },
+      {
+        "title": "릴리 비만약, 젭바운드 넘어",
+        "preview": "80주 25.7% 대 20.3%, 장전 +1.3%.",
+        "points": [
+          "3상 TRIUMPH-5, FDA 신청 2027년 1분기 목표.",
+          "부작용 중단 7.9% 대 3.9%로 더 많아."
+        ],
+        "meaning": "기술주 약세 속 실적·임상 재료가 있는 헬스케어는 따로 움직인다."
+      },
+      {
+        "title": "인수·상향 개별 재료",
+        "preview": "모덱서스 +47%(삼성 인수 보도), 로블록스 +6%.",
+        "points": [
+          "블룸버그: 삼성 약 150억USD 인수 임박(공식 확인 전).",
+          "브라이트하우스 합병 종료·매각 추진에 −13%."
+        ],
+        "meaning": "지수와 별개로 종목별 재료 차이가 크게 벌어진 장이다."
+      },
+      {
+        "title": "배경: 테슬라는 앞서 +19%",
+        "preview": "12/4까지 20거래일 테슬라 +19.5%, 엔비디아 −23.6%.",
+        "points": [
+          "12/4 하락 종목이 상승의 약 1.6배(전체 증권).",
+          "SPY·QQQ는 20·60일선 아래 하락 추세 조건."
+        ],
+        "meaning": "테슬라는 합병 기대가 쌓인 상태에서 무산 소식을 맞았다."
+      }
+    ],
+    "interpretation_points": [
+      "개장 뒤 테슬라·엔비디아 장전 낙폭이 줄어드는지 본다.",
+      "반도체가 12/4 −6.40%에 이어 또 밀리는지 본다.",
+      "다우·소형주 선물 보합이 정규장에서도 유지되는지 본다."
+    ],
+    "stocks": {
+      "TSLA": {
+        "reason": "SpaceX 합병 협상 종료, 장전 −9.65%.",
+        "watch": "12/4 저가 408.35USD와의 거리."
+      },
+      "NVDA": {
+        "reason": "10-Q 지연·내부통제 취약점, 장전 −5.51%.",
+        "watch": "12/9 10-Q 제출 여부."
+      },
+      "MU": {
+        "reason": "번스타인 하향·목표가 −42%, 장전 −5.79%.",
+        "watch": "메모리 하향 논리 확산 여부."
+      },
+      "CRWV": {
+        "reason": "금액 미공개 혼합 증권 선반 등록.",
+        "watch": "실제 발행 가격 공시 여부."
+      },
+      "GEV": {
+        "reason": "JP모건 하향, 이틀 연속 하향, 장전 −6.13%.",
+        "watch": "전력 설비주로 번지는지."
+      },
+      "LLY": {
+        "reason": "차세대 비만약 3상 우위, 장전 +1.26%.",
+        "watch": "부작용 해석과 상승 유지."
+      },
+      "MOD": {
+        "reason": "삼성 인수 임박 보도, 장전 +46.57%.",
+        "watch": "공식 발표 여부."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "정규장 개장",
+        "detail": "나스닥 선물 −1.2%가 커지는지 줄어드는지."
+      },
+      {
+        "title": "정규장 마감",
+        "detail": "반도체가 12/4에 이어 또 밀리는지."
+      },
+      {
+        "title": "한국장 개장(화)",
+        "detail": "마이크론 하향이 메모리주에 반영되는지."
+      },
+      {
+        "title": "엔비디아 10-Q·FOMC",
+        "detail": "12/9 공시 제출과 금리 결정."
+      },
+      {
+        "title": "11월 CPI",
+        "detail": "인상 뒤 물가가 긴축 기대를 키우는지."
+      }
+    ],
+    "key_figure": {
+      "value": "−9.65%",
+      "label": "테슬라 장전",
+      "note": "Yahoo 09:01 EST 1분봉, 정규장 아님",
+      "detail": "SpaceX 합병 협상 종료 공시 뒤 · 12/4 종가 410.65USD 대비",
+      "direction": "down"
+    },
+    "view": {
+      "headline": "AI 대장주의 공시 문제에 테슬라 합병 무산까지 겹쳤어요. 오늘은 낙폭이 기술주 안에 머무는지가 관건이에요.",
+      "mood": {
+        "level": "fear",
+        "note": "12/4 마감의 '불안'이 이어져요. 주말 사이 엔비디아 공시 지연과 테슬라 합병 무산이 더해졌지만, 다우·소형주 선물이 보합이라 시장 전체가 무너지는 분위기는 아니에요."
+      },
+      "drivers": [
+        {
+          "title": "합병 기대가 사라졌다.",
+          "text": "테슬라와 SpaceX가 가치 평가에 합의하지 못하고 협상을 끝냈다고 공시했어요. 테슬라는 12/4까지 20거래일 +19.5% 올라 있었던 만큼, 합병 기대가 주가에 들어 있던 부분이 한꺼번에 빠지는 것으로 보여요(사전 상승은 선반영의 대용일 뿐 증명은 아니에요).",
+          "sources": [
+            "cnbc_tsla",
+            "cnbc_movers",
+            "massive_run"
+          ]
+        },
+        {
+          "title": "숫자가 아니라 신뢰의 문제.",
+          "text": "엔비디아는 이미 낸 재무제표엔 오류가 없다고 했지만, 내부통제 평가를 믿지 말라고 하고 10-Q를 미뤘어요. 투자자는 실적보다 '언제 정리되느냐'를 모르는 불확실성을 더 싫어하기 쉬워요.",
+          "sources": [
+            "sa_nvda",
+            "cnbc_live"
+          ]
+        },
+        {
+          "title": "하향이 줄줄이 나온다.",
+          "text": "마이크론(번스타인)과 GE 버노바(JP모건)가 '정점' 논리로 하향됐고, 코어위브는 증권 발행 길을 열었어요. 지난주 OpenAI 보도 뒤 AI 투자 사슬 전반을 다시 따져 보는 분위기로 받아들여지기 쉬워요.",
+          "sources": [
+            "cnbc_movers",
+            "inv_crwv"
+          ]
+        },
+        {
+          "title": "금리 쪽 완충이 없다.",
+          "text": "이번 주 FOMC(12/8~9)에서 0.25%p 인상이 압도적으로 반영돼 있고 12/10에는 11월 CPI가 나와요. 성장주가 밀릴 때 금리 인하 기대가 받쳐 주는 그림이 이번엔 어려워 보여요.",
+          "sources": [
+            "cnbc_live",
+            "fed_cal",
+            "bls_cpi"
+          ]
+        }
+      ],
+      "history": [],
+      "paths": {
+        "good": "개장(23:30 KST) 뒤 엔비디아가 장전 130USD대에서 12/4 저가 136.51USD 쪽으로 낙폭을 줄이고, 필라델피아 반도체지수가 12/4 저가(9,278.78)를 지키며 마감하면 매도가 한숨 돌리는 장면으로 볼 수 있어요. 엔비디아가 12/9 기한 안에 10-Q를 내면 공시 불확실성 하나가 줄어요.",
+        "caution": "장 초반 반등이 있어도 오후에 반도체·AI 인프라주가 저점을 다시 낮추면 매도가 FOMC까지 이어질 수 있어요. 종가 방향과 별개로 테슬라처럼 큰 갭 하락 종목은 개장 직후 흔들림이 클 수 있어요. 12/9 FOMC 인상과 12/10 CPI가 예상보다 매파적이면 금리 부담이 더해져요."
+      },
+      "estimated_at": "2026-12-07T23:12:00+09:00",
+      "input_cutoff": "2026-12-07T23:12:00+09:00",
+      "added_later": false
+    },
+    "source_labels": {
+      "nyse": "NYSE · 거래시간·휴장일",
+      "cnbc_live": "CNBC · 12/7 증시 라이브",
+      "cnbc_movers": "CNBC · 12/7 장전 주요 종목",
+      "cnbc_tsla": "CNBC · 테슬라·SpaceX 합병 협상 종료",
+      "sa_nvda": "Stock Analysis · 엔비디아 10-Q 지연",
+      "inv_crwv": "Investing.com · 코어위브 혼합 선반 등록",
+      "lilly_pr": "일라이 릴리 · TRIUMPH-5 보도자료",
+      "fed_cal": "연준 · FOMC 일정",
+      "bls_cpi": "BLS · CPI 발표 일정",
+      "yf_fut": "Yahoo Finance · 주가지수 선물",
+      "yf_gspc": "Yahoo Finance · S&P 500",
+      "yf_ixic": "Yahoo Finance · 나스닥 종합",
+      "yf_dji": "Yahoo Finance · 다우",
+      "yf_rut": "Yahoo Finance · 러셀 2000",
+      "yf_sox": "Yahoo Finance · 필라델피아 반도체",
+      "yf_vix": "Yahoo Finance · VIX",
+      "yf_tnx": "Yahoo Finance · 미국 10년물",
+      "yf_cmd": "Yahoo Finance · 달러·원유·금",
+      "yf_tsla": "Yahoo Finance · 테슬라",
+      "yf_nvda": "Yahoo Finance · 엔비디아",
+      "yf_mu": "Yahoo Finance · 마이크론",
+      "yf_crwv": "Yahoo Finance · 코어위브",
+      "yf_gev": "Yahoo Finance · GE 버노바",
+      "yf_lly": "Yahoo Finance · 일라이 릴리",
+      "yf_mod": "Yahoo Finance · 모덱서스 솔루션스"
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-12-07T08:59:00-05:00",
+      "kst": "2026-12-07T22:59:00+09:00",
+      "utc": "2026-12-07T13:59:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-12-07T08:59:27-05:00",
+      "kst": "2026-12-07T22:59:27+09:00",
+      "utc": "2026-12-07T13:59:27Z"
+    },
+    "start_offset_seconds": 27,
+    "delay_seconds": 27,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, gh api(REST), WebSearch·WebFetch(NYSE·연준·BLS·CNBC·Stock Analysis·BioSpace·Investing.com 열람 성공, Axios·릴리 IR 403), Yahoo Finance 차트 API. 체크아웃 /home/user/cost, main을 origin/main으로 fast-forward. Actions 산출물은 gh api(REST) artifact zip으로 받아 digest 대조.",
+    "model_setting": "not_verified",
+    "request_commit": "c2010633f45e8f7c3a4f5f7d20c66219da173af9",
+    "analysis_run_id": 47836741309,
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-pre-2026-12-07.json",
+    "analysis_status": "artifact_downloaded_digest_matched",
+    "analysis_artifact": "us-analysis-47836741309",
+    "analysis_digest_match": true,
+    "analysis_data_date": "2026-12-04"
+  }
+}

@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-close-2026-12-07",
+  "latest_id": "us-pre-2026-12-07",
   "reports": [
+    {
+      "id": "us-pre-2026-12-07",
+      "is_test": false,
+      "market": "US",
+      "session": "pre",
+      "market_date": "2026-12-07",
+      "title": "12월 7일 미국장 시작 전 브리핑",
+      "summary": "테슬라·SpaceX 합병 무산에 테슬라 장전 −9.7%… 엔비디아 −5.5%, 나스닥 선물 −1.2%",
+      "as_of": "2026-12-05T06:00:00+09:00",
+      "queried_at": "2026-12-07T23:12:00+09:00",
+      "path": "reports/us-pre-2026-12-07/"
+    },
     {
       "id": "kr-close-2026-12-07",
       "is_test": false,
