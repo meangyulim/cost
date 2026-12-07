@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-close-2026-12-07",
+  "latest_id": "kr-pre-2026-12-08",
   "reports": [
+    {
+      "id": "kr-pre-2026-12-08",
+      "is_test": false,
+      "market": "KR",
+      "session": "pre",
+      "market_date": "2026-12-08",
+      "title": "12월 8일 한국장 시작 전 브리핑",
+      "summary": "번스타인 '메모리 정점' 경고에 美 반도체 −3.96%·야간선물 −1.63%… 반도체 약세 출발 시험",
+      "as_of": "2026-12-07T15:30:00+09:00",
+      "queried_at": "2026-12-08T08:24:12+09:00",
+      "path": "reports/kr-pre-2026-12-08/"
+    },
     {
       "id": "us-close-2026-12-07",
       "is_test": false,
