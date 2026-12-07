@@ -1,0 +1,14 @@
+{
+  "report_id": "us-pre-2026-12-07",
+  "status": "queued",
+  "queued_at_kst": "2026-12-07T23:11:29+09:00",
+  "queued_at_utc": "2026-12-07T14:11:29Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-07/",
+  "deployment_commit": "dd6c662515d886887f5cf862ae90b4e57fcbbcd0",
+  "deployment_run_id": 47838741573,
+  "deployment_conclusion": "success",
+  "kakao_summary": "테슬라·SpaceX 합병 협상 종료에 테슬라 장전 −9.7%. 10-Q 지연 엔비디아 −5.5%, 마이크론 하향 −5.8%. 나스닥 선물 −1.2%, 이번 주 FOMC(12/9)·CPI(12/10).",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
