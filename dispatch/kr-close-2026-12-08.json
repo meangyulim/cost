@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-close-2026-12-08",
+  "status": "queued",
+  "queued_at_kst": "2026-12-08T15:54:15+09:00",
+  "queued_at_utc": "2026-12-08T06:54:15Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-08/",
+  "deployment_commit": "a788d786be1e5549eff5a6c17fd38135778091d1",
+  "deployment_run_id": 48005949648,
+  "deployment_conclusion": "success",
+  "kakao_summary": "코스피 −2.11% 출발 뒤 +2.00% 5,328.41 고가 마감. LG엔솔 재가동 +7.95%·현대제철 +12.26% 순환매, 하이닉스 +2.92%. 외국인 1조65억 순매도(잠정). 10일 FOMC·CPI 대기.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
