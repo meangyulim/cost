@@ -1,0 +1,942 @@
+{
+  "id": "us-close-2026-12-08",
+  "title": "12월 8일 미국장 마감 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-12-08 09:30~16:00 EST 정규장(2026-12-08 23:30 ~ 12-09 06:00 KST)",
+  "market_date": "2026-12-08",
+  "session": "close",
+  "as_of": "2026-12-09T06:00:00+09:00",
+  "queried_at": "2026-12-09T06:20:00+09:00",
+  "is_test": false,
+  "summary": "마이크로소프트 +3.99% 등 소프트웨어 반등… 나스닥 +0.84%, 반도체는 반등 못 하고 −0.65%",
+  "summary_detail": "12/8 정규장 S&P500 7,257.08(+0.48%), 나스닥 24,026.11(+0.84%), 다우 50,738.80(+0.63%), 러셀2000 2,716.49(−0.32%), 필라델피아 반도체 8,933.82(−0.65%), VIX 21.73(−6.58%). 마이크로소프트 +3.99%·사이버보안주가 반등을 이끌었고 엔비디아(−0.77%)·마이크론(−1.91%)은 장 초반 반등을 지키지 못했다. 장 마감 뒤 시놉시스는 사상 최대 매출, 룰루레몬은 전망 하향에 시간외 약 −6%. FOMC 결정(12/9)과 엔비디아 10-Q 기한(12/9), CPI(12/10)가 남았다.",
+  "interpretation": "이틀간의 AI 하드웨어 매도 뒤 돈이 소프트웨어·사이버보안으로 옮겨 가며 지수는 반등했다. 반도체는 개장 때 올랐다가 밀려 3일째 하락했고 VIX가 내려온 것과 달리 AI 하드웨어 불안은 풀리지 않았다. 러셀2000과 지역은행은 약해 금리 5% 부담은 그대로다. FOMC 인상은 약 95% 반영돼 있어 결정 자체보다 성명·회견의 다음 경로와 엔비디아 10-Q가 더 큰 변수다. 거래 주체·옵션 자료는 확인하지 않았다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "7,257.08",
+      "unit": "pt",
+      "delta": "+34.54",
+      "percent": "+0.48",
+      "direction": "up",
+      "source": "yf_gspc",
+      "additional_sources": [
+        "cnbc_live",
+        "yahoo_live"
+      ],
+      "as_of": "2026-12-09T06:00:00+09:00",
+      "session": "2026-12-08 정규장 종가(16:00 EST = 12/9 06:00 KST) · 12/7 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "range": {
+        "open": "7,235.29",
+        "high": "7,270.10",
+        "low": "7,204.89",
+        "prev_close": "7,222.54"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "24,026.11",
+      "unit": "pt",
+      "delta": "+200.07",
+      "percent": "+0.84",
+      "direction": "up",
+      "source": "yf_ixic",
+      "additional_sources": [
+        "cnbc_live",
+        "yahoo_live"
+      ],
+      "as_of": "2026-12-09T06:00:00+09:00",
+      "session": "2026-12-08 정규장 종가(16:00 EST = 12/9 06:00 KST) · 12/7 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "range": {
+        "open": "23,899.27",
+        "high": "24,086.85",
+        "low": "23,804.60",
+        "prev_close": "23,826.04"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "50,738.80",
+      "unit": "pt",
+      "delta": "+318.19",
+      "percent": "+0.63",
+      "direction": "up",
+      "source": "yf_dji",
+      "additional_sources": [
+        "cnbc_live",
+        "yahoo_live"
+      ],
+      "as_of": "2026-12-09T06:00:00+09:00",
+      "session": "2026-12-08 정규장 종가(16:00 EST = 12/9 06:00 KST) · 12/7 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "range": {
+        "open": "50,448.94",
+        "high": "50,771.34",
+        "low": "50,262.12",
+        "prev_close": "50,420.61"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,716.49",
+      "unit": "pt",
+      "delta": "−8.77",
+      "percent": "−0.32",
+      "direction": "down",
+      "source": "yf_rut",
+      "additional_sources": [
+        "yahoo_live"
+      ],
+      "as_of": "2026-12-09T06:00:00+09:00",
+      "session": "2026-12-08 정규장 종가(16:00 EST = 12/9 06:00 KST) · 12/7 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "range": {
+        "open": "2,728.99",
+        "high": "2,730.80",
+        "low": "2,702.95",
+        "prev_close": "2,725.26"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "8,933.82",
+      "unit": "pt",
+      "delta": "−58.03",
+      "percent": "−0.65",
+      "direction": "down",
+      "source": "yf_sox",
+      "additional_sources": [],
+      "as_of": "2026-12-09T06:00:00+09:00",
+      "session": "2026-12-08 정규장 종가(16:00 EST = 12/9 06:00 KST) · 12/7 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "range": {
+        "open": "9,081.83",
+        "high": "9,121.32",
+        "low": "8,851.35",
+        "prev_close": "8,991.85"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "21.73",
+      "unit": "pt",
+      "delta": "−1.53",
+      "percent": "−6.58",
+      "direction": "down",
+      "source": "yf_vix",
+      "additional_sources": [
+        "yahoo_live"
+      ],
+      "as_of": "2026-12-09T06:00:00+09:00",
+      "session": "2026-12-08 정규장 종가(16:00 EST = 12/9 06:00 KST) · 12/7 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 전일 종가는 Yahoo 일봉 23.26(직전 회차 기록 23.44에서 Yahoo 수정치)",
+      "range": {
+        "open": "22.39",
+        "high": "23.66",
+        "low": "21.40",
+        "prev_close": "23.26"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "소프트웨어 반등, 다우 3일 하락 끝",
+      "fact": "12/8 정규장 S&P500 7,257.08(+34.54, +0.48%), 나스닥 24,026.11(+200.07, +0.84%), 다우 50,738.80(+318.19, +0.63%)로 다우는 3거래일 하락을 끝냈다(CNBC 16:08 EST). 러셀2000 2,716.49(−0.32%), 필라델피아 반도체 8,933.82(−0.65%), VIX 21.73(−6.58%)(Yahoo 잠정). 마이크로소프트 +3.99%, 크라우드스트라이크 +4.79%, 팰런티어 +3.86%, 팰로앨토 +3.51%, 옥타 +7.06%, 세일포인트 +11.12%(Yahoo 종가). CNBC 장중: 사이버보안 ETF(BUG) +6%, 세일포인트의 연간 조정 영업이익 가이던스 상향(2.45억~2.46억USD)과 웨드부시의 팰로앨토·크라우드스트라이크 최선호 유지가 이유로 꼽혔다.",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "cnbc_movers",
+        "yahoo_live",
+        "yf_gspc",
+        "yf_ixic",
+        "yf_dji",
+        "yf_crwd",
+        "yf_okta"
+      ]
+    },
+    {
+      "title": "반도체는 장 초반 반등 뒤 반납",
+      "fact": "필라델피아 반도체지수는 시가 9,081.83·고가 9,121.32에서 밀려 8,933.82(−0.65%)로 3거래일 연속 하락했다(Yahoo 일봉). 엔비디아 129.86USD(−0.77%), 마이크론 665.15USD(−1.91%), AMD 418.96USD(−2.27%)(Yahoo 종가). Yahoo 라이브: 칩주는 개장 때 대부분 올랐으나 브로드컴·인텔이 초반 상승을 반납했고, 엔비디아·AMD·마이크론 3종목 시가총액이 약 500억USD 줄었다. 스티펠은 마이크론 목표가를 1,500→1,000USD로 낮췄다(매수 유지). CNBC: 엔비디아는 정오 무렵 1주 −16% 넘게, 로빈후드 측은 개인 투자자가 저가 매수 중이라고 했다.",
+      "source": "yahoo_live",
+      "additional_sources": [
+        "cnbc_live",
+        "yf_sox",
+        "yf_nvda",
+        "yf_mu",
+        "yf_amd"
+      ]
+    },
+    {
+      "title": "시놉시스·룰루레몬 장 마감 뒤 실적",
+      "fact": "시놉시스(정규장 419.81USD, +4.98%)는 16:05 EST 4분기 매출 26.12억USD(사상 최대), 비GAAP EPS 4.42USD(GAAP 0.84USD), 수주잔고 약 140억USD, 1분기 매출 가이던스 28.25억~28.75억USD, 2027 회계연도 매출 111억~112억USD·비GAAP EPS 19.04~19.12USD를 발표했다(회사 발표). 속보 매체 stocknow 표기 예상치는 EPS 4.12USD·매출 25.6억USD. 룰루레몬(정규장 96.12USD, −0.79%)은 EPS 1.74USD(관세 환급 0.56USD 포함, 예상 1.00USD), 매출 23억USD(예상 23.1억USD, −9%), 연간 매출 전망 102.6억~103.6억USD(예상 104.6억USD)로 하향, 신발 철수를 밝혔고 시간외 약 −6%였다(Investing.com). 시놉시스 시간외 반응은 확인하지 못했다.",
+      "source": "snps_pr",
+      "additional_sources": [
+        "snps_flash",
+        "inv_lulu",
+        "yf_snps",
+        "yf_lulu"
+      ]
+    },
+    {
+      "title": "SpaceX 반등, 테슬라는 저가 뒤 낙폭 축소",
+      "fact": "SpaceX 135.125USD(+5.40%)로 3거래일 −8.3% 뒤 반등했다(Yahoo 종가, CNBC). 장전에는 Semafor 보도(머스크 CEO 지배권 이견으로 협상 정체, 재개 가능)가 전해졌고(CNBC), 울프는 목표가 210USD를 제시하고 있다(CNBC 라이브). 테슬라는 장중 351.94USD까지 밀린 뒤 364.70USD(−0.93%)로 마감했다. 상승·하락의 단일 원인은 확인하지 못했다.",
+      "source": "cnbc_movers",
+      "additional_sources": [
+        "cnbc_live",
+        "yahoo_live",
+        "yf_spcx",
+        "yf_tsla"
+      ]
+    },
+    {
+      "title": "실적·전망 실망 종목은 크게 밀렸다",
+      "fact": "톨브라더스 136.77USD(−5.44%, 4분기 EPS 4.11USD vs 컨센서스 4.86USD), 토르 인더스트리 68.08USD(−7.17%, 1분기 EPS 0.03USD vs 0.11USD·연간 전망 하회), 코젠트 26.20USD(−31.89%, FDA 심사 기한 연장 예상), AT&T −0.39%(장중 −3% 넘게, 4분기 광랜 순증 약 25만 vs 38.1만), 차터 +11.48%(Yahoo 종가, CNBC). 지역은행 ETF(KRE)는 7거래일 연속 하락했고 씨티는 FT의 규제 동의명령 유지 보도에 −1.63%였다.",
+      "source": "cnbc_movers",
+      "additional_sources": [
+        "cnbc_live",
+        "yf_tol",
+        "yf_cogt",
+        "yf_chtr"
+      ]
+    },
+    {
+      "title": "FOMC 시작, 인상 약 95% 반영",
+      "fact": "FOMC는 12/8~9(연준 일정), 결정은 수요일 오후다(CNBC). 연방기금 선물은 0.25%p 인상(4.00~4.25%)을 약 95% 반영한다(CNBC). 3분기 생산성 +4.9%(예상 4.5%), 단위노동비용 −2%, NFIB 95.2(CNBC), 10월 무역적자 1,203억USD로 19개월 최대(Yahoo 라이브). 미 10년물 5.004%(Yahoo 14:59 EST, 전일과 같음), WTI 1월물 82.22USD(+0.77%), 금 2월물 3,782.7USD(−0.06%), 비트코인 47,481USD(21:18 UTC). 11월 CPI는 12/10 08:30 EST(22:30 KST)(BLS).",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "yahoo_live",
+        "fed_cal",
+        "bls_cpi",
+        "yf_tnx",
+        "yf_cl",
+        "yf_gc",
+        "yf_btc"
+      ]
+    },
+    {
+      "title": "배경 일별 분석은 미확인",
+      "fact": "이번 회차 요청(기준일 2026-12-08, 관찰 MSFT·NVDA·MU·AMD·SNPS·TSLA·LULU)의 미국 일별 분석 수집이 실패해 업종 ETF 상대 수익률·시장 폭 배경 자료를 쓰지 않았다. 지수·종목 값은 Yahoo 일봉으로 따로 확인했다.",
+      "source": "massive_run",
+      "additional_sources": []
+    }
+  ],
+  "stocks": [
+    {
+      "name": "마이크로소프트",
+      "ticker": "MSFT",
+      "price": "476.88",
+      "currency": "USD",
+      "delta": "+18.31",
+      "percent": "+3.99",
+      "direction": "up",
+      "source": "yf_msft",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-09T06:00:00+09:00",
+      "session": "2026-12-08 정규장 종가(16:00 EST = 12/9 06:00 KST) · 12/7 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "소프트웨어주 반등을 이끌며 약 +4% 올랐다(CNBC·Yahoo 라이브). Yahoo 라이브는 하루 시가총액 증가를 약 1,350억USD로 전했다. 회사 고유의 새 실적·공시는 이번 실행에서 확인하지 못했고, 브래드 스미스 사장이 2027년 상반기 초당적 AI 안전법을 제안했다는 소식이 같은 날 나왔다(Yahoo 라이브).",
+      "watch": "소프트웨어 반등이 FOMC 뒤에도 이어지는지, 장중 고가 477.83USD 위로 올라서는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "yahoo_live"
+      ],
+      "range": {
+        "open": "461.89",
+        "high": "477.83",
+        "low": "460.69",
+        "prev_close": "458.57"
+      }
+    },
+    {
+      "name": "시놉시스",
+      "ticker": "SNPS",
+      "price": "419.81",
+      "currency": "USD",
+      "delta": "+19.91",
+      "percent": "+4.98",
+      "direction": "up",
+      "source": "yf_snps",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-09T06:00:00+09:00",
+      "session": "2026-12-08 정규장 종가(16:00 EST = 12/9 06:00 KST) · 12/7 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "정규장에서 +4.98% 오른 뒤 16:05 EST 4분기 실적을 냈다: 매출 26.12억USD(사상 최대), 비GAAP EPS 4.42USD, GAAP EPS 0.84USD, 수주잔고 약 140억USD, 1분기 매출 가이던스 28.25억~28.75억USD(회사 발표). 속보 매체 stocknow는 예상치를 EPS 4.12USD·매출 25.6억USD로 표기했다. 시간외 반응은 이번 실행에서 확인하지 못했다.",
+      "watch": "실적 뒤 12/9 정규장에서 정규장 종가 419.81USD 대비 어떻게 출발하는지 본다. 이미 하루 +4.98% 오른 상태라 선반영 여부가 관건이다.",
+      "reason_sources": [
+        "snps_pr",
+        "snps_flash"
+      ],
+      "range": {
+        "open": "401.38",
+        "high": "420.78",
+        "low": "399.00",
+        "prev_close": "399.90"
+      }
+    },
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "129.86",
+      "currency": "USD",
+      "delta": "−1.01",
+      "percent": "−0.77",
+      "direction": "down",
+      "source": "yf_nvda",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-09T06:00:00+09:00",
+      "session": "2026-12-08 정규장 종가(16:00 EST = 12/9 06:00 KST) · 12/7 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "장전 반등(+0.79%, 직전 회차)을 지키지 못하고 보합선 바로 아래(−0.77%)로 마감해 5거래일 연속 하락했다(Yahoo 라이브: 직전 4일 약 −16%). 10-Q 연장 기한은 12/9(수)다(Stock Analysis).",
+      "watch": "12/9 기한 안에 10-Q가 나오는지, 장중 저가 128.75USD를 지키는지 본다.",
+      "reason_sources": [
+        "yahoo_live",
+        "cnbc_live",
+        "sa_nvda"
+      ],
+      "range": {
+        "open": "130.69",
+        "high": "132.93",
+        "low": "128.75",
+        "prev_close": "130.87"
+      }
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "665.15",
+      "currency": "USD",
+      "delta": "−12.97",
+      "percent": "−1.91",
+      "direction": "down",
+      "source": "yf_mu",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-09T06:00:00+09:00",
+      "session": "2026-12-08 정규장 종가(16:00 EST = 12/9 06:00 KST) · 12/7 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "장 초반 반등(시가 682.30USD)이 밀려 −1.91%로 마감했다. 스티펠은 매수 의견을 유지하면서 목표가를 1,500→1,000USD로 낮췄다(Yahoo 라이브). 엔비디아·AMD·마이크론 3종목 시가총액 약 500억USD가 줄었다(Yahoo 라이브).",
+      "watch": "한국 메모리주 반응과 함께 658.35USD 저가를 본다.",
+      "reason_sources": [
+        "yahoo_live"
+      ],
+      "range": {
+        "open": "682.30",
+        "high": "688.56",
+        "low": "658.35",
+        "prev_close": "678.12"
+      }
+    },
+    {
+      "name": "룰루레몬",
+      "ticker": "LULU",
+      "price": "96.12",
+      "currency": "USD",
+      "delta": "−0.77",
+      "percent": "−0.79",
+      "direction": "down",
+      "source": "yf_lulu",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-09T06:00:00+09:00",
+      "session": "2026-12-08 정규장 종가(16:00 EST = 12/9 06:00 KST) · 12/7 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "장 마감 뒤 3분기 실적: EPS 1.74USD(관세 환급 0.56USD 포함, 예상 1.00USD), 매출 23억USD(예상 23.1억USD, 전년 대비 −9%), 미주 −16%. 연간 매출 전망 102.6억~103.6억USD(예상 104.6억USD)로 낮췄고 신발 사업에서 철수한다. 시간외 약 −6%(Investing.com 16:14 EST 기사).",
+      "watch": "12/9 정규장에서 시간외 약세가 이어지는지, 신임 CEO의 전략 설명을 본다.",
+      "reason_sources": [
+        "inv_lulu"
+      ],
+      "range": {
+        "open": "96.43",
+        "high": "98.54",
+        "low": "95.11",
+        "prev_close": "96.89"
+      }
+    },
+    {
+      "name": "SpaceX",
+      "ticker": "SPCX",
+      "price": "135.125",
+      "currency": "USD",
+      "delta": "+6.93",
+      "percent": "+5.40",
+      "direction": "up",
+      "source": "yf_spcx",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-09T06:00:00+09:00",
+      "session": "2026-12-08 정규장 종가(16:00 EST = 12/9 06:00 KST) · 12/7 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "3거래일 −8.3% 뒤 반등했다. 장전에는 테슬라와의 협상이 머스크 CEO 지배권 이견으로 멈췄고 재개될 수 있다는 Semafor 보도가 전해졌다(CNBC). 울프는 시장수익률 상회와 목표가 210USD를 제시하고 있다(CNBC 라이브). Yahoo 라이브는 나스닥100 상승 기여 2위(시가총액 약 940억USD 증가)로 전했다. 종가 상승의 단일 원인은 확인하지 못했다.",
+      "watch": "합병 협상 재개 여부에 대한 회사 측 언급이 나오는지 본다.",
+      "reason_sources": [
+        "cnbc_movers",
+        "cnbc_live",
+        "yahoo_live"
+      ],
+      "range": {
+        "open": "128.46",
+        "high": "135.65",
+        "low": "127.99",
+        "prev_close": "128.20"
+      }
+    },
+    {
+      "name": "테슬라",
+      "ticker": "TSLA",
+      "price": "364.70",
+      "currency": "USD",
+      "delta": "−3.42",
+      "percent": "−0.93",
+      "direction": "down",
+      "source": "yf_tsla",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-09T06:00:00+09:00",
+      "session": "2026-12-08 정규장 종가(16:00 EST = 12/9 06:00 KST) · 12/7 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "SpaceX 합병 무산 다음 날 장중 351.94USD까지 밀렸다가 −0.93%로 낙폭을 줄였다. CNBC 데이비드 파버는 테슬라 가치 평가 불합의를 무산 이유로 들었다(CNBC).",
+      "watch": "12/8 저가 351.94USD를 지키는지, 회사의 후속 설명을 본다.",
+      "reason_sources": [
+        "cnbc_movers",
+        "cnbc_live"
+      ],
+      "range": {
+        "open": "360.03",
+        "high": "366.51",
+        "low": "351.94",
+        "prev_close": "368.12"
+      }
+    }
+  ],
+  "fx": {
+    "label": "원·달러 환율(글로벌 호가)",
+    "value": "1,318.83",
+    "unit": "원",
+    "delta": "+2.92원",
+    "direction": "up",
+    "source": "yf_krw",
+    "additional_sources": [
+      "yf_tnx",
+      "yf_cl",
+      "yf_gc",
+      "yf_btc",
+      "yf_dxy"
+    ],
+    "as_of": "2026-12-09T06:18:00+09:00",
+    "session": "Yahoo KRW=X 2026-12-08 16:18 EST(12/9 06:18 KST) 글로벌 호가 · Yahoo 직전 일봉 1,315.91원 대비 계산 · 서울 외환시장 종가 아님. 참고: 미 10년물 5.004%(14:59 EST = 12/9 04:59 KST, 전일과 같음), 달러지수 104.739(+0.09%), WTI 1월물 82.22USD/배럴(+0.77%), 금 2월물 3,782.7USD/온스(−0.06%)(Yahoo 16:08 EST 무렵), 비트코인 47,481USD(21:18 UTC, 24시간 거래)"
+  },
+  "next_checks": [
+    {
+      "label": "2026-12-09 09:00 KST",
+      "title": "한국장 개장(수)",
+      "detail": "미국 반도체 3일 하락(−0.65%)과 마이크론 −1.91%가 한국 메모리주에 어떻게 반영되는지 본다."
+    },
+    {
+      "label": "2026-12-09 23:30 KST",
+      "title": "미국 정규장 개장(수)",
+      "detail": "시놉시스 실적 반응과 룰루레몬 시간외 약세가 정규장에서 이어지는지 본다."
+    },
+    {
+      "label": "확인 순서",
+      "title": "엔비디아 10-Q 기한(12/9 현지)",
+      "detail": "연장 기한 안에 제출되는지와 추가 정정 여부를 본다. 제출 시각은 미확인."
+    },
+    {
+      "label": "2026-12-10 04:00 KST",
+      "title": "FOMC 결정(12/9 14:00 EST)",
+      "detail": "0.25%p 인상 여부와 경제전망·워시 의장 회견의 다음 경로를 본다. 시각은 기사 표기이며 연준 페이지에는 없다."
+    },
+    {
+      "label": "2026-12-10 07:00 KST",
+      "title": "브로드컴 실적 콜(12/9 17:00 EST)",
+      "detail": "AI 반도체 매출 전망이 반도체 약세를 바꾸는지 본다."
+    },
+    {
+      "label": "2026-12-10 22:30 KST",
+      "title": "11월 소비자물가(08:30 EST)",
+      "detail": "인상 직후 물가가 추가 긴축 기대를 키우는지 본다."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://www.nyse.com/markets/hours-calendars",
+    "market_date": "2026-12-08",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-09T06:20:00+09:00",
+    "note": "NYSE 공식 페이지를 이번 실행에서 WebFetch로 직접 열어 2026 휴장 목록(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)과 조기 폐장 목록(11/27·12/24 13:00 ET)에 12/8(화)이 없음을 확인했다. 정규장 09:30~16:00 EST(12/8 23:30 ~ 12/9 06:00 KST). 미국 동부는 2026-11-01부터 EST(UTC−5)."
+  },
+  "calculation_notes": "Yahoo 차트 API(2026-12-09 06:15~06:19 KST 조회) 일봉의 12/8·12/7 정규장 종가로 계산: S&P 500 7,257.08−7,222.54=+34.54(+0.48%); 나스닥 종합 24,026.11−23,826.04=+200.07(+0.84%); 다우 50,738.80−50,420.61=+318.19(+0.63%); 러셀 2000 2,716.49−2,725.26=−8.77(−0.32%); 필라델피아 반도체 8,933.82−8,991.85=−58.03(−0.65%); VIX 21.73−23.26=−1.53(−6.58%); MSFT 476.88−458.57=+18.31(+3.99%); SNPS 419.81−399.90=+19.91(+4.98%); NVDA 129.86−130.87=−1.01(−0.77%); MU 665.15−678.12=−12.97(−1.91%); LULU 96.12−96.89=−0.77(−0.79%); SPCX 135.13−128.20=+6.93(+5.40%); TSLA 364.70−368.12=−3.42(−0.93%); CRWD 257.23−245.47=+11.76(+4.79%); PANW 471.11−455.14=+15.97(+3.51%); OKTA 223.47−208.74=+14.73(+7.06%); SAIL 26.19−23.57=+2.62(+11.12%); PLTR 184.42−177.56=+6.86(+3.86%); CHTR 178.39−160.02=+18.37(+11.48%); THO 68.08−73.34=−5.26(−7.17%); TOL 136.77−144.64=−7.87(−5.44%); COGT 26.20−38.47=−12.27(−31.89%); C 113.36−115.24=−1.88(−1.63%); AMD 418.96−428.69=−9.73(−2.27%); GOOGL 284.55−287.75=−3.20(−1.11%); MOD 204.57−189.06=+15.51(+8.20%); WTI 82.22−81.59=+0.63(+0.77%); 금 3,782.70−3,784.80=−2.10(−0.06%); 달러지수 104.74−104.64=+0.10(+0.09%); 원/달러 1,318.83−1,315.91=+2.92원(+0.22%); 10년물 5.004−5.004=0.0bp(Yahoo 14:59 EST 값). 등락률은 소수 둘째 자리 반올림. VIX 12/7 종가는 Yahoo 일봉 23.26으로 직전 회차 기록(23.44)과 다르며 Yahoo 수정치를 사용.",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE · 거래시간·휴장일",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "note": "이번 실행(2026-12-09 06:20 KST 무렵) WebFetch로 원문 열람. 2026 휴장·조기 폐장 목록에 12/8(화) 없음. 정규장 09:30~16:00 ET."
+    },
+    {
+      "id": "cnbc_live",
+      "label": "CNBC · 12/8 증시 라이브",
+      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+      "note": "이번 실행 열람, 16:08 EST 갱신. 다우 +318.19(0.63%) 50,738.80, 3일 연속 하락 끝; S&P500 +0.48% 7,257.08; 나스닥 +0.84% 24,026.10; 소프트웨어 반등; MSFT 약 +4%, CRWD 거의 +5%, PLTR +3% 넘게, PANW +3%; 엔비디아 1주 −16% 넘게(정오 무렵), 로빈후드 스테파니 길드: 개인 투자자 저가 매수; 테슬라 거의 −1%; SpaceX 울프 시장수익률 상회·목표가 210USD; 톨브라더스 −5%(EPS 4.11 vs 4.86); 토르 −10%; KRE 7일 연속 하락; FOMC 이틀 회의 시작, 0.25%p 인상(4~4.25%) 약 95% 반영; 3분기 생산성 4.9%(예상 4.5%), 단위노동비용 −2%, 노동소득 비중 52.7%(1947년 이후 최저); NFIB 95.2; 골드만 SOXX 10월 초 이후 −31%."
+    },
+    {
+      "id": "cnbc_movers",
+      "label": "CNBC · 12/8 주요 종목",
+      "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+      "note": "이번 실행 열람, 15:11 EST 갱신(장중 수치). 사이버보안 ETF BUG +6%(세일포인트 실적, 웨드부시 PANW·CRWD 최선호 유지), 옥타 +10%, 세일포인트 +11%(연간 조정 영업이익 가이던스 2.45억~2.46억USD), AT&T −3% 넘게(4분기 광랜 순증 약 25만 vs 컨센서스 38.1만), 차터 +11.3%, 코젠트 약 −28%(FDA 심사 기한 연장 예상), 씨티 −2%(FT: 규제 동의명령 유지), 토르 −10%, 톨브라더스 −5%, SpaceX 장전 약 +1.5%(Semafor: 지배권 이견, 재개 가능), 테슬라 장전 −1.4%(파버: 가치 평가 불합의), J&J −0.8%, 우버 −0.4%·리프트 −1.6%(모펫네이선슨 하향), 인터내셔널페이퍼 −6% 넘게, 스트래티지 −4.7%(비트코인)."
+    },
+    {
+      "id": "yahoo_live",
+      "label": "Yahoo Finance · 12/8 증시 라이브",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+      "note": "이번 실행 열람, 2026-12-08 15:07 CST 갱신. 하락 흐름 끝; MSFT 약 +4%·시가총액 약 1,350억USD 증가; 나스닥100 약 +1%·약 3,700억USD 증가, SpaceX 기여 2위 약 940억USD; 알파벳 약 −350억USD; 엔비디아·AMD·마이크론 합계 약 −500억USD; 테슬라 약 −140억USD; 칩주 장 초반 상승 뒤 반납(브로드컴·인텔 초반 상승 반납, SK하이닉스 +2%); 스티펠 마이크론 목표가 1,500→1,000USD(매수 유지); 10월 무역적자 1,203억USD(19개월 최대); 브래드 스미스 AI 안전법 제안; 비트코인 11월 말 이후 약 −22%; 브렌트 89.34USD, WTI 81.01USD(장중, 4일 연속 하락, 호르무즈 해협 유조선 3척 기뢰 피격 보도); 세일포인트 +10%; FOMC 0.25%p 인상 압도적 예상. 위젯 VIX 21.73(−6.58%)."
+    },
+    {
+      "id": "snps_pr",
+      "label": "시놉시스 · 4분기 실적 발표",
+      "url": "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html",
+      "note": "이번 실행 WebFetch 열람. 2026-12-08 16:05 ET. 4분기 매출 26.12억USD, GAAP EPS 0.84USD, 비GAAP EPS 4.42USD, 연간 매출 97.74억USD, 수주잔고 약 140억USD, 1분기 매출 28.25억~28.75억USD·비GAAP EPS 5.24~5.30USD, 2027 회계연도 매출 111억~112억USD·비GAAP EPS 19.04~19.12USD."
+    },
+    {
+      "id": "snps_flash",
+      "label": "stocknow · 시놉시스 실적 속보",
+      "url": "https://stocknow.ai/en/breaking-news/k24y0u0ef0qchgkw7lqm7cv3/synopsys-inc-snps-q4-2026-eps-4-42-exp-4-12-revenue-usd-2-61bln-exp-2-56bln",
+      "note": "이번 실행 검색 결과 제목으로 확인(본문 미열람): Q4 EPS 4.42(예상 4.12), 매출 26.1억USD(예상 25.6억USD). 예상치 출처 기관은 미확인."
+    },
+    {
+      "id": "inv_lulu",
+      "label": "Investing.com · 룰루레몬 3분기 실적",
+      "url": "https://www.investing.com/news/earnings/lululemon-shares-fall-on-q3-results-and-outlook-cut-5074662",
+      "note": "이번 실행 WebFetch 열람. 2026-12-08 16:14 (ET로 추정 표기). EPS 1.74USD(예상 1.00, 관세 환급·이자 0.56USD 포함), 매출 23억USD(예상 23.1억, −9%), 미주 −16%, 해외 +8%, 연간 매출 102.6억~103.6억USD(예상 104.6억), EPS 9.34~9.59USD(예상 9.68), 신발 철수, 시간외 약 −6%, CEO 하이디 오닐."
+    },
+    {
+      "id": "sa_nvda",
+      "label": "Stock Analysis · 엔비디아 10-Q 지연",
+      "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses",
+      "note": "이전 회차(us-pre-2026-12-07) 실행에서 열람. NT 10-Q, 중대한 취약점, 12/9까지 제출 계획. 이번 실행에서는 재열람하지 않음."
+    },
+    {
+      "id": "fed_cal",
+      "label": "연준 · FOMC 일정",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "note": "이전 회차 실행에서 열람. 2026년 12월 8~9일 회의. 발표 시각은 페이지에 없음. 이번 실행에서는 재열람하지 않음. 14:00 ET 결정 시각은 이전 회차(us-pre-2026-12-08)의 Swingfolio 표기와 이번 실행 검색 결과 기사 표기."
+    },
+    {
+      "id": "bls_cpi",
+      "label": "BLS · CPI 발표 일정",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "note": "이전 회차 실행에서 열람. 11월 CPI 2026-12-10 08:30 ET. 이번 실행에서는 재열람하지 않음."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석 요청(GitHub Actions)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/48163227389",
+      "note": "요청 커밋 c3e7af74f428d1cac254728408004f83975d7a73(end_date 2026-12-08, watch MSFT·NVDA·MU·AMD·SNPS·TSLA·LULU)의 Collect US briefing inputs 실행 48163227389 실패(로그: 기준일 2026-12-08 조회 허용, 마지막 일봉 2026-12-06 → 수집 실패). 산출물 없음. 제공업체 Massive. 이번 회차 업종·시장 폭 배경 분석 미확인.",
+      "show_public": false
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P 500",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥 종합",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/%5EDJI/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀 2000",
+      "url": "https://finance.yahoo.com/quote/%5ERUT/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/%5ESOX/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/%5EVIX/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미 10년물",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_krw",
+      "label": "Yahoo Finance · 원·달러",
+      "url": "https://finance.yahoo.com/quote/KRW%3DX/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_dxy",
+      "label": "Yahoo Finance · 달러지수",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_cl",
+      "label": "Yahoo Finance · WTI 원유 선물",
+      "url": "https://finance.yahoo.com/quote/CL%3DF/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_gc",
+      "label": "Yahoo Finance · 금 선물",
+      "url": "https://finance.yahoo.com/quote/GC%3DF/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_btc",
+      "label": "Yahoo Finance · 비트코인",
+      "url": "https://finance.yahoo.com/quote/BTC-USD/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_msft",
+      "label": "Yahoo Finance · 마이크로소프트",
+      "url": "https://finance.yahoo.com/quote/MSFT/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_snps",
+      "label": "Yahoo Finance · 시놉시스",
+      "url": "https://finance.yahoo.com/quote/SNPS/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_mu",
+      "label": "Yahoo Finance · 마이크론",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_lulu",
+      "label": "Yahoo Finance · 룰루레몬",
+      "url": "https://finance.yahoo.com/quote/LULU/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_spcx",
+      "label": "Yahoo Finance · SpaceX",
+      "url": "https://finance.yahoo.com/quote/SPCX/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_tsla",
+      "label": "Yahoo Finance · 테슬라",
+      "url": "https://finance.yahoo.com/quote/TSLA/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_crwd",
+      "label": "Yahoo Finance · 크라우드스트라이크",
+      "url": "https://finance.yahoo.com/quote/CRWD/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_okta",
+      "label": "Yahoo Finance · 옥타",
+      "url": "https://finance.yahoo.com/quote/OKTA/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_chtr",
+      "label": "Yahoo Finance · 차터",
+      "url": "https://finance.yahoo.com/quote/CHTR/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_cogt",
+      "label": "Yahoo Finance · 코젠트",
+      "url": "https://finance.yahoo.com/quote/COGT/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_amd",
+      "label": "Yahoo Finance · AMD",
+      "url": "https://finance.yahoo.com/quote/AMD/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_tol",
+      "label": "Yahoo Finance · 톨브라더스",
+      "url": "https://finance.yahoo.com/quote/TOL/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 일봉 조회 2026-12-09 06:15~06:19 KST. 장 마감 직후 잠정값."
+    }
+  ],
+  "reading": {
+    "headline": "소프트웨어 반등, 반도체는 3일째 약세",
+    "summary_points": [
+      "나스닥 +0.84%, 다우 3일 하락 끝.",
+      "마이크로소프트 +3.99%, 사이버보안 반등.",
+      "반도체는 장 초반 반등 반납, −0.65%."
+    ],
+    "notices": [
+      "지수·종목은 장 마감 직후 Yahoo로 확인한 잠정 종가다. 특징주 기사의 일부 수치는 장중 값이다. 10년물은 14:59 EST 값, 원·달러는 서울 종가가 아닌 글로벌 호가다.",
+      "시놉시스·룰루레몬 실적은 장 마감 뒤 발표라 정규장 종가에 반영되지 않았다. 시놉시스 시간외 반응은 미확인이다. 이번 회차의 업종·시장 폭 일별 배경 분석은 수집 실패로 미확인이다."
+    ],
+    "issues": [
+      {
+        "title": "소프트웨어 반등",
+        "preview": "나스닥 +0.84%, 다우 +0.63%, VIX 21.73.",
+        "points": [
+          "마이크로소프트·사이버보안주가 이끌었다.",
+          "세일포인트 가이던스 상향이 계기(CNBC)."
+        ],
+        "meaning": "AI 하드웨어에서 소프트웨어로 돈이 옮겨 갔다."
+      },
+      {
+        "title": "반도체 반등 실패",
+        "preview": "반도체 −0.65%, 마이크론 −1.91%.",
+        "points": [
+          "개장 때 올랐다가 반납(Yahoo).",
+          "스티펠 마이크론 목표가 1,000USD."
+        ],
+        "meaning": "AI 하드웨어 불안은 아직 안 풀렸다."
+      },
+      {
+        "title": "장 마감 뒤 실적",
+        "preview": "시놉시스 호실적, 룰루레몬 시간외 약 −6%.",
+        "points": [
+          "시놉시스 매출 26.12억USD, 사상 최대.",
+          "룰루레몬 연간 전망 하향·신발 철수."
+        ],
+        "meaning": "12/9 개장 때 두 종목 반응이 갈릴 수 있다."
+      },
+      {
+        "title": "SpaceX 반등",
+        "preview": "SpaceX +5.40%, 테슬라 −0.93%.",
+        "points": [
+          "협상 재개 가능 보도(Semafor, CNBC 인용).",
+          "테슬라는 장중 351.94USD 뒤 낙폭 축소."
+        ],
+        "meaning": "합병 무산 충격은 하루 만에 진정됐다."
+      },
+      {
+        "title": "실적 실망은 크게 밀렸다",
+        "preview": "토르 −7.17%, 톨브라더스 −5.44%.",
+        "points": [
+          "코젠트 −31.89%(FDA 기한 연장 예상).",
+          "지역은행 ETF 7일 연속 하락."
+        ],
+        "meaning": "지수 반등 속에도 종목별 차이가 컸다."
+      },
+      {
+        "title": "FOMC 시작",
+        "preview": "인상 약 95% 반영, 10년물 5.004%.",
+        "points": [
+          "결정은 12/9 오후(현지).",
+          "무역적자 19개월 최대."
+        ],
+        "meaning": "결정보다 다음 경로 발언이 관건이다."
+      },
+      {
+        "title": "배경 분석 미확인",
+        "preview": "이번 회차 일별 분석 수집 실패.",
+        "points": [
+          "지수·종목은 Yahoo로 따로 확인."
+        ],
+        "meaning": "업종 상대 강도는 이번에 쓰지 않았다."
+      }
+    ],
+    "interpretation_points": [
+      "반도체가 소프트웨어 반등을 따라오는지가 첫 확인점이다.",
+      "엔비디아 10-Q와 FOMC 회견이 같은 날(12/9) 나온다.",
+      "시놉시스 실적이 칩 설계 쪽 분위기를 바꾸는지 본다."
+    ],
+    "stocks": {
+      "MSFT": {
+        "reason": "소프트웨어 반등 선두, +3.99%.",
+        "watch": "반등 지속 여부."
+      },
+      "SNPS": {
+        "reason": "실적 앞두고 +4.98%, 발표는 호실적.",
+        "watch": "12/9 개장 반응."
+      },
+      "NVDA": {
+        "reason": "반등 실패, 5일째 약세.",
+        "watch": "12/9 10-Q 제출."
+      },
+      "MU": {
+        "reason": "반등 실패, 스티펠 목표가 하향.",
+        "watch": "658.35USD 저가."
+      },
+      "LULU": {
+        "reason": "전망 하향, 시간외 약 −6%.",
+        "watch": "12/9 정규장 반응."
+      },
+      "SPCX": {
+        "reason": "합병 무산 뒤 반등, +5.40%.",
+        "watch": "협상 재개 언급."
+      },
+      "TSLA": {
+        "reason": "합병 무산 이튿날 −0.93%.",
+        "watch": "351.94USD 저가."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "한국장 개장(수)",
+        "detail": "미국 반도체 3일 하락(−0.65%)과 마이크론 −1.91%가 한국 메모리주에 어떻게 반영되는지 본다."
+      },
+      {
+        "title": "미국 정규장 개장(수)",
+        "detail": "시놉시스 실적 반응과 룰루레몬 시간외 약세가 정규장에서 이어지는지 본다."
+      },
+      {
+        "title": "엔비디아 10-Q 기한(12/9 현지)",
+        "detail": "연장 기한 안에 제출되는지와 추가 정정 여부를 본다. 제출 시각은 미확인."
+      },
+      {
+        "title": "FOMC 결정(12/9 14:00 EST)",
+        "detail": "0.25%p 인상 여부와 경제전망·워시 의장 회견의 다음 경로를 본다. 시각은 기사 표기이며 연준 페이지에는 없다."
+      },
+      {
+        "title": "브로드컴 실적 콜(12/9 17:00 EST)",
+        "detail": "AI 반도체 매출 전망이 반도체 약세를 바꾸는지 본다."
+      },
+      {
+        "title": "11월 소비자물가(08:30 EST)",
+        "detail": "인상 직후 물가가 추가 긴축 기대를 키우는지 본다."
+      }
+    ],
+    "source_labels": {
+      "nyse": "NYSE · 거래시간·휴장일",
+      "cnbc_live": "CNBC · 12/8 증시 라이브",
+      "cnbc_movers": "CNBC · 12/8 주요 종목",
+      "yahoo_live": "Yahoo Finance · 12/8 증시 라이브",
+      "snps_pr": "시놉시스 · 4분기 실적 발표",
+      "snps_flash": "stocknow · 시놉시스 실적 속보",
+      "inv_lulu": "Investing.com · 룰루레몬 3분기 실적",
+      "sa_nvda": "Stock Analysis · 엔비디아 10-Q 지연",
+      "fed_cal": "연준 · FOMC 일정",
+      "bls_cpi": "BLS · CPI 발표 일정",
+      "massive_run": "Massive · 미국 일별 분석 요청(GitHub Actions)",
+      "yf_gspc": "Yahoo Finance · S&P 500",
+      "yf_ixic": "Yahoo Finance · 나스닥 종합",
+      "yf_dji": "Yahoo Finance · 다우",
+      "yf_rut": "Yahoo Finance · 러셀 2000",
+      "yf_sox": "Yahoo Finance · 필라델피아 반도체",
+      "yf_vix": "Yahoo Finance · VIX",
+      "yf_tnx": "Yahoo Finance · 미 10년물",
+      "yf_krw": "Yahoo Finance · 원·달러",
+      "yf_dxy": "Yahoo Finance · 달러지수",
+      "yf_cl": "Yahoo Finance · WTI 원유 선물",
+      "yf_gc": "Yahoo Finance · 금 선물",
+      "yf_btc": "Yahoo Finance · 비트코인",
+      "yf_msft": "Yahoo Finance · 마이크로소프트",
+      "yf_snps": "Yahoo Finance · 시놉시스",
+      "yf_nvda": "Yahoo Finance · 엔비디아",
+      "yf_mu": "Yahoo Finance · 마이크론",
+      "yf_lulu": "Yahoo Finance · 룰루레몬",
+      "yf_spcx": "Yahoo Finance · SpaceX",
+      "yf_tsla": "Yahoo Finance · 테슬라",
+      "yf_crwd": "Yahoo Finance · 크라우드스트라이크",
+      "yf_okta": "Yahoo Finance · 옥타",
+      "yf_chtr": "Yahoo Finance · 차터",
+      "yf_cogt": "Yahoo Finance · 코젠트",
+      "yf_amd": "Yahoo Finance · AMD",
+      "yf_tol": "Yahoo Finance · 톨브라더스"
+    },
+    "key_figure": {
+      "value": "+3.99%",
+      "label": "마이크로소프트",
+      "note": "잠정 종가",
+      "detail": "476.88USD · 소프트웨어 반등 선두",
+      "direction": "up"
+    },
+    "view": {
+      "headline": "소프트웨어로 돈이 옮겨 가며 숨을 돌렸어요. 반도체 불안은 아직이고, 12/9 FOMC·엔비디아 10-Q가 고비예요.",
+      "mood": {
+        "level": "caution",
+        "note": "12/7 '불안'에서 '경계'로 한 칸 내려왔어요. VIX가 21.73으로 내렸고 지수는 올랐지만, 반도체가 3일째 밀려 안도라고 하긴 일러요."
+      },
+      "drivers": [
+        {
+          "title": "팔 곳과 살 곳을 나눴다.",
+          "text": "마이크로소프트 +3.99%, 사이버보안주 +4~11%가 지수를 끌어올린 반면 반도체지수는 −0.65%였어요. 시장 전체를 버리기보다 AI 하드웨어에서 소프트웨어로 갈아타는 모습으로 보여요(거래 주체는 확인하지 않음).",
+          "sources": [
+            "cnbc_live",
+            "cnbc_movers",
+            "yahoo_live",
+            "yf_msft",
+            "yf_sox"
+          ]
+        },
+        {
+          "title": "칩주 반등은 오래가지 못했다.",
+          "text": "개장 때 오른 칩주가 오후로 갈수록 밀렸고 엔비디아는 5일째 약세로 마감했어요. 12/9 10-Q가 나오기 전에는 반등을 믿지 못하고 파는 쪽이 우세한 것으로 받아들여지기 쉬워요.",
+          "sources": [
+            "yahoo_live",
+            "yf_nvda",
+            "sa_nvda"
+          ]
+        },
+        {
+          "title": "실적 발표는 기대 대비로 갈렸다.",
+          "text": "시놉시스는 실적 전 하루 +4.98% 오른 뒤 사상 최대 매출을 냈고(속보 매체 표기 예상치 상회), 룰루레몬은 연간 전망을 낮춰 시간외 약 −6%였어요. 시놉시스는 이미 오른 몫이 있어 12/9 장 초반에는 차익 실현과 실적 반영이 엇갈릴 수 있어요.",
+          "sources": [
+            "snps_pr",
+            "snps_flash",
+            "inv_lulu",
+            "yf_snps"
+          ]
+        },
+        {
+          "title": "금리 부담은 그대로다.",
+          "text": "10년물이 5.004%로 변함없고 인상이 약 95% 반영돼 있어요. 러셀2000(−0.32%)과 지역은행 ETF(7일 연속 하락)가 약한 것은 높은 금리 부담이 이어지는 모습으로 보여요.",
+          "sources": [
+            "cnbc_live",
+            "cnbc_movers",
+            "yf_tnx",
+            "yf_rut"
+          ]
+        }
+      ],
+      "history": [],
+      "paths": {
+        "good": "12/9 한국장에서 메모리주 낙폭이 작고, 미국 정규장에서 반도체지수가 12/8 저가 8,851.35 위에서 반등하면 매도가 진정되는 신호로 볼 수 있어요. 엔비디아 10-Q가 기한 안에 추가 정정 없이 나오고 FOMC 회견이 추가 인상을 서두르지 않으면 소프트웨어 반등이 반도체로 번질 수 있어요.",
+        "caution": "엔비디아 10-Q가 늦거나 새 위험이 붙으면 반도체 매도가 다시 커질 수 있어요. 12/9 FOMC 결정(12/10 04:00 KST)과 12/10 CPI(22:30 KST)가 연이어 있어 장 초반 흔들림과 종가 방향이 다를 수 있어요. 시놉시스는 실적 전 상승분이 있어 개장 갭과 종가 방향을 나눠 봐야 해요."
+      },
+      "estimated_at": "2026-12-09T06:20:00+09:00",
+      "input_cutoff": "2026-12-09T06:20:00+09:00",
+      "added_later": false
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-12-08T16:15:00-05:00",
+      "kst": "2026-12-09T06:15:00+09:00",
+      "utc": "2026-12-08T21:15:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-12-08T16:15:26-05:00",
+      "kst": "2026-12-09T06:15:26+09:00",
+      "utc": "2026-12-08T21:15:26Z"
+    },
+    "start_offset_seconds": 26,
+    "delay_seconds": 26,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, gh api(REST), WebSearch·WebFetch(NYSE·CNBC·Yahoo Finance 라이브·PR Newswire·Investing.com 열람 성공), Yahoo Finance 차트 API. 체크아웃 /home/user/cost, main을 origin/main으로 fast-forward.",
+    "model_setting": "not_verified",
+    "request_commit": "c3e7af74f428d1cac254728408004f83975d7a73",
+    "analysis_run_id": 48163227389,
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-close-2026-12-08.json",
+    "analysis_status": "failure (Collect US daily inputs 단계 실패, 로그상 마지막 일봉 2026-12-06; 산출물 없음 → 배경 분석 미확인)"
+  }
+}

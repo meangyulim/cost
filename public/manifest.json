@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-pre-2026-12-08",
+  "latest_id": "us-close-2026-12-08",
   "reports": [
+    {
+      "id": "us-close-2026-12-08",
+      "is_test": false,
+      "market": "US",
+      "session": "close",
+      "market_date": "2026-12-08",
+      "title": "12월 8일 미국장 마감 브리핑",
+      "summary": "마이크로소프트 +3.99% 등 소프트웨어 반등… 나스닥 +0.84%, 반도체는 반등 못 하고 −0.65%",
+      "as_of": "2026-12-09T06:00:00+09:00",
+      "queried_at": "2026-12-09T06:20:00+09:00",
+      "path": "reports/us-close-2026-12-08/"
+    },
     {
       "id": "us-pre-2026-12-08",
       "is_test": false,
