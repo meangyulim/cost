@@ -1,6 +1,6 @@
 {
   "report_id": "us-pre-2026-12-08",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-08T23:07:11+09:00",
   "queued_at_utc": "2026-12-08T14:07:11Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-08/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 48077432810,
   "deployment_conclusion": "success",
   "kakao_summary": "미국 장전: 이틀 AI 매도 뒤 칩주 반등 출발. 나스닥100 선물 +0.37%, 엔비디아 장전 +0.8%·테슬라 −1.5%. FOMC 시작(인상 약 95% 반영), 엔비디아 10-Q 기한·브로드컴 실적 12/9.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-08T23:07:22+09:00",
   "attempted_at_utc": "2026-12-08T14:07:22Z",
-  "workflow_run_id": 48077681949
+  "workflow_run_id": 48077681949,
+  "message_length": 180,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-08T23:07:25+09:00",
+  "result_recorded_at_utc": "2026-12-08T14:07:25Z"
 }
