@@ -1,0 +1,14 @@
+{
+  "report_id": "us-close-2026-12-08",
+  "status": "queued",
+  "queued_at_kst": "2026-12-09T06:22:01+09:00",
+  "queued_at_utc": "2026-12-08T21:22:01Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-08/",
+  "deployment_commit": "be4aa2239f9dbf2d958dec35b76ee108aa78d138",
+  "deployment_run_id": 48164194398,
+  "deployment_conclusion": "success",
+  "kakao_summary": "[미국 마감 12/8] 나스닥 +0.84%·S&P500 +0.48%. MS +3.99% 등 소프트웨어 반등, 반도체 −0.65%로 3일째 약세. 시놉시스 호실적, 룰루레몬 시간외 약 −6%. 12/9 FOMC·엔비디아 10-Q 확인.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
