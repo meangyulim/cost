@@ -1,6 +1,6 @@
 {
   "report_id": "kr-pre-2026-12-09",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-09T08:28:31+09:00",
   "queued_at_utc": "2026-12-08T23:28:31Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-09/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 48186880357,
   "deployment_conclusion": "success",
   "kakao_summary": "전일 +2% 급반등 뒤 야간선물 −0.85%, 하이닉스 ADR +2.53%로 엇갈림. 삼성전자 모덱서스 19조 인수 공시. 외국인 3일째 매도, 10일 04:00 FOMC·브로드컴·동시 만기 앞 관망.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-09T08:28:42+09:00",
   "attempted_at_utc": "2026-12-08T23:28:42Z",
-  "workflow_run_id": 48187030479
+  "workflow_run_id": 48187030479,
+  "message_length": 173,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-09T08:28:45+09:00",
+  "result_recorded_at_utc": "2026-12-08T23:28:45Z"
 }
