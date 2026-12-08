@@ -1,13 +1,13 @@
 {
   "end_date": "2026-12-07",
   "watch": [
-    "TSLA",
     "NVDA",
+    "TSLA",
     "MU",
-    "CRWV",
-    "GEV",
-    "LLY",
-    "AMD"
+    "MSFT",
+    "JNJ",
+    "CMCSA",
+    "OLLI"
   ],
-  "requested_at": "2026-12-08T06:16:07+09:00"
+  "requested_at": "2026-12-08T23:00:38+09:00"
 }
