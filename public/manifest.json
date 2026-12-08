@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-pre-2026-12-08",
+  "latest_id": "kr-close-2026-12-08",
   "reports": [
+    {
+      "id": "kr-close-2026-12-08",
+      "is_test": false,
+      "market": "KR",
+      "session": "close",
+      "market_date": "2026-12-08",
+      "title": "12월 8일 한국장 마감",
+      "summary": "코스피 −2.11% 출발 뒤 +2.00% 5,328.41 고가 마감… 2차전지·철강 반등, 외국인 1조 매도",
+      "as_of": "2026-12-08T15:30:00+09:00",
+      "queried_at": "2026-12-08T15:53:00+09:00",
+      "path": "reports/kr-close-2026-12-08/"
+    },
     {
       "id": "kr-pre-2026-12-08",
       "is_test": false,
