@@ -1,13 +1,13 @@
 {
   "end_date": "2026-12-08",
   "watch": [
-    "MSFT",
     "NVDA",
-    "MU",
-    "AMD",
+    "AVGO",
+    "ADBE",
+    "LULU",
     "SNPS",
-    "TSLA",
-    "LULU"
+    "MSFT",
+    "MU"
   ],
-  "requested_at": "2026-12-09T06:16:02+09:00"
+  "requested_at": "2026-12-09T23:00:08+09:00"
 }
