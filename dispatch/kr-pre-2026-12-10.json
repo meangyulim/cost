@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-pre-2026-12-10",
+  "status": "queued",
+  "queued_at_kst": "2026-12-10T08:27:15+09:00",
+  "queued_at_utc": "2026-12-09T23:27:15Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-10/",
+  "deployment_commit": "7eff4c019755e9f905b0ee28bfe7b42c75e2f422",
+  "deployment_run_id": 48430393508,
+  "deployment_conclusion": "success",
+  "kakao_summary": "[장전 12/10] 연준 0.25%p 인상에도 美 반도체 +3.29%, 하이닉스 ADR +4.73%. 야간선물 +2.44%로 상승 출발 예상. 외국인 6일째 매도, 오늘 동시 만기·밤 22:30 CPI가 변수.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
