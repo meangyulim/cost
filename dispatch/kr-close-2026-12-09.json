@@ -1,6 +1,6 @@
 {
   "report_id": "kr-close-2026-12-09",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-09T15:55:03+09:00",
   "queued_at_utc": "2026-12-09T06:55:03Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-09/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "코스피 −1.27% 5,260.88 마감. 외국인 4일째 9,234억 매도(잠정), 하이닉스 −3.23%·삼성전자 −2.46%. 현대모비스 +9.13%. 내일 새벽 FOMC·브로드컴·동시만기·CPI 주의.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-09T15:55:14+09:00",
+  "attempted_at_utc": "2026-12-09T06:55:14Z",
+  "workflow_run_id": 48247583287
 }
