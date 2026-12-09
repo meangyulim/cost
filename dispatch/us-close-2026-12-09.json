@@ -1,0 +1,14 @@
+{
+  "report_id": "us-close-2026-12-09",
+  "status": "queued",
+  "queued_at_kst": "2026-12-10T06:22:13+09:00",
+  "queued_at_utc": "2026-12-09T21:22:13Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-09/",
+  "deployment_commit": "3335ab94ccb9a77faafcc56c8232efd338becc2e",
+  "deployment_run_id": 48408182865,
+  "deployment_conclusion": "success",
+  "kakao_summary": "12/9 미국 마감: 연준 0.25%p 인상(4.00~4.25%)·내년 추가 인상 시사에 장중 −1.4% 뒤 보합. S&P +0.01%, 나스닥 +0.16%, 반도체 +3.29%·마이크론 +11%. 시간외 브로드컴 +2.7%, 어도비 −7.4%.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
