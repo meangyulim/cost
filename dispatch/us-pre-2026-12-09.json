@@ -1,6 +1,6 @@
 {
   "report_id": "us-pre-2026-12-09",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-09T23:06:08+09:00",
   "queued_at_utc": "2026-12-09T14:06:08Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-09/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 48319617614,
   "deployment_conclusion": "success",
   "kakao_summary": "[미국 장전 12/9] 나스닥 선물 −0.5%, MS 전일 급등분 반납(장전 −2.85%). 룰루레몬 −5.6%, 시놉시스 +4.1%. 오늘 FOMC(12/10 04:00 KST, 인상 95% 반영)·브로드컴·어도비 실적·엔비디아 10-Q.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-09T23:06:22+09:00",
   "attempted_at_utc": "2026-12-09T14:06:22Z",
-  "workflow_run_id": 48319817927
+  "workflow_run_id": 48319817927,
+  "message_length": 195,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-09T23:06:25+09:00",
+  "result_recorded_at_utc": "2026-12-09T14:06:25Z"
 }
