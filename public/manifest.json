@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-pre-2026-12-09",
+  "latest_id": "kr-close-2026-12-09",
   "reports": [
+    {
+      "id": "kr-close-2026-12-09",
+      "is_test": false,
+      "market": "KR",
+      "session": "close",
+      "market_date": "2026-12-09",
+      "title": "12월 9일 한국장 마감",
+      "summary": "코스피 −1.27% 5,260.88… 반도체 약세·외국인 9,234억 매도, 현대모비스 +9.13%",
+      "as_of": "2026-12-09T15:30:00+09:00",
+      "queried_at": "2026-12-09T15:54:00+09:00",
+      "path": "reports/kr-close-2026-12-09/"
+    },
     {
       "id": "kr-pre-2026-12-09",
       "is_test": false,
