@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-close-2026-12-09",
+  "latest_id": "us-pre-2026-12-09",
   "reports": [
+    {
+      "id": "us-pre-2026-12-09",
+      "is_test": false,
+      "market": "US",
+      "session": "pre",
+      "market_date": "2026-12-09",
+      "title": "12월 9일 미국장 시작 전 브리핑",
+      "summary": "FOMC·브로드컴 결정의 날 장전 약세… 나스닥 선물 −0.5%, MS 전일 급등분 반납",
+      "as_of": "2026-12-09T06:00:00+09:00",
+      "queried_at": "2026-12-09T23:05:00+09:00",
+      "path": "reports/us-pre-2026-12-09/"
+    },
     {
       "id": "kr-close-2026-12-09",
       "is_test": false,
