@@ -1,6 +1,6 @@
 {
   "report_id": "kr-close-2026-12-10",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-10T15:55:50+09:00",
   "queued_at_utc": "2026-12-10T06:55:50Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-10/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "[한국장 마감 12/10] 코스피 5,351.09(+1.71%) FOMC 통과에 3.10% 갭 상승 후 절반 반납. 외국인 −4,634억(잠정) 매도 지속, 하이닉스 +3.17%·LG이노텍 +8.13%. 밤 22:30 美 CPI 확인.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-10T15:56:05+09:00",
+  "attempted_at_utc": "2026-12-10T06:56:05Z",
+  "workflow_run_id": 48491354656
 }
