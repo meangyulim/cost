@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-pre-2026-12-10",
+  "latest_id": "kr-close-2026-12-10",
   "reports": [
+    {
+      "id": "kr-close-2026-12-10",
+      "is_test": false,
+      "market": "KR",
+      "session": "close",
+      "market_date": "2026-12-10",
+      "title": "12월 10일 한국장 마감",
+      "summary": "코스피 +1.71% 5,351.09… 3.10% 갭 상승 뒤 절반 반납, 외국인 매도 지속·LG이노텍 +8.13%",
+      "as_of": "2026-12-10T15:30:00+09:00",
+      "queried_at": "2026-12-10T15:53:00+09:00",
+      "path": "reports/kr-close-2026-12-10/"
+    },
     {
       "id": "kr-pre-2026-12-10",
       "is_test": false,
