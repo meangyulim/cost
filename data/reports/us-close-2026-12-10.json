@@ -1,0 +1,928 @@
+{
+  "id": "us-close-2026-12-10",
+  "title": "12월 10일 미국장 마감 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-12-10 09:30~16:00 EST 정규장(2026-12-10 23:30 ~ 12-11 06:00 KST)",
+  "market_date": "2026-12-10",
+  "session": "close",
+  "as_of": "2026-12-11T06:00:00+09:00",
+  "queried_at": "2026-12-11T06:19:00+09:00",
+  "is_test": false,
+  "summary": "앤트로픽용 데이터센터 공사 중단에 AI주 급락… S&P −2.91%, 다우 −1,586pt, 반도체 −4.69%",
+  "summary_detail": "12/10 정규장 S&P500 7,046.57(−2.91%), 나스닥 23,334.34(−3.03%), 다우 49,148.59(−3.13%), 러셀2000 2,653.02(−2.99%), 필라델피아 반도체 8,794.95(−4.69%), VIX 26.39(+27.30%). Nscale이 12/9 자금 미확보로 앤트로픽용 웨스트버지니아 데이터센터 공사를 단계적으로 멈추며 AI 인프라 매도가 번졌다(CNBC). 엔비디아 −5.46%, AMD −6.94%, 캐터필러 −7.77%, 네비우스 −9.87%. 11월 CPI는 전년 3.7%로 예상 부합. 브로드컴은 장중 +9.27%에서 +1.99%로 반납.",
+  "interpretation": "전날 금리 인상 충격은 받아냈지만, 이번엔 AI 데이터센터가 자금 조달에서 막힐 수 있다는 걱정이 반도체·전력 장비·네오클라우드를 한꺼번에 끌어내렸다. 물가와 금리는 큰 변수가 아니었고, 지수는 저가 근처에서 마감했다. 거래 주체·옵션 자료와 이번 회차 업종 일별 분석은 확인하지 않았다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "7,046.57",
+      "unit": "pt",
+      "delta": "−211.50",
+      "percent": "−2.91",
+      "direction": "down",
+      "source": "yf_gspc",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 저가 7,038.67 근처에서 마감",
+      "range": {
+        "open": "7,206.08",
+        "high": "7,266.13",
+        "low": "7,038.67",
+        "prev_close": "7,258.07"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "23,334.34",
+      "unit": "pt",
+      "delta": "−729.04",
+      "percent": "−3.03",
+      "direction": "down",
+      "source": "yf_ixic",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 장중 고가는 전일 종가 위",
+      "range": {
+        "open": "23,872.02",
+        "high": "24,194.92",
+        "low": "23,303.29",
+        "prev_close": "24,063.38"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "49,148.59",
+      "unit": "pt",
+      "delta": "−1,586.58",
+      "percent": "−3.13",
+      "direction": "down",
+      "source": "yf_dji",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 장 마감 직후 Yahoo 잠정값 · CNBC: 11/5 이후 최악의 하루",
+      "range": {
+        "open": "50,310.74",
+        "high": "50,480.35",
+        "low": "49,106.27",
+        "prev_close": "50,735.17"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,653.02",
+      "unit": "pt",
+      "delta": "−81.84",
+      "percent": "−2.99",
+      "direction": "down",
+      "source": "yf_rut",
+      "additional_sources": [],
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 장 마감 직후 Yahoo 잠정값 · Yahoo 16:00 EST 값",
+      "range": {
+        "open": "2,718.86",
+        "high": "2,718.86",
+        "low": "2,651.59",
+        "prev_close": "2,734.86"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "8,794.95",
+      "unit": "pt",
+      "delta": "−433.19",
+      "percent": "−4.69",
+      "direction": "down",
+      "source": "yf_sox",
+      "additional_sources": [],
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 장중 고가는 전일 종가 위",
+      "range": {
+        "open": "9,089.87",
+        "high": "9,344.28",
+        "low": "8,784.38",
+        "prev_close": "9,228.14"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "26.39",
+      "unit": "pt",
+      "delta": "+5.66",
+      "percent": "+27.30",
+      "direction": "up",
+      "source": "yf_vix",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 장 마감 직후 Yahoo 잠정값 · Yahoo 16:00 EST 값 · 12/9 종가는 현재 Yahoo 일봉 20.73(이전 회차 표시 20.57과 다름)",
+      "range": {
+        "open": "21.70",
+        "high": "26.53",
+        "low": "19.89",
+        "prev_close": "20.73"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "Nscale, 앤트로픽용 데이터센터 공사 일시 중단",
+      "fact": "Nscale은 12/9(현지) 웨스트버지니아 메이슨 카운티 Monarch Compute Campus에서 '단계적 작업 축소'를 시작했다고 밝혔다. '전체 자금 조달이 아직 확보되지 않았다'며 2027년 1분기 자금 조달 완료 뒤 공사를 재개·가속하겠다고 했다(WSAZ). Stock Analysis(Bloomberg 인용): 앤트로픽 계약은 6년 450억USD이고 지연 시 앤트로픽이 해지할 수 있으며, 완공에 최소 300억USD가 필요하고, 투자자인 엔비디아의 브리지론 보증 협상이 예상보다 길어졌으며 IPO도 내년으로 미뤘다. CNBC는 이 소식을 12/10 AI 투자 우려 매도의 주요 원인으로 꼽았다.",
+      "source": "wsaz_nscale",
+      "additional_sources": [
+        "sa_nscale",
+        "cnbc_live"
+      ]
+    },
+    {
+      "title": "3대 지수 −3% 안팎, 저가 근처 마감",
+      "fact": "S&P500 7,046.57(−2.91%), 나스닥 23,334.34(−3.03%), 다우 49,148.59(−1,586.58pt, −3.13%), 러셀2000 −2.99%. CNBC: 다우는 11/5 이후 최악의 하루, 14:22 EST 무렵 주요 지수 3% 가까이 하락. 나스닥과 반도체지수는 장중 고가가 전일 종가보다 높았다가 밀렸고, S&P500 종가는 당일 저가 7,038.67과 7.9pt 차이다. VIX 26.39(+27.30%).",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "yf_gspc",
+        "yf_ixic",
+        "yf_dji",
+        "yf_rut",
+        "yf_vix"
+      ]
+    },
+    {
+      "title": "반도체 −4.69%, AI 인프라·전력주 급락",
+      "fact": "필라델피아 반도체 8,794.95(−4.69%). 엔비디아 −5.46%, AMD −6.94%, 인텔 −7.42%, 마이크론 −3.97%. 데이터센터 전력 설비주 캐터필러 −7.77%, 버티브 −7.87%, GE 버노바 −6.71%, 네오클라우드 네비우스 −9.87%·코어위브 −6.41%. CNBC는 AI·데이터센터 규제 불확실성, 지멘스 에너지 계약 취소, 일론 머스크의 'AI 부채 위기는 이미 와 있다' 경고도 부담으로 꼽았다.",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "yf_sox",
+        "yf_nvda",
+        "yf_amd",
+        "yf_intc",
+        "yf_mu",
+        "yf_cat",
+        "yf_vrt",
+        "yf_gev",
+        "yf_nbis",
+        "yf_crwv"
+      ]
+    },
+    {
+      "title": "11월 CPI 예상 부합, 금리 부담은 그대로",
+      "fact": "BLS: 11월 CPI 전월 −0.1%(계절조정), 전년 3.7%. 근원 전월 +0.2%, 전년 2.9%. CNBC: 헤드라인은 예상(−0.1%)에 부합했고 6월 이후 첫 마이너스. 하루 전 연준은 4.00~4.25%로 인상하고 2027년 추가 인상을 시사했다. 미 10년물 4.929%(14:59 EST, 12/9 4.937% 대비 −0.8bp)로 금리는 크게 움직이지 않았다.",
+      "source": "bls_cpi",
+      "additional_sources": [
+        "cnbc_live",
+        "yf_tnx"
+      ]
+    },
+    {
+      "title": "엔비디아 10-Q 제출에도 하락",
+      "fact": "엔비디아는 12/9 16:41 EST(12/10 06:41 KST) 3분기(10/25 종료) 10-Q를 SEC에 냈다(12/4 NT 10-Q 이후 연장 기한 안). 같은 날 8-K: 젠슨 황 CEO가 11/11 행동강령 위반으로 사임했다가 복귀했으며, 기본급 1달러·2028 회계연도까지 현금 인센티브 미참여·2028 연간 신규 주식 보상 없음, 크레스 CFO 등 4명에 각 1,500만USD 유지 RSU. 12/10 주가는 −5.46%.",
+      "source": "sec_nvda",
+      "additional_sources": [
+        "nvda_8k",
+        "yf_nvda",
+        "cnbc_live"
+      ]
+    },
+    {
+      "title": "브로드컴 상승분 반납, 어도비는 낙폭 축소",
+      "fact": "브로드컴은 실적 다음 날 장중 345.70USD까지 올랐다가 322.66USD(+1.99%)로 마감했다. 어도비는 장전 −6.5%(CNBC)에서 시가 197.71USD로 출발해 204.015USD(−1.96%)로 마감했다. 은행 ETF KBWB −3.04%(CNBC: 최근 고점 대비 20% 넘게 하락), 비트코인 47,397USD(−6.00%, 21:15 UTC), 금 2월물 −2.27%.",
+      "source": "yf_avgo",
+      "additional_sources": [
+        "yf_adbe",
+        "cnbc_live",
+        "yf_kbwb",
+        "yf_btc",
+        "yf_gc"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "125.57",
+      "currency": "USD",
+      "delta": "−7.25",
+      "percent": "−5.46",
+      "direction": "down",
+      "source": "yf_nvda",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "늦어진 3분기 10-Q를 12/9 16:41 EST(12/10 06:41 KST)에 SEC에 제출했지만, 같은 날 Nscale이 엔비디아 보증 브리지론 협상 지연 속에 앤트로픽용 데이터센터 공사를 멈추자 −5.46%. CNBC는 2026년 저점에 근접했다고 전했다. 같은 날 8-K는 황 CEO 연봉 1달러·임원 유지 RSU를 공시했다.",
+      "watch": "10-Q 제출 뒤에도 AI 투자 자금 조달 우려가 이어지는지, 12/10 저가 125.08USD를 지키는지 본다.",
+      "reason_sources": [
+        "sec_nvda",
+        "nvda_8k",
+        "sa_nscale",
+        "cnbc_live",
+        "yf_nvda"
+      ],
+      "range": {
+        "open": "130.735",
+        "high": "132.89",
+        "low": "125.08",
+        "prev_close": "132.82"
+      }
+    },
+    {
+      "name": "캐터필러",
+      "ticker": "CAT",
+      "price": "530.20",
+      "currency": "USD",
+      "delta": "−44.67",
+      "percent": "−7.77",
+      "direction": "down",
+      "source": "yf_cat",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "Nscale이 멈춘 웨스트버지니아 데이터센터에 천연가스 발전 설비를 공급할 예정이었다는 점이 부각되며 −7.77%(CNBC: 약 8% 하락). 회사 자체 공시는 이번 실행에서 확인하지 못했다.",
+      "watch": "데이터센터 전력 장비 수요 우려가 버티브(−7.87%)·GE 버노바(−6.71%)와 함께 이어지는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "wsaz_nscale",
+        "yf_cat",
+        "yf_vrt",
+        "yf_gev"
+      ],
+      "range": {
+        "open": "551.50",
+        "high": "555.89",
+        "low": "528.75",
+        "prev_close": "574.87"
+      }
+    },
+    {
+      "name": "네비우스",
+      "ticker": "NBIS",
+      "price": "90.23",
+      "currency": "USD",
+      "delta": "−9.88",
+      "percent": "−9.87",
+      "direction": "down",
+      "source": "yf_nbis",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "같은 네오클라우드 업체 Nscale의 자금 조달 차질로 AI 클라우드 업체 전반의 자금 조달 우려가 번지며 −9.87%(CNBC: 약 10% 하락). 코어위브도 −6.41%.",
+      "watch": "AI 클라우드 업체들의 신규 자금 조달·계약 소식이 나오는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "sa_nscale",
+        "yf_nbis",
+        "yf_crwv"
+      ],
+      "range": {
+        "open": "96.45",
+        "high": "100.21",
+        "low": "89.39",
+        "prev_close": "100.11"
+      }
+    },
+    {
+      "name": "코어위브",
+      "ticker": "CRWV",
+      "price": "43.93",
+      "currency": "USD",
+      "delta": "−3.01",
+      "percent": "−6.41",
+      "direction": "down",
+      "source": "yf_crwv",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "번스타인이 '비중 축소'를 유지하며 95억USD 자금 조달이 '주가 이야기를 바꾸지 않는다'고 평가(CNBC). Nscale 소식과 겹쳐 −6.41%.",
+      "watch": "저가 43.78USD 부근에서 마감한 뒤 추가 하락이 이어지는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "yf_crwv"
+      ],
+      "range": {
+        "open": "45.22",
+        "high": "47.28",
+        "low": "43.78",
+        "prev_close": "46.94"
+      }
+    },
+    {
+      "name": "AMD",
+      "ticker": "AMD",
+      "price": "407.45",
+      "currency": "USD",
+      "delta": "−30.40",
+      "percent": "−6.94",
+      "direction": "down",
+      "source": "yf_amd",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "장중 446.50USD까지 올랐다가 AI 투자 우려 매도에 −6.94%. 인텔도 −7.42%(CNBC: 각각 약 7% 하락). 회사 고유 악재는 확인하지 못했다.",
+      "watch": "반도체지수(−4.69%)와 함께 12/10 저가 404.10USD를 다시 시험하는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "yf_amd",
+        "yf_intc",
+        "yf_sox"
+      ],
+      "range": {
+        "open": "429.60",
+        "high": "446.50",
+        "low": "404.10",
+        "prev_close": "437.85"
+      }
+    },
+    {
+      "name": "브로드컴",
+      "ticker": "AVGO",
+      "price": "322.66",
+      "currency": "USD",
+      "delta": "+6.29",
+      "percent": "+1.99",
+      "direction": "up",
+      "source": "yf_avgo",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 장중 고가 대비 계산: (345.70−316.37)/316.37 = +9.27%",
+      "reason": "실적(AI 매출 223억USD, 가이던스 상회) 다음 날 장중 345.70USD(+9.27%)까지 올랐지만 시장 매도에 상승분 대부분을 반납하고 +1.99%로 마감. 종가가 당일 저가 322.03USD 근처다.",
+      "watch": "실적 호재가 하루 만에 지수 매도에 묻힌 만큼 316.37USD(실적 전 종가)를 지키는지 본다.",
+      "reason_sources": [
+        "avgo_pr",
+        "yf_avgo"
+      ],
+      "range": {
+        "open": "323.915",
+        "high": "345.70",
+        "low": "322.03",
+        "prev_close": "316.37"
+      }
+    },
+    {
+      "name": "어도비",
+      "ticker": "ADBE",
+      "price": "204.015",
+      "currency": "USD",
+      "delta": "−4.085",
+      "percent": "−1.96",
+      "direction": "down",
+      "source": "yf_adbe",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 종가 표기는 Yahoo 마지막 체결 소수 셋째 자리 그대로(공식 종가 확정 전)",
+      "reason": "내년 매출 전망 실망으로 장전 −6.5%(CNBC)였고 시가 197.71USD로 출발했지만 장중 회복해 −1.96%로 마감. 시장 전체가 −3% 안팎인 날 상대적으로 버텼다.",
+      "watch": "실적 뒤 저가 197.42USD를 다시 밑도는지 본다.",
+      "reason_sources": [
+        "cnbc_live",
+        "yf_adbe"
+      ],
+      "range": {
+        "open": "197.71",
+        "high": "206.66",
+        "low": "197.42",
+        "prev_close": "208.10"
+      }
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "709.77",
+      "currency": "USD",
+      "delta": "−29.31",
+      "percent": "−3.97",
+      "direction": "down",
+      "source": "yf_mu",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "전날 +11.11%(자사주 매입 제한 만료 기대)에 이어 장중 776.73USD까지 올랐다가 −3.97%로 마감. 이틀 연속 장중 큰 변동이다.",
+      "watch": "12/11 한국 메모리주가 미국 반도체 −4.69%를 어떻게 반영하는지, 자사주 매입 개시 공시가 나오는지 본다.",
+      "reason_sources": [
+        "yf_mu",
+        "yf_sox"
+      ],
+      "range": {
+        "open": "725.605",
+        "high": "776.73",
+        "low": "706.50",
+        "prev_close": "739.08"
+      }
+    }
+  ],
+  "fx": {
+    "label": "원·달러 환율(글로벌 호가)",
+    "value": "1,328.75",
+    "unit": "원",
+    "delta": "+11.49원",
+    "direction": "up",
+    "source": "yf_krw",
+    "additional_sources": [
+      "yf_tnx",
+      "yf_dxy",
+      "yf_cl",
+      "yf_gc",
+      "yf_btc"
+    ],
+    "as_of": "2026-12-11T06:15:00+09:00",
+    "session": "Yahoo KRW=X 2026-12-10 16:15 EST(12/11 06:15 KST) 글로벌 호가 · Yahoo 직전 일봉 1,317.26원 대비 계산 · 서울 외환시장 종가 아님. 참고: 미 10년물 4.929%(14:59 EST = 12/11 04:59 KST, 12/9 4.937% 대비 −0.8bp), 달러지수 105.747(+1.05%), WTI 1월물 81.36USD/배럴(−0.79%), 금 2월물 3,715.5USD/온스(−2.27%)(Yahoo 16:05 EST 무렵), 비트코인 47,396.72USD(−6.00%, 21:15 UTC, 24시간 거래)"
+  },
+  "next_checks": [
+    {
+      "label": "확인 순서",
+      "title": "코스트코 1분기 실적(12/10 장 마감 뒤 예상)",
+      "detail": "12/11 06:17 KST SEC 조회 때 실적 8-K 미확인. 공식 발표 시각도 미확인. 소비 경기와 방어주 흐름을 본다."
+    },
+    {
+      "label": "2026-12-11 09:00 KST",
+      "title": "한국장 개장(금)",
+      "detail": "미국 반도체 −4.69%, 원·달러 1,328원대가 한국 반도체·전력기기주에 어떻게 반영되는지 본다."
+    },
+    {
+      "label": "2026-12-11 23:30 KST",
+      "title": "미국 정규장 개장(금, 09:30 EST)",
+      "detail": "저가 근처 마감 뒤 장 초반 추가 매도가 나오는지, AI 인프라주가 반등을 시도하는지 본다."
+    },
+    {
+      "label": "확인 순서",
+      "title": "Nscale 자금 조달·앤트로픽 계약 후속",
+      "detail": "엔비디아 보증 브리지론 협상 결과와 다른 데이터센터 프로젝트로 우려가 번지는지 본다."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://www.nyse.com/markets/hours-calendars",
+    "market_date": "2026-12-10",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-11T06:16:00+09:00",
+    "note": "NYSE 공식 페이지를 이번 실행에서 WebFetch로 직접 열어 2026 휴장 목록(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)과 조기 폐장 목록(11/27·12/24 13:00 ET)에 12/10(목)이 없음을 확인했다. 정규장 09:30~16:00 EST(12/10 23:30 ~ 12/11 06:00 KST). 미국 동부는 2026-11-01부터 EST(UTC−5)."
+  },
+  "calculation_notes": "Yahoo 차트 API(2026-12-11 06:15~06:16 KST 조회) 일봉의 12/10·12/9 정규장 종가로 계산: S&P 500 7,046.57−7,258.07=−211.50(−2.91%); 나스닥 종합 23,334.34−24,063.38=−729.04(−3.03%); 다우 49,148.59−50,735.17=−1,586.58(−3.13%); 러셀 2000 2,653.02−2,734.86=−81.84(−2.99%); 필라델피아 반도체 8,794.95−9,228.14=−433.19(−4.69%); VIX 26.39−20.73=+5.66(+27.30%); NVDA 125.57−132.82=−7.25(−5.46%); CAT 530.20−574.87=−44.67(−7.77%); NBIS 90.23−100.11=−9.88(−9.87%); CRWV 43.93−46.94=−3.01(−6.41%); AMD 407.45−437.85=−30.40(−6.94%); INTC 53.28−57.55=−4.27(−7.42%); AVGO 322.66−316.37=+6.29(+1.99%), 장중 고가 345.70 기준 +9.27%; ADBE 204.015−208.10=−4.085(−1.96%); MU 709.77−739.08=−29.31(−3.97%); VRT 170.46−185.03=−14.57(−7.87%); GEV 691.76−741.49=−49.73(−6.71%); KBWB 78.83−81.30=−2.47(−3.04%); 원·달러 1,328.75−1,317.26=+11.49; 10년물 4.929−4.937=−0.008%p; 달러지수 105.747/104.650−1=+1.05%; WTI 81.36/82.01−1=−0.79%; 금 3,715.5/3,801.8−1=−2.27%; 비트코인 47,396.72/50,420.13−1=−6.00%. 등락률은 (당일−전일)/전일×100, 소수 둘째 자리 반올림.",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE · 거래시간·휴장일",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "note": "이번 실행(2026-12-11 06:16 KST 무렵) WebFetch로 원문 열람. 2026 휴장(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)·조기 폐장(11/27, 12/24 13:00 ET)에 12/10(목) 없음. 정규장 09:30~16:00 ET."
+    },
+    {
+      "id": "cnbc_live",
+      "label": "CNBC · 12/10 증시 라이브",
+      "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+      "note": "이번 실행 열람(16:14 EST 갱신). 다우 49,148.59(−1,586.58pt, −3.13%), S&P500 −2.91%, 나스닥 −3.03%, 다우 11/5 이후 최악, VIX 25 위, Nscale 공사 중단, CPI, 연준, 지멘스 에너지 계약 취소, 머스크 발언, 캐터필러 약 −8%, 코어위브 −6%(번스타인), 네비우스 약 −10%, 엔비디아 −5% 넘게·2026 저점 근접, AMD·인텔 약 −7%, KBWB −3%, 어도비 장전 −6.5%, 브로드컴 장전 약 +1%, 타깃 장전 −2% 넘게(골드만 매도 하향)."
+    },
+    {
+      "id": "wsaz_nscale",
+      "label": "WSAZ · Nscale 데이터센터 작업 단계적 중단",
+      "url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
+      "note": "이번 실행 열람. 2026-12-09 Nscale 대변인 발표: Monarch Compute Campus 'managed ramp-down', 'full financing for Monarch is not yet secured', 2027년 1분기 자금 조달 완료 예상."
+    },
+    {
+      "id": "sa_nscale",
+      "label": "Stock Analysis · Nscale 공사 중단과 자금 조달",
+      "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/",
+      "note": "이번 실행 열람. 2026-12-10 게시. 앤트로픽 6년 450억USD·지연 시 해지 가능, 완공 최소 300억USD(Bloomberg), 엔비디아 브리지론 보증 협상 지연, IPO 연기."
+    },
+    {
+      "id": "bls_cpi",
+      "label": "BLS · 11월 소비자물가",
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "note": "이번 실행 열람. 2026-12-10 08:30 ET 발표. CPI 전월 −0.1%, 전년 3.7%; 근원 전월 +0.2%, 전년 2.9%."
+    },
+    {
+      "id": "sec_nvda",
+      "label": "SEC EDGAR · 엔비디아 제출 목록",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-Q",
+      "note": "이번 실행 data.sec.gov 제출 목록 조회(2026-12-11 06:16 KST). 10-Q(nvda-20261025.htm) 접수 2026-12-09T21:41:29Z, 8-K 21:39:34Z, NT 10-Q 2026-12-04."
+    },
+    {
+      "id": "nvda_8k",
+      "label": "엔비디아 · 12/9 8-K(임원 보상)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+      "note": "이번 실행 열람. Item 5.02(e), 사건일 2026-12-07. 황 CEO 11/11 사임 후 복귀, 기본급 1달러, 유지 RSU 각 1,500만USD, 크레스 임시 CEO 보상."
+    },
+    {
+      "id": "avgo_pr",
+      "label": "브로드컴 · 4분기 실적 발표",
+      "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html",
+      "note": "이전 회차(us-close-2026-12-09)에서 열람한 원문. 이번 실행 재열람 안 함. AI 반도체 매출 223억USD."
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P 500",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥 종합",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/%5EDJI/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀 2000",
+      "url": "https://finance.yahoo.com/quote/%5ERUT/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/%5ESOX/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/%5EVIX/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미 10년물",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_krw",
+      "label": "Yahoo Finance · 원·달러",
+      "url": "https://finance.yahoo.com/quote/KRW%3DX/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_dxy",
+      "label": "Yahoo Finance · 달러지수",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_cl",
+      "label": "Yahoo Finance · WTI 원유 선물",
+      "url": "https://finance.yahoo.com/quote/CL%3DF/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_gc",
+      "label": "Yahoo Finance · 금 선물",
+      "url": "https://finance.yahoo.com/quote/GC%3DF/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_btc",
+      "label": "Yahoo Finance · 비트코인",
+      "url": "https://finance.yahoo.com/quote/BTC-USD/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_cat",
+      "label": "Yahoo Finance · 캐터필러",
+      "url": "https://finance.yahoo.com/quote/CAT/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_nbis",
+      "label": "Yahoo Finance · 네비우스",
+      "url": "https://finance.yahoo.com/quote/NBIS/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_crwv",
+      "label": "Yahoo Finance · 코어위브",
+      "url": "https://finance.yahoo.com/quote/CRWV/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_amd",
+      "label": "Yahoo Finance · AMD",
+      "url": "https://finance.yahoo.com/quote/AMD/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_intc",
+      "label": "Yahoo Finance · 인텔",
+      "url": "https://finance.yahoo.com/quote/INTC/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_avgo",
+      "label": "Yahoo Finance · 브로드컴",
+      "url": "https://finance.yahoo.com/quote/AVGO/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_adbe",
+      "label": "Yahoo Finance · 어도비",
+      "url": "https://finance.yahoo.com/quote/ADBE/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_mu",
+      "label": "Yahoo Finance · 마이크론",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_vrt",
+      "label": "Yahoo Finance · 버티브",
+      "url": "https://finance.yahoo.com/quote/VRT/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_gev",
+      "label": "Yahoo Finance · GE 버노바",
+      "url": "https://finance.yahoo.com/quote/GEV/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "yf_kbwb",
+      "label": "Yahoo Finance · 인베스코 KBW 은행 ETF",
+      "url": "https://finance.yahoo.com/quote/KBWB/",
+      "note": "이번 실행 Yahoo 차트 API(query1.finance.yahoo.com/v8/finance/chart) 5일 일봉 조회 2026-12-11 06:15~06:16 KST. 장 마감 직후 잠정값."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석 요청(GitHub Actions)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/48649504645",
+      "show_public": false,
+      "note": "요청 커밋 bbe9500bdefdeb35dc2815e925a1b30838c752ed(end_date 2026-12-10, watch NVDA·CAT·CRWV·AMD·AVGO·ADBE·COST)의 Collect US briefing inputs 실행 48649504645 실패(Collect US daily inputs 단계 failure, 이후 단계 skipped). 산출물 없음. 제공업체 Massive. 실패 사유 로그는 인증 필요로 미열람. 이번 회차 업종·시장 폭 배경 분석 미확인."
+    }
+  ],
+  "reading": {
+    "headline": "AI 자금 조달 우려에 3% 급락",
+    "summary_points": [
+      "앤트로픽용 데이터센터 공사 중단이 AI주를 흔들었다.",
+      "3대 지수 −3% 안팎, 저가 근처에서 마감.",
+      "반도체 −4.69%, 전력 장비주까지 급락."
+    ],
+    "notices": [
+      "지수·종목은 장 마감 직후 Yahoo로 확인한 잠정 종가다. 10년물은 14:59 EST 값, 원·달러는 서울 종가가 아닌 글로벌 호가다.",
+      "코스트코 실적은 조회 시점까지 미확인이고, 이번 회차 업종·시장 폭 일별 분석은 수집 실패로 미확인이다. 거래 주체·옵션 자료는 보지 않았다."
+    ],
+    "issues": [
+      {
+        "title": "Nscale 공사 중단",
+        "preview": "앤트로픽용 450억USD 캠퍼스, 자금 미확보로 멈춤.",
+        "points": [
+          "2027년 1분기 자금 조달 뒤 재개 예정.",
+          "엔비디아 보증 브리지론 협상이 늦어졌다."
+        ],
+        "meaning": "AI 투자가 '돈이 모자라 멈출 수 있다'는 걱정이 현실이 됐다."
+      },
+      {
+        "title": "3대 지수 −3% 안팎",
+        "preview": "다우 −1,586pt, 11/5 이후 최악.",
+        "points": [
+          "나스닥은 장중 상승했다가 −3.03%.",
+          "S&P500은 저가에서 8pt 위 마감."
+        ],
+        "meaning": "막판까지 매도가 이어져 반등 없이 끝났다."
+      },
+      {
+        "title": "반도체·전력주 급락",
+        "preview": "반도체 −4.69%, 캐터필러 −7.77%.",
+        "points": [
+          "엔비디아 −5.46%, AMD −6.94%.",
+          "버티브·GE 버노바·네오클라우드도 급락."
+        ],
+        "meaning": "AI 인프라 전체가 한 묶음으로 팔렸다."
+      },
+      {
+        "title": "CPI 예상 부합",
+        "preview": "전년 3.7%, 근원 2.9%.",
+        "points": [
+          "헤드라인 전월 −0.1%로 예상과 같았다.",
+          "10년물은 4.929%로 거의 그대로."
+        ],
+        "meaning": "이날 매도는 금리보다 AI 투자 걱정이 주도했다."
+      },
+      {
+        "title": "엔비디아 10-Q 제출",
+        "preview": "기한 안에 제출, 그래도 −5.46%.",
+        "points": [
+          "8-K로 황 CEO 연봉 1달러 등 공시.",
+          "주가는 2026 저점 근처(CNBC)."
+        ],
+        "meaning": "공시 불확실성은 줄었지만 투자 자금 걱정이 더 컸다."
+      },
+      {
+        "title": "실적주 엇갈림",
+        "preview": "브로드컴 장중 +9%→+1.99%, 어도비 −1.96%.",
+        "points": [
+          "브로드컴은 상승분 대부분 반납.",
+          "어도비는 장전 −6.5%에서 낙폭 축소."
+        ],
+        "meaning": "좋은 실적도 시장 매도를 막지 못했다."
+      }
+    ],
+    "interpretation_points": [
+      "Nscale 자금 조달 후속과 다른 데이터센터로 우려가 번지는지.",
+      "12/11 장 초반 추가 매도 뒤 회복 여부.",
+      "한국 반도체·전력기기주의 반영 정도."
+    ],
+    "stocks": {
+      "NVDA": {
+        "reason": "10-Q는 냈지만 Nscale 브리지론 보증 지연 속에 −5.46%.",
+        "watch": "12/10 저가 125.08USD를 지키는지."
+      },
+      "CAT": {
+        "reason": "멈춘 데이터센터 발전 설비 공급 예정사로 −7.77%.",
+        "watch": "전력 장비주 약세가 이어지는지."
+      },
+      "NBIS": {
+        "reason": "네오클라우드 자금 조달 우려로 −9.87%.",
+        "watch": "AI 클라우드 업체의 자금 조달 소식."
+      },
+      "CRWV": {
+        "reason": "번스타인 비중 축소 유지, −6.41%.",
+        "watch": "저가 근처 마감 뒤 추가 하락 여부."
+      },
+      "AMD": {
+        "reason": "장중 상승 뒤 AI 매도에 −6.94%.",
+        "watch": "저가 404.10USD 재시험 여부."
+      },
+      "AVGO": {
+        "reason": "실적 다음 날 장중 +9.27% 뒤 +1.99%로 반납.",
+        "watch": "실적 전 종가 316.37USD를 지키는지."
+      },
+      "ADBE": {
+        "reason": "장전 −6.5%에서 −1.96%로 낙폭 축소.",
+        "watch": "저가 197.42USD를 다시 밑도는지."
+      },
+      "MU": {
+        "reason": "전날 +11%에 이어 장중 상승 뒤 −3.97%.",
+        "watch": "한국 메모리주 반응과 매입 개시 공시."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "코스트코 1분기 실적(12/10 장 마감 뒤 예상)",
+        "detail": "12/11 06:17 KST SEC 조회 때 실적 8-K 미확인. 공식 발표 시각도 미확인. 소비 경기와 방어주 흐름을 본다."
+      },
+      {
+        "title": "한국장 개장(금)",
+        "detail": "미국 반도체 −4.69%, 원·달러 1,328원대가 한국 반도체·전력기기주에 어떻게 반영되는지 본다."
+      },
+      {
+        "title": "미국 정규장 개장(금, 09:30 EST)",
+        "detail": "저가 근처 마감 뒤 장 초반 추가 매도가 나오는지, AI 인프라주가 반등을 시도하는지 본다."
+      },
+      {
+        "title": "Nscale 자금 조달·앤트로픽 계약 후속",
+        "detail": "엔비디아 보증 브리지론 협상 결과와 다른 데이터센터 프로젝트로 우려가 번지는지 본다."
+      }
+    ],
+    "source_labels": {
+      "nyse": "NYSE · 거래시간·휴장일",
+      "cnbc_live": "CNBC · 12/10 증시 라이브",
+      "wsaz_nscale": "WSAZ · Nscale 데이터센터 작업 단계적 중단",
+      "sa_nscale": "Stock Analysis · Nscale 공사 중단과 자금 조달",
+      "bls_cpi": "BLS · 11월 소비자물가",
+      "sec_nvda": "SEC EDGAR · 엔비디아 제출 목록",
+      "nvda_8k": "엔비디아 · 12/9 8-K(임원 보상)",
+      "avgo_pr": "브로드컴 · 4분기 실적 발표",
+      "yf_gspc": "Yahoo Finance · S&P 500",
+      "yf_ixic": "Yahoo Finance · 나스닥 종합",
+      "yf_dji": "Yahoo Finance · 다우",
+      "yf_rut": "Yahoo Finance · 러셀 2000",
+      "yf_sox": "Yahoo Finance · 필라델피아 반도체",
+      "yf_vix": "Yahoo Finance · VIX",
+      "yf_tnx": "Yahoo Finance · 미 10년물",
+      "yf_krw": "Yahoo Finance · 원·달러",
+      "yf_dxy": "Yahoo Finance · 달러지수",
+      "yf_cl": "Yahoo Finance · WTI 원유 선물",
+      "yf_gc": "Yahoo Finance · 금 선물",
+      "yf_btc": "Yahoo Finance · 비트코인",
+      "yf_nvda": "Yahoo Finance · 엔비디아",
+      "yf_cat": "Yahoo Finance · 캐터필러",
+      "yf_nbis": "Yahoo Finance · 네비우스",
+      "yf_crwv": "Yahoo Finance · 코어위브",
+      "yf_amd": "Yahoo Finance · AMD",
+      "yf_intc": "Yahoo Finance · 인텔",
+      "yf_avgo": "Yahoo Finance · 브로드컴",
+      "yf_adbe": "Yahoo Finance · 어도비",
+      "yf_mu": "Yahoo Finance · 마이크론",
+      "yf_vrt": "Yahoo Finance · 버티브",
+      "yf_gev": "Yahoo Finance · GE 버노바",
+      "yf_kbwb": "Yahoo Finance · 인베스코 KBW 은행 ETF",
+      "massive_run": "Massive · 미국 일별 분석 요청(GitHub Actions)"
+    },
+    "key_figure": {
+      "value": "−1,586pt",
+      "label": "다우 하락폭",
+      "note": "잠정 종가",
+      "detail": "−3.13% · 11/5 이후 최악(CNBC)",
+      "direction": "down"
+    },
+    "view": {
+      "headline": "AI 투자에 돈이 모자랄 수 있다는 걱정이 처음 크게 터졌어요. 아직 공포보다는 불안이 커지는 단계예요.",
+      "mood": {
+        "level": "fear",
+        "note": "전날 '경계'에서 '불안'으로 한 단계 내려왔어요. VIX가 하루 만에 20.73에서 26.39로 뛰었고 지수가 저가 근처에서 끝나 매도가 마감까지 이어졌어요."
+      },
+      "drivers": [
+        {
+          "title": "'계약은 있는데 돈이 없다'",
+          "text": "Nscale은 앤트로픽과 450억USD 계약이 있는데도 자금을 못 구해 공사를 멈췄어요. 시장은 이를 AI 데이터센터 투자가 자금 조달에서 막힐 수 있다는 신호로 받아들인 것으로 보여요.",
+          "sources": [
+            "wsaz_nscale",
+            "sa_nscale",
+            "cnbc_live"
+          ]
+        },
+        {
+          "title": "엔비디아까지 연결됐다.",
+          "text": "Nscale의 브리지론 보증 협상 상대가 투자자인 엔비디아였고, 엔비디아는 10-Q를 기한 안에 내고도 −5.46%였어요. 칩 판매가 고객의 자금 조달에 기대고 있다는 걱정이 커진 것으로 보여요.",
+          "sources": [
+            "sa_nscale",
+            "sec_nvda",
+            "yf_nvda"
+          ]
+        },
+        {
+          "title": "전력·클라우드까지 한 묶음으로 팔렸다.",
+          "text": "캐터필러 −7.77%, 버티브 −7.87%, 네비우스 −9.87%처럼 데이터센터에 기대던 업종이 함께 밀렸어요. 개별 회사 소식보다 'AI 인프라 묶음'을 줄이는 움직임으로 보이지만, 실제 매도 주체 자료는 확인하지 않았어요.",
+          "sources": [
+            "cnbc_live",
+            "yf_cat",
+            "yf_vrt",
+            "yf_nbis"
+          ]
+        },
+        {
+          "title": "물가는 변수가 아니었다.",
+          "text": "11월 CPI는 예상과 같았고 10년물도 4.929%로 거의 움직이지 않았어요. 전날 금리 인상 충격을 받아낸 시장이 이번엔 AI 쪽 악재에 무너진 하루로 보여요.",
+          "sources": [
+            "bls_cpi",
+            "yf_tnx",
+            "cnbc_live"
+          ]
+        },
+        {
+          "title": "좋은 실적도 버티지 못했다.",
+          "text": "브로드컴은 장중 +9.27%까지 갔다가 +1.99%로 끝났어요. 실적 호재를 매도 기회로 쓰는 흐름으로 읽히며, 12/11 장 초반에도 비슷한 되돌림이 나올 수 있어요.",
+          "sources": [
+            "yf_avgo",
+            "avgo_pr"
+          ]
+        }
+      ],
+      "history": [],
+      "paths": {
+        "good": "12/11 한국장에서 반도체·전력기기주 낙폭이 미국보다 작고, 미국 정규장(23:30 KST)에서 장 초반 매도 뒤 S&P500이 12/10 저가 7,038.67을 지키며 회복하면 하루 충격으로 끝날 여지가 있어요. Nscale·엔비디아 쪽에서 자금 조달 진전 소식이 나오면 심리가 빠르게 돌아올 수 있어요.",
+        "caution": "저가 근처 마감이라 12/11 개장 직후 추가 매도가 나올 수 있어요. 다른 데이터센터 프로젝트의 지연·취소 소식이 이어지거나 엔비디아가 12/10 저가 125.08USD를 밑돌면 AI 인프라 매도가 이번 주 후반까지 번질 수 있어요. 코스트코 실적도 조회 시점까지 확인하지 못했어요."
+      },
+      "estimated_at": "2026-12-11T06:19:00+09:00",
+      "input_cutoff": "2026-12-11T06:18:00+09:00",
+      "added_later": false
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-12-10T16:15:00-05:00",
+      "kst": "2026-12-11T06:15:00+09:00",
+      "utc": "2026-12-10T21:15:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-12-10T16:15:23-05:00",
+      "kst": "2026-12-11T06:15:23+09:00",
+      "utc": "2026-12-10T21:15:23Z"
+    },
+    "start_offset_seconds": 23,
+    "delay_seconds": 23,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, 공개 GitHub REST API, WebSearch·WebFetch(NYSE·CNBC·BLS·WSAZ·Stock Analysis·SEC 열람 성공, Quartz·Benzinga 403), Yahoo Finance 차트 API, SEC data.sec.gov. 체크아웃 /home/user/cost, main을 origin/main으로 fast-forward.",
+    "model_setting": "not_verified",
+    "request_commit": "bbe9500bdefdeb35dc2815e925a1b30838c752ed",
+    "analysis_run_id": 48649504645,
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-close-2026-12-10.json",
+    "analysis_status": "failure (Collect US daily inputs 단계 실패; 로그는 인증 없이 열람하지 못함; 산출물 없음, 이전 실행 산출물 미사용)",
+    "analysis_artifact": null,
+    "analysis_digest_match": null,
+    "analysis_data_date": null
+  }
+}

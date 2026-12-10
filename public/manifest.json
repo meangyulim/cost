@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-pre-2026-12-10",
+  "latest_id": "us-close-2026-12-10",
   "reports": [
+    {
+      "id": "us-close-2026-12-10",
+      "is_test": false,
+      "market": "US",
+      "session": "close",
+      "market_date": "2026-12-10",
+      "title": "12월 10일 미국장 마감 브리핑",
+      "summary": "앤트로픽용 데이터센터 공사 중단에 AI주 급락… S&P −2.91%, 다우 −1,586pt, 반도체 −4.69%",
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "queried_at": "2026-12-11T06:19:00+09:00",
+      "path": "reports/us-close-2026-12-10/"
+    },
     {
       "id": "us-pre-2026-12-10",
       "is_test": false,
