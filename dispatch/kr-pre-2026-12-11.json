@@ -1,6 +1,6 @@
 {
   "report_id": "kr-pre-2026-12-11",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-11T08:26:13+09:00",
   "queued_at_utc": "2026-12-10T23:26:13Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-11/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "[장전 12/11] 뉴욕 3% 안팎 급락(AI 데이터센터 자금 불안·긴축 우려), 美 반도체 −4.69%, 하이닉스 ADR −6.85%. 야간선물 −2.92%, NXT 하이닉스 −4.89%로 약세 출발 예상. 외국인 매도 6일째 여부가 관건.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-11T08:26:23+09:00",
+  "attempted_at_utc": "2026-12-10T23:26:23Z",
+  "workflow_run_id": 48672336054
 }
