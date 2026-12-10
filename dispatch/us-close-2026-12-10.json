@@ -1,6 +1,6 @@
 {
   "report_id": "us-close-2026-12-10",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-11T06:20:52+09:00",
   "queued_at_utc": "2026-12-10T21:20:52Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-10/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "12/10 미국 마감: 앤트로픽용 데이터센터 공사 중단에 AI주 급락. S&P −2.91%, 나스닥 −3.03%, 다우 −1,586pt(−3.13%), 반도체 −4.69%. 엔비디아 −5.5%, 캐터필러 −7.8%. VIX 26.4.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-11T06:21:03+09:00",
+  "attempted_at_utc": "2026-12-10T21:21:03Z",
+  "workflow_run_id": 48650311487
 }
