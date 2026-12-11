@@ -1,13 +1,13 @@
 {
-  "end_date": "2026-12-10",
+  "end_date": "2026-12-11",
   "watch": [
-    "NVDA",
-    "MU",
-    "GME",
-    "RH",
-    "COST",
     "AVGO",
-    "NBIS"
+    "MU",
+    "RH",
+    "GME",
+    "XOM",
+    "COST",
+    "CRWV"
   ],
-  "requested_at": "2026-12-11T23:00:34+09:00"
+  "requested_at": "2026-12-12T06:16:17+09:00"
 }
