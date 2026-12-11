@@ -127,9 +127,19 @@ class Client:
 
 
 def bar_day(stamp):
-    # Daily bars may be stamped at midnight New York time or midnight UTC.
-    # Shifting by 12 hours lands both on the same trading date.
-    return datetime.fromtimestamp(numeric(stamp) / 1000 + 12 * 3600, timezone.utc).date()
+    # Massive's trade date runs from 9 PM ET the evening before to 8 PM ET.
+    # Daily bars were stamped at midnight ET (custom bars) or the 4 PM ET close
+    # (grouped daily) before 2026-12-07; since then custom bars are stamped at
+    # 9 PM ET the evening before. Shifting New York wall time by three hours
+    # maps every stamp inside one trade date onto that date.
+    return (datetime.fromtimestamp(numeric(stamp) / 1000, NY) + timedelta(hours=3)).date()
+
+
+def clock_note(rows):
+    # Only New York clock times of the stamps: no prices, tickers or bodies.
+    times = sorted({datetime.fromtimestamp(numeric(r.get('t')) / 1000, NY).strftime('%m-%d %H:%M')
+                    for r in rows if isinstance(r, dict)})
+    return ', '.join(times[:3]) + (' 외' if len(times) > 3 else '')
 
 
 def validate_bars(rows, start, end):
@@ -179,8 +189,10 @@ def universe(rows, day):
         if not isinstance(row, dict) or not isinstance(row.get('T'), str) or row['T'] in result:
             raise DataError('전체 자료의 티커가 누락 또는 중복됐습니다.')
         when = bar_day(row.get('t'))
-        if when != day or row.get('otc'):
-            raise DataError('전체 자료의 기준일 또는 OTC 범위가 다릅니다.')
+        if row.get('otc'):
+            raise DataError('전체 자료에 OTC 종목이 섞였습니다.')
+        if when != day:
+            raise DataError(f'전체 자료의 기준일이 다릅니다: 요청 {day}, 시각(뉴욕) {clock_note(rows)}')
         close, volume = numeric(row.get('c')), numeric(row.get('v'))
         if close <= 0 or volume < 0:
             raise DataError('전체 자료의 가격·거래량이 유효하지 않습니다.')
