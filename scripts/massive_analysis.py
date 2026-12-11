@@ -126,6 +126,12 @@ class Client:
         return validate_bars(payload.get('results', []), start, end)
 
 
+def bar_day(stamp):
+    # Daily bars may be stamped at midnight New York time or midnight UTC.
+    # Shifting by 12 hours lands both on the same trading date.
+    return datetime.fromtimestamp(numeric(stamp) / 1000 + 12 * 3600, timezone.utc).date()
+
+
 def validate_bars(rows, start, end):
     if not isinstance(rows, list):
         raise DataError('일별 자료 목록이 유효하지 않습니다.')
@@ -135,7 +141,7 @@ def validate_bars(rows, start, end):
         if not isinstance(row, dict):
             raise DataError('일별 행이 유효하지 않습니다.')
         try:
-            day = datetime.fromtimestamp(numeric(row.get('t')) / 1000, NY).date()
+            day = bar_day(row.get('t'))
         except (OverflowError, OSError):
             raise DataError('일별 시각이 유효하지 않습니다.') from None
         close, volume = numeric(row.get('c')), numeric(row.get('v'))
@@ -172,7 +178,7 @@ def universe(rows, day):
     for row in rows:
         if not isinstance(row, dict) or not isinstance(row.get('T'), str) or row['T'] in result:
             raise DataError('전체 자료의 티커가 누락 또는 중복됐습니다.')
-        when = datetime.fromtimestamp(numeric(row.get('t')) / 1000, NY).date()
+        when = bar_day(row.get('t'))
         if when != day or row.get('otc'):
             raise DataError('전체 자료의 기준일 또는 OTC 범위가 다릅니다.')
         close, volume = numeric(row.get('c')), numeric(row.get('v'))
@@ -288,7 +294,11 @@ def main():
         payload = collect(Client(key), end, watch)
         write_output(args.output, payload, key)
         print(f"미국 일별 분석 완료: {payload['data_date']}, {payload['request_count']}개 요청")
-    except (DataError, ValueError):
+    except DataError as error:
+        # DataError messages are written by this script and never hold keys or bodies.
+        print(f'미국 일별 분석 실패: {error}', file=sys.stderr)
+        return 1
+    except ValueError:
         # Do not print arbitrary exceptions, credential-containing URLs or bodies.
         print('미국 일별 분석 실패. 날짜·권한·Secrets 설정과 네트워크를 확인하세요.', file=sys.stderr)
         return 1

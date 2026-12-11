@@ -130,12 +130,12 @@ test('every real and TEST report fits 4:5 cards without cropping or omitted fiel
 
 test('very long content flows onto more cards instead of clipping text', () => {
   const data = payloads()[0];
-  data.notices = ['주의 사항 '.repeat(1500)];
+  data.notices = ['ⓧⓧ ⓧⓧ '.repeat(1500)];
   const ctx = context(), plan = layout(data, ctx);
   assert.ok(plan.pages.length > 6);
   const drawn = texts(plan);
   for (const op of drawn) assert.ok(op.y + op.size <= H - 20, op.value);
-  assert.equal(squash(drawn.filter(op => op.value.includes('주의') || op.value.includes('사항')).map(op => op.value).join('')).length,
+  assert.equal(squash(drawn.filter(op => op.value.includes('ⓧ')).map(op => op.value).join('')).length,
     squash('※ ' + data.notices[0]).length);
 });
 
