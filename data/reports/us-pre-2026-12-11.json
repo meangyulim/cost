@@ -1,0 +1,742 @@
+{
+  "id": "us-pre-2026-12-11",
+  "title": "12월 11일 미국장 시작 전 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-12-11 09:30~16:00 EST 정규장(2026-12-11 23:30~12-12 06:00 KST)",
+  "market_date": "2026-12-11",
+  "session": "pre",
+  "as_of": "2026-12-11T06:00:00+09:00",
+  "queried_at": "2026-12-11T23:05:00+09:00",
+  "is_test": false,
+  "summary": "AI 데이터센터 자금난에 3대 지수 3% 안팎 급락… 선물 보합, RH·게임스톱 장전 급락",
+  "summary_detail": "12/10 정규장 S&P500 7,046.57(−2.91%), 나스닥 23,334.34(−3.03%), 다우 49,148.59(−3.13%), 러셀2000 2,653.03(−2.99%), 필라델피아 반도체 8,794.95(−4.69%), VIX 26.23(+26.53%). 엔비디아 투자사 엔스케일이 앤트로픽용 웨스트버지니아 데이터센터 공사를 자금 조달 미완료로 단계적 중단했고, 연준 인상(12/9)과 11월 CPI 3.7%가 긴축 장기화 부담을 더했다. 12/11 08:46 EST(CNBC) 나스닥100 선물 +0.2%, S&P500 선물 보합, 다우 선물 −22pt. 장전 마이크론·메타·AMD 상승, 게임스톱(최대 6억 주 매출 등록)·RH(전망 하향) 급락.",
+  "interpretation": "급락 다음 날 선물이 더 밀리지 않아 추가 투매는 멈춘 장전이다. 그러나 AI 인프라 자금 조달이라는 새 걱정과 긴축 장기화가 겹쳐 반등이 정규장에서 유지될지는 아직 확인되지 않았다. 장전 가격은 얇은 거래 기준이며 거래 주체·옵션 자료와 이번 회차 업종 일별 분석은 확인하지 않았다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "7,046.57",
+      "unit": "pt",
+      "delta": "−211.50",
+      "percent": "−2.91",
+      "direction": "down",
+      "source": "yf_gspc",
+      "additional_sources": [
+        "cnbc_1210",
+        "yf_es"
+      ],
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 선물(Yahoo ES=F 12월물) 12/11 08:52 EST(22:52 KST) 7,048.75(12/10 일봉 7,053.00 대비 −4.25, −0.06%) · CNBC 08:46 EST '보합'",
+      "range": {
+        "open": "7,206.08",
+        "high": "7,266.13",
+        "low": "7,038.67",
+        "prev_close": "7,258.07"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "23,334.34",
+      "unit": "pt",
+      "delta": "−729.04",
+      "percent": "−3.03",
+      "direction": "down",
+      "source": "yf_ixic",
+      "additional_sources": [
+        "cnbc_1210",
+        "yf_nq"
+      ],
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 연초 대비 상승률 0.4%로 축소(CNBC) · 선물(Yahoo NQ=F 나스닥100) 12/11 08:52 EST 26,051.25(12/10 일봉 26,015.00 대비 +36.25, +0.14%) · CNBC 08:46 EST +0.2%",
+      "range": {
+        "open": "23,872.02",
+        "high": "24,194.92",
+        "low": "23,303.29",
+        "prev_close": "24,063.38"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "49,148.59",
+      "unit": "pt",
+      "delta": "−1,586.58",
+      "percent": "−3.13",
+      "direction": "down",
+      "source": "yf_dji",
+      "additional_sources": [
+        "cnbc_1210",
+        "yf_ym"
+      ],
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · CNBC: 11월 초 이후 최악의 하루 · 선물(Yahoo YM=F) 12/11 08:52 EST 49,133(12/10 일봉 49,184 대비 −51, −0.10%) · CNBC 08:46 EST −22pt",
+      "range": {
+        "open": "50,310.74",
+        "high": "50,480.35",
+        "low": "49,106.27",
+        "prev_close": "50,735.17"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,653.03",
+      "unit": "pt",
+      "delta": "−81.83",
+      "percent": "−2.99",
+      "direction": "down",
+      "source": "yf_rut",
+      "additional_sources": [],
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준",
+      "range": {
+        "open": "2,718.86",
+        "high": "2,718.86",
+        "low": "2,651.59",
+        "prev_close": "2,734.86"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "8,794.95",
+      "unit": "pt",
+      "delta": "−433.19",
+      "percent": "−4.69",
+      "direction": "down",
+      "source": "yf_sox",
+      "additional_sources": [],
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 장중 고가 9,344.28에서 저가 8,784.38까지 밀린 뒤 저가 부근 마감",
+      "range": {
+        "open": "9,089.87",
+        "high": "9,344.28",
+        "low": "8,784.38",
+        "prev_close": "9,228.14"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "26.23",
+      "unit": "pt",
+      "delta": "+5.50",
+      "percent": "+26.53",
+      "direction": "up",
+      "source": "yf_vix",
+      "additional_sources": [],
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 12/11 08:47 EST(22:47 KST) 26.17",
+      "range": {
+        "open": "21.70",
+        "high": "26.53",
+        "low": "19.89",
+        "prev_close": "20.73"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "AI 데이터센터 자금난에 3대 지수 3% 안팎 급락",
+      "fact": "12/10 정규장 S&P500 7,046.57(−2.91%), 나스닥 23,334.34(−3.03%), 다우 49,148.59(−3.13%), 필라델피아 반도체 8,794.95(−4.69%), VIX 26.23(+26.53%)(Yahoo 일봉). 엔비디아가 투자한 엔스케일은 12/9 저녁(현지) 웨스트버지니아 모나크 캠퍼스 공사를 '프로젝트 자금 조달을 해결하는 동안' 단계적으로 멈춘다고 밝혔다. 회사는 '모나크의 전체 자금은 아직 확보되지 않았다'며 2027년 1분기 조달 완료 뒤 재개를 예상했다(WV MetroNews). 앤트로픽이 이 캠퍼스 첫 건물 460MW를 쓰기로 한 곳이다. CNBC는 이 소식이 AI 인프라 업체의 자금 조달 능력 우려를 키웠고 엔비디아 −5%대, 네비우스 약 −10%, 코닝 −6%, 기술주 ETF XLK −4%였다고 전했다. 다우는 11월 초 이후 최악의 하루.",
+      "source": "cnbc_1210",
+      "additional_sources": [
+        "wvmetro",
+        "yf_gspc",
+        "yf_sox",
+        "yf_vix"
+      ]
+    },
+    {
+      "title": "인상 뒤 물가 3.7%, 긴축 장기화 부담",
+      "fact": "연준은 12/9 14:00 EST(12/10 04:00 KST) 기준금리를 4.00~4.25%로 0.25%p 올렸다(12-0). CNBC는 점도표가 2027년 두 차례 추가 인상을 시사했다고 전했다. 12/10 08:30 EST 발표된 11월 CPI는 전월 −0.1%, 전년 3.7%, 근원 전년 2.9%·전월 +0.2%(BLS). CNBC는 CPI가 기술주에 추가 부담이 됐다고 평가했다. 트럼프 대통령은 연준이 증시를 1,500pt 끌어내렸다고 비판했다. 미 10년물 수익률(Yahoo ^TNX)은 12/10 4.929%, 12/11 08:47 EST 4.893%.",
+      "source": "fed_stmt",
+      "additional_sources": [
+        "bls_cpi",
+        "cnbc_1210",
+        "yf_tnx"
+      ]
+    },
+    {
+      "title": "선물은 보합권, 장전 개별 재료가 갈린다",
+      "fact": "12/11 08:46 EST CNBC 기준 나스닥100 선물 +0.2%, S&P500 선물 보합, 다우 선물 −22pt. Yahoo 08:52 EST 기준 ES −0.06%, NQ +0.14%, YM −0.10%(12/10 일봉 대비). 장전 상승: 마이크론 +3% 가까이, 메타 약 +2%, AMD +1%대, 에어비앤비 +2%(JP모건 상향). 장전 하락: 게임스톱 약 −13%(최대 6억 주 매출 등록), RH 약 −10%(4분기·연간 전망 하향)(CNBC). 주간으로는 다우 약 −3.2%, S&P500 약 −3.4%, 나스닥 −3.5%(CNBC, 금요일 개장 전 기준).",
+      "source": "cnbc_1210",
+      "additional_sources": [
+        "yf_es",
+        "yf_nq",
+        "yf_ym"
+      ]
+    },
+    {
+      "title": "RH 실적·전망 하향, 금리 부담이 소비로",
+      "fact": "RH는 12/10 장 마감 뒤 회계 3분기 주당 0.16USD 조정 손실(예상 0.69USD 이익), 매출 9.09억USD(예상 9.32억USD, 전년 대비 +2.9%)를 발표했다. 연간 매출 증가 전망을 2.7~3.2%로 낮췄고 4분기 조정 EBITDA 마진 11.0~12.0%를 제시했다. 프리드먼 CEO는 모기지 금리 상승에 따른 수요 약화를 이유로 들었다(Investing.com). 정규장 −7.34%, 시간외 −11.5% 넘게 하락.",
+      "source": "investing_rh",
+      "additional_sources": [
+        "yf_rh"
+      ]
+    },
+    {
+      "title": "게임스톱, 최대 6억 주 시장가 매출 등록",
+      "fact": "게임스톱은 12/10자 424B5로 최대 600,000,000주 Class A 보통주를 시장가 매출(ATM) 방식으로 팔 수 있게 등록했다(주관 Jefferies). 12/3 기준 발행주식 504,885,143주, 전량 매출 시 최대 1,104,885,143주. 자금은 이베이 인수 현금 일부·기타 인수·부채 상환 등 일반 목적이며 매출 완료가 이베이 인수 성사를 조건으로 하지 않는다(SEC).",
+      "source": "sec_gme",
+      "additional_sources": [
+        "cnbc_1210",
+        "yf_gme"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "125.57",
+      "currency": "USD",
+      "delta": "−7.25",
+      "percent": "−5.46",
+      "direction": "down",
+      "source": "yf_nvda",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 12/11 장전(Yahoo 1분봉 마지막 체결, 09:01~09:02 EST = 23:01~23:02 KST), 12/10 정규장 종가 대비, 장전 거래 얇음·체결 규모 미확인: 126.04USD(+0.47, +0.37%)",
+      "reason": "엔비디아가 투자한 엔스케일이 앤트로픽용 웨스트버지니아 데이터센터 공사를 자금 조달 문제로 단계적 중단하면서 AI 인프라 자금 우려의 중심에 섰다. CNBC는 2026년 저점 부근이라고 전했다.",
+      "watch": "장전 소폭 반등이 개장 뒤 유지되는지, 12/10 저가 125.08USD를 지키는지.",
+      "reason_sources": [
+        "wvmetro",
+        "cnbc_1210"
+      ],
+      "range": {
+        "open": "130.74",
+        "high": "132.89",
+        "low": "125.08",
+        "prev_close": "132.82"
+      }
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "709.77",
+      "currency": "USD",
+      "delta": "−29.31",
+      "percent": "−3.97",
+      "direction": "down",
+      "source": "yf_mu",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 12/11 장전(Yahoo 1분봉 마지막 체결, 09:01~09:02 EST = 23:01~23:02 KST), 12/10 정규장 종가 대비, 장전 거래 얇음·체결 규모 미확인: 726.83USD(+17.06, +2.40%)",
+      "reason": "12/10 장중 776.73USD까지 올랐다가 −3.97%로 밀렸고, 12/11 장전 +2%대로 반등 중이다(CNBC 장전 상승 종목). 회계 1분기 실적은 12/17 발표 예정. 장전 반등의 구체적 이유는 확인하지 못했다.",
+      "watch": "장전 반등이 정규장에서 유지되는지, 12/17 실적 전 기대가 다시 쌓이는지.",
+      "reason_sources": [
+        "cnbc_1210",
+        "micron_date"
+      ],
+      "range": {
+        "open": "725.61",
+        "high": "776.73",
+        "low": "705.00",
+        "prev_close": "739.08"
+      }
+    },
+    {
+      "name": "RH",
+      "ticker": "RH",
+      "price": "83.29",
+      "currency": "USD",
+      "delta": "−6.60",
+      "percent": "−7.34",
+      "direction": "down",
+      "source": "yf_rh",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 12/11 장전(Yahoo 1분봉 마지막 체결, 09:01~09:02 EST = 23:01~23:02 KST), 12/10 정규장 종가 대비, 장전 거래 얇음·체결 규모 미확인: 77.00USD(−6.29, −7.55%) · 실적 발표는 12/10 정규장 마감 뒤",
+      "reason": "회계 3분기 주당 0.16USD 조정 손실(예상 0.69USD 이익), 매출 9.09억USD(예상 9.32억USD)로 부진했고 연간 매출 증가 전망을 2.7~3.2%로 낮췄다. 경영진은 모기지 금리 상승에 따른 주택 거래 급감을 이유로 들었다.",
+      "watch": "장전 −7%대 하락이 정규장 52주 저점 갱신으로 이어지는지, 주택·가구주로 번지는지.",
+      "reason_sources": [
+        "investing_rh",
+        "cnbc_1210"
+      ],
+      "range": {
+        "open": "88.00",
+        "high": "88.27",
+        "low": "82.68",
+        "prev_close": "89.89"
+      }
+    },
+    {
+      "name": "게임스톱",
+      "ticker": "GME",
+      "price": "25.23",
+      "currency": "USD",
+      "delta": "−0.10",
+      "percent": "−0.39",
+      "direction": "down",
+      "source": "yf_gme",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 12/11 장전(Yahoo 1분봉 마지막 체결, 09:01~09:02 EST = 23:01~23:02 KST), 12/10 정규장 종가 대비, 장전 거래 얇음·체결 규모 미확인: 21.31USD(−3.92, −15.54%)",
+      "reason": "12/10자 증권신고서 보충서(424B5)로 최대 6억 주 시장가 매출(ATM, 주관 제프리스)을 등록했다. 12/3 기준 발행주식 504,885,143주보다 많은 규모로, 자금은 이베이 인수 현금 일부 등에 쓸 수 있다고 밝혔다.",
+      "watch": "장전 −15%대 하락이 정규장에서 얼마나 줄어드는지, 실제 매도 진행 공시가 나오는지.",
+      "reason_sources": [
+        "sec_gme",
+        "cnbc_1210"
+      ],
+      "range": {
+        "open": "25.30",
+        "high": "25.56",
+        "low": "24.83",
+        "prev_close": "25.33"
+      }
+    },
+    {
+      "name": "네비우스",
+      "ticker": "NBIS",
+      "price": "90.23",
+      "currency": "USD",
+      "delta": "−9.88",
+      "percent": "−9.87",
+      "direction": "down",
+      "source": "yf_nbis",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "session": "2026-12-10 정규장 종가(16:00 EST = 12/11 06:00 KST) · 12/9 종가 기준 · 12/11 장전(Yahoo 1분봉 마지막 체결, 09:01~09:02 EST = 23:01~23:02 KST), 12/10 정규장 종가 대비, 장전 거래 얇음·체결 규모 미확인: 91.54USD(+1.31, +1.45%)",
+      "reason": "AI 클라우드(네오클라우드) 업체로, 엔스케일 공사 중단 뒤 자금 조달 우려가 겹치며 12/10 −9.87% 급락했다(CNBC 약 10% 하락).",
+      "watch": "장전 소폭 반등이 유지되는지, 12/10 저가 89.39USD 아래로 밀리는지.",
+      "reason_sources": [
+        "cnbc_1210",
+        "wvmetro"
+      ],
+      "range": {
+        "open": "96.45",
+        "high": "100.21",
+        "low": "89.39",
+        "prev_close": "100.11"
+      }
+    }
+  ],
+  "fx": {
+    "label": "미국 10년물 국채수익률",
+    "value": "4.893",
+    "unit": "%",
+    "delta": "−3.6bp",
+    "direction": "down",
+    "source": "yf_tnx",
+    "additional_sources": [
+      "yf_dxy",
+      "yf_cl"
+    ],
+    "as_of": "2026-12-11T22:47:00+09:00",
+    "session": "2026-12-11 08:47 EST(22:47 KST) Yahoo ^TNX 값 · 12/10 일봉 4.929% 대비 · 확정값 아님. 12/10 일봉은 12/9 4.937% 대비 −0.8bp. 참고(Yahoo 08:52 EST, 12/10 일봉 대비): 달러지수 105.249(−0.421, −0.40%; 12/10은 +1.02), WTI 1월물 77.66USD/배럴(−4.25, −5.19%, 하락 이유 미확인), 원/달러 1,325.87원(09:01 EST 글로벌 호가, 서울 종가 아님)."
+  },
+  "next_checks": [
+    {
+      "label": "2026-12-11 23:30 KST",
+      "title": "정규장 개장(09:30 EST)",
+      "detail": "보합권 선물이 현물에서 반등으로 이어지는지, 엔비디아·반도체가 12/10 저가를 지키는지 본다."
+    },
+    {
+      "label": "2026-12-12 06:00 KST",
+      "title": "정규장 마감(16:00 EST)",
+      "detail": "주간 −3%대 낙폭이 금요일에 줄어드는지, VIX가 26 위에 머무는지 확인한다."
+    },
+    {
+      "label": "2026-12-15 22:30 KST",
+      "title": "11월 PPI(08:30 EST)",
+      "detail": "CPI 뒤 생산자 물가가 1월 추가 인상 기대를 키우는지 본다."
+    },
+    {
+      "label": "2026-12-17(목) 장 마감 뒤",
+      "title": "마이크론 회계 1분기 실적",
+      "detail": "AI 메모리 수요가 자금 조달 우려를 이길지 가늠할 첫 대형 실적이다. 발표 시각은 확인 순서로 본다."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://www.nyse.com/markets/hours-calendars",
+    "market_date": "2026-12-11",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-11T23:00:00+09:00",
+    "note": "NYSE 공식 페이지를 이번 실행에서 WebFetch로 직접 열어 2026 휴장 목록(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)과 조기 폐장 목록(11/27·12/24 13:00 ET)에 12/11(금)이 없음을 확인했다. 정규 거래일: 09:30~16:00 EST = 2026-12-11 23:30 ~ 12-12 06:00 KST. 11/1 서머타임 종료 뒤 EST(UTC−5). 직전 거래일 12/10(목)도 같은 목록에 없는 정규 거래일."
+  },
+  "calculation_notes": "Yahoo 차트 API(2026-12-11 22:59~23:02 KST 조회) 일봉 12/10·12/9 정규장 종가와 12/11 장전 1분봉: S&P 500: 7,046.57−7,258.07=−211.50(−2.91%); 나스닥 종합: 23,334.34−24,063.38=−729.04(−3.03%); 다우: 49,148.59−50,735.17=−1,586.58(−3.13%); 러셀 2000: 2,653.03−2,734.86=−81.83(−2.99%); 필라델피아 반도체: 8,794.95−9,228.14=−433.19(−4.69%); VIX: 26.23−20.73=+5.50(+26.53%); NVDA: 종가 125.57−132.82=−7.25(−5.46%); 장전 126.04−125.57=+0.47(+0.37%); MU: 종가 709.77−739.08=−29.31(−3.97%); 장전 726.83−709.77=+17.06(+2.40%); RH: 종가 83.29−89.89=−6.60(−7.34%); 장전 77.00−83.29=−6.29(−7.55%); GME: 종가 25.23−25.33=−0.10(−0.39%); 장전 21.31−25.23=−3.92(−15.54%); NBIS: 종가 90.23−100.11=−9.88(−9.87%); 장전 91.54−90.23=+1.31(+1.45%); 10년물: 4.893−4.929=−0.036%p(−3.6bp). WTI: 77.66−81.91=−4.25(−5.19%). 달러지수: 105.249−105.67=−0.421(−0.40%). 선물: ES 7,048.75−7,053.00=−4.25(−0.06%); NQ 26,051.25−26,015.00=+36.25(+0.14%); YM 49,133−49,184=−51(−0.10%). VIX 26.23−20.73=+5.50(+26.53%).",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE · 거래시간·휴장일",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "note": "이번 실행(2026-12-11 23:00 KST 무렵) WebFetch로 원문 열람. 12/11(금)·12/10(목) 휴장·조기 폐장 아님."
+    },
+    {
+      "id": "cnbc_1210",
+      "label": "CNBC · 12/10 증시 라이브",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+      "note": "12/11 08:46 EST 갱신본 열람. 상대 시각 항목은 정확한 시각 미표기. 다우 하락 폭을 본문 1,600pt·제목 1,500pt로 다르게 표기."
+    },
+    {
+      "id": "wvmetro",
+      "label": "WV MetroNews · 엔스케일 모나크 공사 중단",
+      "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/",
+      "note": "2026-12-09 저녁(현지) 회사 성명 보도. 자금 조달 완료 2027년 1분기 예상."
+    },
+    {
+      "id": "fed_stmt",
+      "label": "연준 · 12월 FOMC 성명",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "note": "2026-12-09 14:00 EST 발표. 4~4.25%, 12-0. 이번 실행에서 원문 재확인."
+    },
+    {
+      "id": "bls_cpi",
+      "label": "BLS · 11월 CPI",
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "note": "2026-12-10 08:30 ET 발표. 전월 −0.1%(계절조정), 전년 3.7%, 근원 전년 2.9%·전월 +0.2%."
+    },
+    {
+      "id": "bls_sched",
+      "label": "BLS · 12월 발표 일정",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "note": "PPI(11월분) 12/15 08:30 ET, 수입물가 12/17 08:30 ET."
+    },
+    {
+      "id": "investing_rh",
+      "label": "Investing.com · RH 실적",
+      "url": "https://ca.investing.com/news/earnings/rh-shares-fall-after-q3-revenue-misses-estimates-outlook-disappoints-5007956",
+      "note": "2026-12-10 16:24(시간대 미표기) 게시. 회사 보도자료 원문은 직접 열지 않음."
+    },
+    {
+      "id": "sec_gme",
+      "label": "SEC · 게임스톱 424B5",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001326380/000119312526493254/d76227d424b5.htm",
+      "note": "2026-12-10자 보충서. 최대 6억 주 ATM, Jefferies, 12/3 기준 504,885,143주."
+    },
+    {
+      "id": "micron_date",
+      "label": "Finviz · 마이크론 실적일",
+      "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026",
+      "note": "kr-close-2026-12-11 회차에서 열람한 회사 일정 보도. 이번 실행에서 재열람하지 않음."
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P 500",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "note": "Yahoo Finance 차트 API(일봉·장전 1분봉), 2026-12-11 22:59~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥 종합",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "note": "Yahoo Finance 차트 API(일봉·장전 1분봉), 2026-12-11 22:59~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/%5EDJI/",
+      "note": "Yahoo Finance 차트 API(일봉·장전 1분봉), 2026-12-11 22:59~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀 2000",
+      "url": "https://finance.yahoo.com/quote/%5ERUT/",
+      "note": "Yahoo Finance 차트 API(일봉·장전 1분봉), 2026-12-11 22:59~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/%5ESOX/",
+      "note": "Yahoo Finance 차트 API(일봉·장전 1분봉), 2026-12-11 22:59~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/%5EVIX/",
+      "note": "Yahoo Finance 차트 API(일봉·장전 1분봉), 2026-12-11 22:59~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미 10년물",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/",
+      "note": "Yahoo Finance 차트 API(일봉·장전 1분봉), 2026-12-11 22:59~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_es",
+      "label": "Yahoo Finance · S&P500 선물",
+      "url": "https://finance.yahoo.com/quote/ES%3DF/",
+      "note": "Yahoo Finance 차트 API(일봉·장전 1분봉), 2026-12-11 22:59~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_nq",
+      "label": "Yahoo Finance · 나스닥100 선물",
+      "url": "https://finance.yahoo.com/quote/NQ%3DF/",
+      "note": "Yahoo Finance 차트 API(일봉·장전 1분봉), 2026-12-11 22:59~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_ym",
+      "label": "Yahoo Finance · 다우 선물",
+      "url": "https://finance.yahoo.com/quote/YM%3DF/",
+      "note": "Yahoo Finance 차트 API(일봉·장전 1분봉), 2026-12-11 22:59~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_dxy",
+      "label": "Yahoo Finance · 달러지수",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "note": "Yahoo Finance 차트 API(일봉·장전 1분봉), 2026-12-11 22:59~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_cl",
+      "label": "Yahoo Finance · WTI 선물",
+      "url": "https://finance.yahoo.com/quote/CL%3DF/",
+      "note": "Yahoo Finance 차트 API(일봉·장전 1분봉), 2026-12-11 22:59~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "Yahoo Finance 차트 API(일봉·장전 1분봉), 2026-12-11 22:59~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_mu",
+      "label": "Yahoo Finance · 마이크론",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "note": "Yahoo Finance 차트 API(일봉·장전 1분봉), 2026-12-11 22:59~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_rh",
+      "label": "Yahoo Finance · RH",
+      "url": "https://finance.yahoo.com/quote/RH/",
+      "note": "Yahoo Finance 차트 API(일봉·장전 1분봉), 2026-12-11 22:59~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_gme",
+      "label": "Yahoo Finance · 게임스톱",
+      "url": "https://finance.yahoo.com/quote/GME/",
+      "note": "Yahoo Finance 차트 API(일봉·장전 1분봉), 2026-12-11 22:59~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_nbis",
+      "label": "Yahoo Finance · 네비우스",
+      "url": "https://finance.yahoo.com/quote/NBIS/",
+      "note": "Yahoo Finance 차트 API(일봉·장전 1분봉), 2026-12-11 22:59~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석 요청(실패)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/48797761857",
+      "note": "요청 커밋 3db6753d945da9aabf01d82259de3d3137fa68b6의 Collect US briefing inputs 실행 48797761857 실패(Collect US daily inputs 단계). 산출물 없음, 이전 실행 산출물 미사용. 제공업체 Massive.",
+      "show_public": false
+    }
+  ],
+  "reading": {
+    "headline": "AI 자금 우려에 급락 다음 날",
+    "summary_points": [
+      "3대 지수 3% 안팎 급락, VIX 26대로 뛰었다.",
+      "엔스케일 공사 중단이 AI 자금 우려를 키웠다.",
+      "선물은 보합권, RH·게임스톱은 장전 급락."
+    ],
+    "notices": [
+      "장전 가격은 Yahoo 1분봉 마지막 체결(09:01~09:02 EST)로 거래가 얇고 개장 뒤 바뀔 수 있다. 선물 등락률은 매체·시각마다 달라 CNBC(08:46 EST)와 Yahoo(08:52 EST) 값을 함께 적었다.",
+      "미국 일별 분석(업종 ETF·시장 폭) 요청이 이번에도 실패해 그 배경은 쓰지 않았다. 마이크론 장전 반등 이유와 유가 −5% 이유는 확인하지 못했다."
+    ],
+    "issues": [
+      {
+        "title": "AI 자금난에 3% 안팎 급락",
+        "preview": "엔스케일 공사 중단, S&P −2.91%·VIX 26.23.",
+        "points": [
+          "엔비디아 투자사 엔스케일이 앤트로픽용 데이터센터 공사를 자금 문제로 멈췄다.",
+          "반도체지수 −4.69%, 다우는 11월 초 이후 최악."
+        ],
+        "meaning": "AI 투자가 '돈을 구할 수 있나'라는 질문으로 옮겨 갔다."
+      },
+      {
+        "title": "인상 뒤 물가 3.7%",
+        "preview": "연준 인상·CPI 3.7%로 긴축 장기화 부담.",
+        "points": [
+          "연준 4.00~4.25%로 인상, 내년 추가 인상 시사.",
+          "11월 CPI 전년 3.7%, 근원 2.9%."
+        ],
+        "meaning": "금리 부담이 높은 밸류의 AI주를 더 예민하게 만든다."
+      },
+      {
+        "title": "선물 보합, 장전 재료 갈림",
+        "preview": "나스닥100 선물 +0.2%, 주간으론 −3%대.",
+        "points": [
+          "마이크론·메타·AMD 장전 상승, 게임스톱·RH 급락.",
+          "주간 다우 −3.2%, S&P −3.4%, 나스닥 −3.5%(개장 전)."
+        ],
+        "meaning": "급락 다음 날 반발 매수가 나오는지가 첫 관전 포인트다."
+      },
+      {
+        "title": "RH 전망 하향",
+        "preview": "적자 전환·연간 매출 전망 하향, 장전 −7%대.",
+        "points": [
+          "주당 0.16USD 조정 손실, 매출도 예상 하회.",
+          "모기지 금리 상승이 주택·가구 수요를 눌렀다고 설명."
+        ],
+        "meaning": "금리 인상이 실물 소비에 닿고 있다는 사례다."
+      },
+      {
+        "title": "게임스톱 6억 주 매출 등록",
+        "preview": "기존 주식 수보다 많은 ATM 등록, 장전 −15%대.",
+        "points": [
+          "최대 6억 주, 12/3 기준 발행주식 5.05억 주.",
+          "이베이 인수 자금 일부 등에 쓸 수 있다고 밝힘."
+        ],
+        "meaning": "지분 희석 우려가 주가에 바로 반영되고 있다."
+      }
+    ],
+    "interpretation_points": [
+      "보합권 선물이 현물 반등으로 이어지는지, 아니면 개장 뒤 다시 밀리는지.",
+      "엔비디아·네비우스 등 AI 인프라주가 12/10 저가를 지키는지.",
+      "10년물 4.9%대와 VIX 26대가 진정되는지."
+    ],
+    "stocks": {
+      "NVDA": {
+        "reason": "엔스케일 공사 중단으로 AI 인프라 자금 우려의 중심. 12/10 −5.46%.",
+        "watch": "12/10 저가 125.08USD 유지 여부."
+      },
+      "MU": {
+        "reason": "12/10 −3.97% 뒤 장전 +2%대 반등. 실적 12/17.",
+        "watch": "장전 반등이 정규장에서 유지되는지."
+      },
+      "RH": {
+        "reason": "3분기 적자·연간 매출 전망 하향, 장전 −7%대.",
+        "watch": "52주 저점 갱신과 주택·가구주 확산 여부."
+      },
+      "GME": {
+        "reason": "최대 6억 주 시장가 매출 등록, 장전 −15%대.",
+        "watch": "정규장에서 낙폭이 줄어드는지."
+      },
+      "NBIS": {
+        "reason": "AI 클라우드 자금 우려로 12/10 −9.87%.",
+        "watch": "12/10 저가 89.39USD 아래로 밀리는지."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "정규장 개장(09:30 EST)",
+        "detail": "보합권 선물이 현물에서 반등으로 이어지는지, 엔비디아·반도체가 12/10 저가를 지키는지 본다."
+      },
+      {
+        "title": "정규장 마감(16:00 EST)",
+        "detail": "주간 −3%대 낙폭이 금요일에 줄어드는지, VIX가 26 위에 머무는지 확인한다."
+      },
+      {
+        "title": "11월 PPI(08:30 EST)",
+        "detail": "CPI 뒤 생산자 물가가 1월 추가 인상 기대를 키우는지 본다."
+      },
+      {
+        "title": "마이크론 회계 1분기 실적",
+        "detail": "AI 메모리 수요가 자금 조달 우려를 이길지 가늠할 첫 대형 실적이다. 발표 시각은 확인 순서로 본다."
+      }
+    ],
+    "source_labels": {
+      "nyse": "NYSE · 거래시간·휴장일",
+      "cnbc_1210": "CNBC · 12/10 증시 라이브",
+      "wvmetro": "WV MetroNews · 엔스케일 모나크 공사 중단",
+      "fed_stmt": "연준 · 12월 FOMC 성명",
+      "bls_cpi": "BLS · 11월 CPI",
+      "bls_sched": "BLS · 12월 발표 일정",
+      "investing_rh": "Investing.com · RH 실적",
+      "sec_gme": "SEC · 게임스톱 424B5",
+      "micron_date": "Finviz · 마이크론 실적일",
+      "yf_gspc": "Yahoo Finance · S&P 500",
+      "yf_ixic": "Yahoo Finance · 나스닥 종합",
+      "yf_dji": "Yahoo Finance · 다우",
+      "yf_rut": "Yahoo Finance · 러셀 2000",
+      "yf_sox": "Yahoo Finance · 필라델피아 반도체",
+      "yf_vix": "Yahoo Finance · VIX",
+      "yf_tnx": "Yahoo Finance · 미 10년물",
+      "yf_es": "Yahoo Finance · S&P500 선물",
+      "yf_nq": "Yahoo Finance · 나스닥100 선물",
+      "yf_ym": "Yahoo Finance · 다우 선물",
+      "yf_dxy": "Yahoo Finance · 달러지수",
+      "yf_cl": "Yahoo Finance · WTI 선물",
+      "yf_nvda": "Yahoo Finance · 엔비디아",
+      "yf_mu": "Yahoo Finance · 마이크론",
+      "yf_rh": "Yahoo Finance · RH",
+      "yf_gme": "Yahoo Finance · 게임스톱",
+      "yf_nbis": "Yahoo Finance · 네비우스",
+      "massive_run": "Massive · 미국 일별 분석 요청(실패)"
+    },
+    "key_figure": {
+      "value": "26.23",
+      "label": "VIX 12/10 종가",
+      "note": "Yahoo 일봉",
+      "detail": "전일 20.73 대비 +26.53% · 12/11 장전 26.17",
+      "direction": "up"
+    },
+    "view": {
+      "headline": "급락 다음 날 아침이에요. 선물은 멈췄지만 'AI 돈줄' 걱정은 그대로예요.",
+      "mood": {
+        "level": "fear",
+        "note": "어제 아침 '경계'에서 '불안'으로 한 단계 내려왔어요. 지수 3% 급락과 VIX 26대가 겹쳐 겁이 커진 상태로 보여요. 다만 밤사이 선물이 더 밀리지 않은 건 공포가 번지지는 않았다는 신호로 읽혀요."
+      },
+      "drivers": [
+        {
+          "title": "AI 투자의 '돈줄'이 흔들렸다.",
+          "text": "엔스케일이 앤트로픽용 데이터센터 공사를 '자금이 아직 확보되지 않았다'며 멈췄어요. 수요가 아니라 자금 조달이 막힐 수 있다는 첫 구체 사례라, 빚을 내 짓는 AI 인프라 전반을 다시 의심하게 만든 것으로 보여요.",
+          "sources": [
+            "wvmetro",
+            "cnbc_1210"
+          ]
+        },
+        {
+          "title": "금리가 내려올 기미가 없다.",
+          "text": "연준이 올리고 내년 추가 인상까지 시사한 직후 CPI 3.7%가 나왔어요. 돈 빌리는 비용이 계속 높다는 뜻이라 위 자금 걱정을 더 크게 느끼게 만든 것으로 보여요.",
+          "sources": [
+            "fed_stmt",
+            "bls_cpi",
+            "cnbc_1210"
+          ]
+        },
+        {
+          "title": "금리 부담이 소비까지 왔다.",
+          "text": "RH가 모기지 금리 상승으로 주택 수요가 꺾였다며 전망을 낮췄어요. AI뿐 아니라 금리에 민감한 소비 업종도 조심하자는 쪽으로 받아들여지기 쉬워요.",
+          "sources": [
+            "investing_rh"
+          ]
+        },
+        {
+          "title": "밤사이 추가 투매는 없었다.",
+          "text": "선물은 보합권이고 마이크론·메타·AMD가 장전 오르고 있어요. 급락 다음 날 반발 매수를 노리는 움직임으로 보이지만, 장전 거래는 얇아 개장 뒤 뒤집힐 수 있어요.",
+          "sources": [
+            "cnbc_1210",
+            "yf_es",
+            "yf_nq"
+          ]
+        }
+      ],
+      "history": [],
+      "paths": {
+        "good": "개장(23:30 KST) 뒤 엔비디아가 12/10 저가 125.08USD 위를 지키고 S&P500이 12/10 저가 7,038.67 위에서 버티면 하루짜리 충격으로 정리될 수 있어요. VIX가 26 아래로 내려오고 10년물이 4.9% 아래를 유지하면 안도 쪽이에요. 다음 주엔 12/15 PPI와 12/17 마이크론 실적이 분위기를 바꿀 재료예요.",
+        "caution": "장전 반등은 거래가 얇아 개장 직후 되밀릴 수 있어요. 엔스케일 같은 자금 조달 차질 소식이 다른 AI 클라우드 업체에서도 나오거나, 엔비디아·반도체가 어제 저가를 깨면 주간 −3%대 낙폭이 금요일에 더 커질 수 있어요. 금요일 오후엔 주말 위험을 피하려는 매도가 나오기 쉬운 점도 조심할 부분이에요."
+      },
+      "estimated_at": "2026-12-11T23:05:00+09:00",
+      "input_cutoff": "2026-12-11T23:02:00+09:00",
+      "added_later": false
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-12-11T08:59:00-05:00",
+      "kst": "2026-12-11T22:59:00+09:00",
+      "utc": "2026-12-11T13:59:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-12-11T08:59:28-05:00",
+      "kst": "2026-12-11T22:59:28+09:00",
+      "utc": "2026-12-11T13:59:28Z"
+    },
+    "start_offset_seconds": 28,
+    "delay_seconds": 28,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, 공개 GitHub REST API, WebSearch·WebFetch(NYSE·연준·BLS·CNBC·WV MetroNews·SEC·Investing.com 열람 성공, Benzinga 403, CNBC 12/11 라이브 404), Yahoo Finance 차트 API. 체크아웃 /home/user/cost, main을 origin/main으로 fast-forward.",
+    "model_setting": "not_verified",
+    "request_commit": "3db6753d945da9aabf01d82259de3d3137fa68b6",
+    "analysis_run_id": 48797761857,
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-pre-2026-12-11.json",
+    "analysis_status": "failure (Collect US daily inputs 단계 실패; 로그는 인증 없이 열람하지 못함; 산출물 없음, 이전 실행 산출물 미사용)",
+    "analysis_artifact": null,
+    "analysis_digest_match": null,
+    "analysis_data_date": null
+  }
+}

@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-close-2026-12-11",
+  "latest_id": "us-pre-2026-12-11",
   "reports": [
+    {
+      "id": "us-pre-2026-12-11",
+      "is_test": false,
+      "market": "US",
+      "session": "pre",
+      "market_date": "2026-12-11",
+      "title": "12월 11일 미국장 시작 전 브리핑",
+      "summary": "AI 데이터센터 자금난에 3대 지수 3% 안팎 급락… 선물 보합, RH·게임스톱 장전 급락",
+      "as_of": "2026-12-11T06:00:00+09:00",
+      "queried_at": "2026-12-11T23:05:00+09:00",
+      "path": "reports/us-pre-2026-12-11/"
+    },
     {
       "id": "kr-close-2026-12-11",
       "is_test": false,
