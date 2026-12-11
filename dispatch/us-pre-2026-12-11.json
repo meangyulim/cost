@@ -1,6 +1,6 @@
 {
   "report_id": "us-pre-2026-12-11",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-11T23:05:26+09:00",
   "queued_at_utc": "2026-12-11T14:05:26Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-11/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "美증시 AI 데이터센터 자금난·긴축 우려에 급락(S&P −2.91%, 나스닥 −3.03%, VIX 26). 선물은 보합권. 장전 RH 전망 하향 −7%대, 게임스톱 6억주 매출 등록 −15%대.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-11T23:05:38+09:00",
+  "attempted_at_utc": "2026-12-11T14:05:38Z",
+  "workflow_run_id": 48798634045
 }
