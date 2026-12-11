@@ -2,12 +2,12 @@
   "end_date": "2026-12-10",
   "watch": [
     "NVDA",
-    "CAT",
-    "CRWV",
-    "AMD",
+    "MU",
+    "GME",
+    "RH",
+    "COST",
     "AVGO",
-    "ADBE",
-    "COST"
+    "NBIS"
   ],
-  "requested_at": "2026-12-11T06:16:31+09:00"
+  "requested_at": "2026-12-11T23:00:34+09:00"
 }
