@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-pre-2026-12-11",
+  "latest_id": "kr-close-2026-12-11",
   "reports": [
+    {
+      "id": "kr-close-2026-12-11",
+      "is_test": false,
+      "market": "KR",
+      "session": "close",
+      "market_date": "2026-12-11",
+      "title": "12월 11일 한국장 마감",
+      "summary": "코스피 −5.36% 5,064.32 '검은 금요일'… AI 자금난·美 긴축 우려, 외국인 −2.69조·하이닉스 −8.12%",
+      "as_of": "2026-12-11T15:30:00+09:00",
+      "queried_at": "2026-12-11T15:52:00+09:00",
+      "path": "reports/kr-close-2026-12-11/"
+    },
     {
       "id": "kr-pre-2026-12-11",
       "is_test": false,
