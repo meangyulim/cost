@@ -31,6 +31,27 @@ class MassiveTests(unittest.TestCase):
         with self.assertRaises(m.DataError):
             m.validate_bars([row], date(2026, 9, 29), date(2026, 9, 29))
 
+    def test_bar_day_follows_massive_trade_date(self):
+        cases = [
+            (datetime(2026, 9, 30, 0, 0, tzinfo=m.NY), date(2026, 9, 30)),    # old custom bars, DST
+            (datetime(2026, 9, 30, 16, 0, tzinfo=m.NY), date(2026, 9, 30)),   # old grouped daily close
+            (datetime(2026, 12, 4, 0, 0, tzinfo=m.NY), date(2026, 12, 4)),    # old custom bars, EST
+            (datetime(2026, 12, 6, 21, 0, tzinfo=m.NY), date(2026, 12, 7)),   # new custom bars: 9 PM ET before
+            (datetime(2026, 12, 7, 20, 0, tzinfo=m.NY), date(2026, 12, 7)),   # end of trade date
+            (datetime(2026, 12, 9, 21, 0, tzinfo=m.NY), date(2026, 12, 10)),
+        ]
+        for when, expected in cases:
+            self.assertEqual(m.bar_day(when.timestamp() * 1000), expected, when)
+
+    def test_universe_reports_clock_on_date_mismatch(self):
+        stamp = datetime(2026, 12, 9, 16, 0, tzinfo=m.NY).timestamp() * 1000
+        with self.assertRaises(m.DataError) as caught:
+            m.universe([{'T': 'A', 't': stamp, 'c': 1, 'v': 1}], date(2026, 12, 10))
+        self.assertIn('12-09 16:00', str(caught.exception))
+        with self.assertRaises(m.DataError):
+            m.universe([{'T': 'A', 't': stamp, 'c': 1, 'v': 1, 'otc': True}], date(2026, 12, 9))
+        self.assertIn('A', m.universe([{'T': 'A', 't': stamp, 'c': 1, 'v': 1}], date(2026, 12, 9)))
+
     def test_breadth_excludes_unpaired_and_zero_volume(self):
         now = {'A': (11, 10), 'B': (8, 10), 'C': (10, 10), 'NEW': (10, 10), 'IDLE': (10, 0)}
         before = {'A': (10, 10), 'B': (10, 10), 'C': (10, 10), 'IDLE': (10, 10)}
