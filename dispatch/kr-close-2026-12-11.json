@@ -1,6 +1,6 @@
 {
   "report_id": "kr-close-2026-12-11",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-11T15:54:39+09:00",
   "queued_at_utc": "2026-12-11T06:54:39Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-11/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "[한국장 마감 12/11] 코스피 5,064.32(−5.36%) 저가 근처 마감, 매도 사이드카. AI 데이터센터 자금난·美 긴축 우려에 외국인 −2.69조(잠정). 하이닉스 −8.12%·삼성전자 −5.89%. 14일 외국인 매도·5,000선 확인.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-11T15:54:51+09:00",
+  "attempted_at_utc": "2026-12-11T06:54:51Z",
+  "workflow_run_id": 48732016363
 }
