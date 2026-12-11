@@ -1,0 +1,14 @@
+{
+  "report_id": "us-close-2026-12-11",
+  "status": "queued",
+  "queued_at_kst": "2026-12-12T06:26:57+09:00",
+  "queued_at_utc": "2026-12-11T21:26:57Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-11/",
+  "deployment_commit": "349f56f35302c8e63c4cd76a1d9fdf182e061888",
+  "deployment_run_id": 48879128454,
+  "deployment_conclusion": "success",
+  "kakao_summary": "12/11 미국 마감: 브로드컴 +8.7%·마이크론 +6.6%에 반도체 +4.24% 반등. S&P +0.28%, 나스닥 +1.09%, 다우 −0.31%(유가 급락에 에너지 약세). RH −22.6%. S&P 주간 −3.2%.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
