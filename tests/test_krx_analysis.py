@@ -25,7 +25,7 @@ class KrxTests(unittest.TestCase):
         self.assertEqual(request.call_count, 1)
         self.assertIsNone(NoRedirect().redirect_request(None, None, None, None, None, None))
 
-    def test_transient_read_failure_retries_but_stops_after_three_attempts(self):
+    def test_transient_read_failure_retries_but_stops_after_five_attempts(self):
         class Response:
             def __enter__(self): return self
             def __exit__(self, *args): pass
@@ -34,10 +34,24 @@ class KrxTests(unittest.TestCase):
         with patch('krx_analysis.time.sleep'), patch('urllib.request.OpenerDirector.open', side_effect=[failure, Response()]) as request:
             self.assertEqual(Client('fixture').fetch('idx/kospi_dd_trd', date(2026, 9, 30)), [])
             self.assertEqual(request.call_count, 2)
-        with patch('krx_analysis.time.sleep'), patch('urllib.request.OpenerDirector.open', side_effect=failure) as request:
+        with patch('krx_analysis.time.sleep') as sleep, patch('urllib.request.OpenerDirector.open', side_effect=failure) as request:
             with self.assertRaises(DataError):
                 Client('fixture').fetch('idx/kospi_dd_trd', date(2026, 9, 30))
-            self.assertEqual(request.call_count, 3)
+            self.assertEqual(request.call_count, 5)
+            self.assertEqual([c.args[0] for c in sleep.call_args_list], [5, 10, 20, 40])
+
+    def test_network_error_names_its_kind_without_the_key(self):
+        import socket
+        cases = [(urllib.error.URLError(socket.timeout('timed out')), '시간 초과'),
+                 (urllib.error.URLError(ConnectionResetError()), '연결 끊김'),
+                 (urllib.error.URLError(socket.gaierror()), '주소 조회 실패'),
+                 (TimeoutError(), '시간 초과')]
+        for error, kind in cases:
+            with patch('krx_analysis.time.sleep'), patch('urllib.request.OpenerDirector.open', side_effect=error):
+                with self.assertRaises(DataError) as failure:
+                    Client('secret-marker').fetch('idx/kospi_dd_trd', date(2026, 9, 30))
+            self.assertIn(kind, str(failure.exception))
+            self.assertNotIn('secret-marker', str(failure.exception))
 
     def test_date_mismatch_cannot_enter_history(self):
         class Response:
