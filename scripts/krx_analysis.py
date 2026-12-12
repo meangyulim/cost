@@ -11,6 +11,8 @@ from datetime import date, datetime, timedelta, timezone
 import json
 import math
 import os
+import socket
+import ssl
 from pathlib import Path
 import statistics
 import sys
@@ -52,6 +54,25 @@ def percent(now: float, before: float) -> float | None:
     return round((now / before - 1) * 100, 4) if before > 0 else None
 
 
+ATTEMPTS = 5
+
+
+def network_kind(error: BaseException) -> str:
+    # Name the kind of failure only: never the URL, key or response.
+    reason = getattr(error, "reason", error)
+    if isinstance(reason, (TimeoutError, socket.timeout)) or "timed out" in str(reason).lower():
+        return "시간 초과"
+    if isinstance(reason, socket.gaierror):
+        return "주소 조회 실패"
+    if isinstance(reason, ConnectionResetError):
+        return "연결 끊김"
+    if isinstance(reason, ConnectionRefusedError):
+        return "연결 거부"
+    if isinstance(reason, ssl.SSLError):
+        return "TLS 오류"
+    return type(reason).__name__
+
+
 class Client:
     def __init__(self, key: str):
         if not key.strip():
@@ -61,13 +82,15 @@ class Client:
     def fetch(self, api: str, day: date) -> list[dict]:
         if api not in ALLOWED:
             raise DataError("승인 목록에 없는 API입니다.")
-        for attempt in range(3):
+        # Morning runs sometimes lose the KRX connection for a minute or more,
+        # so wait longer between tries: 5, 10, 20 and 40 seconds.
+        for attempt in range(ATTEMPTS):
             try:
                 return self._fetch_once(api, day)
             except TransientError:
-                if attempt == 2:
+                if attempt == ATTEMPTS - 1:
                     raise
-                time.sleep(2 ** attempt)
+                time.sleep(5 * 2 ** attempt)
 
     def _fetch_once(self, api: str, day: date) -> list[dict]:
         req = urllib.request.Request(BASE + api + "?basDd=" + day.strftime("%Y%m%d"),
@@ -79,8 +102,9 @@ class Client:
         except urllib.error.HTTPError as error:
             kind = TransientError if error.code in (429, 500, 502, 503, 504) else DataError
             raise kind(f"{api} {day}: HTTP {error.code}; 키 값과 응답 본문은 출력하지 않습니다.") from None
-        except (urllib.error.URLError, TimeoutError, OSError):
-            raise TransientError(f"{api} {day}: 네트워크 오류 (연결 재시도는 최대 3회)") from None
+        except (urllib.error.URLError, TimeoutError, OSError) as error:
+            raise TransientError(f"{api} {day}: 네트워크 오류({network_kind(error)}), "
+                                 f"연결 재시도는 최대 {ATTEMPTS}회") from None
         except (ValueError, UnicodeError):
             raise DataError(f"{api} {day}: JSON 형식 오류") from None
         rows = payload.get("OutBlock_1") if isinstance(payload, dict) else None
