@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-close-2026-12-11",
+  "latest_id": "kr-pre-2026-12-14",
   "reports": [
+    {
+      "id": "kr-pre-2026-12-14",
+      "is_test": false,
+      "market": "KR",
+      "session": "pre",
+      "market_date": "2026-12-14",
+      "title": "12월 14일 한국장 시작 전 브리핑",
+      "summary": "美 반도체 +4.24% 반등·야간선물 +1.99%… 급락 뒤 반등 출발 기대, 외국인 매도가 관건",
+      "as_of": "2026-12-11T15:30:00+09:00",
+      "queried_at": "2026-12-14T08:24:00+09:00",
+      "path": "reports/kr-pre-2026-12-14/"
+    },
     {
       "id": "us-close-2026-12-11",
       "is_test": false,
