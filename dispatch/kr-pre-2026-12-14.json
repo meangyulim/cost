@@ -1,6 +1,6 @@
 {
   "report_id": "kr-pre-2026-12-14",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-14T08:27:29+09:00",
   "queued_at_utc": "2026-12-13T23:27:29Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-14/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "[장전 12/14] 美 반도체 +4.24% 반등(브로드컴·마이크론), 하이닉스 ADR +3.39%. 야간선물 +1.99%, NXT 하이닉스 +3.35%·삼성 +3.01%로 반등 출발 기대. 11일 −5.36% 뒤 외국인 매도 멈출지가 관건.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-14T08:27:37+09:00",
+  "attempted_at_utc": "2026-12-13T23:27:37Z",
+  "workflow_run_id": 49178823208
 }
