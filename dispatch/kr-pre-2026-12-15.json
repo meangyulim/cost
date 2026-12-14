@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-pre-2026-12-15",
+  "status": "queued",
+  "queued_at_kst": "2026-12-15T08:27:29+09:00",
+  "queued_at_utc": "2026-12-14T23:27:29Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-15/",
+  "deployment_commit": "3750f7842d5453567a2799f30bcb894f63692240",
+  "deployment_run_id": 49419352871,
+  "deployment_conclusion": "success",
+  "kakao_summary": "[12/15 장전] 美 반도체 −3.07%·엔비디아 19개월 최저, 야간선물 −0.94%. 오라클 실적 예상 상회했지만 현금 유출·수주 감소. 외국인 7일째 매도·하이닉스 자사주 매입 종료가 변수.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
