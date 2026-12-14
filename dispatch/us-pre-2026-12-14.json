@@ -1,0 +1,14 @@
+{
+  "report_id": "us-pre-2026-12-14",
+  "status": "queued",
+  "queued_at_kst": "2026-12-14T23:14:15+09:00",
+  "queued_at_utc": "2026-12-14T14:14:15Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-14/",
+  "deployment_commit": "933206a6bf61de5279586494a302decc445c95a0",
+  "deployment_run_id": 49306156342,
+  "deployment_conclusion": "success",
+  "kakao_summary": "12/14 미국 장전: 지난주 S&P −3.2% 뒤 선물 +0.2~0.4%. 오늘 장 마감 뒤 오라클 실적(AI 투자 현금화 시험), 내일 앤트로픽 3억 주 보호예수 해제·11월 PPI. 장전 앤트로픽 −3.8%, 프린시펄 +3%대.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
