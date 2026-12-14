@@ -1,0 +1,14 @@
+{
+  "report_id": "us-close-2026-12-14",
+  "status": "queued",
+  "queued_at_kst": "2026-12-15T06:27:50+09:00",
+  "queued_at_utc": "2026-12-14T21:27:50Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-14/",
+  "deployment_commit": "c74fc2eff3f8d0917976c59d5c090fc9ea38317e",
+  "deployment_run_id": 49396930424,
+  "deployment_conclusion": "success",
+  "kakao_summary": "12/14 미국 마감: 상승 출발 뒤 하락 전환, S&P −1.15%·나스닥 −1.18%·다우 −1.01%. 반도체 −3.07%, 엔비디아 저가 이탈. 오라클 실적 예상 상회, 시간외 약 +4%. 보잉·BMY 급락.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
