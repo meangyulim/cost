@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-close-2026-12-14",
+  "latest_id": "us-pre-2026-12-14",
   "reports": [
+    {
+      "id": "us-pre-2026-12-14",
+      "is_test": false,
+      "market": "US",
+      "session": "pre",
+      "market_date": "2026-12-14",
+      "title": "12월 14일 미국장 시작 전 브리핑",
+      "summary": "주간 −3%대 뒤 선물 소폭 상승… 오늘 밤 오라클 실적, 내일 앤트로픽 보호예수 해제·PPI",
+      "as_of": "2026-12-12T06:00:00+09:00",
+      "queried_at": "2026-12-14T23:08:00+09:00",
+      "path": "reports/us-pre-2026-12-14/"
+    },
     {
       "id": "kr-close-2026-12-14",
       "is_test": false,
