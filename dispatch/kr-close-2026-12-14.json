@@ -1,6 +1,6 @@
 {
   "report_id": "kr-close-2026-12-14",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-14T15:53:11+09:00",
   "queued_at_utc": "2026-12-14T06:53:11Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-14/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "[12/14 한국장 마감] 코스피 5,131.24(+1.32%)·코스닥 734.17(+3.71%) 반등. 유가 급락·美 반도체 반등 영향. 외국인 −9,652억(잠정) 매도 지속, 하이닉스 +2.23%·삼성전자 −0.23%. 15일쯤 하이닉스 자사주 매입 종료 전망.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-14T15:53:20+09:00",
+  "attempted_at_utc": "2026-12-14T06:53:20Z",
+  "workflow_run_id": 49230608055
 }
