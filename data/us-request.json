@@ -1,12 +1,13 @@
 {
-  "end_date": "2026-12-11",
+  "end_date": "2026-12-14",
   "watch": [
     "ORCL",
     "NVDA",
+    "BA",
     "MU",
-    "AVGO",
-    "HPQ",
-    "PFG"
+    "TTWO",
+    "BMY",
+    "CMG"
   ],
-  "requested_at": "2026-12-14T23:05:00+09:00"
+  "requested_at": "2026-12-15T06:16:50+09:00"
 }
