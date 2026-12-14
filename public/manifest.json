@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-pre-2026-12-14",
+  "latest_id": "kr-close-2026-12-14",
   "reports": [
+    {
+      "id": "kr-close-2026-12-14",
+      "is_test": false,
+      "market": "KR",
+      "session": "close",
+      "market_date": "2026-12-14",
+      "title": "12월 14일 한국장 마감",
+      "summary": "코스피 +1.32% 5,131.24 반등, 코스닥 +3.71%… 유가 급락·美 반도체 반등, 외국인은 −9,652억 매도 지속",
+      "as_of": "2026-12-14T15:30:00+09:00",
+      "queried_at": "2026-12-14T15:51:00+09:00",
+      "path": "reports/kr-close-2026-12-14/"
+    },
     {
       "id": "kr-pre-2026-12-14",
       "is_test": false,
