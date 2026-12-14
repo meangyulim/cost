@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-close-2026-12-14",
+  "latest_id": "kr-pre-2026-12-15",
   "reports": [
+    {
+      "id": "kr-pre-2026-12-15",
+      "is_test": false,
+      "market": "KR",
+      "session": "pre",
+      "market_date": "2026-12-15",
+      "title": "12월 15일 한국장 시작 전 브리핑",
+      "summary": "美 반도체 −3.07%·야간선물 −0.94%… 반등 하루 만에 약세 출발 우려, 오라클 호실적은 완충 재료",
+      "as_of": "2026-12-14T15:30:00+09:00",
+      "queried_at": "2026-12-15T08:26:00+09:00",
+      "path": "reports/kr-pre-2026-12-15/"
+    },
     {
       "id": "us-close-2026-12-14",
       "is_test": false,
