@@ -2,12 +2,11 @@
   "end_date": "2026-12-11",
   "watch": [
     "ORCL",
-    "ANT",
     "NVDA",
     "MU",
     "AVGO",
     "HPQ",
     "PFG"
   ],
-  "requested_at": "2026-12-14T23:00:26+09:00"
+  "requested_at": "2026-12-14T23:05:00+09:00"
 }
