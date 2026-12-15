@@ -1,0 +1,14 @@
+{
+  "report_id": "us-close-2026-12-15",
+  "status": "queued",
+  "queued_at_kst": "2026-12-16T06:26:28+09:00",
+  "queued_at_utc": "2026-12-15T21:26:28Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-15/",
+  "deployment_commit": "b964c9a51d28cce4f64427e4c65adf4ef8aaf971",
+  "deployment_run_id": 49651250965,
+  "deployment_conclusion": "success",
+  "kakao_summary": "12/15 미국 마감: 근원 PPI 뒤 오후 하락, S&P500 −1.30%·다우 −1.62%(올해 상승분 반납). 오라클 +9.86%·클라우드플레어 +10.34%, 엔비디아 −3.56%로 2025년 5월 이후 최저.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
