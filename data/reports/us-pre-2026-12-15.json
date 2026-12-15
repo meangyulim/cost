@@ -1,0 +1,886 @@
+{
+  "id": "us-pre-2026-12-15",
+  "title": "12월 15일 미국장 시작 전 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-12-15 09:30~16:00 EST 정규장(2026-12-15 23:30~12-16 06:00 KST)",
+  "market_date": "2026-12-15",
+  "session": "pre",
+  "as_of": "2026-12-15T06:00:00+09:00",
+  "queried_at": "2026-12-15T23:08:22+09:00",
+  "is_test": false,
+  "summary": "오라클·클라우드플레어 장전 +5%로 선물 반등… 근원 PPI +0.4%, 앤트로픽 3억 주 해제",
+  "summary_detail": "12/14 정규장 S&P500 6,984.58(−1.15%), 나스닥 23,308.75(−1.18%), 다우 48,499.55(−1.01%), 러셀2000 −0.97%, 필라델피아 반도체 8,886.08(−3.07%), VIX 24.61(+5.85%). 12/15 08:57 EST CNBC 기준 나스닥100 선물 +0.7%, S&P500 선물 +0.5%, 다우 선물 +140pt. 오라클 실적 예상 상회(매출 221억USD·EPS 2.04USD)로 장전 103.52USD(+4.99%), 클라우드플레어 86억USD AI 계약으로 +5.10%, 테슬라 EU 승인 +2.49%. 11월 PPI 전체 −0.1%, 근원 +0.4%. 오늘 앤트로픽 약 3.03억 주 보호예수 해제.",
+  "interpretation": "어제 상승 출발 뒤 −1%대로 밀린 장 다음 날, 오라클 실적과 클라우드플레어 계약이라는 AI 인프라 호재로 선물이 반등했다. 다만 근원 PPI가 예상보다 높아 금리 걱정은 남았고, 앤트로픽 물량 해제와 목·금 주요국 금리 인상 예상이 겹쳐 하루 반등으로 분위기가 바뀌었다고 보긴 이르다. 장전 가격은 얇은 거래 기준이며 거래 주체·옵션 자료는 확인하지 않았다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "6,984.58",
+      "unit": "pt",
+      "delta": "−81.59",
+      "percent": "−1.15",
+      "direction": "down",
+      "source": "yf_gspc",
+      "additional_sources": [
+        "yf_es",
+        "cnbc_1215"
+      ],
+      "as_of": "2026-12-15T06:00:00+09:00",
+      "session": "2026-12-14 정규장 종가(16:00 EST = 12/15 06:00 KST) · 12/11 종가 기준 · 선물(Yahoo ES=F) 12/15 08:51 EST(22:51 KST) 7,093.25(전일 정산 7,054.25 대비 +39.00, +0.55%) · CNBC 08:57 EST +0.5%",
+      "range": {
+        "open": "7,081.46",
+        "high": "7,126.60",
+        "low": "6,983.69",
+        "prev_close": "7,066.17"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "23,308.75",
+      "unit": "pt",
+      "delta": "−279.21",
+      "percent": "−1.18",
+      "direction": "down",
+      "source": "yf_ixic",
+      "additional_sources": [
+        "yf_nq",
+        "cnbc_1215"
+      ],
+      "as_of": "2026-12-15T06:00:00+09:00",
+      "session": "2026-12-14 정규장 종가(16:00 EST = 12/15 06:00 KST) · 12/11 종가 기준 · 나스닥100 선물(Yahoo NQ=F) 08:51 EST 26,460.00(전일 정산 26,260.75 대비 +199.25, +0.76%) · CNBC 08:57 EST +0.7%",
+      "range": {
+        "open": "23,623.20",
+        "high": "23,914.22",
+        "low": "23,305.50",
+        "prev_close": "23,587.96"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "48,499.55",
+      "unit": "pt",
+      "delta": "−494.33",
+      "percent": "−1.01",
+      "direction": "down",
+      "source": "yf_dji",
+      "additional_sources": [
+        "yf_ym",
+        "cnbc_1215"
+      ],
+      "as_of": "2026-12-15T06:00:00+09:00",
+      "session": "2026-12-14 정규장 종가(16:00 EST = 12/15 06:00 KST) · 12/11 종가 기준 · 다우 선물(Yahoo YM=F) 08:51 EST 49,093(전일 정산 48,956 대비 +137, +0.28%) · CNBC 08:57 EST +140pt(+0.3%)",
+      "range": {
+        "open": "49,018.96",
+        "high": "49,144.18",
+        "low": "48,495.06",
+        "prev_close": "48,993.88"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,620.58",
+      "unit": "pt",
+      "delta": "−25.58",
+      "percent": "−0.97",
+      "direction": "down",
+      "source": "yf_rut",
+      "additional_sources": [],
+      "as_of": "2026-12-15T06:00:00+09:00",
+      "session": "2026-12-14 정규장 종가(16:00 EST = 12/15 06:00 KST) · 12/11 종가 기준",
+      "range": {
+        "open": "2,655.41",
+        "high": "2,670.14",
+        "low": "2,620.43",
+        "prev_close": "2,646.16"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "8,886.08",
+      "unit": "pt",
+      "delta": "−281.76",
+      "percent": "−3.07",
+      "direction": "down",
+      "source": "yf_sox",
+      "additional_sources": [],
+      "as_of": "2026-12-15T06:00:00+09:00",
+      "session": "2026-12-14 정규장 종가(16:00 EST = 12/15 06:00 KST) · 12/11 종가 기준",
+      "range": {
+        "open": "9,160.56",
+        "high": "9,385.28",
+        "low": "8,883.34",
+        "prev_close": "9,167.84"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "24.61",
+      "unit": "pt",
+      "delta": "+1.36",
+      "percent": "+5.85",
+      "direction": "up",
+      "source": "yf_vix",
+      "additional_sources": [],
+      "as_of": "2026-12-15T06:00:00+09:00",
+      "session": "2026-12-14 정규장 종가(16:00 EST = 12/15 06:00 KST) · 12/11 종가 기준 · 확정 일봉(마감 회차의 잠정값 25.00에서 바뀜) · 12/15 08:46 EST(22:46 KST) 23.54(12/14 종가 대비 −1.07, −4.35%)",
+      "range": {
+        "open": "22.55",
+        "high": "25.30",
+        "low": "21.97",
+        "prev_close": "23.25"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "오라클 실적 예상 상회, 장전 +5%",
+      "fact": "오라클은 12/14 장 마감 뒤 회계 2분기(11월 말 종료) 매출 221억USD(+38%), 클라우드 매출 143억USD(+80%), OCI 100억USD(+146%), 조정 EPS 2.04USD(GAAP 1.58USD), 잔여계약(RPO) 6,380억USD를 발표했다. 자본지출 308억USD, 잉여현금흐름 −244억USD, 연간 자본지출 900억~950억USD 유지. 3분기 매출 증가율 가이던스 36~40%(USD). CNBC는 예상 EPS 1.89USD·매출 213.2억USD를 웃돌았다고 전했고, 부채는 약 1,350억USD에 근접했다고 했다. 장전 Yahoo 09:00 EST 103.52USD(+4.99%).",
+      "source": "orcl_ir",
+      "additional_sources": [
+        "cnbc_1215",
+        "yf_orcl"
+      ]
+    },
+    {
+      "title": "11월 PPI: 전체 −0.1%, 근원 +0.4%",
+      "fact": "BLS가 12/15 08:30 EST(22:30 KST) 발표한 11월 최종수요 생산자물가는 전월 대비 −0.1%(계절조정), 전년 대비 +5.7%(비조정). 식품·에너지·유통 제외 근원은 +0.4%(10월과 같음), 전년 대비 +4.9%. 상품 −1.4%(에너지 −6.8%), 서비스 +0.5%. CNBC는 전체가 예상과 같았고 근원은 예상 +0.2%보다 높았다고 전했다(CNBC가 말한 근원 정의는 원문에 명시되지 않음).",
+      "source": "bls_ppi",
+      "additional_sources": [
+        "cnbc_1215"
+      ]
+    },
+    {
+      "title": "어제 −1%대 하락 뒤 선물 반등",
+      "fact": "12/14 S&P500 −1.15%, 나스닥 −1.18%, 다우 −1.01%, 필라델피아 반도체 −3.07%로 상승 출발 뒤 저가 부근 마감. 엔비디아 123.62USD는 2025년 5월 이후 최저 종가(CNBC). 12/15 08:57 EST CNBC 기준 나스닥100 선물 +0.7%, S&P500 선물 +0.5%, 다우 선물 +140pt(+0.3%). 누빈의 사이라 말릭 CIO는 시장에 '랠리에서 판다'는 심리가 이어진다고 말했다(CNBC).",
+      "source": "cnbc_1215",
+      "additional_sources": [
+        "yf_gspc",
+        "yf_ixic",
+        "yf_sox",
+        "yf_es",
+        "yf_nq",
+        "yf_ym"
+      ]
+    },
+    {
+      "title": "클라우드플레어 86억USD AI 계약",
+      "fact": "클라우드플레어는 12/14 8-K로 미국 대형 AI 기업(이름 비공개)과 7년간 86억USD 이상 계약을 공시했다. CPU 인프라 79억USD, 클라우드 서비스 7.5억USD 이상, 연평균 계약가치 12억USD 이상. 추가 자본지출 약 23억USD, 3분기 말 현금성 자산 51억USD로 충당. 2026년 가이던스엔 영향이 미미하다고 밝혔다. 장전 Yahoo 09:00 EST 327.42USD(+5.10%), CNBC 07:58 EST 기준 +6%.",
+      "source": "net_8k",
+      "additional_sources": [
+        "cnbc_1215",
+        "yf_net"
+      ]
+    },
+    {
+      "title": "테슬라 EU 전역 승인",
+      "fact": "EU 회원국은 12/15 자동차기술위원회(TCMV)에서 가중다수결로 네덜란드 RDW가 승인한 테슬라 'Assisted Driving'을 EU 전역으로 확대하는 데 동의했다(Electrek, 집행위 대변인 발언 인용). 조건은 제한속도 초과 허용 10%, 운전자 감시 강화, HW4 이상 차량. 배포는 집행위 공표 뒤 시작하며 날짜 미정. 장전 Yahoo 09:00 EST 371.58USD(+2.49%).",
+      "source": "electrek_tsla",
+      "additional_sources": [
+        "cnbc_1215",
+        "yf_tsla"
+      ]
+    },
+    {
+      "title": "앤트로픽 첫 대규모 보호예수 해제",
+      "fact": "앤트로픽(ANT, 11/19 상장, 공모가 83USD)의 약 3.03억 주 보호예수가 12/15 풀린다. 22V 리서치는 유통 주식이 약 21% 늘 것으로 추정했고, 이후 1/5 약 3.03억 주, 1/19 약 3.54억 주 해제가 이어진다(The Wealth Advisor). 같은 기사는 나스닥100 편입이 해제 6일 뒤라고 전했다. 12/14 종가 123.21USD(+1.29%), 장전 124.34USD(+0.92%).",
+      "source": "twa_ant",
+      "additional_sources": [
+        "yf_ant"
+      ]
+    },
+    {
+      "title": "아시아 약세, 원화 1,340원대",
+      "fact": "12/15 코스피 −2.36%(5,010.04), 닛케이 −0.83%, 항셍 −0.89%. SK하이닉스 −5.04%, 삼성전자 −2.56%, TSMC −2.44%(CNBC). Yahoo 글로벌 호가 원/달러는 09:01 EST(23:01 KST) 1,342.47원으로 12/14 일봉 1,324.16원 대비 +18.31원(+1.38%). 서울 외환시장 종가가 아니다.",
+      "source": "cnbc_1215",
+      "additional_sources": [
+        "yf_krw"
+      ]
+    },
+    {
+      "title": "이번 주 ECB·영란은행·일본은행 결정",
+      "fact": "Bloomberg 인용 기사에 따르면 12/17(목) ECB는 금리 인상이 널리 예상되고, 영란은행은 경제학자 47명 중 30명이 두 번 연속 인상을 예상한다. 12/18(금) 일본은행은 0.25%p 인상(1.5%) 예상. 미국은 12/16(수) 11월 소매판매·산업생산·12월 S&P 글로벌 PMI 예비치, 12/17(목) 주택착공이 있다. 연준은 이번 주 회의가 없고, 기사는 최근 인상 뒤 관계자들이 적어도 두 번 더 인상을 시사했다고 전했다.",
+      "source": "edge_week",
+      "additional_sources": []
+    },
+    {
+      "title": "배경(12/14 일별): 반도체 가장 약하고 시장 폭은 30%",
+      "fact": "12/14 일별 자료(분할 보정 가격수익률, 배당 미포함, ETF는 지수 값 아님): SPY 하루 −1.11%, 5거래일 −3.29%, 20거래일 −7.55%. SPY·QQQ·DIA·IWM 모두 20·60일선 아래 하락 추세 조건. 업종 ETF의 20거래일 SPY 대비 상대 수익률은 반도체 SOXX −5.81%p(하루 −3.28%), 에너지 XLE −2.74%p, 정보기술 XLK −2.49%p로 약하고 커뮤니케이션 XLC +7.70%p, 부동산 XLRE +5.68%p, 필수소비재 XLP +3.97%p로 강했다. 12/14 OTC 제외 전체 증권(ETF·우선주 등 포함, 보통주 시장 폭 아님) 상승 3,675 vs 하락 8,504(상승 비율 29.5%). 관찰 종목 20거래일: NVDA −24.09%, ORCL −21.34%(12/14 거래량 직전 5일 평균의 2.09배), TSLA −7.09%, MU −4.97%, NET +1.87%(5거래일 −14.01%).",
+      "source": "massive_run",
+      "additional_sources": []
+    }
+  ],
+  "stocks": [
+    {
+      "name": "오라클",
+      "ticker": "ORCL",
+      "price": "98.60",
+      "currency": "USD",
+      "delta": "+1.42",
+      "percent": "+1.46",
+      "direction": "up",
+      "source": "yf_orcl",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-15T06:00:00+09:00",
+      "session": "2026-12-14 정규장 종가(16:00 EST = 12/15 06:00 KST) · 12/11 종가 기준 · 12/15 장전(Yahoo 1분봉 마지막 체결 09:00 EST = 23:00 KST), 12/14 종가 대비, 장전 거래 얇음·체결 규모 미확인: 103.52USD(+4.92, +4.99%) · 실적은 12/14 정규장 마감 뒤 발표",
+      "reason": "회계 2분기 매출 221억USD(+38%)·조정 EPS 2.04USD로 예상(CNBC 기준 1.89USD·213.2억USD)을 넘었고 OCI 매출 +146%, 잔여계약(RPO) 6,380억USD. 다만 분기 자본지출 308억USD, 잉여현금흐름 −244억USD로 투자 부담은 커졌다. 12/14 정규장에서 장중 103.50USD까지 올랐다가 98.60USD로 밀린 채 마감했다.",
+      "watch": "장전 약 103USD(+5%)가 개장 뒤 유지되는지, 12/14 장중 고가 103.50USD를 넘어서 버티는지 아니면 어제처럼 되밀리는지.",
+      "reason_sources": [
+        "orcl_ir",
+        "cnbc_1215",
+        "yf_orcl"
+      ],
+      "range": {
+        "open": "99.57",
+        "high": "103.50",
+        "low": "97.44",
+        "prev_close": "97.18"
+      }
+    },
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "123.62",
+      "currency": "USD",
+      "delta": "−3.91",
+      "percent": "−3.07",
+      "direction": "down",
+      "source": "yf_nvda",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-15T06:00:00+09:00",
+      "session": "2026-12-14 정규장 종가(16:00 EST = 12/15 06:00 KST) · 12/11 종가 기준 · 12/15 장전(Yahoo 1분봉 마지막 체결 09:00 EST = 23:00 KST), 12/14 종가 대비, 장전 거래 얇음·체결 규모 미확인: 124.01USD(+0.39, +0.32%)",
+      "reason": "12/14 종가 123.62USD는 CNBC 기준 2025년 5월 이후 최저 종가이며, 젠슨 황 복귀 발표(11/23) 뒤 오른 약 31%를 모두 반납했다. 장전 반등은 +0.3%로 나스닥100 선물(+0.76%)보다 약하다.",
+      "watch": "12/14 저가 123.54USD를 지키는지, 오라클·클라우드플레어 호재가 반도체로 번지는지.",
+      "reason_sources": [
+        "cnbc_1215",
+        "yf_nvda"
+      ],
+      "range": {
+        "open": "127.31",
+        "high": "129.67",
+        "low": "123.54",
+        "prev_close": "127.53"
+      }
+    },
+    {
+      "name": "클라우드플레어",
+      "ticker": "NET",
+      "price": "311.54",
+      "currency": "USD",
+      "delta": "+2.11",
+      "percent": "+0.68",
+      "direction": "up",
+      "source": "yf_net",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-15T06:00:00+09:00",
+      "session": "2026-12-14 정규장 종가(16:00 EST = 12/15 06:00 KST) · 12/11 종가 기준 · 12/15 장전(Yahoo 1분봉 마지막 체결 09:00 EST = 23:00 KST), 12/14 종가 대비, 장전 거래 얇음·체결 규모 미확인: 327.42USD(+15.88, +5.10%) · 계약 발표는 12/14(8-K)",
+      "reason": "12/14 미국 대형 AI 기업과 7년 86억USD 이상 계약(CPU 인프라 79억USD + 클라우드 서비스 7.5억USD 이상, 연평균 12억USD 이상)을 공시했다. 추가 자본지출 약 23억USD이며 올해 가이던스엔 영향이 거의 없다고 밝혔다. 12/11 하루 저가 303.64USD까지 밀렸던 종목이다.",
+      "watch": "장전 +5%가 정규장에서 유지되는지, 계약 상대가 확인되는지, 23억USD 투자 부담을 시장이 어떻게 보는지.",
+      "reason_sources": [
+        "net_8k",
+        "cnbc_1215",
+        "yf_net"
+      ],
+      "range": {
+        "open": "312.24",
+        "high": "335.59",
+        "low": "311.44",
+        "prev_close": "309.43"
+      }
+    },
+    {
+      "name": "테슬라",
+      "ticker": "TSLA",
+      "price": "362.57",
+      "currency": "USD",
+      "delta": "+13.40",
+      "percent": "+3.84",
+      "direction": "up",
+      "source": "yf_tsla",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-15T06:00:00+09:00",
+      "session": "2026-12-14 정규장 종가(16:00 EST = 12/15 06:00 KST) · 12/11 종가 기준 · 12/15 장전(Yahoo 1분봉 마지막 체결 09:00 EST = 23:00 KST), 12/14 종가 대비, 장전 거래 얇음·체결 규모 미확인: 371.58USD(+9.01, +2.49%)",
+      "reason": "12/15 EU 회원국 기술위원회(TCMV)가 가중다수결로 테슬라 'Assisted Driving'(미국명 FSD 감독형)의 EU 전역 확대를 승인했다. 제한속도 초과 허용 50%→10%, 운전자 감시 강화 조건이며 집행위 공표 뒤 배포를 시작해 날짜는 미정이다.",
+      "watch": "장전 +2%대가 유지되는지, 12/14 고가 370.58USD 위에서 버티는지, 집행위 공표·배포 시작 날짜가 나오는지.",
+      "reason_sources": [
+        "electrek_tsla",
+        "cnbc_1215",
+        "yf_tsla"
+      ],
+      "range": {
+        "open": "357.10",
+        "high": "370.58",
+        "low": "349.03",
+        "prev_close": "349.17"
+      }
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "123.21",
+      "currency": "USD",
+      "delta": "+1.57",
+      "percent": "+1.29",
+      "direction": "up",
+      "source": "yf_ant",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-15T06:00:00+09:00",
+      "session": "2026-12-14 정규장 종가(16:00 EST = 12/15 06:00 KST) · 12/11 종가 기준 · 12/15 장전(Yahoo 1분봉 마지막 체결 09:00 EST = 23:00 KST), 12/14 종가 대비, 장전 거래 얇음·체결 규모 미확인: 124.34USD(+1.13, +0.92%)",
+      "reason": "오늘(12/15) 상장 후 첫 대규모 보호예수 해제로 약 3.03억 주가 매도 가능해진다. 22V 리서치는 유통 주식이 약 21% 늘어난다고 추정했다. 공모가 83USD, 12/14 장중 117.25~131.18USD로 크게 흔들렸다.",
+      "watch": "해제 첫날 거래량과 가격이 공모 뒤 범위 안에서 소화되는지, 약 6일 뒤로 전해진 나스닥100 편입 전까지 매물 부담이 이어지는지.",
+      "reason_sources": [
+        "twa_ant",
+        "yf_ant"
+      ],
+      "range": {
+        "open": "117.55",
+        "high": "131.18",
+        "low": "117.25",
+        "prev_close": "121.64"
+      }
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "739.65",
+      "currency": "USD",
+      "delta": "−17.10",
+      "percent": "−2.26",
+      "direction": "down",
+      "source": "yf_mu",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-15T06:00:00+09:00",
+      "session": "2026-12-14 정규장 종가(16:00 EST = 12/15 06:00 KST) · 12/11 종가 기준 · 12/15 장전(Yahoo 1분봉 마지막 체결 09:00 EST = 23:00 KST), 12/14 종가 대비, 장전 거래 얇음·체결 규모 미확인: 754.53USD(+14.88, +2.01%)",
+      "reason": "12/17(목) 장 마감 뒤 회계 1분기 실적 콜(14:30 MT = 12/18 06:30 KST). 12/14 장중 806.34USD까지 올랐다가 739.65USD로 밀려 마감했고, 오늘 장전 +2%(CNBC도 '+2%' 전함).",
+      "watch": "실적 전 이틀 동안 기대가 다시 쏠리는지, 12/14 저가 738.27USD 아래로 밀리는지.",
+      "reason_sources": [
+        "micron_date",
+        "cnbc_1215",
+        "yf_mu"
+      ],
+      "range": {
+        "open": "765.26",
+        "high": "806.34",
+        "low": "738.27",
+        "prev_close": "756.75"
+      }
+    }
+  ],
+  "fx": {
+    "label": "미국 10년물 국채수익률",
+    "value": "4.871",
+    "unit": "%",
+    "delta": "+1.2bp",
+    "direction": "up",
+    "source": "yf_tnx",
+    "additional_sources": [
+      "yf_dxy",
+      "yf_cl",
+      "yf_krw",
+      "cnbc_1215"
+    ],
+    "as_of": "2026-12-15T22:46:00+09:00",
+    "session": "2026-12-15 08:46 EST(22:46 KST) Yahoo ^TNX 값, 12/14 일봉 4.859% 대비 · 확정값 아님. 12/14 일봉은 12/11 4.883% 대비 −2.4bp(CNBC는 12/14 10년물 4.851%, −3.2bp로 전함, 기준 차이). 참고(Yahoo 08:51 EST, 전일 정산 대비): WTI 1월물 76.91USD/배럴(−0.61, −0.79%), 달러지수 106.020(+0.101, +0.10%), 원/달러 1,342.47원(09:01 EST 글로벌 호가, 서울 종가 아님, +1.38%)."
+  },
+  "next_checks": [
+    {
+      "label": "2026-12-15 23:30 KST",
+      "title": "정규장 개장(09:30 EST)",
+      "detail": "오라클·클라우드플레어 장전 +5%가 현물에서 유지되는지, 어제처럼 오르면 파는 흐름이 다시 나오는지 본다."
+    },
+    {
+      "label": "2026-12-15(화)",
+      "title": "앤트로픽 보호예수 해제 첫날",
+      "detail": "약 3.03억 주가 풀리는 날의 거래량과 가격 범위를 본다."
+    },
+    {
+      "label": "2026-12-16 09:00 KST",
+      "title": "한국장 개장(수)",
+      "detail": "코스피 −2.36% 뒤 미국 반도체 반등 여부와 원/달러 1,340원대가 어떻게 반영되는지 본다."
+    },
+    {
+      "label": "2026-12-16(수)",
+      "title": "소매판매·산업생산·PMI 예비치",
+      "detail": "근원 PPI가 높게 나온 뒤 소비와 경기 지표가 추가 인상 걱정을 키우는지 본다. 발표 시각은 확인 순서로 본다."
+    },
+    {
+      "label": "2026-12-17(목)",
+      "title": "ECB·영란은행 금리 결정",
+      "detail": "인상이 예상대로인지, 2027년 추가 인상 신호가 나오는지 본다. 시각은 확인 순서로 본다."
+    },
+    {
+      "label": "2026-12-18 06:30 KST",
+      "title": "마이크론 실적 콜(12/17 14:30 MT)",
+      "detail": "AI 메모리 수요가 반도체 약세를 되돌릴 근거가 되는지 본다."
+    },
+    {
+      "label": "2026-12-18(금)",
+      "title": "일본은행 금리 결정",
+      "detail": "1.5%로 인상이 예상된다. 엔화·글로벌 금리 영향을 본다."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://www.nyse.com/markets/hours-calendars",
+    "market_date": "2026-12-15",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-15T23:00:00+09:00",
+    "note": "NYSE 공식 페이지를 이번 실행에서 WebFetch로 직접 열어 2026 휴장 목록(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)과 조기 폐장 목록(11/27·12/24 13:00 ET)에 12/15(화)가 없음을 확인했다. 정규 거래일: 09:30~16:00 EST = 2026-12-15 23:30 ~ 12-16 06:00 KST. 11/1 서머타임 종료 뒤 EST(UTC−5), 실행 시점 시스템 시계 08:59:30 EST 확인. 직전 거래일 12/14(월)도 같은 목록에 없는 정규 거래일."
+  },
+  "calculation_notes": "Yahoo 차트 API(2026-12-15 23:00~23:02 KST 조회) 일봉 12/14·12/11 정규장 종가와 12/15 장전 1분봉: S&P 500: 6,984.58−7,066.17=−81.59(−1.15%); 나스닥 종합: 23,308.75−23,587.96=−279.21(−1.18%); 다우: 48,499.55−48,993.88=−494.33(−1.01%); 러셀 2000: 2,620.58−2,646.16=−25.58(−0.97%); 필라델피아 반도체: 8,886.08−9,167.84=−281.76(−3.07%); VIX: 24.61−23.25=+1.36(+5.85%), 장전 23.54−24.61=−1.07(−4.35%). ORCL: 98.60−97.18=+1.42(+1.46%), 장전 103.52−98.60=+4.92(+4.99%); NVDA: 123.62−127.53=−3.91(−3.07%), 장전 124.01−123.62=+0.39(+0.32%); NET: 311.54−309.43=+2.11(+0.68%), 장전 327.42−311.54=+15.88(+5.10%); TSLA: 362.57−349.17=+13.40(+3.84%), 장전 371.58−362.57=+9.01(+2.49%); ANT: 123.21−121.64=+1.57(+1.29%), 장전 124.34(124.3448)−123.21=+1.13(+0.92%); MU: 739.65−756.75=−17.10(−2.26%), 장전 754.53(754.5331)−739.65=+14.88(+2.01%). 선물(08:51 EST, meta 전일 정산 대비): ES 7,093.25−7,054.25=+39.00(+0.55%); NQ 26,460.00−26,260.75=+199.25(+0.76%); YM 49,093−48,956=+137(+0.28%). WTI 76.91−77.52=−0.61(−0.79%). 달러지수 106.020−105.919=+0.101(+0.10%). 10년물 4.871−4.859=+1.2bp. 원/달러 1,342.47−1,324.16=+18.31(+1.38%).",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE · 거래시간·휴장일",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "note": "이번 실행(2026-12-15 23:00 KST 무렵) WebFetch로 원문 열람. 12/15(화)·12/14(월) 휴장·조기 폐장 아님."
+    },
+    {
+      "id": "cnbc_1215",
+      "label": "CNBC · 12/15 증시 라이브",
+      "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+      "note": "12/15 08:57 EST 갱신본 열람. 선물·전일 마감·장전 종목·PPI 반응·아시아/유럽. 항목 시각은 상대 시각 표기라 대략적."
+    },
+    {
+      "id": "bls_ppi",
+      "label": "BLS · 11월 생산자물가",
+      "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "note": "USDL 26-1858, 2026-12-15 08:30 ET 발표 원문 열람."
+    },
+    {
+      "id": "orcl_ir",
+      "label": "오라클 · 회계 2분기 실적",
+      "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html",
+      "note": "2026-12-14 보도자료 원문 열람(이번 실행)."
+    },
+    {
+      "id": "net_8k",
+      "label": "SEC · 클라우드플레어 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+      "note": "2026-12-14 보도자료(Exhibit 99.1) 원문 열람."
+    },
+    {
+      "id": "electrek_tsla",
+      "label": "Electrek · 테슬라 EU 승인",
+      "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote",
+      "note": "2026-12-15 04:42 PT 기사. 집행위 대변인의 Bloomberg 발언 인용. 투표 국가별 내역 미확인."
+    },
+    {
+      "id": "twa_ant",
+      "label": "The Wealth Advisor · 앤트로픽 해제",
+      "url": "https://www.thewealthadvisor.com/article/303-million-anthropic-shares-are-about-unlock-how-many-insiders-will-cash-out",
+      "note": "2026-12-10 기사. 3.03억 주 해제·유통 21% 증가 추정(22V)·나스닥100 편입 시점. 투자설명서 원문은 이번 실행에서 열람하지 않음."
+    },
+    {
+      "id": "micron_date",
+      "label": "Finviz · 마이크론 실적일",
+      "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026",
+      "note": "회사 발표 전재. 12/17 14:30 MT 콜(= 16:30 EST = 12/18 06:30 KST)."
+    },
+    {
+      "id": "edge_week",
+      "label": "The Edge(Bloomberg) · 이번 주 중앙은행",
+      "url": "https://theedgemalaysia.com/node/829506",
+      "note": "Bloomberg 주간 중앙은행 프리뷰 전재(12/13 작성). 결정 날짜·예상. 정확한 발표 시각 미기재."
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P 500",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "note": "Yahoo Finance 차트 API, 2026-12-15 23:00~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥 종합",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "note": "Yahoo Finance 차트 API, 2026-12-15 23:00~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/%5EDJI/",
+      "note": "Yahoo Finance 차트 API, 2026-12-15 23:00~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀 2000",
+      "url": "https://finance.yahoo.com/quote/%5ERUT/",
+      "note": "Yahoo Finance 차트 API, 2026-12-15 23:00~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/%5ESOX/",
+      "note": "Yahoo Finance 차트 API, 2026-12-15 23:00~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/%5EVIX/",
+      "note": "Yahoo Finance 차트 API, 2026-12-15 23:00~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미 10년물",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/",
+      "note": "Yahoo Finance 차트 API, 2026-12-15 23:00~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_es",
+      "label": "Yahoo Finance · S&P500 선물",
+      "url": "https://finance.yahoo.com/quote/ES%3DF/",
+      "note": "Yahoo Finance 차트 API meta(현재가·전일 정산), 2026-12-15 23:01 KST 조회. 08:51 EST 값."
+    },
+    {
+      "id": "yf_nq",
+      "label": "Yahoo Finance · 나스닥100 선물",
+      "url": "https://finance.yahoo.com/quote/NQ%3DF/",
+      "note": "Yahoo Finance 차트 API meta, 2026-12-15 23:01 KST 조회. 08:51 EST 값."
+    },
+    {
+      "id": "yf_ym",
+      "label": "Yahoo Finance · 다우 선물",
+      "url": "https://finance.yahoo.com/quote/YM%3DF/",
+      "note": "Yahoo Finance 차트 API meta, 2026-12-15 23:01 KST 조회. 08:51 EST 값."
+    },
+    {
+      "id": "yf_dxy",
+      "label": "Yahoo Finance · 달러지수",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "note": "Yahoo Finance 차트 API, 2026-12-15 23:00~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_cl",
+      "label": "Yahoo Finance · WTI 선물",
+      "url": "https://finance.yahoo.com/quote/CL%3DF/",
+      "note": "Yahoo Finance 차트 API, 2026-12-15 23:00~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_krw",
+      "label": "Yahoo Finance · 원/달러",
+      "url": "https://finance.yahoo.com/quote/KRW%3DX/",
+      "note": "Yahoo Finance 차트 API, 2026-12-15 23:01 KST 조회. 글로벌 호가이며 서울 외환시장 종가 아님."
+    },
+    {
+      "id": "yf_orcl",
+      "label": "Yahoo Finance · 오라클",
+      "url": "https://finance.yahoo.com/quote/ORCL/",
+      "note": "Yahoo Finance 차트 API, 2026-12-15 23:00~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "Yahoo Finance 차트 API, 2026-12-15 23:00~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_net",
+      "label": "Yahoo Finance · 클라우드플레어",
+      "url": "https://finance.yahoo.com/quote/NET/",
+      "note": "Yahoo Finance 차트 API, 2026-12-15 23:00~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_tsla",
+      "label": "Yahoo Finance · 테슬라",
+      "url": "https://finance.yahoo.com/quote/TSLA/",
+      "note": "Yahoo Finance 차트 API, 2026-12-15 23:00~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_ant",
+      "label": "Yahoo Finance · 앤트로픽",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "note": "Yahoo Finance 차트 API, 2026-12-15 23:00~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_mu",
+      "label": "Yahoo Finance · 마이크론",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "note": "Yahoo Finance 차트 API, 2026-12-15 23:00~23:02 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석(12/14 기준)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/49557481093",
+      "note": "요청 커밋 4c2a3cd1c66d1e1cd577795d189e779406e16e9b의 Collect US briefing inputs 실행 49557481093 성공. 산출물 us-analysis-49557481093 digest 일치, requested_end_date·data_date 2026-12-14, queried_at 2026-12-15T23:08:22+09:00, 36개 요청. 제공업체 Massive(일별 집계·정규장 open-close). 관찰 종목 정규장 종가는 Yahoo 일봉과 일치. RYTM은 요청했으나 본문 관찰 종목에서 제외.",
+      "show_public": false
+    }
+  ],
+  "reading": {
+    "headline": "오라클·클라우드 호재로 선물 반등",
+    "summary_points": [
+      "어제 S&P −1.15%, 오늘 선물은 +0.5% 안팎.",
+      "오라클·클라우드플레어 장전 +5%, AI 투자 호재.",
+      "근원 PPI +0.4%로 금리 걱정은 남았다."
+    ],
+    "notices": [
+      "장전 가격은 Yahoo 1분봉 마지막 체결(09:00 EST = 23:00 KST)로 거래가 얇고 개장 뒤 바뀔 수 있다. 선물은 Yahoo 08:51 EST(전일 정산 대비)와 CNBC 08:57 EST 값을 함께 적었다.",
+      "12/14 마감 회차의 VIX 잠정값 25.00은 확정 일봉 24.61로 바뀌었다. 앤트로픽 해제 규모·나스닥100 편입 시점은 기사 기준이며 투자설명서 원문은 확인하지 않았다. 원/달러는 글로벌 호가로 서울 종가가 아니다."
+    ],
+    "issues": [
+      {
+        "title": "오라클 실적 예상 상회",
+        "preview": "매출 221억USD·EPS 2.04USD, 장전 +5%.",
+        "points": [
+          "OCI 매출 +146%, 잔여계약 6,380억USD.",
+          "분기 투자 308억USD, 현금흐름 −244억USD."
+        ],
+        "meaning": "성장은 확인됐지만 돈이 더 드는 구조라 반응이 오래갈지는 미지수다."
+      },
+      {
+        "title": "11월 PPI, 근원이 높았다",
+        "preview": "전체 −0.1%, 근원 +0.4%(예상 +0.2%).",
+        "points": [
+          "에너지 −6.8%가 전체를 끌어내렸다.",
+          "서비스 +0.5%, 근원 전년비 +4.9%."
+        ],
+        "meaning": "추가 인상 걱정을 덜어 주진 못하는 숫자다."
+      },
+      {
+        "title": "어제 하락 뒤 선물 반등",
+        "preview": "나스닥100 선물 +0.7%, S&P +0.5%.",
+        "points": [
+          "어제 반도체 −3.07%, 엔비디아 2025년 5월 이후 최저 종가.",
+          "'랠리에서 판다' 심리가 남았다는 평가(누빈)."
+        ],
+        "meaning": "어제처럼 오른 출발이 장중에 꺾이는지가 관건이다."
+      },
+      {
+        "title": "클라우드플레어 86억USD 계약",
+        "preview": "7년 AI 계약 공시, 장전 +5%.",
+        "points": [
+          "CPU 인프라 79억USD, 추가 투자 약 23억USD.",
+          "올해 가이던스 영향은 미미하다고 밝혔다."
+        ],
+        "meaning": "AI 수요가 GPU 밖 인프라로 번진다는 근거다."
+      },
+      {
+        "title": "테슬라 EU 전역 승인",
+        "preview": "감독형 주행보조 EU 승인, 장전 +2.5%.",
+        "points": [
+          "제한속도 초과 허용 10%, 감시 강화 조건.",
+          "배포는 집행위 공표 뒤로 날짜 미정."
+        ],
+        "meaning": "유럽 구독 매출 기대지만 출시 시점은 아직이다."
+      },
+      {
+        "title": "앤트로픽 3억 주 해제",
+        "preview": "오늘 약 3.03억 주 매도 가능, 장전 +0.9%.",
+        "points": [
+          "유통 주식 약 21% 증가 추정(22V).",
+          "1/5·1/19에도 추가 해제."
+        ],
+        "meaning": "물량 부담과 지수 편입 수요가 맞서는 구간이다."
+      },
+      {
+        "title": "아시아 약세, 원화 약세",
+        "preview": "코스피 −2.36%, 원/달러 1,342원대.",
+        "points": [
+          "SK하이닉스 −5.04%, TSMC −2.44%.",
+          "원/달러 글로벌 호가 +1.38%."
+        ],
+        "meaning": "미국 반도체 반등이 한국장으로 이어질지 볼 지점이다."
+      },
+      {
+        "title": "이번 주 중앙은행 인상 대기",
+        "preview": "ECB·영란은행(목), 일본은행(금).",
+        "points": [
+          "ECB 인상 널리 예상, 영란은행은 접전.",
+          "일본은행 1.5%로 인상 예상."
+        ],
+        "meaning": "세계적으로 금리가 더 오르는 주라 반등의 폭을 제한할 수 있다."
+      },
+      {
+        "title": "배경: 반도체 가장 약함",
+        "preview": "12/14 시장 폭 30%, 반도체 ETF 20일 −13%.",
+        "points": [
+          "대표 ETF 4개 모두 20·60일선 아래.",
+          "상승 3,675 vs 하락 8,504(ETF 등 포함)."
+        ],
+        "meaning": "하루 반등으로 추세가 바뀌었다고 보긴 이르다."
+      }
+    ],
+    "interpretation_points": [
+      "장전 +5% 종목이 개장 뒤 어제처럼 밀리는지.",
+      "엔비디아가 12/14 저가 123.54USD를 지키는지.",
+      "근원 PPI 뒤 10년물이 4.9%를 넘는지."
+    ],
+    "stocks": {
+      "ORCL": {
+        "reason": "실적 예상 상회, 장전 +5%. 투자 부담은 커졌다.",
+        "watch": "어제 장중 고가 103.50USD 위에서 버티는지."
+      },
+      "NVDA": {
+        "reason": "2025년 5월 이후 최저 종가, 장전 반등은 약하다.",
+        "watch": "12/14 저가 123.54USD 유지 여부."
+      },
+      "NET": {
+        "reason": "86억USD AI 계약 공시, 장전 +5%.",
+        "watch": "정규장에서 상승 폭이 유지되는지."
+      },
+      "TSLA": {
+        "reason": "EU 전역 주행보조 승인, 장전 +2.5%.",
+        "watch": "배포 날짜 발표와 370USD대 유지."
+      },
+      "ANT": {
+        "reason": "오늘 약 3.03억 주 보호예수 해제.",
+        "watch": "해제 첫날 거래량과 가격 범위."
+      },
+      "MU": {
+        "reason": "12/17 실적 앞두고 장전 +2%.",
+        "watch": "실적 전 기대가 다시 쏠리는지."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "정규장 개장(09:30 EST)",
+        "detail": "장전 +5% 종목이 현물에서 유지되는지 본다."
+      },
+      {
+        "title": "앤트로픽 해제 첫날",
+        "detail": "약 3.03억 주가 풀리는 날의 거래량을 본다."
+      },
+      {
+        "title": "한국장 개장(수)",
+        "detail": "코스피 급락 뒤 미국 반도체 흐름이 반영되는지 본다."
+      },
+      {
+        "title": "소매판매·산업생산·PMI",
+        "detail": "근원 PPI 뒤 경기 지표가 인상 걱정을 키우는지 본다."
+      },
+      {
+        "title": "ECB·영란은행 결정",
+        "detail": "인상 폭과 2027년 추가 인상 신호를 본다."
+      },
+      {
+        "title": "마이크론 실적 콜",
+        "detail": "AI 메모리 수요가 반도체 약세를 되돌릴지 본다."
+      },
+      {
+        "title": "일본은행 결정",
+        "detail": "1.5% 인상 여부와 엔화 반응을 본다."
+      }
+    ],
+    "source_labels": {
+      "nyse": "NYSE · 거래시간·휴장일",
+      "cnbc_1215": "CNBC · 12/15 증시 라이브",
+      "bls_ppi": "BLS · 11월 생산자물가",
+      "orcl_ir": "오라클 · 회계 2분기 실적",
+      "net_8k": "SEC · 클라우드플레어 8-K",
+      "electrek_tsla": "Electrek · 테슬라 EU 승인",
+      "twa_ant": "The Wealth Advisor · 앤트로픽 해제",
+      "micron_date": "Finviz · 마이크론 실적일",
+      "edge_week": "The Edge(Bloomberg) · 이번 주 중앙은행",
+      "yf_gspc": "Yahoo Finance · S&P 500",
+      "yf_ixic": "Yahoo Finance · 나스닥 종합",
+      "yf_dji": "Yahoo Finance · 다우",
+      "yf_rut": "Yahoo Finance · 러셀 2000",
+      "yf_sox": "Yahoo Finance · 필라델피아 반도체",
+      "yf_vix": "Yahoo Finance · VIX",
+      "yf_tnx": "Yahoo Finance · 미 10년물",
+      "yf_es": "Yahoo Finance · S&P500 선물",
+      "yf_nq": "Yahoo Finance · 나스닥100 선물",
+      "yf_ym": "Yahoo Finance · 다우 선물",
+      "yf_dxy": "Yahoo Finance · 달러지수",
+      "yf_cl": "Yahoo Finance · WTI 선물",
+      "yf_krw": "Yahoo Finance · 원/달러",
+      "yf_orcl": "Yahoo Finance · 오라클",
+      "yf_nvda": "Yahoo Finance · 엔비디아",
+      "yf_net": "Yahoo Finance · 클라우드플레어",
+      "yf_tsla": "Yahoo Finance · 테슬라",
+      "yf_ant": "Yahoo Finance · 앤트로픽",
+      "yf_mu": "Yahoo Finance · 마이크론",
+      "massive_run": "Massive · 미국 일별 분석"
+    },
+    "key_figure": {
+      "value": "+0.4%",
+      "label": "11월 근원 PPI(전월비)",
+      "note": "BLS 계절조정, 식품·에너지·유통 제외",
+      "detail": "전체 −0.1% · 서비스 +0.5% · CNBC 예상 +0.2%",
+      "direction": "up"
+    },
+    "view": {
+      "headline": "실적 호재로 선물은 올랐지만, 어제처럼 '오르면 판다'가 반복될지 확인이 먼저예요.",
+      "mood": {
+        "level": "caution",
+        "note": "어제 마감 때 '불안'에서 '경계'로 한 칸 올라왔어요. 오라클·클라우드플레어 호재와 VIX 하락(장전 23.5)이 있지만, 어제도 오른 출발이 꺾였어요."
+      },
+      "drivers": [
+        {
+          "title": "오라클: 숫자는 좋고 돈은 더 든다.",
+          "text": "매출·EPS가 예상을 넘었고 장전 +5%예요. 하지만 분기 투자 308억USD, 현금흐름 −244억USD라 'AI 투자가 언제 돈이 되나' 질문은 그대로예요. 어제도 장중 103.50USD까지 올랐다가 98.60USD로 밀렸던 만큼 장 초반 되밀림 위험이 있어요(종가 방향과는 별개).",
+          "sources": [
+            "orcl_ir",
+            "cnbc_1215",
+            "yf_orcl"
+          ]
+        },
+        {
+          "title": "AI 계약이 GPU 밖으로 번진다.",
+          "text": "클라우드플레어가 미국 AI 기업과 7년 86억USD 계약을 공시했어요. 'AI 돈이 반도체 몇 곳에만 몰린다'는 걱정을 덜어 주는 소식으로 받아들여지기 쉬워요. 다만 엔비디아 장전 반등은 +0.3%로 약해요.",
+          "sources": [
+            "net_8k",
+            "yf_net",
+            "yf_nvda"
+          ]
+        },
+        {
+          "title": "물가는 아직 끈적하다.",
+          "text": "PPI 전체는 −0.1%였지만 에너지 하락 덕이고, 근원은 +0.4%로 CNBC가 전한 예상의 두 배예요. 연준이 추가 인상을 시사한 상황이라 금리 걱정을 줄여 주진 못하는 숫자로 읽혀요.",
+          "sources": [
+            "bls_ppi",
+            "cnbc_1215",
+            "edge_week"
+          ]
+        },
+        {
+          "title": "물량과 세계 금리 부담.",
+          "text": "오늘 앤트로픽 약 3억 주가 풀리고, 목·금에는 ECB·영란은행·일본은행 인상이 예상돼요. 연말 유동성이 얇다는 지적도 있어 작은 악재에도 흔들리기 쉬운 주예요.",
+          "sources": [
+            "twa_ant",
+            "edge_week",
+            "cnbc_1215"
+          ]
+        }
+      ],
+      "history": [],
+      "paths": {
+        "good": "오늘(12/15, 23:30 KST 개장) 오라클이 어제 고가 103.50USD 위에서, 클라우드플레어가 장전 상승 폭을 지키며 마감하고, 엔비디아가 123.54USD 위에서 반등에 동참하면 '실적이 확인되는 곳부터 회복' 쪽이에요. VIX가 23대 아래로 더 내려오면 경계가 풀리는 신호예요.",
+        "caution": "오른 출발이 어제처럼 오후에 꺾이거나, 엔비디아가 123.54USD 아래로 밀리면 불안이 다시 커질 수 있어요. 앤트로픽 해제 물량이 크게 나오거나, 10년물이 4.9%를 넘고 12/17 ECB·영란은행이 추가 인상 신호를 주면 반등 폭이 제한될 수 있어요. 12/17 마이크론 실적 전까지 반도체는 방향을 정하기 어려워요."
+      },
+      "estimated_at": "2026-12-15T23:04:00+09:00",
+      "input_cutoff": "2026-12-15T23:02:00+09:00",
+      "added_later": false
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-12-15T08:59:00-05:00",
+      "kst": "2026-12-15T22:59:00+09:00",
+      "utc": "2026-12-15T13:59:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-12-15T08:59:30-05:00",
+      "kst": "2026-12-15T22:59:30+09:00",
+      "utc": "2026-12-15T13:59:30Z"
+    },
+    "start_offset_seconds": 30,
+    "delay_seconds": 30,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, gh api(REST), WebSearch·WebFetch(NYSE·CNBC·BLS·PR Newswire·SEC·Electrek·The Wealth Advisor·Finviz·The Edge 열람 성공), Yahoo Finance 차트 API. 체크아웃 /home/user/cost, main을 origin/main으로 fast-forward.",
+    "model_setting": "not_verified",
+    "request_commit": "4c2a3cd1c66d1e1cd577795d189e779406e16e9b",
+    "analysis_run_id": 49557481093,
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-pre-2026-12-15.json",
+    "analysis_status": "success (artifact us-analysis-49557481093 지문 일치, 요청·반환 data_date 2026-12-14, 전일 정규장 배경 분석으로 사용)",
+    "analysis_artifact": "us-analysis-49557481093",
+    "analysis_digest_match": true,
+    "analysis_data_date": "2026-12-14"
+  }
+}

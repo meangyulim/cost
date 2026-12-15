@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-close-2026-12-15",
+  "latest_id": "us-pre-2026-12-15",
   "reports": [
+    {
+      "id": "us-pre-2026-12-15",
+      "is_test": false,
+      "market": "US",
+      "session": "pre",
+      "market_date": "2026-12-15",
+      "title": "12월 15일 미국장 시작 전 브리핑",
+      "summary": "오라클·클라우드플레어 장전 +5%로 선물 반등… 근원 PPI +0.4%, 앤트로픽 3억 주 해제",
+      "as_of": "2026-12-15T06:00:00+09:00",
+      "queried_at": "2026-12-15T23:08:22+09:00",
+      "path": "reports/us-pre-2026-12-15/"
+    },
     {
       "id": "kr-close-2026-12-15",
       "is_test": false,
