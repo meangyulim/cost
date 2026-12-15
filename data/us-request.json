@@ -3,11 +3,10 @@
   "watch": [
     "ORCL",
     "NVDA",
-    "BA",
-    "MU",
-    "TTWO",
-    "BMY",
-    "CMG"
+    "NET",
+    "TSLA",
+    "RYTM",
+    "MU"
   ],
-  "requested_at": "2026-12-15T06:16:50+09:00"
+  "requested_at": "2026-12-15T23:00:29+09:00"
 }
