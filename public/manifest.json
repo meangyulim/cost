@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-pre-2026-12-15",
+  "latest_id": "kr-close-2026-12-15",
   "reports": [
+    {
+      "id": "kr-close-2026-12-15",
+      "is_test": false,
+      "market": "KR",
+      "session": "close",
+      "market_date": "2026-12-15",
+      "title": "12월 15일 한국장 마감",
+      "summary": "코스피 −2.36% 5,010.04, 장중 4,899.99까지… 외국인 −2.8조 8일째 매도, 은행주 −7%대, 코스닥은 +0.86% 반등",
+      "as_of": "2026-12-15T15:30:00+09:00",
+      "queried_at": "2026-12-15T15:53:00+09:00",
+      "path": "reports/kr-close-2026-12-15/"
+    },
     {
       "id": "kr-pre-2026-12-15",
       "is_test": false,
