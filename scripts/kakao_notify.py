@@ -16,6 +16,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -117,11 +118,22 @@ def token_fields(grant):
     return fields
 
 
-def request_token(fields):
-    try:
-        status, payload = post_form(TOKEN_URL, fields)
-    except NETWORK_ERRORS:
-        raise KakaoError('network_error') from None
+TOKEN_ATTEMPTS = 3
+
+
+def request_token(fields, attempts=1):
+    # Only the token request is retried: no memo has been sent at this point,
+    # so a retry cannot deliver the message twice.
+    for attempt in range(attempts):
+        try:
+            status, payload = post_form(TOKEN_URL, fields)
+            break
+        except NETWORK_ERRORS:
+            if attempt == attempts - 1:
+                raise KakaoError('network_error') from None
+            wait = 5 * 2 ** attempt
+            print(f'카카오 토큰 요청 네트워크 오류: {wait}초 뒤 다시 시도', file=sys.stderr)
+            time.sleep(wait)
     access = payload.get('access_token') if isinstance(payload, dict) else None
     if not isinstance(access, str) or not access:
         raise KakaoError('token_response_invalid', status)
@@ -139,7 +151,7 @@ def refresh_access_token():
         raise KakaoError('missing_secret', error_code='KAKAO_REFRESH_TOKEN')
     fields = token_fields('refresh_token')
     fields['refresh_token'] = refresh
-    return request_token(fields)
+    return request_token(fields, attempts=TOKEN_ATTEMPTS)
 
 
 def exchange_auth_code(code):
