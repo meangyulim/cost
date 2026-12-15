@@ -1,6 +1,6 @@
 {
   "report_id": "kr-pre-2026-12-16",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-16T08:28:10+09:00",
   "queued_at_utc": "2026-12-15T23:28:10Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-16/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "야간선물 −1.59%·하이닉스 ADR −5%대. 美 근원 PPI 상회·엔비디아 올해 최저권에 코스피 5,000선 재시험. 외국인 8일째 매도, 하이닉스 자사주 매입 종료도 수급 변수.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-16T08:28:23+09:00",
+  "attempted_at_utc": "2026-12-15T23:28:23Z",
+  "workflow_run_id": 49674047319
 }
