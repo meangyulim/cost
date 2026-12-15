@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-pre-2026-12-15",
+  "latest_id": "us-close-2026-12-15",
   "reports": [
+    {
+      "id": "us-close-2026-12-15",
+      "is_test": false,
+      "market": "US",
+      "session": "close",
+      "market_date": "2026-12-15",
+      "title": "12월 15일 미국장 마감 브리핑",
+      "summary": "근원 PPI 뒤 오후 하락, 다우 −1.62%로 올해 상승분 반납… 오라클 +9.86%·엔비디아 2025년 5월 이후 최저",
+      "as_of": "2026-12-16T06:00:00+09:00",
+      "queried_at": "2026-12-16T06:25:00+09:00",
+      "path": "reports/us-close-2026-12-15/"
+    },
     {
       "id": "us-pre-2026-12-15",
       "is_test": false,
