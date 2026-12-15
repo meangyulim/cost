@@ -1,6 +1,6 @@
 {
   "report_id": "kr-close-2026-12-15",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-15T15:53:38+09:00",
   "queued_at_utc": "2026-12-15T06:53:38Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-15/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "코스피 −2.36% 5,010.04(장중 4,899.99). 외국인 −2.8조 8일째 매도(잠정), 하나·신한·KB 등 은행주 −7%대, 하이닉스 −3.02%. 코스닥은 +0.86% 반등. 원·달러 1,344.4원.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-15T15:53:51+09:00",
+  "attempted_at_utc": "2026-12-15T06:53:51Z",
+  "workflow_run_id": 49483134292
 }
