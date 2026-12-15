@@ -1,0 +1,14 @@
+{
+  "report_id": "us-pre-2026-12-15",
+  "status": "queued",
+  "queued_at_kst": "2026-12-15T23:10:50+09:00",
+  "queued_at_utc": "2026-12-15T14:10:50Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-15/",
+  "deployment_commit": "a9182a250f7adbf553dc6a526beedbada0e949f7",
+  "deployment_run_id": 49559333760,
+  "deployment_conclusion": "success",
+  "kakao_summary": "미국장 전(12/15): 오라클 실적 예상 상회·클라우드플레어 86억USD 계약으로 장전 +5%, 선물 반등. 근원 PPI +0.4%(예상 상회), 앤트로픽 3억 주 해제. 어제 S&P −1.15%.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
