@@ -1,12 +1,13 @@
 {
   "end_date": "2026-12-15",
   "watch": [
-    "ORCL",
     "NVDA",
-    "NET",
+    "AMD",
     "MU",
-    "MSFT",
-    "GOOGL"
+    "ORCL",
+    "ANT",
+    "NET",
+    "ARM"
   ],
-  "requested_at": "2026-12-16T06:16:52+09:00"
+  "requested_at": "2026-12-16T23:00:00+09:00"
 }
