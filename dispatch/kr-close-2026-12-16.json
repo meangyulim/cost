@@ -1,6 +1,6 @@
 {
   "report_id": "kr-close-2026-12-16",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-16T15:55:59+09:00",
   "queued_at_utc": "2026-12-16T06:55:59Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-16/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 49739020964,
   "deployment_conclusion": "success",
   "kakao_summary": "[12/16 한국 마감] 코스피 장중 −2.95%에서 +0.59% 5,039.69로 반전. 자사주·기관이 받치고 외국인은 −9,418억 9일째 매도(잠정). 코스닥 −1.08%, 원·달러 1,350원. 다음은 18일 06:30 마이크론 실적.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-16T15:56:11+09:00",
   "attempted_at_utc": "2026-12-16T06:56:11Z",
-  "workflow_run_id": 49739163974
+  "workflow_run_id": 49739163974,
+  "message_length": 198,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-16T15:56:15+09:00",
+  "result_recorded_at_utc": "2026-12-16T06:56:15Z"
 }
