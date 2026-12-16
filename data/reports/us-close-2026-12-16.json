@@ -1,0 +1,1042 @@
+{
+  "id": "us-close-2026-12-16",
+  "title": "12월 16일 미국장 마감 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-12-16 09:30~16:00 EST 정규장(2026-12-16 23:30 ~ 12-17 06:00 KST)",
+  "market_date": "2026-12-16",
+  "session": "close",
+  "as_of": "2026-12-17T06:00:00+09:00",
+  "queried_at": "2026-12-17T06:25:56+09:00",
+  "is_test": false,
+  "summary": "중국 '칩 협력' 소식에 반도체 +5.99%, S&P500 +1.17%… 잡빌 +21%·마이크론 +7.87%, 금리·달러는 올라",
+  "summary_detail": "12/16 정규장 S&P500 6,974.08(+1.17%), 나스닥 23,448.50(+1.48%), 다우 47,916.42(+0.43%), 러셀2000 +0.82%, 필라델피아 반도체 +5.99%, VIX 23.83. 중국 관영매체가 G20 만찬 뒤 미·중 칩 협력 합의를 전하자 반도체가 급등했고, S&P500은 장중 전일 종가 아래에서 되올라 고가 부근에서 마감했다. 잡빌 +20.99%(실적), 마이크론 +7.87%(애플 85억USD 계약, 12/17 실적), AMD +9.30%. 산업생산 −0.1%·NAHB 최저에도 10년물 4.895%, 달러지수 106.588로 올랐다.",
+  "interpretation": "반도체는 세부 내용이 없는 '칩 협력' 보도와 실적·계약이 확인된 종목 중심으로 크게 올랐고, 지수는 이틀간의 오후 하락 흐름을 끊었다. 다만 경기 지표가 약한데도 금리·달러가 올라 반등이 반도체 밖으로 넓게 퍼지지는 않았다(다우 +0.43%). 거래 주체·옵션 포지션·분봉 자료는 확인하지 않았다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "6,974.08",
+      "unit": "pt",
+      "delta": "+80.62",
+      "percent": "+1.17",
+      "direction": "up",
+      "source": "yf_gspc",
+      "additional_sources": [],
+      "as_of": "2026-12-17T06:00:00+09:00",
+      "session": "2026-12-16 정규장 종가(16:00 EST = 12/17 06:00 KST) · 12/15 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 장중 저가가 12/15 종가 아래였다가 고가 부근 마감",
+      "range": {
+        "open": "6,929.51",
+        "high": "6,993.77",
+        "low": "6,885.91",
+        "prev_close": "6,893.46"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "23,448.50",
+      "unit": "pt",
+      "delta": "+342.07",
+      "percent": "+1.48",
+      "direction": "up",
+      "source": "yf_ixic",
+      "additional_sources": [],
+      "as_of": "2026-12-17T06:00:00+09:00",
+      "session": "2026-12-16 정규장 종가(16:00 EST = 12/17 06:00 KST) · 12/15 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "range": {
+        "open": "23,349.54",
+        "high": "23,543.52",
+        "low": "23,045.12",
+        "prev_close": "23,106.43"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "47,916.42",
+      "unit": "pt",
+      "delta": "+202.91",
+      "percent": "+0.43",
+      "direction": "up",
+      "source": "yf_dji",
+      "additional_sources": [],
+      "as_of": "2026-12-17T06:00:00+09:00",
+      "session": "2026-12-16 정규장 종가(16:00 EST = 12/17 06:00 KST) · 12/15 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "range": {
+        "open": "47,767.64",
+        "high": "48,094.78",
+        "low": "47,513.97",
+        "prev_close": "47,713.51"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,606.77",
+      "unit": "pt",
+      "delta": "+21.22",
+      "percent": "+0.82",
+      "direction": "up",
+      "source": "yf_rut",
+      "additional_sources": [],
+      "as_of": "2026-12-17T06:00:00+09:00",
+      "session": "2026-12-16 정규장 종가(16:00 EST = 12/17 06:00 KST) · 12/15 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "range": {
+        "open": "2,591.26",
+        "high": "2,614.05",
+        "low": "2,576.30",
+        "prev_close": "2,585.55"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "9,369.93",
+      "unit": "pt",
+      "delta": "+529.74",
+      "percent": "+5.99",
+      "direction": "up",
+      "source": "yf_sox",
+      "additional_sources": [],
+      "as_of": "2026-12-17T06:00:00+09:00",
+      "session": "2026-12-16 정규장 종가(16:00 EST = 12/17 06:00 KST) · 12/15 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "range": {
+        "open": "9,306.35",
+        "high": "9,461.03",
+        "low": "9,061.21",
+        "prev_close": "8,840.19"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "23.83",
+      "unit": "pt",
+      "delta": "−1.57",
+      "percent": "−6.18",
+      "direction": "down",
+      "source": "yf_vix",
+      "additional_sources": [],
+      "as_of": "2026-12-17T06:00:00+09:00",
+      "session": "2026-12-16 정규장 종가(16:00 EST = 12/17 06:00 KST) · 12/15 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 12/15 종가는 Yahoo 수정값 25.40(어제 회차 잠정 25.28)",
+      "range": {
+        "open": "24.42",
+        "high": "25.36",
+        "low": "23.23",
+        "prev_close": "25.40"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "반도체가 이끈 반등, 세 지수 12/3 이후 첫 동반 상승",
+      "fact": "12/16 정규장 S&P500 6,974.08(+80.62pt, +1.17%), 나스닥 23,448.50(+1.48%), 다우 47,916.42(+202.91pt, +0.43%), 러셀2000 +0.82%, 필라델피아 반도체 9,369.93(+5.99%), VIX 23.83(−6.18%)(Yahoo 잠정). S&P500은 6,929.51로 출발해 장중 6,885.91까지 밀려 12/15 종가(6,893.46) 아래로 내려갔다가 6,993.77 고가 부근인 6,974.08로 마감했다. 12/14·12/15처럼 오전 상승이 오후에 꺾이는 모습은 이날 나오지 않았다. TipRanks는 세 지수가 12/3 이후 처음으로 함께 올랐다고 전했다. Yahoo는 다우가 개장 때 −0.3%였고 12/15 하락으로 2026년 상승분을 잃은 상태였다고 전했다(다우 12/16 종가의 연초 대비 수익률은 미확인).",
+      "source": "yahoo_live",
+      "additional_sources": [
+        "tipranks_close",
+        "yf_gspc",
+        "yf_ixic",
+        "yf_dji",
+        "yf_rut",
+        "yf_sox",
+        "yf_vix"
+      ]
+    },
+    {
+      "title": "트럼프·시진핑 '칩 협력' 소식에 반도체 급등",
+      "fact": "Yahoo에 따르면 중국 관영매체는 G20 비공개 만찬 뒤 양측이 '상호 이익을 위해 칩 분야에서 협력하기로 했다'고 전했지만 어떤 반도체인지, 무엇을 하는지는 밝히지 않았고 백악관 설명도 없었다. TipRanks는 트럼프 대통령이 중국 칩 수출 확대에 열려 있다고 말했다고 CNBC를 인용해 전했다. 반면 의회는 중국의 첨단 칩·장비 접근을 더 막으려 하고 있다(Yahoo). AMD +9.30%, 퀄컴 +7.69%, 인텔 +4.54%, 브로드컴 +3.07%, 엔비디아 +3.41%, 웨스턴디지털 +11.06%, 시게이트 +11.14%, 샌디스크 +11.87%(Yahoo 종가). 러트닉 상무장관은 12/17(목) 수출 통제에 대해 증언한다.",
+      "source": "yahoo_chips",
+      "additional_sources": [
+        "tipranks_close",
+        "yahoo_live",
+        "yf_amd",
+        "yf_qcom",
+        "yf_nvda",
+        "yf_chips",
+        "yf_storage"
+      ]
+    },
+    {
+      "title": "마이크론 +7.87%, 애플 85억USD 메모리 계약·실적 하루 전",
+      "fact": "애플과 마이크론은 12/16 애플 자체 5G 모뎀용 메모리를 마이크론 버지니아 공장에서 만드는 약 85억USD 규모 계약을 발표했다. 생산은 2028년 시작 예정이고, CNBC는 공급이 부족한 주력 메모리가 아니라 모뎀용 특수 메모리라고 전했다. 마이크론은 801.79USD(+7.87%)로 마감했고 장중 811.11USD까지 올랐다. 회계 1분기 실적은 12/17 장 마감 뒤이며 Yahoo는 매출 약 620억USD(1년 전의 4배 이상) 기대를 전했다.",
+      "source": "cnbc_aapl_mu",
+      "additional_sources": [
+        "longbridge_movers",
+        "yahoo_live",
+        "micron_date",
+        "yf_mu"
+      ]
+    },
+    {
+      "title": "잡빌 +20.99%, 실적으로 증명한 AI 하드웨어",
+      "fact": "잡빌은 12/16 장전 회계 1분기 매출 125억USD, 코어 EPS 4.96USD를 발표했다(회사 발표). Longbridge는 예상치 EPS 4.05USD·매출 110.3억USD를 넘었고 2027 회계연도 전망도 예상보다 높였다고 전했다. 287.08USD로 출발해 266.72USD까지 밀렸다가 287.42USD(+20.99%)로 마감했다. 같은 날 ST마이크로(+9.71%)는 AWS 레이저 공급 계약과 Almae 레이저 자산 인수를, 워딩턴 엔터프라이즈는 예상 이상 실적을 발표했다(Longbridge).",
+      "source": "jbl_ir",
+      "additional_sources": [
+        "longbridge_movers",
+        "tv_stm",
+        "yf_jbl",
+        "yf_stm"
+      ]
+    },
+    {
+      "title": "경기 지표는 약했고 금리·달러는 올랐다",
+      "fact": "11월 소매판매는 7,487억USD로 전월과 같았고(예상 0%), 자동차·휘발유 제외는 +0.7%였다(인구조사국·Yahoo). 11월 산업생산은 −0.1%, 제조업 −0.2%, 가동률 76.7%였다(연준 G.17). Yahoo에 따르면 12월 NAHB 주택시장지수는 24로 2011년 12월 이후 최저였다. 그래도 10년물은 4.895%(14:59 EST, +5.6bp), 달러지수는 106.588(+0.82%)로 올랐고 Yahoo는 달러지수가 장중 2025년 3월 이후 최고(106.4)였다고 전했다. Yahoo·TipRanks는 연준이 12/9 0.25%p 올렸고 내년 최소 두 차례 추가 인상을 시사했다고 전했다.",
+      "source": "fed_g17",
+      "additional_sources": [
+        "census_retail",
+        "yahoo_live",
+        "tipranks_close",
+        "yf_tnx",
+        "yf_dxy"
+      ]
+    },
+    {
+      "title": "유가 +3.63%, 금·비트코인은 하락",
+      "fact": "WTI 근월물 78.84USD(+3.63%), 브렌트 85.04USD(+2.25%)(Yahoo 16:0x EST 무렵). TMGM은 중동 유조선 공격 재개와 EIA 원유 재고 207.4만 배럴 감소(예상 50만 배럴 증가)를 이유로 들었다. 금 근월물 3,673.9USD(−1.72%). 비트코인은 Yahoo 기준 24시간 약 −5%로 42,500USD 위였다(Yahoo 블로그 16:27 UTC 무렵). 원/달러 글로벌 호가는 1,355.20원(+31.96원)이며 서울 외환시장 종가가 아니다.",
+      "source": "tmgm_oil",
+      "additional_sources": [
+        "yahoo_live",
+        "yf_cl",
+        "yf_bz",
+        "yf_gc",
+        "yf_krw"
+      ]
+    },
+    {
+      "title": "화이자·레나 약세, 엔비디아는 이사회 조사 부담",
+      "fact": "화이자는 2027년 전망 경고 뒤 25.50USD(−4.10%)였다(Yahoo). 레나는 장 마감 뒤 실적을 앞두고 NAHB 지수 최저 속에 69.93USD(−2.14%)였으며, 조회 시점 회사 IR에는 4분기 실적 발표문이 없었다(12/17 콜 일정만 게시). Yahoo에 따르면 의회는 젠슨 황 CEO 복귀 결정과 이사회의 행정부 소통을 문제 삼고 있고, 뉴욕·캘리포니아 검찰은 11월 엔비디아에 소환장을 보냈다.",
+      "source": "yahoo_live",
+      "additional_sources": [
+        "lennar_ir",
+        "yf_pfe",
+        "yf_len"
+      ]
+    },
+    {
+      "title": "배경(12/15 일별): 반도체·금융·에너지 20일 상대 약세, 상승 종목 25%",
+      "fact": "12/15 일별 자료(분할 보정 가격수익률, 배당 미포함, ETF는 지수 값 아님, 12/16 자료는 미제공): SPY 하루 −1.27%, 5거래일 −4.94%, 20거래일 −6.94%. SPY·QQQ·DIA·IWM 모두 20·60일선 아래 하락 추세 조건. 업종 ETF의 20거래일 SPY 대비 상대 수익률은 에너지 XLE −3.62%p, 금융 XLF −2.29%p, 반도체 SOXX −2.13%p, 정보기술 XLK −0.80%p로 약하고 커뮤니케이션 XLC +8.06%p, 부동산 XLRE +5.27%p로 강했다. 12/15 OTC 제외 전체 증권(ETF·우선주·워런트 포함, 보통주 시장 폭 아님) 상승 3,151·하락 9,093(상승 비율 25.14%). 관찰 종목 20거래일: 엔비디아 −23.65%, AMD −17.55%, 레나 −14.72%, 퀄컴 −13.38%, 잡빌 −3.73%(모두 하락 추세 조건), 마이크론 +3.37%(5거래일 +11.74%, 혼조).",
+      "source": "massive_run",
+      "additional_sources": []
+    }
+  ],
+  "stocks": [
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "801.79",
+      "currency": "USD",
+      "delta": "+58.53",
+      "percent": "+7.87",
+      "direction": "up",
+      "source": "yf_mu",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-17T06:00:00+09:00",
+      "session": "2026-12-16 정규장 종가(16:00 EST = 12/17 06:00 KST) · 12/15 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "애플과 5G 모뎀용 메모리 약 85억USD 계약(생산 2028년 시작)을 발표했고 반도체 반등까지 겹쳐 788.43USD로 출발해 801.79USD(+7.87%)로 마감했다. 12/14·12/15 이틀 연속 장중 고점에서 밀렸던 것과 달리 이날은 고가(811.11USD) 근처를 지켰다. 실적을 하루 앞두고 이틀간(12/15·12/16) 약 +8.4% 오른 상태라 기대가 먼저 반영됐을 수 있다(해석).",
+      "watch": "12/17 장 마감 뒤 실적(콜 12/18 06:30 KST)이 회사 가이던스 매출 615억USD±15억(이전 회차 확인)을 넘는지와 시간외 반응. 좋은 숫자에도 장 초반 차익 실현이 나올 수 있다.",
+      "reason_sources": [
+        "cnbc_aapl_mu",
+        "longbridge_movers",
+        "yahoo_live",
+        "micron_date",
+        "yf_mu"
+      ],
+      "range": {
+        "open": "788.43",
+        "high": "811.11",
+        "low": "777.70",
+        "prev_close": "743.26"
+      }
+    },
+    {
+      "name": "AMD",
+      "ticker": "AMD",
+      "price": "454.45",
+      "currency": "USD",
+      "delta": "+38.66",
+      "percent": "+9.30",
+      "direction": "up",
+      "source": "yf_amd",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-17T06:00:00+09:00",
+      "session": "2026-12-16 정규장 종가(16:00 EST = 12/17 06:00 KST) · 12/15 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "트럼프·시진핑 칩 협력 보도에 대형 반도체 중 가장 크게 오른 종목 중 하나였다(Yahoo: +9%). 장중 429.73USD까지 밀렸다가 454.45USD(+9.30%)로 마감했다. 회사 고유 발표는 확인하지 못했다.",
+      "watch": "협력 내용이 구체화되는지, 12/17 러트닉 증언에서 수출 통제 완화 신호가 나오는지.",
+      "reason_sources": [
+        "yahoo_chips",
+        "tipranks_close",
+        "yf_amd"
+      ],
+      "range": {
+        "open": "444.71",
+        "high": "460.44",
+        "low": "429.73",
+        "prev_close": "415.79"
+      }
+    },
+    {
+      "name": "잡빌",
+      "ticker": "JBL",
+      "price": "287.42",
+      "currency": "USD",
+      "delta": "+49.86",
+      "percent": "+20.99",
+      "direction": "up",
+      "source": "yf_jbl",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-17T06:00:00+09:00",
+      "session": "2026-12-16 정규장 종가(16:00 EST = 12/17 06:00 KST) · 12/15 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "회계 1분기 코어 EPS 4.96USD·매출 125억USD로 예상(EPS 4.05USD)을 크게 넘었고 연간 전망도 올렸다. 장중 266.72USD까지 밀렸지만 287.42USD(+20.99%)로 마감해 장전 급등분(어제 회차 +19%)을 지켰다.",
+      "watch": "급등 이튿날 270USD대 아래로 되밀리는지, 연간 AI 매출 전망에 대한 추가 평가.",
+      "reason_sources": [
+        "jbl_ir",
+        "longbridge_movers",
+        "yf_jbl"
+      ],
+      "range": {
+        "open": "287.08",
+        "high": "293.50",
+        "low": "266.72",
+        "prev_close": "237.56"
+      }
+    },
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "123.28",
+      "currency": "USD",
+      "delta": "+4.06",
+      "percent": "+3.41",
+      "direction": "up",
+      "source": "yf_nvda",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-17T06:00:00+09:00",
+      "session": "2026-12-16 정규장 종가(16:00 EST = 12/17 06:00 KST) · 12/15 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "2025년 5월 이후 최저 종가 다음 날 장중 118.25USD까지 밀렸다가 123.28USD(+3.41%)로 반등했다. 다만 AMD(+9.30%)·반도체 지수(+5.99%)보다 덜 올랐다. Yahoo는 의회가 황 CEO 복귀 결정을 문제 삼고 있고 뉴욕·캘리포니아 검찰이 11월 소환장을 보냈다고 전했다.",
+      "watch": "12/17 러트닉 증언과 중국 칩 수출 관련 질의, 123USD대 반등 유지 여부.",
+      "reason_sources": [
+        "yahoo_live",
+        "yahoo_chips",
+        "yf_nvda"
+      ],
+      "range": {
+        "open": "121.57",
+        "high": "124.44",
+        "low": "118.25",
+        "prev_close": "119.22"
+      }
+    },
+    {
+      "name": "퀄컴",
+      "ticker": "QCOM",
+      "price": "157.21",
+      "currency": "USD",
+      "delta": "+11.23",
+      "percent": "+7.69",
+      "direction": "up",
+      "source": "yf_qcom",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-17T06:00:00+09:00",
+      "session": "2026-12-16 정규장 종가(16:00 EST = 12/17 06:00 KST) · 12/15 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "150.70USD로 출발해 157.21USD(+7.69%)로 마감했다. TipRanks는 반도체 반등 종목으로 꼽았지만 회사 고유 재료는 확인하지 못해 업종·중국 기대 반등으로 본다.",
+      "watch": "중국 매출 비중이 큰 종목이라 칩 협력의 실제 내용이 확인되는지.",
+      "reason_sources": [
+        "tipranks_close",
+        "yf_qcom"
+      ],
+      "range": {
+        "open": "150.70",
+        "high": "158.63",
+        "low": "149.60",
+        "prev_close": "145.98"
+      }
+    },
+    {
+      "name": "ST마이크로",
+      "ticker": "STM",
+      "price": "43.84",
+      "currency": "USD",
+      "delta": "+3.88",
+      "percent": "+9.71",
+      "direction": "up",
+      "source": "yf_stm",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-17T06:00:00+09:00",
+      "session": "2026-12-16 정규장 종가(16:00 EST = 12/17 06:00 KST) · 12/15 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "AWS와 AI 데이터센터 광연결용 레이저 공급 계약, Almae 레이저 자산 인수(ST Lumiere 출범)를 발표해 43.84USD(+9.71%)로 마감했다. 계약 금액·기간은 공개되지 않았다.",
+      "watch": "계약 규모·매출 시점에 대한 추가 설명.",
+      "reason_sources": [
+        "tv_stm",
+        "longbridge_movers",
+        "yf_stm"
+      ],
+      "range": {
+        "open": "43.09",
+        "high": "44.22",
+        "low": "42.30",
+        "prev_close": "39.96"
+      }
+    },
+    {
+      "name": "웨스턴디지털",
+      "ticker": "WDC",
+      "price": "347.80",
+      "currency": "USD",
+      "delta": "+34.64",
+      "percent": "+11.06",
+      "direction": "up",
+      "source": "yf_wdc",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-17T06:00:00+09:00",
+      "session": "2026-12-16 정규장 종가(16:00 EST = 12/17 06:00 KST) · 12/15 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "시게이트(+11.14%)·샌디스크(+11.87%)와 함께 저장장치주가 동반 급등했다(Yahoo: 모두 반등, 수치는 Yahoo 종가). 회사 고유 발표는 확인하지 못했다.",
+      "watch": "마이크론 실적에서 메모리·저장장치 가격 흐름이 확인되는지.",
+      "reason_sources": [
+        "yahoo_chips",
+        "tipranks_close",
+        "yf_wdc",
+        "yf_storage"
+      ],
+      "range": {
+        "open": "331.00",
+        "high": "348.88",
+        "low": "329.72",
+        "prev_close": "313.16"
+      }
+    },
+    {
+      "name": "화이자",
+      "ticker": "PFE",
+      "price": "25.50",
+      "currency": "USD",
+      "delta": "−1.09",
+      "percent": "−4.10",
+      "direction": "down",
+      "source": "yf_pfe",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-17T06:00:00+09:00",
+      "session": "2026-12-16 정규장 종가(16:00 EST = 12/17 06:00 KST) · 12/15 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "Yahoo는 2027년 전망 경고로 약 5% 내렸다고 전했다. 25.50USD(−4.10%)로 마감해 이틀 연속 하락했다(12/15 −4.90%, 27.96→26.59).",
+      "watch": "2027년 전망 세부와 26USD 회복 여부.",
+      "reason_sources": [
+        "yahoo_live",
+        "yf_pfe"
+      ],
+      "range": {
+        "open": "26.02",
+        "high": "26.20",
+        "low": "25.42",
+        "prev_close": "26.59"
+      }
+    },
+    {
+      "name": "레나",
+      "ticker": "LEN",
+      "price": "69.93",
+      "currency": "USD",
+      "delta": "−1.53",
+      "percent": "−2.14",
+      "direction": "down",
+      "source": "yf_len",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-17T06:00:00+09:00",
+      "session": "2026-12-16 정규장 종가(16:00 EST = 12/17 06:00 KST) · 12/15 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "12월 NAHB 주택시장지수가 2011년 12월 이후 최저(24)로 나온 날 69.93USD(−2.14%)로 마감했다. 4분기 실적은 조회 시점 회사 IR에 게시되지 않아 미확인이다.",
+      "watch": "4분기 실적 발표문과 12/17 콜에서 신규 주문·마진·2027년 1분기 전망.",
+      "reason_sources": [
+        "yahoo_live",
+        "lennar_ir",
+        "yf_len"
+      ],
+      "range": {
+        "open": "70.30",
+        "high": "70.69",
+        "low": "68.74",
+        "prev_close": "71.46"
+      }
+    }
+  ],
+  "fx": {
+    "label": "원·달러 환율(글로벌 호가)",
+    "value": "1,355.20",
+    "unit": "원",
+    "delta": "+31.96원",
+    "direction": "up",
+    "source": "yf_krw",
+    "additional_sources": [
+      "yf_tnx",
+      "yf_dxy",
+      "yf_cl",
+      "yf_bz",
+      "yf_gc"
+    ],
+    "as_of": "2026-12-17T06:19:00+09:00",
+    "session": "Yahoo KRW=X 2026-12-16 16:19 EST(12/17 06:19 KST) 글로벌 호가 · 12/15 일봉 1,323.24원 대비 계산 · 서울 외환시장 종가 아님. 참고: 미 10년물 4.895%(14:59 EST = 12/17 04:59 KST, 12/15 4.839% 대비 +5.6bp), 달러지수 106.588(+0.82%), WTI 근월물 78.84USD/배럴(+3.63%), 브렌트 85.04USD(+2.25%), 금 근월물 3,673.9USD/온스(−1.72%)(Yahoo 16:0x EST 무렵)."
+  },
+  "next_checks": [
+    {
+      "label": "2026-12-17 09:00 KST",
+      "title": "한국장 개장(목)",
+      "detail": "미국 반도체 지수 +5.99%와 마이크론·저장장치 급등이 한국 반도체주에 어떻게 반영되는지, 원/달러 1,355원 부근이 외국인 매매에 부담이 되는지 본다."
+    },
+    {
+      "label": "2026-12-17(목)",
+      "title": "레나 4분기 실적·콜",
+      "detail": "12/16 장 마감 뒤 실적 발표문이 게시되는지와 12/17 콜에서 신규 주문·마진을 본다. 시각은 확인 순서로 본다."
+    },
+    {
+      "label": "2026-12-17(목)",
+      "title": "ECB·영란은행 결정, 러트닉 상무장관 상원 증언",
+      "detail": "추가 인상 신호와 중국 칩 수출 통제에 대한 답변으로 '칩 협력' 기대가 유지되는지 본다. 시각은 확인 순서로 본다."
+    },
+    {
+      "label": "2026-12-17 23:30 KST",
+      "title": "미국 정규장 개장(09:30 EST)",
+      "detail": "반도체 급등 이튿날 장 초반 되밀림이 있는지, S&P500이 12/16 종가 6,974 부근을 지키는지 본다."
+    },
+    {
+      "label": "2026-12-18 06:30 KST",
+      "title": "마이크론 실적 콜(12/17 14:30 MT)",
+      "detail": "가이던스 매출 615억USD±15억 대비 결과와 시간외 반응을 본다."
+    },
+    {
+      "label": "2026-12-18(금)",
+      "title": "일본은행 금리 결정",
+      "detail": "인상 여부와 엔화·세계 금리 영향을 본다. 시각은 확인 순서로 본다."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://www.nyse.com/markets/hours-calendars",
+    "market_date": "2026-12-16",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-17T06:16:00+09:00",
+    "note": "NYSE 공식 페이지를 이번 실행에서 WebFetch로 직접 열어 2026 휴장 목록(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)과 조기 폐장 목록(11/27·12/24 13:00 ET)에 12/16(수)이 없음을 확인했다. 정규장 09:30~16:00 EST(12/16 23:30 ~ 12/17 06:00 KST). 미국 동부는 2026-11-01부터 EST(UTC−5)."
+  },
+  "calculation_notes": "Yahoo 차트 API(2026-12-17 06:16~06:19 KST 조회) 일봉의 12/16·12/15 정규장 종가로 계산: ^GSPC 6,974.08−6,893.46=+80.62(+1.17%); ^IXIC 23,448.50−23,106.43=+342.07(+1.48%); ^DJI 47,916.42−47,713.51=+202.91(+0.43%); ^RUT 2,606.77−2,585.55=+21.22(+0.82%); ^SOX 9,369.93−8,840.19=+529.74(+5.99%); ^VIX 23.83−25.40=−1.57(−6.18%); ^TNX 4.895−4.839=+0.056(+1.16%); DX-Y.NYB 106.588−105.720=+0.868(+0.82%); CL=F 78.84−76.08=+2.76(+3.63%); BZ=F 85.04−83.17=+1.87(+2.25%); GC=F 3,673.90−3,738.10=−64.20(−1.72%); KRW=X 1,355.20−1,323.24=+31.96(+2.42%); MU 801.79−743.26=+58.53(+7.87%); AMD 454.45−415.79=+38.66(+9.30%); JBL 287.42−237.56=+49.86(+20.99%); NVDA 123.28−119.22=+4.06(+3.41%); QCOM 157.21−145.98=+11.23(+7.69%); STM 43.84−39.96=+3.88(+9.71%); WDC 347.80−313.16=+34.64(+11.06%); PFE 25.50−26.59=−1.09(−4.10%); LEN 69.93−71.46=−1.53(−2.14%); AVGO 360.68−349.95=+10.73(+3.07%); INTC 53.65−51.32=+2.33(+4.54%); AAPL 326.57−327.68=−1.11(−0.34%); ANT 131.40−129.22=+2.18(+1.69%); ORCL 112.42−108.32=+4.10(+3.79%); STX 567.56−510.69=+56.87(+11.14%); SNDK 92.01−82.25=+9.76(+11.87%). 12/15·12/16 마이크론 이틀 변화 801.79/739.65−1=+8.40%. 화이자 12/15 26.59/27.96−1=−4.90%. 10년물 4.895−4.839=+0.056%p(+5.6bp).",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE · 거래시간·휴장일",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "note": "이번 실행(2026-12-17 06:16 KST 무렵) WebFetch로 원문 열람. 2026 휴장·조기 폐장 목록에 12/16(수)이 없음."
+    },
+    {
+      "id": "yahoo_live",
+      "label": "Yahoo Finance · 12/16 증시 라이브",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html",
+      "note": "2026-12-16 라이브 블로그(15:03 CST 갱신), 12/17 06:2x KST 무렵 열람. 마감 정리 항목 없음. 반도체 반등과 중국 칩 협력 보도, 엔비디아 이사회·검찰 조사, 소매판매 7,487억USD 보합·자동차·휘발유 제외 +0.7%, NAHB 24(2011년 12월 이후 최저), 달러지수 106.4(2025년 3월 이후 최고), 비트코인 24시간 −5%, 화이자 2027 경고 약 −5%, 마이크론 매출 기대 약 620억USD, 연준 지난주 0.25%p 인상·내년 최소 2회 추가 시사, 다우 개장 −0.3%."
+    },
+    {
+      "id": "yahoo_chips",
+      "label": "Yahoo Finance · 중국 '칩 협력' 발언에 반도체 상승",
+      "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
+      "note": "Ines Ferré, 2026-12-16 15:05 CST. 중국 관영매체 '칩 분야 협력' 보도, 세부 내용·백악관 설명 없음, AMD +9%, 마이크론 +7% 이상, 인텔 +4%, 브로드컴 +3%, 엔비디아 +3% 이상, 저장장치주 반등, 의회 규제 강화 움직임, 러트닉 12/17 증언."
+    },
+    {
+      "id": "tipranks_close",
+      "label": "TipRanks · 2주 만의 상승 마감",
+      "url": "https://www.tipranks.com/news/u-s-stock-market-closes-higher-for-the-first-time-in-nearly-two-weeks",
+      "note": "2026-12-16 21:01 UTC. 다우 +0.43%, S&P500 +1.16%, 나스닥 +1.48%, 12/3 이후 첫 동반 상승, 트럼프 중국 칩 수출 확대 의향(CNBC 인용), 마이크론·AMD·퀄컴·엔비디아 상승. 은행 ETF KBE 12거래일 연속 하락이라는 서술은 Yahoo 일봉(KBE 55.77→56.14)과 맞지 않아 사용하지 않음. 지수 등락률은 Yahoo 종가와 0.01%p 차이."
+    },
+    {
+      "id": "longbridge_movers",
+      "label": "Longbridge(Benzinga) · 12/16 상승 종목",
+      "url": "https://longbridge.com/en/news/308952826",
+      "note": "2026-12-16 15:22(시간대 미표기). 잡빌 EPS 4.96USD 대 예상 4.05USD, 매출 125.46억USD 대 예상 110.3억USD, 2027 회계연도 전망 상향, 마이크론 애플 85억USD 계약, 워딩턴 실적, ST마이크로 AWS 계약·Almae 인수, 램리서치 등. 장중 수치라 종가는 Yahoo 사용."
+    },
+    {
+      "id": "cnbc_aapl_mu",
+      "label": "CNBC · 애플·마이크론 85억USD 메모리 계약",
+      "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "note": "2026-12-16 09:17 ET. 모뎀용 특수 메모리, 버지니아 공장, 2028년 생산 시작, 주력 메모리 아님, 마이크론 8% 이상 상승."
+    },
+    {
+      "id": "fed_g17",
+      "label": "연준 · 11월 산업생산(G.17)",
+      "url": "https://www.federalreserve.gov/releases/g17/current/default.htm",
+      "note": "2026-12-16 발표, 이번 실행에서 열람. 산업생산 −0.1%, 제조업 −0.2%, 가동률 76.7%."
+    },
+    {
+      "id": "census_retail",
+      "label": "미국 인구조사국 · 11월 소매판매",
+      "url": "https://www.census.gov/retail/marts/www/marts_current.pdf",
+      "note": "2026-12-16 08:30 EST 발표. 같은 날 장전 회차(us-pre-2026-12-16)에서 원문 열람한 내용(보합) 재사용, 이번 실행에서 다시 열람하지 않음. 7,487억USD·자동차·휘발유 제외 +0.7%는 Yahoo 블로그 인용."
+    },
+    {
+      "id": "tmgm_oil",
+      "label": "TMGM · 유조선 공격·재고 감소에 WTI 상승",
+      "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/wti-jumps-over-3-on-middle-east-tanker-attacks-us-crude-inventories-fall-202612161806",
+      "note": "2026-12-16 갱신(시각 미표기). EIA 원유 재고 207.4만 배럴 감소(예상 50만 배럴 증가), 중동 유조선 공격 재개, 상승 제한 요인."
+    },
+    {
+      "id": "jbl_ir",
+      "label": "잡빌 · 1분기 실적",
+      "url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx",
+      "note": "2026-12-16 회사 발표. 같은 날 장전 회차에서 원문 열람한 수치(매출 125억USD, 코어 EPS 4.96USD, 2027 회계연도 매출 504억USD) 재사용, 이번 실행에서 다시 열람하지 않음."
+    },
+    {
+      "id": "tv_stm",
+      "label": "TradingView(Seeking Alpha) · ST마이크로 AWS 계약",
+      "url": "https://www.tradingview.com/news/seekingalpha:c902b211d094b:0-stmicro-stock-pops-on-amazon-web-services-almae-deals/",
+      "note": "장전 회차에서 열람한 내용 재사용. 이번 실행에서 다시 열람하지 않음."
+    },
+    {
+      "id": "micron_date",
+      "label": "Finviz · 마이크론 실적일",
+      "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026",
+      "note": "회사 발표 전재. 12/17 14:30 MT 콜(= 16:30 EST = 12/18 06:30 KST). 이전 회차에서 열람한 내용 재사용. 가이던스 매출 615억USD±15억은 12/16 장전 회차(BigGo 정리) 확인값."
+    },
+    {
+      "id": "lennar_ir",
+      "label": "레나 · 보도자료",
+      "url": "https://investors.lennar.com/press-releases",
+      "note": "이번 실행(12/17 06:2x KST) 열람. 최신 게시물은 12/2 '4분기 실적 콜 12/17 방송' 안내이며 4분기 실적 발표문은 아직 없음."
+    },
+    {
+      "id": "edge_week",
+      "label": "The Edge(Bloomberg) · 이번 주 중앙은행",
+      "url": "https://theedgemalaysia.com/node/829506",
+      "note": "이전 회차에서 열람한 일정(12/17 ECB·영란은행, 12/18 일본은행) 재사용. 이번 실행에서 다시 열람하지 않음."
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P 500",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥 종합",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/%5EDJI/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀 2000",
+      "url": "https://finance.yahoo.com/quote/%5ERUT/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/%5ESOX/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/%5EVIX/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음. 12/15 종가가 25.40으로 수정됨(어제 회차 25.28)."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미 10년물",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음. 마지막 시각 14:59:55 EST."
+    },
+    {
+      "id": "yf_dxy",
+      "label": "Yahoo Finance · 달러지수",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_cl",
+      "label": "Yahoo Finance · WTI 선물",
+      "url": "https://finance.yahoo.com/quote/CL%3DF/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_bz",
+      "label": "Yahoo Finance · 브렌트 선물",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_gc",
+      "label": "Yahoo Finance · 금 선물",
+      "url": "https://finance.yahoo.com/quote/GC%3DF/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_krw",
+      "label": "Yahoo Finance · 원/달러",
+      "url": "https://finance.yahoo.com/quote/KRW%3DX/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음. 글로벌 호가이며 서울 외환시장 종가 아님."
+    },
+    {
+      "id": "yf_mu",
+      "label": "Yahoo Finance · 마이크론",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_amd",
+      "label": "Yahoo Finance · AMD",
+      "url": "https://finance.yahoo.com/quote/AMD/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_jbl",
+      "label": "Yahoo Finance · 잡빌",
+      "url": "https://finance.yahoo.com/quote/JBL/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음. 16:16 EST 조회값 287.09에서 16:19 조회 287.42로 갱신(마감 경매 반영으로 보임), 최신값 사용."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_qcom",
+      "label": "Yahoo Finance · 퀄컴",
+      "url": "https://finance.yahoo.com/quote/QCOM/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_stm",
+      "label": "Yahoo Finance · ST마이크로",
+      "url": "https://finance.yahoo.com/quote/STM/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_wdc",
+      "label": "Yahoo Finance · 웨스턴디지털",
+      "url": "https://finance.yahoo.com/quote/WDC/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_storage",
+      "label": "Yahoo Finance · 시게이트·샌디스크",
+      "url": "https://finance.yahoo.com/quote/STX/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음. STX 567.56(+11.14%), SNDK 92.01(+11.87%)."
+    },
+    {
+      "id": "yf_chips",
+      "label": "Yahoo Finance · 인텔·브로드컴",
+      "url": "https://finance.yahoo.com/quote/AVGO/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음. INTC 53.65(+4.54%), AVGO 360.68(+3.07%)."
+    },
+    {
+      "id": "yf_pfe",
+      "label": "Yahoo Finance · 화이자",
+      "url": "https://finance.yahoo.com/quote/PFE/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_len",
+      "label": "Yahoo Finance · 레나",
+      "url": "https://finance.yahoo.com/quote/LEN/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-17 06:16~06:19 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석(12/15 기준)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/49906929245",
+      "note": "요청 커밋 d98a3d3f9cf7324491473aa42b39d06a6abb7ae7의 Collect US briefing inputs 실행 49906929245 성공. 산출물 us-analysis-49906929245 digest 일치, requested_end_date 2026-12-16이나 반환 data_date 2026-12-15(12/16 자료 미제공), queried_at 2026-12-17T06:24:58+09:00, 39개 요청. 제공업체 Massive(일별 집계·정규장 open-close). 관찰 종목 12/15 정규장 종가(MU 743.26, AMD 415.79, JBL 237.56, NVDA 119.22, QCOM 145.98, LEN 71.46, ORCL 108.32)는 Yahoo 일봉과 일치. 전일 배경 분석으로만 사용.",
+      "show_public": false
+    }
+  ],
+  "reading": {
+    "headline": "반도체가 끌어올린 반등, 사흘 만에 고가 마감",
+    "summary_points": [
+      "중국 '칩 협력' 소식에 반도체 지수 +5.99%.",
+      "S&P500 +1.17%, 장중 전일 종가 아래서 되올랐다.",
+      "10년물·달러는 올라 금리 걱정은 그대로다."
+    ],
+    "notices": [
+      "지수·종목은 장 마감 직후 Yahoo로 확인한 잠정 종가다. 마감 정리 기사가 아직 없어 장중 기사로 원인을 보완했다.",
+      "'칩 협력'은 중국 관영매체 보도이며 세부 내용·백악관 설명은 없다. 10년물은 14:59 EST 값, 원·달러는 서울 종가가 아닌 글로벌 호가다. 레나 실적은 조회 시점 미게시라 미확인이다. 거래 주체·옵션·분봉 자료는 보지 않았다.",
+      "업종·추세 배경은 12/15 일별 자료다(12/16 자료 미제공). ETF는 지수 값이 아니고 시장 폭은 ETF·우선주 등을 포함한 전체 증권 기준이다."
+    ],
+    "issues": [
+      {
+        "title": "반도체가 이끈 동반 반등",
+        "preview": "S&P500 +1.17%, 나스닥 +1.48%, 다우 +0.43%.",
+        "points": [
+          "S&P500은 장중 12/15 종가 아래까지 밀렸다가 고가 부근에서 끝났다.",
+          "세 지수가 12/3 이후 처음 함께 올랐다(TipRanks)."
+        ],
+        "meaning": "이틀 이어진 '오후에 꺾이는' 흐름이 이날은 끊겼다."
+      },
+      {
+        "title": "'칩 협력' 소식에 반도체 급등",
+        "preview": "반도체 지수 +5.99%, AMD +9.30%.",
+        "points": [
+          "중국 관영매체가 G20 만찬 뒤 칩 협력 합의를 전했지만 세부는 없다.",
+          "저장장치주는 11%대 올랐다."
+        ],
+        "meaning": "내용보다 기대가 먼저 움직였다."
+      },
+      {
+        "title": "마이크론 +7.87%",
+        "preview": "애플 85억USD 계약, 실적 하루 전.",
+        "points": [
+          "5G 모뎀용 메모리, 2028년 버지니아 생산 시작.",
+          "12/17 장 마감 뒤 실적 발표."
+        ],
+        "meaning": "실적 전에 기대가 더 높아졌다."
+      },
+      {
+        "title": "잡빌 +20.99%",
+        "preview": "EPS 4.96USD로 예상 4.05USD 크게 상회.",
+        "points": [
+          "장중 266.72USD까지 밀렸다가 되올라 장전 급등분을 지켰다."
+        ],
+        "meaning": "실적으로 증명한 AI 하드웨어에 돈이 갔다."
+      },
+      {
+        "title": "지표는 약했고 금리는 올랐다",
+        "preview": "산업생산 −0.1%, 10년물 4.895%.",
+        "points": [
+          "소매판매 보합, NAHB 24로 2011년 이후 최저.",
+          "달러지수 106.588로 강세."
+        ],
+        "meaning": "경기 둔화 신호에도 금리 부담은 줄지 않았다."
+      },
+      {
+        "title": "유가↑ 금·비트코인↓",
+        "preview": "WTI +3.63%, 금 −1.72%, 원/달러 1,355원.",
+        "points": [
+          "유조선 공격과 원유 재고 감소가 유가를 올렸다."
+        ],
+        "meaning": "유가·달러 상승은 물가·금리 부담을 남긴다."
+      },
+      {
+        "title": "화이자·레나 약세, 엔비디아 부담",
+        "preview": "화이자 −4.10%, 레나 −2.14%.",
+        "points": [
+          "엔비디아는 이사회·검찰 조사 보도가 이어졌다."
+        ],
+        "meaning": "반등이 모든 업종으로 퍼진 건 아니다."
+      },
+      {
+        "title": "배경: 12/15 일별 추세",
+        "preview": "반도체·금융·에너지 20일 상대 약세, 상승 비율 25%.",
+        "points": [
+          "12/15 기준 SPY·QQQ·DIA·IWM 모두 20·60일선 아래였다.",
+          "엔비디아·AMD는 20거래일 −18~−24%였다."
+        ],
+        "meaning": "이날 급등한 반도체도 아직 긴 하락 추세 안에 있다."
+      }
+    ],
+    "interpretation_points": [
+      "반도체 급등이 '칩 협력' 세부 내용 없이도 이어지는지.",
+      "12/17 마이크론 실적이 높아진 기대를 넘는지.",
+      "10년물이 4.9% 위로 더 오르는지."
+    ],
+    "stocks": {
+      "MU": {
+        "reason": "애플 85억USD 계약·반도체 반등에 +7.87%.",
+        "watch": "12/17 실적과 시간외 반응."
+      },
+      "AMD": {
+        "reason": "'칩 협력' 기대에 +9.30%.",
+        "watch": "12/17 러트닉 증언."
+      },
+      "JBL": {
+        "reason": "예상 크게 넘은 실적에 +20.99%.",
+        "watch": "급등 이튿날 되밀림 폭."
+      },
+      "NVDA": {
+        "reason": "최저 종가 다음 날 +3.41% 반등.",
+        "watch": "러트닉 증언과 반등 유지."
+      },
+      "QCOM": {
+        "reason": "반도체·중국 기대 반등 +7.69%.",
+        "watch": "칩 협력 실제 내용."
+      },
+      "STM": {
+        "reason": "AWS 레이저 계약에 +9.71%.",
+        "watch": "계약 규모 공개 여부."
+      },
+      "WDC": {
+        "reason": "저장장치주 동반 급등 +11.06%.",
+        "watch": "마이크론 실적의 가격 흐름."
+      },
+      "PFE": {
+        "reason": "2027 전망 경고에 −4.10%.",
+        "watch": "26USD 회복 여부."
+      },
+      "LEN": {
+        "reason": "주택 심리 최저 속 −2.14%.",
+        "watch": "4분기 실적·12/17 콜."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "한국장 개장(목)",
+        "detail": "미국 반도체 지수 +5.99%와 마이크론·저장장치 급등이 한국 반도체주에 어떻게 반영되는지, 원/달러 1,355원 부근이 외국인 매매에 부담이 되는지 본다."
+      },
+      {
+        "title": "레나 4분기 실적·콜",
+        "detail": "12/16 장 마감 뒤 실적 발표문이 게시되는지와 12/17 콜에서 신규 주문·마진을 본다. 시각은 확인 순서로 본다."
+      },
+      {
+        "title": "ECB·영란은행 결정, 러트닉 상무장관 상원 증언",
+        "detail": "추가 인상 신호와 중국 칩 수출 통제에 대한 답변으로 '칩 협력' 기대가 유지되는지 본다. 시각은 확인 순서로 본다."
+      },
+      {
+        "title": "미국 정규장 개장(09:30 EST)",
+        "detail": "반도체 급등 이튿날 장 초반 되밀림이 있는지, S&P500이 12/16 종가 6,974 부근을 지키는지 본다."
+      },
+      {
+        "title": "마이크론 실적 콜(12/17 14:30 MT)",
+        "detail": "가이던스 매출 615억USD±15억 대비 결과와 시간외 반응을 본다."
+      },
+      {
+        "title": "일본은행 금리 결정",
+        "detail": "인상 여부와 엔화·세계 금리 영향을 본다. 시각은 확인 순서로 본다."
+      }
+    ],
+    "source_labels": {
+      "nyse": "NYSE · 거래시간·휴장일",
+      "yahoo_live": "Yahoo Finance · 12/16 증시 라이브",
+      "yahoo_chips": "Yahoo Finance · 중국 '칩 협력' 발언에 반도체 상승",
+      "tipranks_close": "TipRanks · 2주 만의 상승 마감",
+      "longbridge_movers": "Longbridge(Benzinga) · 12/16 상승 종목",
+      "cnbc_aapl_mu": "CNBC · 애플·마이크론 85억USD 메모리 계약",
+      "fed_g17": "연준 · 11월 산업생산(G.17)",
+      "census_retail": "미국 인구조사국 · 11월 소매판매",
+      "tmgm_oil": "TMGM · 유조선 공격·재고 감소에 WTI 상승",
+      "jbl_ir": "잡빌 · 1분기 실적",
+      "tv_stm": "TradingView(Seeking Alpha) · ST마이크로 AWS 계약",
+      "micron_date": "Finviz · 마이크론 실적일",
+      "lennar_ir": "레나 · 보도자료",
+      "edge_week": "The Edge(Bloomberg) · 이번 주 중앙은행",
+      "yf_gspc": "Yahoo Finance · S&P 500",
+      "yf_ixic": "Yahoo Finance · 나스닥 종합",
+      "yf_dji": "Yahoo Finance · 다우",
+      "yf_rut": "Yahoo Finance · 러셀 2000",
+      "yf_sox": "Yahoo Finance · 필라델피아 반도체",
+      "yf_vix": "Yahoo Finance · VIX",
+      "yf_tnx": "Yahoo Finance · 미 10년물",
+      "yf_dxy": "Yahoo Finance · 달러지수",
+      "yf_cl": "Yahoo Finance · WTI 선물",
+      "yf_bz": "Yahoo Finance · 브렌트 선물",
+      "yf_gc": "Yahoo Finance · 금 선물",
+      "yf_krw": "Yahoo Finance · 원/달러",
+      "yf_mu": "Yahoo Finance · 마이크론",
+      "yf_amd": "Yahoo Finance · AMD",
+      "yf_jbl": "Yahoo Finance · 잡빌",
+      "yf_nvda": "Yahoo Finance · 엔비디아",
+      "yf_qcom": "Yahoo Finance · 퀄컴",
+      "yf_stm": "Yahoo Finance · ST마이크로",
+      "yf_wdc": "Yahoo Finance · 웨스턴디지털",
+      "yf_storage": "Yahoo Finance · 시게이트·샌디스크",
+      "yf_chips": "Yahoo Finance · 인텔·브로드컴",
+      "yf_pfe": "Yahoo Finance · 화이자",
+      "yf_len": "Yahoo Finance · 레나",
+      "massive_run": "Massive · 미국 일별 분석(12/15 기준)"
+    },
+    "key_figure": {
+      "value": "+5.99%",
+      "label": "필라델피아 반도체 지수",
+      "detail": "9,369.93 · AMD +9.30%, 마이크론 +7.87%",
+      "direction": "up"
+    },
+    "view": {
+      "headline": "반도체가 하루 만에 분위기를 돌렸어요. 다만 '칩 협력'은 아직 말뿐이라 확인이 필요해요.",
+      "mood": {
+        "level": "caution",
+        "note": "어제는 '불안'이었는데, 장중 전일 종가 아래에서 되올라 고가 부근에 마감하면서 '경계'로 한 칸 올라왔어요. 금리·달러가 같이 올라 안도라고 하기엔 이르다고 봐요."
+      },
+      "drivers": [
+        {
+          "title": "말 한마디에 반도체가 움직였다.",
+          "text": "중국 관영매체가 '칩 협력' 합의를 전하자 반도체 지수가 +5.99% 올랐어요. 세부 내용도 백악관 설명도 없는 상태라, 시장이 사실보다 기대를 먼저 산 것으로 보여요.",
+          "sources": [
+            "yahoo_chips",
+            "tipranks_close",
+            "yf_sox"
+          ]
+        },
+        {
+          "title": "실적·계약으로 증명한 곳은 더 세게 올랐다.",
+          "text": "잡빌은 예상(EPS 4.05USD)을 크게 넘은 4.96USD로 +20.99%, 마이크론은 애플 85억USD 계약으로 +7.87%였어요. 장중 밀렸다가도 종가까지 지켜, '숫자가 있는 AI'에 매수가 붙는 흐름이 사흘째 이어진 것으로 보여요.",
+          "sources": [
+            "jbl_ir",
+            "longbridge_movers",
+            "cnbc_aapl_mu",
+            "yf_jbl",
+            "yf_mu"
+          ]
+        },
+        {
+          "title": "오후에 꺾이는 흐름이 끊겼다.",
+          "text": "S&P500은 장중 12/15 종가 아래(6,885.91)까지 밀렸다가 고가 부근(6,974.08)에서 끝났어요. 이틀 연속 '오르면 판다'였던 것과 달라 매도 압력이 조금 약해진 것으로 볼 수 있지만, 누가 샀는지는 확인한 자료가 없어요. 12/15 기준 SPY·QQQ·DIA·IWM은 모두 20·60일선 아래 하락 추세 조건이라, 하루 반등만으로 추세가 바뀌었다고 보긴 이르다고 봐요.",
+          "sources": [
+            "yf_gspc",
+            "yahoo_live",
+            "massive_run"
+          ]
+        },
+        {
+          "title": "금리·달러 부담은 그대로다.",
+          "text": "산업생산 −0.1%, NAHB 2011년 이후 최저로 경기 신호는 약했는데도 10년물은 4.895%, 달러지수는 106.588로 올랐어요. 연준이 내년 추가 인상을 시사한 상태라, 반도체 밖 업종으로 반등이 넓어지기 어려운 배경으로 보여요.",
+          "sources": [
+            "fed_g17",
+            "yahoo_live",
+            "yf_tnx",
+            "yf_dxy"
+          ]
+        },
+        {
+          "title": "마이크론 실적 전 기대가 커졌다.",
+          "text": "마이크론은 실적 이틀 전부터 약 +8.4% 올랐어요. 기대가 미리 반영되면 좋은 숫자에도 발표 직후나 다음 날 장 초반에 차익 실현이 나올 수 있어요(종가 방향과는 별개).",
+          "sources": [
+            "yf_mu",
+            "micron_date",
+            "yahoo_live"
+          ]
+        }
+      ],
+      "history": [],
+      "paths": {
+        "good": "12/17 러트닉 증언에서 칩 수출 완화 쪽 신호가 나오고, 마이크론이 가이던스(매출 615억USD±15억)를 넘은 뒤 시간외에도 버티면 반도체 반등이 이어질 수 있어요. S&P500이 12/16 종가 6,974 부근을 지키고 10년물이 4.9% 아래로 내려오면 반등이 다른 업종으로 퍼지는 신호예요.",
+        "caution": "'칩 협력' 세부가 없거나 의회·행정부에서 반대 신호가 나오면 이날 급등분이 빠르게 되돌려질 수 있어요. 급등한 잡빌·마이크론·저장장치주는 12/17 장 초반 되밀림이 나오기 쉽고, S&P500이 12/16 저가 6,885 아래로 밀리면 불안이 다시 커질 수 있어요. 12/17 ECB·영란은행 결정도 변수예요."
+      },
+      "estimated_at": "2026-12-17T06:25:56+09:00",
+      "input_cutoff": "2026-12-17T06:25:56+09:00",
+      "added_later": false
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-12-16T16:15:00-05:00",
+      "kst": "2026-12-17T06:15:00+09:00",
+      "utc": "2026-12-16T21:15:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-12-16T16:15:37-05:00",
+      "kst": "2026-12-17T06:15:37+09:00",
+      "utc": "2026-12-16T21:15:37Z"
+    },
+    "start_offset_seconds": 37,
+    "delay_seconds": 37,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, gh api(REST), WebSearch·WebFetch(NYSE·Yahoo Finance·TipRanks·Longbridge·CNBC·연준·TMGM·Lennar IR 열람 성공, aroundprague 403), Yahoo Finance 차트 API. 체크아웃 /home/user/cost, main을 origin/main으로 fast-forward.",
+    "model_setting": "not_verified",
+    "request_commit": "d98a3d3f9cf7324491473aa42b39d06a6abb7ae7",
+    "analysis_run_id": 49906929245,
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-close-2026-12-16.json",
+    "analysis_status": "success (artifact us-analysis-49906929245 지문 일치, 요청 end_date 2026-12-16·반환 data_date 2026-12-15, 전일 배경 분석으로 사용)",
+    "analysis_artifact": "us-analysis-49906929245",
+    "analysis_digest_match": true,
+    "analysis_data_date": "2026-12-15"
+  }
+}
