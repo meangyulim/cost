@@ -1,0 +1,14 @@
+{
+  "report_id": "us-pre-2026-12-16",
+  "status": "queued",
+  "queued_at_kst": "2026-12-16T23:16:01+09:00",
+  "queued_at_utc": "2026-12-16T14:16:01Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-16/",
+  "deployment_commit": "b1956a9c4cad647933151fd884ad38f484c7e31d",
+  "deployment_run_id": 49817142756,
+  "deployment_conclusion": "success",
+  "kakao_summary": "미국장 전: 12/15 S&P500 −1.30%·다우 −1.62% 뒤 나스닥100 선물 +1.31% 반등. 소매판매 0.0% 예상 수준. 잡빌 장전 +19%, AMD +7%, 엔비디아 +2%. 12/17 마이크론 실적.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
