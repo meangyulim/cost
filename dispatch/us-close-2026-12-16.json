@@ -1,6 +1,6 @@
 {
   "report_id": "us-close-2026-12-16",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-17T06:26:52+09:00",
   "queued_at_utc": "2026-12-16T21:26:52Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-16/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 49908844554,
   "deployment_conclusion": "success",
   "kakao_summary": "미국장 반등: 중국 '칩 협력' 소식에 반도체 +5.99%, S&P500 +1.17%·나스닥 +1.48%. 잡빌 +21%, 마이크론 +7.87%(애플 계약·12/17 실적). 10년물 4.895%·달러 강세로 금리 부담은 그대로.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-17T06:27:10+09:00",
   "attempted_at_utc": "2026-12-16T21:27:10Z",
-  "workflow_run_id": 49908994753
+  "workflow_run_id": 49908994753,
+  "message_length": 191,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-17T06:27:13+09:00",
+  "result_recorded_at_utc": "2026-12-16T21:27:13Z"
 }
