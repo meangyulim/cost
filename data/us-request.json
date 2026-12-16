@@ -1,13 +1,13 @@
 {
-  "end_date": "2026-12-15",
+  "end_date": "2026-12-16",
   "watch": [
-    "NVDA",
     "MU",
     "AMD",
     "JBL",
-    "STM",
-    "ORCL",
-    "ARM"
+    "NVDA",
+    "QCOM",
+    "LEN",
+    "ORCL"
   ],
-  "requested_at": "2026-12-16T23:05:26+09:00"
+  "requested_at": "2026-12-17T06:16:29+09:00"
 }
