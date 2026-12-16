@@ -2,12 +2,12 @@
   "end_date": "2026-12-15",
   "watch": [
     "NVDA",
-    "AMD",
     "MU",
+    "AMD",
+    "JBL",
+    "STM",
     "ORCL",
-    "ANT",
-    "NET",
     "ARM"
   ],
-  "requested_at": "2026-12-16T23:00:00+09:00"
+  "requested_at": "2026-12-16T23:05:26+09:00"
 }
