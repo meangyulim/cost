@@ -1,6 +1,6 @@
 {
   "report_id": "kr-pre-2026-12-17",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-17T08:27:03+09:00",
   "queued_at_utc": "2026-12-16T23:27:03Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-17/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "美 반도체 +5.99%·야간선물 +3.37%, 하이닉스 ADR +9%대. 칩 협력 보도·마이크론-애플 계약에 갭 상승 예상. 하이닉스 자사주 종료·외국인 9일째 매도, 금리·달러 부담이 변수.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-17T08:27:15+09:00",
+  "attempted_at_utc": "2026-12-16T23:27:15Z",
+  "workflow_run_id": 49931622547
 }
