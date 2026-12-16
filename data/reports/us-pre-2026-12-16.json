@@ -1,0 +1,971 @@
+{
+  "id": "us-pre-2026-12-16",
+  "title": "12월 16일 미국장 시작 전 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-12-16 09:30~16:00 EST 정규장(2026-12-16 23:30 ~ 12-17 06:00 KST)",
+  "market_date": "2026-12-16",
+  "session": "pre",
+  "as_of": "2026-12-16T06:00:00+09:00",
+  "queried_at": "2026-12-16T23:14:57+09:00",
+  "is_test": false,
+  "summary": "급락 다음 날 반도체가 선물 반등을 이끈다… 나스닥100 선물 +1.31%, 소매판매는 보합, 잡빌 장전 +19%",
+  "summary_detail": "12/15 정규장 S&P500 6,893.46(−1.30%), 나스닥 23,106.43(−0.87%), 다우 47,713.51(−1.62%)로 다우는 올해 상승분을 반납했다. 12/16 08:50 EST(22:50 KST) S&P500 선물 +0.57%, 나스닥100 선물 +1.31%, 다우 선물 −0.06%. 11월 소매판매는 전월 대비 0.0%(자동차·주유소 제외 +0.7%)로 예상 수준. 트럼프 대통령의 젠슨 황 옹호 발언 뒤 엔비디아 장전 +2.06%, AMD +6.98%, Arm +6.43%, 마이크론 +5.23%. 잡빌은 실적과 연간 전망 상향에 장전 +19.34%, ST마이크로는 AWS 레이저 공급 계약에 +8.81%.",
+  "interpretation": "전날 저가 부근 마감 뒤 반도체·AI 하드웨어 중심으로 되사는 흐름이 장전에 나타났다. 다만 다우 선물은 보합이고 10년물 금리·달러가 올라 금리 걱정은 그대로다. 12/14·12/15 모두 오전 상승이 오후에 꺾였기 때문에 장전 반등이 종가까지 이어지는지는 따로 봐야 한다(해석). 장전 가격은 거래가 얇은 구간의 마지막 체결이며 거래 주체·옵션·분봉 수급은 확인하지 않았다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "6,893.46",
+      "unit": "pt",
+      "delta": "−91.12",
+      "percent": "−1.30",
+      "direction": "down",
+      "source": "yf_gspc",
+      "additional_sources": [
+        "yf_es"
+      ],
+      "as_of": "2026-12-16T06:00:00+09:00",
+      "session": "2026-12-15 정규장 종가(16:00 EST = 12/16 06:00 KST) · 12/14 종가 기준 · Yahoo 일봉 · 선물(Yahoo ES=F) 12/16 08:50 EST(22:50 KST) 6,999.25(전일 정산 6,959.75 대비 +39.50, +0.57%)",
+      "range": {
+        "open": "7,019.08",
+        "high": "7,025.14",
+        "low": "6,893.32",
+        "prev_close": "6,984.58"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "23,106.43",
+      "unit": "pt",
+      "delta": "−202.32",
+      "percent": "−0.87",
+      "direction": "down",
+      "source": "yf_ixic",
+      "additional_sources": [
+        "yf_nq"
+      ],
+      "as_of": "2026-12-16T06:00:00+09:00",
+      "session": "2026-12-15 정규장 종가(16:00 EST = 12/16 06:00 KST) · 12/14 종가 기준 · Yahoo 일봉 · 나스닥100 선물(Yahoo NQ=F) 08:50 EST 26,357.25(전일 정산 26,016.25 대비 +341.00, +1.31%)",
+      "range": {
+        "open": "23,525.23",
+        "high": "23,543.52",
+        "low": "23,104.20",
+        "prev_close": "23,308.75"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "47,713.51",
+      "unit": "pt",
+      "delta": "−786.04",
+      "percent": "−1.62",
+      "direction": "down",
+      "source": "yf_dji",
+      "additional_sources": [
+        "yf_ym"
+      ],
+      "as_of": "2026-12-16T06:00:00+09:00",
+      "session": "2026-12-15 정규장 종가(16:00 EST = 12/16 06:00 KST) · 12/14 종가 기준 · Yahoo 일봉 · 다우 선물(Yahoo YM=F) 08:50 EST 48,116(전일 정산 48,143 대비 −27, −0.06%)",
+      "range": {
+        "open": "48,584.20",
+        "high": "48,714.05",
+        "low": "47,706.92",
+        "prev_close": "48,499.55"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,585.55",
+      "unit": "pt",
+      "delta": "−35.03",
+      "percent": "−1.34",
+      "direction": "down",
+      "source": "yf_rut",
+      "additional_sources": [],
+      "as_of": "2026-12-16T06:00:00+09:00",
+      "session": "2026-12-15 정규장 종가(16:00 EST = 12/16 06:00 KST) · 12/14 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "2,626.26",
+        "high": "2,632.69",
+        "low": "2,584.32",
+        "prev_close": "2,620.58"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "8,840.19",
+      "unit": "pt",
+      "delta": "−45.89",
+      "percent": "−0.52",
+      "direction": "down",
+      "source": "yf_sox",
+      "additional_sources": [],
+      "as_of": "2026-12-16T06:00:00+09:00",
+      "session": "2026-12-15 정규장 종가(16:00 EST = 12/16 06:00 KST) · 12/14 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "8,998.48",
+        "high": "9,122.51",
+        "low": "8,838.30",
+        "prev_close": "8,886.08"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "25.40",
+      "unit": "pt",
+      "delta": "+0.79",
+      "percent": "+3.21",
+      "direction": "up",
+      "source": "yf_vix",
+      "additional_sources": [],
+      "as_of": "2026-12-16T06:00:00+09:00",
+      "session": "2026-12-15 정규장 종가(16:00 EST = 12/16 06:00 KST) · 12/14 종가 기준 · Yahoo 일봉 · Yahoo 수정 종가 25.40(어제 마감 회차의 잠정 25.28과 다름) · 12/16 08:45 EST(22:45 KST) 24.46(12/15 종가 대비 −0.94)",
+      "range": {
+        "open": "23.74",
+        "high": "25.57",
+        "low": "22.82",
+        "prev_close": "24.61"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "급락 다음 날, 반도체가 이끄는 선물 반등",
+      "fact": "12/15 정규장 S&P500 6,893.46(−1.30%), 나스닥 23,106.43(−0.87%), 다우 47,713.51(−1.62%)로 세 지수가 저가 부근에서 끝났고 다우는 올해 상승분을 반납했다(Yahoo 일봉). 12/16 08:50 EST(22:50 KST) Yahoo 선물은 S&P500 +0.57%, 나스닥100 +1.31%, 다우 −0.06%. TipRanks는 05:30 EST 기준 나스닥100 +1.06%, S&P500 +0.7%, 다우 +0.29%로 전해 다우 선물은 아침 사이 상승 폭을 잃었다(두 출처·시각 비교). Yahoo(AOL 전재, 09:36 UTC)는 매도와 순환매 뒤의 반등이라고 전했다. VIX는 08:45 EST 24.46으로 12/15 종가 25.40보다 낮다.",
+      "source": "yf_es",
+      "additional_sources": [
+        "yf_nq",
+        "yf_ym",
+        "tipranks_1216",
+        "yahoo_pre",
+        "yf_gspc",
+        "yf_ixic",
+        "yf_dji",
+        "yf_vix"
+      ]
+    },
+    {
+      "title": "11월 소매판매 0.0%, 예상 수준",
+      "fact": "미국 인구조사국 11월 소매·음식 서비스 판매(속보치, 12/16 08:30 EST = 22:30 KST 발표)는 7,487억USD로 전월 대비 0.0%(±0.4%, 0과 통계적으로 구분 안 됨), 전년 대비 +6.2%. 10월은 +0.2%에서 +0.3%로 상향 수정. 자동차 제외 0.0%, 주유소 제외 +0.5%, 자동차·주유소 제외 +0.7%, 주유소 −5.3%, 무점포 +0.9%. Swingfolio가 정리한 예상치는 전체 0.0%, 자동차 제외 −0.1%. 발표 전후 S&P500 선물 상승 폭은 크게 바뀌지 않았다(TipRanks 05:30 EST +0.7%, Yahoo 08:50 EST +0.57%, 출처가 달라 참고용 비교).",
+      "source": "census_retail",
+      "additional_sources": [
+        "swingfolio_1216",
+        "tipranks_1216",
+        "yf_es"
+      ]
+    },
+    {
+      "title": "트럼프 '잘못된 말에 걸지 않는다', 엔비디아 장전 +2%",
+      "fact": "AP에 따르면 트럼프 대통령은 12/15 마이애미 인근 도럴 G20 폐막 기자회견에서 젠슨 황을 '칩의 천재'라고 부르며 복귀를 지지했고, '심하게 대하면 중국에서 일할 권리도 있지 않겠느냐'고 말했다. 질문에 '나는 잘못된 말에 걸지 않는다'고 답했다(TipRanks·BigGo 인용). 이어 시진핑 주석과 만찬을 했고 AI '가드레일'이 주요 의제였다. 만찬에서 칩 규제 합의가 나왔다는 보도는 확인하지 못했다. Yahoo는 엔비디아 시가총액이 10월 고점 대비 50% 줄었고 칩 밀반출 조사가 진행 중이라고 전했다. 엔비디아는 12/15 119.22USD(−3.56%) 뒤 장전 121.67USD(+2.06%, 09:02 EST).",
+      "source": "ap_g20",
+      "additional_sources": [
+        "tipranks_1216",
+        "biggo_chips",
+        "yahoo_pre",
+        "yf_nvda"
+      ]
+    },
+    {
+      "title": "반도체 장전 반등, 마이크론 실적 하루 전",
+      "fact": "09:02 EST 장전 마지막 체결 기준 AMD 444.79USD(+6.98%), Arm 166.50USD(+6.43%), 마이크론 782.14USD(+5.23%), 브로드컴 363.81USD(+3.96%), 샌디스크 86.01USD(+4.57%)(Yahoo, 12/15 종가 대비). TokenPost(07:53 EST)는 ASML·인텔 약 +4%, 퀄컴 약 +3%를 전했다. 마이크론은 12/17 장 마감 뒤 회계 1분기 실적을 발표하며 회사 가이던스는 매출 615억USD(±15억), 비GAAP EPS 38.15USD(±1.00)다(BigGo 정리). 개별 종목의 장전 상승 원인은 업종 반등 외에 회사별 발표를 확인하지 못했다.",
+      "source": "tokenpost_chips",
+      "additional_sources": [
+        "biggo_chips",
+        "micron_date",
+        "yf_amd",
+        "yf_arm",
+        "yf_mu",
+        "yf_chips"
+      ]
+    },
+    {
+      "title": "AI 하드웨어 실적·계약: 잡빌 +19%, ST마이크로 +9%",
+      "fact": "잡빌은 12/16 장전 회계 1분기 매출 125억USD, 코어 EPS 4.96USD를 발표하고 2027 회계연도 매출 전망을 504억USD, 코어 EPS 22.25USD, AI 관련 매출 약 276억USD(+92%)로 제시했다(회사 발표). Swingfolio가 전한 사전 예상은 EPS 4.05USD·매출 109.2억USD. 장전 283.50USD(+19.34%). ST마이크로는 AWS와 두 번째 다년·수십억USD 규모 AI 데이터센터용 레이저 공급 계약을 맺고 최대 1,360만 주 워런트(행사가 40.7966USD)를 발행했다(TradingView 전재 Seeking Alpha). 장전 43.48USD(+8.81%). 워딩턴 엔터프라이즈도 실적 예상 상회(조정 EPS 0.90USD, 예상 0.71USD, Swingfolio의 CNBC 인용)에 장전 62.70USD(+15.47%).",
+      "source": "jbl_ir",
+      "additional_sources": [
+        "swingfolio_1216",
+        "tv_stm",
+        "yf_jbl",
+        "yf_stm",
+        "yf_wor"
+      ]
+    },
+    {
+      "title": "금리·달러는 오르고 금은 하락",
+      "fact": "미 10년물 4.875%(08:45 EST, 12/15 4.839% 대비 +3.6bp), 달러지수 106.256(08:50 EST, +0.51%), 금 근월물 3,663.9USD(−1.98%), WTI 근월물 78.09USD(+2.64%), 브렌트 83.97USD(+0.96%)(Yahoo). TipRanks는 API 원유재고 143만 배럴 감소, IEA의 2027년 공급 과잉 전망 하향(380만→250만 배럴/일)을 전했다. 원/달러 글로벌 호가는 1,352.81원(09:00 EST = 23:00 KST)으로 서울 외환시장 종가가 아니다.",
+      "source": "yf_tnx",
+      "additional_sources": [
+        "yf_dxy",
+        "yf_gc",
+        "yf_cl",
+        "yf_bz",
+        "yf_krw",
+        "tipranks_1216"
+      ]
+    },
+    {
+      "title": "배경(12/15 일별): 하락 종목이 상승의 약 세 배, 반도체·에너지·금융 상대 약세",
+      "fact": "12/15 일별 자료(분할 보정 가격수익률, 배당 미포함, ETF는 지수 값 아님): SPY 하루 −1.27%, 5거래일 −4.94%, 20거래일 −6.94%. SPY·QQQ·DIA·IWM 모두 20·60일선 아래 하락 추세 조건, SPY 거래량은 직전 5일 평균의 1.44배. 업종 ETF의 20거래일 SPY 대비 상대 수익률은 에너지 XLE −3.62%p, 금융 XLF −2.29%p, 반도체 SOXX −2.13%p, 정보기술 XLK −0.80%p로 약하고 커뮤니케이션 XLC +8.06%p, 부동산 XLRE +5.27%p, 경기소비재 XLY +3.14%p로 강했다. 12/15 OTC 제외 전체 증권(ETF·우선주·워런트 포함, 보통주 시장 폭 아님) 상승 3,151·하락 9,093(상승 비율 25.14%). 관찰 종목 20거래일: 엔비디아 −23.65%, AMD −17.55%, Arm −10.63%, ST마이크로 −10.26%, 오라클 −9.04%, 잡빌 −3.73%(모두 하락 추세 조건이나 오라클은 혼조), 마이크론 +3.37%(혼조, 5거래일 +11.74%). 오라클 거래량은 직전 5일 평균의 2.52배, 잡빌은 실적 전날 1.78배.",
+      "source": "massive_run",
+      "additional_sources": []
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "119.22",
+      "currency": "USD",
+      "delta": "−4.40",
+      "percent": "−3.56",
+      "direction": "down",
+      "source": "yf_nvda",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-16T06:00:00+09:00",
+      "session": "2026-12-15 정규장 종가(16:00 EST = 12/16 06:00 KST) · 12/14 종가 기준 · 2026-12-16 장전(Yahoo 1분봉 마지막 체결 09:02 EST = 23:02 KST), 12/15 종가 대비, 장전 거래 얇음·체결 규모 미확인: 121.67USD(+2.45, +2.06%)",
+      "reason": "12/15 119.22USD는 2025년 5월 이후 최저 종가(Yahoo). 트럼프 대통령이 G20 기자회견에서 황 CEO를 '칩의 천재'라며 지지한 뒤 장전 +2.06%로 반등했지만 AMD·Arm(+6%대)보다 약하다. 칩 밀반출 조사와 수출 규제 부담은 남아 있다.",
+      "watch": "개장 뒤 12/15 시가 123.14USD 부근까지 회복하는지, 12/17 러트닉 상무장관 상원 출석에서 중국 관련 질의가 나오는지.",
+      "reason_sources": [
+        "ap_g20",
+        "tipranks_1216",
+        "yahoo_pre",
+        "yf_nvda"
+      ],
+      "range": {
+        "open": "123.14",
+        "high": "123.57",
+        "low": "119.11",
+        "prev_close": "123.62"
+      }
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "743.26",
+      "currency": "USD",
+      "delta": "+3.61",
+      "percent": "+0.49",
+      "direction": "up",
+      "source": "yf_mu",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-16T06:00:00+09:00",
+      "session": "2026-12-15 정규장 종가(16:00 EST = 12/16 06:00 KST) · 12/14 종가 기준 · 2026-12-16 장전(Yahoo 1분봉 마지막 체결 09:02 EST = 23:02 KST), 12/15 종가 대비, 장전 거래 얇음·체결 규모 미확인: 782.14USD(+38.88, +5.23%)",
+      "reason": "12/17 장 마감 뒤 실적(회사 가이던스 매출 615억USD±15억, 비GAAP EPS 38.15USD±1.00, BigGo 정리)을 하루 앞두고 장전 +5.23%. 12/14·12/15 이틀 모두 장중 고점(806.34·776.59USD)에서 밀려 마감했다. 시장 컨센서스는 이번 실행에서 확인하지 못했다.",
+      "watch": "장전 상승이 12/15 고가 776.59USD 위에서 유지되는지, 실적 전날 기대가 미리 반영되는지(실적 발표는 12/18 06:30 KST 콜).",
+      "reason_sources": [
+        "biggo_chips",
+        "micron_date",
+        "tokenpost_chips",
+        "yf_mu"
+      ],
+      "range": {
+        "open": "757.40",
+        "high": "776.59",
+        "low": "742.00",
+        "prev_close": "739.65"
+      }
+    },
+    {
+      "name": "AMD",
+      "ticker": "AMD",
+      "price": "415.79",
+      "currency": "USD",
+      "delta": "+7.29",
+      "percent": "+1.78",
+      "direction": "up",
+      "source": "yf_amd",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-16T06:00:00+09:00",
+      "session": "2026-12-15 정규장 종가(16:00 EST = 12/16 06:00 KST) · 12/14 종가 기준 · 2026-12-16 장전(Yahoo 1분봉 마지막 체결 09:02 EST = 23:02 KST), 12/15 종가 대비, 장전 거래 얇음·체결 규모 미확인: 444.79USD(+29.00, +6.98%)",
+      "reason": "반도체 장전 반등에서 가장 큰 폭의 대형주 중 하나(TokenPost: +5% 이상, Yahoo 09:02 EST +6.98%). 회사별 새 발표는 확인하지 못해 업종 반등으로만 본다.",
+      "watch": "12/14 장중 고가 438.98USD 위를 정규장에서 지키는지.",
+      "reason_sources": [
+        "tokenpost_chips",
+        "biggo_chips",
+        "yf_amd"
+      ],
+      "range": {
+        "open": "410.59",
+        "high": "426.25",
+        "low": "403.69",
+        "prev_close": "408.50"
+      }
+    },
+    {
+      "name": "잡빌",
+      "ticker": "JBL",
+      "price": "237.56",
+      "currency": "USD",
+      "delta": "+4.09",
+      "percent": "+1.75",
+      "direction": "up",
+      "source": "yf_jbl",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-16T06:00:00+09:00",
+      "session": "2026-12-15 정규장 종가(16:00 EST = 12/16 06:00 KST) · 12/14 종가 기준 · 2026-12-16 장전(Yahoo 1분봉 마지막 체결 09:02 EST = 23:02 KST), 12/15 종가 대비, 장전 거래 얇음·체결 규모 미확인: 283.50USD(+45.94, +19.34%)",
+      "reason": "회계 1분기 매출 125억USD·코어 EPS 4.96USD로 예상(EPS 4.05USD·매출 109.2억USD, Swingfolio)을 크게 넘었고 연간 매출 전망 504억USD, AI 관련 매출 약 276억USD(+92%)를 제시했다. 발표 전 12/15에는 +1.75%로 선반영 흔적은 크지 않았다(일봉 기준).",
+      "watch": "장전 +19%가 개장 직후 차익 실현에 얼마나 줄어드는지, 종가가 장전 가격 근처에서 지켜지는지.",
+      "reason_sources": [
+        "jbl_ir",
+        "swingfolio_1216",
+        "yf_jbl"
+      ],
+      "range": {
+        "open": "233.88",
+        "high": "242.19",
+        "low": "233.74",
+        "prev_close": "233.47"
+      }
+    },
+    {
+      "name": "ST마이크로일렉트로닉스",
+      "ticker": "STM",
+      "price": "39.96",
+      "currency": "USD",
+      "delta": "+0.39",
+      "percent": "+0.99",
+      "direction": "up",
+      "source": "yf_stm",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-16T06:00:00+09:00",
+      "session": "2026-12-15 정규장 종가(16:00 EST = 12/16 06:00 KST) · 12/14 종가 기준 · 2026-12-16 장전(Yahoo 1분봉 마지막 체결 09:02 EST = 23:02 KST), 12/15 종가 대비, 장전 거래 얇음·체결 규모 미확인: 43.48USD(+3.52, +8.81%)",
+      "reason": "AWS와 두 번째 다년·수십억USD 레이저 공급 계약(AI 데이터센터 광연결용)과 최대 1,360만 주 워런트(행사가 40.7966USD)를 발표했다. Almae 레이저 기술 인수도 함께 알렸다. 계약 금액·기간은 공개되지 않았다.",
+      "watch": "정규장에서 장전 상승을 지키는지와 워런트 희석·계약 매출 인식 시점 설명.",
+      "reason_sources": [
+        "tv_stm",
+        "swingfolio_1216",
+        "yf_stm"
+      ],
+      "range": {
+        "open": "39.78",
+        "high": "40.91",
+        "low": "39.63",
+        "prev_close": "39.57"
+      }
+    },
+    {
+      "name": "오라클",
+      "ticker": "ORCL",
+      "price": "108.32",
+      "currency": "USD",
+      "delta": "+9.72",
+      "percent": "+9.86",
+      "direction": "up",
+      "source": "yf_orcl",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-16T06:00:00+09:00",
+      "session": "2026-12-15 정규장 종가(16:00 EST = 12/16 06:00 KST) · 12/14 종가 기준 · 2026-12-16 장전(Yahoo 1분봉 마지막 체결 09:02 EST = 23:02 KST), 12/15 종가 대비, 장전 거래 얇음·체결 규모 미확인: 111.93USD(+3.61, +3.33%)",
+      "reason": "실적 다음 날 12/15 +9.86% 뒤 장전 +3.33%로 상승이 이어지고 있다. 12/15 장중 고가는 110.29USD. 분기 자본지출 308억USD·잉여현금흐름 마이너스 부담은 그대로다(어제 회차 원문 확인).",
+      "watch": "110.29USD 위에서 정규장을 마치는지, 급등 사흘째 차익 실현이 나오는지.",
+      "reason_sources": [
+        "orcl_ir",
+        "yf_orcl"
+      ],
+      "range": {
+        "open": "103.03",
+        "high": "110.29",
+        "low": "101.58",
+        "prev_close": "98.60"
+      }
+    },
+    {
+      "name": "Arm",
+      "ticker": "ARM",
+      "price": "156.44",
+      "currency": "USD",
+      "delta": "+4.54",
+      "percent": "+2.99",
+      "direction": "up",
+      "source": "yf_arm",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-16T06:00:00+09:00",
+      "session": "2026-12-15 정규장 종가(16:00 EST = 12/16 06:00 KST) · 12/14 종가 기준 · 2026-12-16 장전(Yahoo 1분봉 마지막 체결 09:02 EST = 23:02 KST), 12/15 종가 대비, 장전 거래 얇음·체결 규모 미확인: 166.50USD(+10.06, +6.43%)",
+      "reason": "반도체 장전 반등에 +6.43%. Swingfolio는 트럼프·시진핑 회동 관련 보도를 이유로 들었지만 원문에서 칩 협력 합의는 확인하지 못했다.",
+      "watch": "12/15 고가 162.83USD 위를 정규장에서 지키는지.",
+      "reason_sources": [
+        "swingfolio_1216",
+        "ap_g20",
+        "yf_arm"
+      ],
+      "range": {
+        "open": "154.45",
+        "high": "162.83",
+        "low": "154.16",
+        "prev_close": "151.90"
+      }
+    }
+  ],
+  "fx": {
+    "label": "원·달러 환율(글로벌 호가)",
+    "value": "1,352.81",
+    "unit": "원",
+    "delta": "+13.01원",
+    "direction": "up",
+    "source": "yf_krw",
+    "additional_sources": [
+      "yf_tnx",
+      "yf_dxy",
+      "yf_cl",
+      "yf_bz",
+      "yf_gc"
+    ],
+    "as_of": "2026-12-16T23:00:00+09:00",
+    "session": "Yahoo KRW=X 2026-12-16 09:00 EST(23:00 KST) 글로벌 호가 · 어제 마감 회차의 12/16 06:15 KST 호가 1,339.80원 대비 계산 · 서울 외환시장 종가 아님. 참고: 미 10년물 4.875%(08:45 EST, 12/15 4.839% 대비 +3.6bp), 달러지수 106.256(08:50 EST, 12/15 105.72 대비 +0.51%), WTI 근월물 78.09USD(+2.64%), 브렌트 83.97USD(+0.96%), 금 근월물 3,663.9USD(−1.98%)(Yahoo 08:50 EST, 선물 월물 교체 가능성 있음)."
+  },
+  "next_checks": [
+    {
+      "label": "2026-12-16 23:15 KST",
+      "title": "11월 산업생산(09:15 EST)",
+      "detail": "예상 0.0%(Swingfolio)와 비교해 제조업 둔화가 확인되는지 본다."
+    },
+    {
+      "label": "2026-12-16 23:30 KST",
+      "title": "미국 정규장 개장(09:30 EST)",
+      "detail": "반도체 장전 반등이 개장 뒤 유지되는지, 사흘째 오전 상승이 오후에 꺾이는지 본다."
+    },
+    {
+      "label": "2026-12-16 23:45 KST",
+      "title": "S&P Global 12월 PMI 예비치(09:45 EST)",
+      "detail": "제조·서비스 모두 이전 53.8(Swingfolio)에서 얼마나 바뀌는지 본다."
+    },
+    {
+      "label": "2026-12-17 06:00 KST 이후",
+      "title": "레나 실적(12/16 장 마감 뒤)",
+      "detail": "예상 EPS 1.48USD·매출 88.2억USD(Swingfolio)와 비교해 고금리 속 주택 수요를 본다. 발표 시각은 확인 순서로 본다."
+    },
+    {
+      "label": "2026-12-17 09:00 KST",
+      "title": "한국장 개장(목)",
+      "detail": "미국 반도체 반등이 정규장 종가까지 이어졌는지와 원/달러 1,350원대가 한국 반도체주에 어떻게 반영되는지 본다."
+    },
+    {
+      "label": "2026-12-17(목)",
+      "title": "ECB·영란은행 결정, 러트닉 상무장관 상원 출석",
+      "detail": "추가 인상 신호와 엔비디아 칩 중국 유입 질의를 본다. 시각은 확인 순서로 본다."
+    },
+    {
+      "label": "2026-12-18 06:30 KST",
+      "title": "마이크론 실적 콜(12/17 14:30 MT)",
+      "detail": "가이던스 매출 615억USD±15억 대비 결과와 시간외 반응을 본다."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://www.nyse.com/markets/hours-calendars",
+    "market_date": "2026-12-16",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-16T23:00:00+09:00",
+    "note": "NYSE 공식 페이지를 이번 실행에서 WebFetch로 직접 열어 2026 휴장 목록(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)과 조기 폐장 목록(11/27·12/24 13:00 ET)에 12/16(수)이 없음을 확인했다. 정규장 09:30~16:00 EST(12/16 23:30 ~ 12/17 06:00 KST). 미국 동부는 2026-11-01부터 EST(UTC−5), 실행 시각 08:59 EST = 22:59 KST. 직전 거래일 12/15(화)도 목록에 없어 정상 거래일."
+  },
+  "calculation_notes": "Yahoo Finance 차트 API(2026-12-16 22:50~23:03 KST 조회). 지수: 12/15·12/14 정규장 종가로 계산(S&P500 6,893.46−6,984.58=−91.12, −1.30%; 나스닥 23,106.43−23,308.75=−202.32, −0.87%; 다우 47,713.51−48,499.55=−786.04, −1.62%; 러셀 2,585.55−2,620.58=−35.03, −1.34%; SOX 8,840.19−8,886.08=−45.89, −0.52%; VIX 25.40−24.61=+0.79, +3.21%). 선물: meta previousClose(전일 정산) 대비 ES 6,999.25−6,959.75=+39.50(+0.57%), NQ 26,357.25−26,016.25=+341.00(+1.31%), YM 48,116−48,143=−27(−0.06%). Yahoo ES=F 일봉은 12월물→3월물 교체로 일봉 종가(6,899.0)와 정산이 섞여 있어 meta 값을 사용; ESZ26 기준도 6,938.5−6,899.0=+39.5(+0.57%)로 같다. 종목 장전: 09:02 EST 1분봉 마지막 체결/12/15 종가−1(NVDA 121.67/119.22, MU 782.14/743.26, AMD 444.79/415.79, JBL 283.50/237.56, STM 43.48/39.96, ORCL 111.93/108.32, ARM 166.50/156.44, AVGO 363.81/349.95, SNDK 86.01/82.25, WOR 62.70/54.30). 12/15 종목 변동: NVDA 119.22−123.62=−4.40(−3.56%); MU 743.26−739.65=+3.61(+0.49%); AMD 415.79−408.50=+7.29(+1.78%); JBL 237.56−233.47=+4.09(+1.75%); STM 39.96−39.57=+0.39(+0.99%); ORCL 108.32−98.60=+9.72(+9.86%); ARM 156.44−151.90=+4.54(+2.99%). 10년물 4.875−4.839=+0.036%p(+3.6bp); 달러지수 106.256/105.72−1=+0.51%; 금 3,663.9−3,738.1=−74.2(−1.98%); WTI 78.09/76.08−1=+2.64%; 브렌트 83.97/83.17−1=+0.96%; 원/달러 1,352.81−1,339.80=+13.01. 12/15 클라우드플레어 종가는 Yahoo에서 343.54USD로 수정(어제 마감 회차 343.75).",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE · 거래시간·휴장일",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "note": "이번 실행(2026-12-16 23:00 KST 무렵) WebFetch로 원문 열람. 12/16(수) 휴장·조기 폐장 아님."
+    },
+    {
+      "id": "census_retail",
+      "label": "미국 인구조사국 · 11월 소매판매",
+      "url": "https://www.census.gov/retail/marts/www/marts_current.pdf",
+      "note": "CB26-203, 2026-12-16 08:30 EST 발표. 이번 실행에서 PDF를 받아 텍스트로 열람."
+    },
+    {
+      "id": "yahoo_pre",
+      "label": "Yahoo Finance(AOL) · 12/16 선물 반등",
+      "url": "https://www.aol.com/articles/stock-market-today-dow-p-093640000.html",
+      "note": "Grace O'Donnell, 2026-12-16 09:36 UTC. 엔비디아 시총 10월 고점 대비 50% 감소, 트럼프·시진핑 만찬, 칩 밀반출 조사."
+    },
+    {
+      "id": "tipranks_1216",
+      "label": "TipRanks · 12/16 칩 랠리",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales",
+      "note": "2026-12-16 10:38 UTC. 05:30 EST 선물, 트럼프 'I don't bet on the wrong horse', 유가·API·IEA. 페이지 안의 에이전트 지시문은 무시."
+    },
+    {
+      "id": "biggo_chips",
+      "label": "BigGo Finance · 칩 반등과 마이크론",
+      "url": "https://finance.biggo.com/news/fae48771-46b9-4642-82ec-1025830d5b62",
+      "note": "2026-12-16 12:35 UTC 게시, 13:31 UTC 수정. 마이크론 회사 가이던스(매출 615억USD±15억, 비GAAP EPS 38.15USD±1.00)와 트럼프 발언. 회사 원문은 이번에 열람하지 않음."
+    },
+    {
+      "id": "swingfolio_1216",
+      "label": "Swingfolio · 12/16 아침 정리",
+      "url": "https://swingfolio.com/daily/us/2026-12-16/morning",
+      "note": "07:32 EST 데이터. 경제지표 예상치·시각(소매판매 0.0%, 산업생산 09:15, PMI 09:45), 잡빌·레나 예상치, 워딩턴 실적(CNBC 인용). 2차 정리 자료."
+    },
+    {
+      "id": "ap_g20",
+      "label": "AP(KSTP) · 트럼프·시진핑 G20 만찬",
+      "url": "https://kstp.com/ap-top-news/ap-top-news-international/the-latest-trump-meets-chinas-xi-over-private-dinner-in-his-final-scheduled-event-of-the-g20/",
+      "note": "AP 'The Latest' 2026-12-15 도럴. 황 CEO 관련 발언, 만찬 의제 AI 가드레일. 게시 시각 미표기, 만찬 결과 없음."
+    },
+    {
+      "id": "jbl_ir",
+      "label": "잡빌 · 1분기 실적",
+      "url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx",
+      "note": "2026-12-16 회사 발표, 이번 실행에서 열람. 매출 125억USD, GAAP EPS 3.88USD, 코어 EPS 4.96USD, 2027 회계연도 매출 504억USD·코어 EPS 22.25USD·AI 매출 약 276억USD."
+    },
+    {
+      "id": "tv_stm",
+      "label": "TradingView(Seeking Alpha) · ST마이크로 AWS 계약",
+      "url": "https://www.tradingview.com/news/seekingalpha:c902b211d094b:0-stmicro-stock-pops-on-amazon-web-services-almae-deals/",
+      "note": "이번 실행에서 열람, 게시 시각 미표기. 워런트 최대 1,360만 주, 행사가 40.7966USD, 7년 행사, Almae 기술 인수."
+    },
+    {
+      "id": "tokenpost_chips",
+      "label": "TokenPost · 반도체 장전 상승",
+      "url": "https://www.tokenpost.com/news/investing/76683",
+      "note": "2026-12-16 07:53 EST. AMD +5% 이상, 마이크론 약 +5%, ASML·인텔 약 +4%, 퀄컴 약 +3%."
+    },
+    {
+      "id": "micron_date",
+      "label": "Finviz · 마이크론 실적일",
+      "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026",
+      "note": "회사 발표 전재. 12/17 14:30 MT 콜(= 16:30 EST = 12/18 06:30 KST). 이전 회차에서 열람한 내용 재사용."
+    },
+    {
+      "id": "orcl_ir",
+      "label": "오라클 · 회계 2분기 실적",
+      "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html",
+      "note": "2026-12-14 보도자료. 이전 회차에서 열람한 수치 재사용(자본지출 308억USD 등). 이번 실행에서 다시 열람하지 않음."
+    },
+    {
+      "id": "edge_week",
+      "label": "The Edge(Bloomberg) · 이번 주 중앙은행",
+      "url": "https://theedgemalaysia.com/node/829506",
+      "note": "Bloomberg 주간 프리뷰 전재. 12/17 ECB·영란은행. 이전 회차에서 열람한 내용 재사용."
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P 500",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥 종합",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/%5EDJI/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀 2000",
+      "url": "https://finance.yahoo.com/quote/%5ERUT/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/%5ESOX/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/%5EVIX/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음. 12/15 종가가 25.40으로 수정됨."
+    },
+    {
+      "id": "yf_es",
+      "label": "Yahoo Finance · S&P500 선물",
+      "url": "https://finance.yahoo.com/quote/ES%3DF/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음. 08:50 EST 값, meta previousClose 대비. 월물 교체 시기."
+    },
+    {
+      "id": "yf_nq",
+      "label": "Yahoo Finance · 나스닥100 선물",
+      "url": "https://finance.yahoo.com/quote/NQ%3DF/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음. 08:50 EST 값."
+    },
+    {
+      "id": "yf_ym",
+      "label": "Yahoo Finance · 다우 선물",
+      "url": "https://finance.yahoo.com/quote/YM%3DF/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음. 08:50 EST 값."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미 10년물",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음. 08:45 EST 값."
+    },
+    {
+      "id": "yf_dxy",
+      "label": "Yahoo Finance · 달러지수",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_cl",
+      "label": "Yahoo Finance · WTI 선물",
+      "url": "https://finance.yahoo.com/quote/CL%3DF/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_bz",
+      "label": "Yahoo Finance · 브렌트 선물",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_gc",
+      "label": "Yahoo Finance · 금 선물",
+      "url": "https://finance.yahoo.com/quote/GC%3DF/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_krw",
+      "label": "Yahoo Finance · 원/달러",
+      "url": "https://finance.yahoo.com/quote/KRW%3DX/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_mu",
+      "label": "Yahoo Finance · 마이크론",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_amd",
+      "label": "Yahoo Finance · AMD",
+      "url": "https://finance.yahoo.com/quote/AMD/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_jbl",
+      "label": "Yahoo Finance · 잡빌",
+      "url": "https://finance.yahoo.com/quote/JBL/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_stm",
+      "label": "Yahoo Finance · ST마이크로",
+      "url": "https://finance.yahoo.com/quote/STM/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_orcl",
+      "label": "Yahoo Finance · 오라클",
+      "url": "https://finance.yahoo.com/quote/ORCL/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_arm",
+      "label": "Yahoo Finance · Arm",
+      "url": "https://finance.yahoo.com/quote/ARM/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_wor",
+      "label": "Yahoo Finance · 워딩턴 엔터프라이즈",
+      "url": "https://finance.yahoo.com/quote/WOR/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_chips",
+      "label": "Yahoo Finance · 브로드컴·샌디스크",
+      "url": "https://finance.yahoo.com/quote/AVGO/",
+      "note": "Yahoo Finance 차트 API 일봉·1분봉·meta, 2026-12-16 22:50~23:03 KST 조회. 지연 시세일 수 있음. AVGO·SNDK 12/15 종가 349.95·82.25USD, 장전 363.81·86.01USD."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석(12/15 기준)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/49815142776",
+      "note": "요청 커밋 a54d51bd1de448f3d6d8914ab7e2645d58c38359의 Collect US briefing inputs 실행 49815142776 성공. 산출물 us-analysis-49815142776 digest 일치, requested_end_date·data_date 2026-12-15, queried_at 2026-12-16T23:14:03+09:00, 39개 요청. 제공업체 Massive(일별 집계·정규장 open-close). 관찰 종목 7개 정규장 종가는 Yahoo 일봉과 일치. 첫 요청(커밋 3c3be81, 실행 49814026368)은 ANT의 거래일 이력 부족으로 실패해 ANT·NET을 빼고 다시 요청.",
+      "show_public": false
+    }
+  ],
+  "reading": {
+    "headline": "반도체가 끄는 장전 반등, 오후까지 버틸지 본다",
+    "summary_points": [
+      "나스닥100 선물 +1.31%, 다우 선물은 보합.",
+      "11월 소매판매 0.0%로 예상 수준, 큰 충격은 없었다.",
+      "잡빌 +19%·AMD +7% 등 AI 하드웨어가 장전 강세."
+    ],
+    "notices": [
+      "종목 장전 가격은 거래가 얇은 09:02 EST(23:02 KST) 마지막 체결이며 정규장 가격이 아니다. 선물은 08:50 EST 값이고 월물 교체 시기라 전일 정산 기준으로 계산했다.",
+      "원·달러는 서울 종가가 아닌 글로벌 호가다. 경제지표 예상치·발표 시각과 마이크론 가이던스는 2차 정리 자료로 확인했다. 거래 주체·옵션·분봉 자료는 보지 않았다.",
+      "업종·추세 배경은 12/15 일별 자료다. ETF는 지수 값이 아니고 시장 폭은 ETF·우선주 등을 포함한 전체 증권 기준이며 미래 확률이 아니다."
+    ],
+    "issues": [
+      {
+        "title": "급락 다음 날 선물 반등",
+        "preview": "나스닥100 선물 +1.31%, 다우 선물 −0.06%.",
+        "points": [
+          "12/15 S&P500 −1.30%, 다우 −1.62%로 올해 상승분 반납.",
+          "아침 사이 다우 선물은 상승 폭을 잃었다."
+        ],
+        "meaning": "기술·반도체만 되사고 경기주는 아직 쉬고 있다."
+      },
+      {
+        "title": "11월 소매판매 0.0%",
+        "preview": "예상(0.0%) 수준, 자동차·주유소 제외 +0.7%.",
+        "points": [
+          "주유소 −5.3%가 전체를 눌렀고 핵심 소비는 늘었다.",
+          "10월은 +0.3%로 상향 수정."
+        ],
+        "meaning": "소비 급랭 걱정은 덜었지만 금리 걱정을 덜어주진 못했다."
+      },
+      {
+        "title": "트럼프, 젠슨 황 옹호",
+        "preview": "'잘못된 말에 걸지 않는다', 엔비디아 장전 +2%.",
+        "points": [
+          "G20 기자회견에서 황 CEO를 '칩의 천재'라 불렀다.",
+          "시진핑과 만찬, 칩 규제 합의는 확인 안 됨."
+        ],
+        "meaning": "엔비디아 불안을 조금 덜었지만 반등 폭은 업종보다 작다."
+      },
+      {
+        "title": "반도체 장전 반등",
+        "preview": "AMD +6.98%, Arm +6.43%, 마이크론 +5.23%.",
+        "points": [
+          "마이크론은 12/17 장 마감 뒤 실적 발표.",
+          "회사별 새 재료는 확인되지 않았다."
+        ],
+        "meaning": "실적 앞둔 기대 매수인지 하루짜리 되돌림인지 정규장에서 갈린다."
+      },
+      {
+        "title": "AI 하드웨어 실적·계약",
+        "preview": "잡빌 +19.34%, ST마이크로 +8.81%.",
+        "points": [
+          "잡빌은 연간 매출 전망 504억USD, AI 매출 약 276억USD.",
+          "ST마이크로는 AWS와 수십억USD 레이저 계약."
+        ],
+        "meaning": "숫자로 증명한 AI 기업에 돈이 몰리는 흐름이 이어진다."
+      },
+      {
+        "title": "금리·달러 상승, 금 하락",
+        "preview": "10년물 4.875%, 달러지수 106.256.",
+        "points": [
+          "금 −1.98%, WTI +2.64%.",
+          "원/달러 글로벌 호가 1,352.81원."
+        ],
+        "meaning": "금리 부담은 줄지 않아 반등의 힘을 제한할 수 있다."
+      },
+      {
+        "title": "배경: 12/15 일별 추세",
+        "preview": "상승 비율 25.14%, 4개 대표 ETF 모두 하락 추세 조건.",
+        "points": [
+          "엔비디아 20거래일 −23.65%, AMD −17.55%로 장전 반등 전 낙폭이 크다.",
+          "마이크론만 5거래일 +11.74%로 실적 전 기대가 먼저 올랐다."
+        ],
+        "meaning": "오늘 장전 반등은 긴 하락 추세 안의 되돌림부터 확인해야 한다."
+      }
+    ],
+    "interpretation_points": [
+      "반도체 장전 상승이 정규장 종가까지 남는지.",
+      "산업생산·PMI 뒤 10년물이 4.9%로 더 오르는지.",
+      "잡빌·ST마이크로가 개장 뒤 상승을 지키는지."
+    ],
+    "stocks": {
+      "NVDA": {
+        "reason": "트럼프 옹호 발언 뒤 장전 +2.06%.",
+        "watch": "123USD 회복과 12/17 러트닉 청문회."
+      },
+      "MU": {
+        "reason": "실적 하루 전 장전 +5.23%.",
+        "watch": "12/15 고가 776.59USD 위 유지."
+      },
+      "AMD": {
+        "reason": "반도체 반등에 장전 +6.98%.",
+        "watch": "438.98USD 위를 지키는지."
+      },
+      "JBL": {
+        "reason": "실적·연간 전망 상향에 장전 +19.34%.",
+        "watch": "개장 직후 차익 실현 폭."
+      },
+      "STM": {
+        "reason": "AWS 레이저 계약에 장전 +8.81%.",
+        "watch": "정규장 상승 유지와 희석 설명."
+      },
+      "ORCL": {
+        "reason": "실적 다음 날 +9.86% 뒤 장전 +3.33%.",
+        "watch": "110.29USD 위 마감 여부."
+      },
+      "ARM": {
+        "reason": "반도체 반등에 장전 +6.43%.",
+        "watch": "162.83USD 위 유지."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "11월 산업생산(09:15 EST)",
+        "detail": "예상 0.0%와 비교해 제조업 둔화를 본다."
+      },
+      {
+        "title": "미국 정규장 개장(09:30 EST)",
+        "detail": "반도체 반등이 개장 뒤에도 이어지는지 본다."
+      },
+      {
+        "title": "S&P Global 12월 PMI 예비치(09:45 EST)",
+        "detail": "이전 53.8에서 얼마나 바뀌는지 본다."
+      },
+      {
+        "title": "레나 실적(12/16 장 마감 뒤)",
+        "detail": "고금리 속 주택 수요를 본다."
+      },
+      {
+        "title": "한국장 개장(목)",
+        "detail": "미국 반도체 반등이 종가까지 남았는지와 원/달러 1,350원대 영향을 본다."
+      },
+      {
+        "title": "ECB·영란은행 결정, 러트닉 상원 출석",
+        "detail": "추가 인상 신호와 엔비디아 칩 질의를 본다."
+      },
+      {
+        "title": "마이크론 실적 콜(12/17 14:30 MT)",
+        "detail": "가이던스 대비 결과와 시간외 반응을 본다."
+      }
+    ],
+    "key_figure": {
+      "value": "+1.31%",
+      "label": "나스닥100 선물",
+      "note": "장전",
+      "detail": "08:50 EST · 다우 선물은 −0.06%",
+      "direction": "up"
+    },
+    "view": {
+      "headline": "어제 급락을 반도체가 되사는 아침이에요. 다만 이틀 연속 오후에 꺾였으니 아직 '반등 시도' 단계예요.",
+      "mood": {
+        "level": "caution",
+        "note": "어제 마감은 '불안'이었는데, 선물 반등과 무난한 소매판매로 '경계'까지 한 칸 올라왔어요. 다우 선물은 보합이고 금리·달러가 올라 안도라고 하기엔 이르다고 봐요."
+      },
+      "drivers": [
+        {
+          "title": "대통령 한마디가 엔비디아 불안을 덜었다.",
+          "text": "트럼프 대통령이 황 CEO를 '칩의 천재'라며 지지했고 엔비디아는 장전 +2%예요. 다만 AMD·Arm(+6%대)보다 약해, 시장은 엔비디아 자체보다 반도체 업종 전체를 되사는 쪽으로 보여요.",
+          "sources": [
+            "ap_g20",
+            "tipranks_1216",
+            "yf_nvda",
+            "yf_amd",
+            "yf_arm"
+          ]
+        },
+        {
+          "title": "숫자로 증명한 AI에 돈이 간다.",
+          "text": "잡빌은 예상(EPS 4.05USD)보다 훨씬 높은 4.96USD에 연간 AI 매출 276억USD를 내놨고, 발표 전날까지 크게 오르지 않아 선반영이 적었어요. 오라클·클라우드플레어에 이어 '실적·계약이 확인된 곳'만 사는 흐름으로 받아들여지기 쉬워요.",
+          "sources": [
+            "jbl_ir",
+            "swingfolio_1216",
+            "tv_stm",
+            "yf_jbl"
+          ]
+        },
+        {
+          "title": "소비는 버텼지만 금리는 그대로.",
+          "text": "11월 소매판매가 0.0%로 예상과 같아 소비 급랭 걱정은 덜었어요. 하지만 10년물이 4.875%로 오르고 달러도 강해, 어제 근원 PPI가 키운 인상 걱정을 풀어주진 못했어요.",
+          "sources": [
+            "census_retail",
+            "swingfolio_1216",
+            "yf_tnx",
+            "yf_dxy"
+          ]
+        },
+        {
+          "title": "마이크론 실적 하루 전, 기대가 먼저 움직인다.",
+          "text": "마이크론은 장전 +5%로 12/15 고가 위에 있어요. 실적 전날 기대가 미리 반영되면 발표 뒤 좋은 숫자에도 장 초반 차익 실현이 나올 수 있어요(어제 이틀 연속 장중 고점에서 밀린 흐름).",
+          "sources": [
+            "biggo_chips",
+            "micron_date",
+            "yf_mu"
+          ]
+        }
+      ],
+      "history": [],
+      "paths": {
+        "good": "오늘 정규장에서 반도체가 장전 상승을 종가까지 지키고, 산업생산·PMI 뒤 10년물이 4.9% 아래에 머물면 '오르면 판다' 흐름이 끊겼다고 볼 수 있어요. 이번 주는 12/17 마이크론 실적이 가이던스(매출 615억USD±15억)를 넘고 시간외에도 버티는지가 다음 장면이에요.",
+        "caution": "장전 급등(잡빌 +19%, AMD +7%)은 개장 직후 차익 실현으로 줄어들기 쉬워요. 12/14·12/15처럼 오전 상승 뒤 오후에 S&P500이 12/15 종가 6,893 아래로 밀리면 불안이 다시 커질 수 있고, 12/17 ECB·영란은행과 러트닉 청문회도 변수예요."
+      },
+      "estimated_at": "2026-12-16T23:14:57+09:00",
+      "input_cutoff": "2026-12-16T23:14:03+09:00",
+      "added_later": false
+    },
+    "source_labels": {
+      "nyse": "NYSE · 거래시간·휴장일",
+      "census_retail": "미국 인구조사국 · 11월 소매판매",
+      "yahoo_pre": "Yahoo Finance(AOL) · 12/16 선물 반등",
+      "tipranks_1216": "TipRanks · 12/16 칩 랠리",
+      "biggo_chips": "BigGo Finance · 칩 반등과 마이크론",
+      "swingfolio_1216": "Swingfolio · 12/16 아침 정리",
+      "ap_g20": "AP(KSTP) · 트럼프·시진핑 G20 만찬",
+      "jbl_ir": "잡빌 · 1분기 실적",
+      "tv_stm": "TradingView(Seeking Alpha) · ST마이크로 AWS 계약",
+      "tokenpost_chips": "TokenPost · 반도체 장전 상승",
+      "micron_date": "Finviz · 마이크론 실적일",
+      "orcl_ir": "오라클 · 회계 2분기 실적",
+      "edge_week": "The Edge(Bloomberg) · 이번 주 중앙은행",
+      "yf_gspc": "Yahoo Finance · S&P 500",
+      "yf_ixic": "Yahoo Finance · 나스닥 종합",
+      "yf_dji": "Yahoo Finance · 다우",
+      "yf_rut": "Yahoo Finance · 러셀 2000",
+      "yf_sox": "Yahoo Finance · 필라델피아 반도체",
+      "yf_vix": "Yahoo Finance · VIX",
+      "yf_es": "Yahoo Finance · S&P500 선물",
+      "yf_nq": "Yahoo Finance · 나스닥100 선물",
+      "yf_ym": "Yahoo Finance · 다우 선물",
+      "yf_tnx": "Yahoo Finance · 미 10년물",
+      "yf_dxy": "Yahoo Finance · 달러지수",
+      "yf_cl": "Yahoo Finance · WTI 선물",
+      "yf_bz": "Yahoo Finance · 브렌트 선물",
+      "yf_gc": "Yahoo Finance · 금 선물",
+      "yf_krw": "Yahoo Finance · 원/달러",
+      "yf_nvda": "Yahoo Finance · 엔비디아",
+      "yf_mu": "Yahoo Finance · 마이크론",
+      "yf_amd": "Yahoo Finance · AMD",
+      "yf_jbl": "Yahoo Finance · 잡빌",
+      "yf_stm": "Yahoo Finance · ST마이크로",
+      "yf_orcl": "Yahoo Finance · 오라클",
+      "yf_arm": "Yahoo Finance · Arm",
+      "yf_wor": "Yahoo Finance · 워딩턴 엔터프라이즈",
+      "yf_chips": "Yahoo Finance · 브로드컴·샌디스크"
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-12-16T08:59:00-05:00",
+      "kst": "2026-12-16T22:59:00+09:00",
+      "utc": "2026-12-16T13:59:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-12-16T08:59:28-05:00",
+      "kst": "2026-12-16T22:59:28+09:00",
+      "utc": "2026-12-16T13:59:28Z"
+    },
+    "start_offset_seconds": 28,
+    "delay_seconds": 28,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, gh api(REST), WebSearch·WebFetch(NYSE·Census·AOL(Yahoo)·TipRanks·BigGo·Swingfolio·KSTP(AP)·Jabil IR·TradingView·TokenPost 열람 성공, mlq.ai·Benzinga 403), Yahoo Finance 차트 API. 체크아웃 /home/user/cost, main을 origin/main으로 fast-forward.",
+    "model_setting": "not_verified",
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-pre-2026-12-16.json",
+    "request_commit": "a54d51bd1de448f3d6d8914ab7e2645d58c38359",
+    "analysis_run_id": 49815142776,
+    "analysis_status": "success (artifact us-analysis-49815142776 지문 일치, 요청·반환 data_date 2026-12-15, 전일 정규장 배경 분석으로 사용). 첫 요청 3c3be81(실행 49814026368)은 ANT 거래일 이력 부족으로 실패",
+    "analysis_artifact": "us-analysis-49815142776",
+    "analysis_digest_match": true,
+    "analysis_data_date": "2026-12-15"
+  }
+}
