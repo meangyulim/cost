@@ -1,13 +1,13 @@
 {
-  "end_date": "2026-12-16",
+  "end_date": "2026-12-17",
   "watch": [
     "MU",
-    "LEN",
     "NVDA",
+    "LEN",
+    "MRNA",
     "AMD",
-    "TSM",
-    "INTC",
+    "NKE",
     "AVGO"
   ],
-  "requested_at": "2026-12-17T23:00:25+09:00"
+  "requested_at": "2026-12-18T06:16:01+09:00"
 }
