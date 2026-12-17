@@ -1,6 +1,6 @@
 {
   "report_id": "kr-pre-2026-12-18",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-18T08:30:43+09:00",
   "queued_at_utc": "2026-12-17T23:30:43Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-18/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "12/18 장전: 美 반도체 +8.65%·나스닥 +4.14%, 야간선물 +3.82%로 상승 출발 예상. 마이크론은 호실적에도 시간외 −7%대, NXT 하이닉스·삼성 +0.7%에 그침. 하이닉스 자사주 종료·외국인 10일째 매도가 변수.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-18T08:30:58+09:00",
+  "attempted_at_utc": "2026-12-17T23:30:58Z",
+  "workflow_run_id": 50183702244
 }
