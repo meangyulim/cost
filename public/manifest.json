@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-close-2026-12-17",
+  "latest_id": "kr-pre-2026-12-18",
   "reports": [
+    {
+      "id": "kr-pre-2026-12-18",
+      "is_test": false,
+      "market": "KR",
+      "session": "pre",
+      "market_date": "2026-12-18",
+      "title": "12월 18일 한국장 시작 전 브리핑",
+      "summary": "美 반도체 +8.65%·야간선물 +3.82%로 상승 출발 예상… 마이크론은 호실적에도 시간외 −7%대, NXT 하이닉스·삼성 +0.7%에 그쳐 반도체 갭은 작을 수 있다",
+      "as_of": "2026-12-17T15:30:00+09:00",
+      "queried_at": "2026-12-18T08:30:00+09:00",
+      "path": "reports/kr-pre-2026-12-18/"
+    },
     {
       "id": "us-close-2026-12-17",
       "is_test": false,
