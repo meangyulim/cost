@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-pre-2026-12-17",
+  "latest_id": "kr-close-2026-12-17",
   "reports": [
+    {
+      "id": "kr-close-2026-12-17",
+      "is_test": false,
+      "market": "KR",
+      "session": "close",
+      "market_date": "2026-12-17",
+      "title": "12월 17일 한국장 마감",
+      "summary": "코스피 +2.26% 5,153.66 이틀째 상승… 반도체 호재로 +3.03% 출발했지만 시가가 고점, 외국인 −4,836억 10일째 매도·기관 +8,375억, 보험주 급등",
+      "as_of": "2026-12-17T15:30:00+09:00",
+      "queried_at": "2026-12-17T15:52:00+09:00",
+      "path": "reports/kr-close-2026-12-17/"
+    },
     {
       "id": "kr-pre-2026-12-17",
       "is_test": false,
