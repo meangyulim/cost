@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-pre-2026-12-17",
+  "latest_id": "us-close-2026-12-17",
   "reports": [
+    {
+      "id": "us-close-2026-12-17",
+      "is_test": false,
+      "market": "US",
+      "session": "close",
+      "market_date": "2026-12-17",
+      "title": "12월 17일 미국장 마감 브리핑",
+      "summary": "반도체 이틀째 급등, 반도체 지수 +8.65%·나스닥 +4.14%… 엔비디아 +11.75%, 마이크론은 실적 호조에도 시간외 −4%",
+      "as_of": "2026-12-18T06:00:00+09:00",
+      "queried_at": "2026-12-18T06:25:00+09:00",
+      "path": "reports/us-close-2026-12-17/"
+    },
     {
       "id": "us-pre-2026-12-17",
       "is_test": false,
