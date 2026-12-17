@@ -1,0 +1,14 @@
+{
+  "report_id": "us-close-2026-12-17",
+  "status": "queued",
+  "queued_at_kst": "2026-12-18T06:26:36+09:00",
+  "queued_at_utc": "2026-12-17T21:26:36Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-17/",
+  "deployment_commit": "65b191a33a0810e9ba26f0e4bc34bd6ba5cfa150",
+  "deployment_run_id": 50161379810,
+  "deployment_conclusion": "success",
+  "kakao_summary": "12/17 미국장 마감: 반도체 지수 +8.65%, 나스닥 +4.14%, S&P500 +3.19%로 11개 업종 모두 상승. 엔비디아 +11.75%. 마이크론은 매출 636억USD로 예상 넘었지만 시간외 −4.28%. 10년물 4.97%.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
