@@ -1,6 +1,6 @@
 {
   "report_id": "kr-close-2026-12-17",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-17T15:54:14+09:00",
   "queued_at_utc": "2026-12-17T06:54:14Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-17/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 49995720728,
   "deployment_conclusion": "success",
   "kakao_summary": "코스피 +2.26% 5,153.66 이틀째 상승. 반도체 호재로 +3% 출발했지만 시가가 고점. 외국인 −4,836억 10일째 매도·기관 +8,375억. 보험주 급등, 원·달러 1,344.8원. 내일 새벽 마이크론 실적 확인.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-17T15:54:25+09:00",
   "attempted_at_utc": "2026-12-17T06:54:25Z",
-  "workflow_run_id": 49995944989
+  "workflow_run_id": 49995944989,
+  "message_length": 189,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-17T15:54:30+09:00",
+  "result_recorded_at_utc": "2026-12-17T06:54:30Z"
 }
