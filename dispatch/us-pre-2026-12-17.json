@@ -1,0 +1,14 @@
+{
+  "report_id": "us-pre-2026-12-17",
+  "status": "queued",
+  "queued_at_kst": "2026-12-17T23:10:32+09:00",
+  "queued_at_utc": "2026-12-17T14:10:32Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-17/",
+  "deployment_commit": "413de4a7618a6de39b841c3cf19d4c285939313f",
+  "deployment_run_id": 50072062139,
+  "deployment_conclusion": "success",
+  "kakao_summary": "미국장 전: 나스닥100 선물 +1.46%, 엔비디아 장전 +5%(러트닉 증언 23시). 레나 실적 쇼크 −7.8%, 10년물 4.94%. 오늘 밤 마이크론 실적이 반도체 반등의 시험대.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
