@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-close-2026-12-17",
+  "latest_id": "us-pre-2026-12-17",
   "reports": [
+    {
+      "id": "us-pre-2026-12-17",
+      "is_test": false,
+      "market": "US",
+      "session": "pre",
+      "market_date": "2026-12-17",
+      "title": "12월 17일 미국장 시작 전 브리핑",
+      "summary": "반도체 반등 이틀째, 마이크론 실적 D-day… 나스닥100 선물 +1.46%, 엔비디아 장전 +5%, 레나 −7.8%",
+      "as_of": "2026-12-17T06:00:00+09:00",
+      "queried_at": "2026-12-17T23:05:00+09:00",
+      "path": "reports/us-pre-2026-12-17/"
+    },
     {
       "id": "kr-close-2026-12-17",
       "is_test": false,
