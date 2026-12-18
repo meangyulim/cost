@@ -1,6 +1,6 @@
 {
   "report_id": "kr-close-2026-12-18",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-18T15:54:20+09:00",
   "queued_at_utc": "2026-12-18T06:54:20Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-18/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 50243571718,
   "deployment_conclusion": "success",
   "kakao_summary": "12/18 코스피 5,150.48(−0.06%) 보합. 장중 5,236까지 올랐다가 반도체 상승분 반납, 외국인 −2,921억 11일째 매도. 현대모비스 +5.64%, 원·달러 1,338.1원. 오늘 밤 美 옵션 만기·마이크론 정규장 확인.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-18T15:54:31+09:00",
   "attempted_at_utc": "2026-12-18T06:54:31Z",
-  "workflow_run_id": 50243734725
+  "workflow_run_id": 50243734725,
+  "message_length": 197,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-18T15:54:34+09:00",
+  "result_recorded_at_utc": "2026-12-18T06:54:34Z"
 }
