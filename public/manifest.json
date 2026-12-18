@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-pre-2026-12-18",
+  "latest_id": "kr-close-2026-12-18",
   "reports": [
+    {
+      "id": "kr-close-2026-12-18",
+      "is_test": false,
+      "market": "KR",
+      "session": "close",
+      "market_date": "2026-12-18",
+      "title": "12월 18일 한국장 마감",
+      "summary": "코스피 −0.06% 5,150.48 보합… 장중 5,236까지 올랐다가 반도체 상승분 반납, 외국인 −2,921억 11일째 매도·기관 +4,228억, 현대모비스·조선 강세",
+      "as_of": "2026-12-18T15:30:00+09:00",
+      "queried_at": "2026-12-18T15:52:00+09:00",
+      "path": "reports/kr-close-2026-12-18/"
+    },
     {
       "id": "kr-pre-2026-12-18",
       "is_test": false,
