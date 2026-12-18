@@ -1,6 +1,6 @@
 {
   "report_id": "us-pre-2026-12-18",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-18T23:10:46+09:00",
   "queued_at_utc": "2026-12-18T14:10:46Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-18/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 50312222663,
   "deployment_conclusion": "success",
   "kakao_summary": "미국 장전: 반도체 이틀 급등 뒤 숨 고르기. 나스닥100 선물 −0.67%, 마이크론 실적 호조에도 수요 경고에 장전 −6.70%, 나이키 −2.79%. 일본은행 1.5% 인상, 오늘 트리플 위칭.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-18T23:11:04+09:00",
   "attempted_at_utc": "2026-12-18T14:11:04Z",
-  "workflow_run_id": 50312401765
+  "workflow_run_id": 50312401765,
+  "message_length": 172,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-18T23:11:07+09:00",
+  "result_recorded_at_utc": "2026-12-18T14:11:07Z"
 }
