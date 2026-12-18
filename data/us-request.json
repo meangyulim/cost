@@ -1,13 +1,12 @@
 {
-  "end_date": "2026-12-17",
+  "end_date": "2026-12-18",
   "watch": [
     "MU",
-    "NVDA",
-    "AMD",
     "NKE",
-    "WOLF",
-    "HOOD",
-    "MRNA"
+    "NVDA",
+    "SNDK",
+    "DRI",
+    "AMD"
   ],
-  "requested_at": "2026-12-18T23:00:10+09:00"
+  "requested_at": "2026-12-19T06:16:29+09:00"
 }
