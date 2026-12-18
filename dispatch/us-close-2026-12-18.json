@@ -1,6 +1,6 @@
 {
   "report_id": "us-close-2026-12-18",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-19T06:26:25+09:00",
   "queued_at_utc": "2026-12-18T21:26:25Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-18/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "12/18 미국장: S&P500 +1.46%·나스닥 +1.92% 사흘째 상승. 마이크론 가이던스 실망 −6.22%로 반도체 보합, 앤트로픽 +12.78%(나스닥100 편입 예정), 나이키 −6.65%.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-19T06:26:39+09:00",
+  "attempted_at_utc": "2026-12-18T21:26:39Z",
+  "workflow_run_id": 50391782491
 }
