@@ -1,0 +1,789 @@
+{
+  "id": "kr-pre-2026-12-21",
+  "title": "12월 21일 한국장 시작 전 브리핑",
+  "market": "KR",
+  "venue": "국내 지수·종목 기준은 2026.12.18(금) 15:30 KST KRX 정규장 종가. 12월 21일(월)은 정상 09:00~15:30. NXT 프리마켓 가격은 08:22~08:23 KST 네이버 표시값으로 별도 표기. 미국은 12.18(금) 정규장 종가(16:00 EST = 12.19 06:00 KST), 코스피200 야간선물은 12.18 18:00~12.19 06:00 KST 세션.",
+  "session": "pre",
+  "market_date": "2026-12-21",
+  "as_of": "2026-12-18T15:30:00+09:00",
+  "queried_at": "2026-12-21T08:26:00+09:00",
+  "is_test": false,
+  "summary": "美 지수 사흘째 올랐지만 美 상원 대중 AI칩 수출통제법 통과·마이크론 −6.22%가 반도체 부담… 야간선물 +1.16%·NXT 하이닉스·삼성 +1.2%, EWY는 −2.64%로 신호 엇갈려",
+  "summary_detail": "18일 코스피는 5,150.48(−3.18, −0.06%)로 마쳤고 외국인은 11거래일 연속 순매도했지만 규모는 15일 2조8천억원에서 18일 2천억원대로 줄었다(연합뉴스). 18일(현지) S&P500 7,301.33(+1.46%), 나스닥 24,888.18(+1.92%)로 사흘째 올랐으나 마이크론 −6.22%, 샌디스크 −4.38%로 메모리주가 약했다. 주말 미 상원은 중국의 첨단 AI 장비·기술 접근을 막는 수출통제법을 만장일치로 통과시켰고 하원은 21일 통과가 예상된다(연합뉴스, WP 등 인용). 코스피200 야간선물은 791.60(정산가 782.55 대비 +1.16%), EWY는 125.38달러(−2.64%), SK하이닉스 ADR은 −3.33%다. 08:22 NXT 프리마켓 SK하이닉스 +1.22%, 삼성전자 +1.18%. 이번 주 핵심은 23일(현지) 미국 11월 PCE이고 25일은 한미 모두 휴장이다.",
+  "interpretation": "확인된 사실: 밤사이 지수 신호(야간선물 +1.16%)와 한국 ETF(EWY −2.64%)·SK하이닉스 ADR(−3.33%)이 반대로 움직였고, 08:22 NXT 반도체 대형주는 +1%대다. 주말 美 상원 수출통제법 통과는 숫자로 드러나기 전의 규제 재료라 장 초반 반도체 변동성 요인이 될 수 있다(해석). KRX 일별 분석(12.18 기준)에서 코스피는 20일선 5,118.36 위, 상승 종목 비율 42.89%로 '혼조·추세 전환 확인 필요' 상태다. 상승·하락 확률은 계산하지 않았다.",
+  "indices": [
+    {
+      "name": "코스피",
+      "value": "5,150.48",
+      "unit": "pt",
+      "delta": "−3.18",
+      "percent": "−0.06",
+      "direction": "down",
+      "source": "naver-kospi",
+      "as_of": "2026-12-18T15:30:00+09:00",
+      "session": "KRX 2026.12.18 정규장 종가",
+      "additional_sources": [
+        "yna-marketview",
+        "kr-close-report"
+      ],
+      "range": {
+        "open": "5,145.57",
+        "high": "5,236.44",
+        "low": "5,113.76",
+        "prev_close": "5,153.66"
+      }
+    },
+    {
+      "name": "코스닥",
+      "value": "746.92",
+      "unit": "pt",
+      "delta": "+3.46",
+      "percent": "+0.47",
+      "direction": "up",
+      "source": "naver-kosdaq",
+      "as_of": "2026-12-18T15:30:00+09:00",
+      "session": "KRX 2026.12.18 정규장 종가",
+      "additional_sources": [
+        "kr-close-report"
+      ],
+      "range": {
+        "open": "747.56",
+        "high": "756.89",
+        "low": "742.03",
+        "prev_close": "743.46"
+      }
+    },
+    {
+      "name": "코스피200",
+      "value": "790.88",
+      "unit": "pt",
+      "delta": "+0.04",
+      "percent": "+0.01",
+      "direction": "up",
+      "source": "naver-kpi200",
+      "as_of": "2026-12-18T15:30:00+09:00",
+      "session": "KRX 2026.12.18 정규장 종가",
+      "additional_sources": [
+        "kr-close-report"
+      ],
+      "range": {
+        "open": "788.96",
+        "high": "805.50",
+        "low": "784.53",
+        "prev_close": "790.84"
+      }
+    },
+    {
+      "name": "코스피200 야간선물",
+      "value": "791.60",
+      "unit": "pt",
+      "delta": "+9.05",
+      "percent": "+1.16",
+      "direction": "up",
+      "source": "prekospi",
+      "as_of": "2026-12-19T06:00:00+09:00",
+      "session": "야간 2026.12.18 18:00~12.19 06:00 KST 마지막 값 · 정산가 782.55 대비(지수 아닌 선물)",
+      "range": {
+        "open": "784.35",
+        "high": "799.80",
+        "low": "781.50",
+        "prev_close": "782.55"
+      }
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,301.33",
+      "unit": "pt",
+      "delta": "+104.73",
+      "percent": "+1.46",
+      "direction": "up",
+      "source": "yf-gspc",
+      "as_of": "2026-12-19T06:00:00+09:00",
+      "session": "NYSE 2026.12.18(금) 정규장 종가(16:00 EST)",
+      "additional_sources": [
+        "yna-marketview",
+        "us-close-report"
+      ]
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "24,888.18",
+      "unit": "pt",
+      "delta": "+468.00",
+      "percent": "+1.92",
+      "direction": "up",
+      "source": "yf-ixic",
+      "as_of": "2026-12-19T06:00:00+09:00",
+      "session": "Nasdaq 2026.12.18(금) 정규장 종가(16:00 EST)",
+      "additional_sources": [
+        "yna-marketview",
+        "us-close-report"
+      ]
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "10,194.41",
+      "unit": "pt",
+      "delta": "+14.38",
+      "percent": "+0.14",
+      "direction": "up",
+      "source": "yf-sox",
+      "as_of": "2026-12-19T06:00:00+09:00",
+      "session": "2026.12.18(금) 종가(16:00 EST) · 장중 −3.3%에서 회복(연합뉴스)",
+      "additional_sources": [
+        "yna-marketview"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "title": "美 상원, 대중 AI칩 수출통제법 통과",
+      "fact": "연합뉴스(12.21 08:16 KST)는 워싱턴포스트 등을 인용해 미 상원이 20일(현지) 새벽 중국의 첨단 AI 장비·기술 접근을 막는 반도체 수출통제 법안을 만장일치로 통과시켰고 하원에서도 21일 통과가 예상된다고 전했다. 서상영 미래에셋증권 상무는 주 초반 반도체 중심 변동성 확대가 불가피하다고 봤다. 법안 원문과 한국 기업 적용 범위는 이번 실행에서 확인하지 못했다.",
+      "source": "yna-marketview"
+    },
+    {
+      "title": "美 지수 사흘째 상승, 메모리주는 약세",
+      "fact": "12.18(현지) S&P500 7,301.33(+1.46%), 나스닥 24,888.18(+1.92%), 다우 49,574.63(+1.23%)로 마감했고 주간으로 나스닥 +5.5%, S&P500 +3.3%였다. 필라델피아 반도체는 장중 −3.3%에서 회복해 +0.14%였지만 마이크론 −6.22%(806.37달러), 샌디스크 −4.38%로 메모리주가 약했다. 사상 최대로 추정된 선물·옵션 만기(네 마녀의 날)는 지나갔다.",
+      "source": "yna-marketview",
+      "additional_sources": [
+        "yf-sox",
+        "yf-mu",
+        "us-close-report"
+      ]
+    },
+    {
+      "title": "밤사이 한국 신호 엇갈림",
+      "fact": "코스피200 야간선물은 791.60(정산가 782.55 대비 +1.16%, 12.19 06:00 KST 마감)이었지만 EWY(MSCI 한국 ETF)는 128.78→125.38달러(−2.64%), SK하이닉스 ADR은 132.26달러(−3.33%, PreKOSPI 08:22 KST 표시)였다. 08:22 KST NXT 프리마켓은 SK하이닉스 1,240,000원(+1.22%), 삼성전자 180,200원(+1.18%)이다. EWY 하락에 연말 분배금 같은 일회성 요인이 섞였는지는 확인하지 못했다.",
+      "source": "prekospi",
+      "additional_sources": [
+        "yf-ewy",
+        "naver-000660",
+        "naver-005930"
+      ]
+    },
+    {
+      "title": "외국인 11일째 매도, 규모는 축소",
+      "fact": "외국인은 12.4~12.18 11거래일 연속 순매도했고 누적 약 12조1천억원 중 SK하이닉스(4조7,070억원)·삼성전자(3조9,830억원)가 72%였다. 일별 순매도는 15일 2조8천억원, 16일 8,090억원, 17일 4,030억원, 18일 2,680억원(기사 표기)으로 줄었다. 연합뉴스 마켓뷰는 18일 애프터마켓 포함 2,641억원으로 적었다.",
+      "source": "yna-foreign",
+      "additional_sources": [
+        "yna-marketview"
+      ]
+    },
+    {
+      "title": "삼성·SK하이닉스 올해 설비투자 120조원대",
+      "fact": "연합뉴스는 양사 공시·설명을 근거로 삼성전자 DS부문 연간 시설투자 76조8천억원, SK하이닉스 40조원대 후반으로 올해 합계 120조원대를 전망했다. 1~3분기 누적 집행은 83조9,669억원이며 SK하이닉스는 내년 투자가 상당 폭 증가할 것으로 예상했다.",
+      "source": "yna-capex"
+    },
+    {
+      "title": "이번 주 美 PCE·연말 휴장",
+      "fact": "미국 11월 PCE 가격지수와 3분기 GDP 확정치는 23일(현지) 발표 예정이다(시장 예상 PCE 전월 대비 보합, 근원 +0.2%). 뉴욕증시는 24일 오후 1시 조기 폐장, 25일 휴장이며 KRX도 25일 휴장이다. 22일 美·이스라엘 정상회담도 변수로 꼽혔다.",
+      "source": "yna-weekly",
+      "additional_sources": [
+        "prekospi",
+        "calendar-labs"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "name": "SK하이닉스",
+      "ticker": "000660",
+      "price": "1,225,000",
+      "currency": "KRW",
+      "delta": "+1,000",
+      "percent": "+0.08",
+      "direction": "up",
+      "source": "daum-000660",
+      "additional_sources": [
+        "naver-000660",
+        "prekospi",
+        "yna-foreign"
+      ],
+      "as_of": "2026-12-18T15:30:00+09:00",
+      "session": "KRX 2026.12.18 정규장 종가 · NXT 프리마켓 12.21 08:22 KST 1,240,000원(+15,000, +1.22%, KRX 종가 대비, 네이버 표시) · ADR 132.26달러(−3.33%, PreKOSPI 08:22 표시)",
+      "range": {
+        "open": "1,229,000",
+        "high": "1,267,000",
+        "low": "1,194,000",
+        "prev_close": "1,224,000"
+      },
+      "reason": "美 상원 수출통제법 통과와 마이크론 −6.22%가 겹쳤지만 NXT 프리마켓은 +1.22%다. 외국인 순매도의 최대 대상(11거래일 4조7,070억원)이었고 자사주 매입은 16일 끝났다.",
+      "watch": "ADR −3.33%와 NXT +1.22%의 차이가 시가에 어떻게 정리되는지, 18일 저가 1,194,000원 위를 지키는지, 외국인 매도가 12일째로 이어지는지 본다.",
+      "reason_sources": [
+        "yna-marketview",
+        "yna-foreign",
+        "naver-000660",
+        "prekospi"
+      ]
+    },
+    {
+      "name": "삼성전자",
+      "ticker": "005930",
+      "price": "178,100",
+      "currency": "KRW",
+      "delta": "−900",
+      "percent": "−0.50",
+      "direction": "down",
+      "source": "daum-005930",
+      "additional_sources": [
+        "naver-005930",
+        "yna-capex",
+        "yna-foreign"
+      ],
+      "as_of": "2026-12-18T15:30:00+09:00",
+      "session": "KRX 2026.12.18 정규장 종가 · NXT 프리마켓 12.21 08:22 KST 180,200원(+2,100, +1.18%, KRX 종가 대비, 네이버 표시)",
+      "range": {
+        "open": "179,000",
+        "high": "180,900",
+        "low": "175,900",
+        "prev_close": "179,000"
+      },
+      "reason": "DS부문 올해 시설투자 76조8천억원 전망과 미 텍사스 투자 확대(최대 1,330억달러)가 나왔고 NXT는 +1.18%다. 외국인 매도 3조9,830억원이 몰린 종목이다.",
+      "watch": "수출통제 소식 속 외국인 매도가 줄어드는지, 18일 저가 175,900원과 고가 180,900원 사이를 벗어나는지 본다.",
+      "reason_sources": [
+        "yna-capex",
+        "yna-foreign",
+        "naver-005930"
+      ]
+    },
+    {
+      "name": "한미반도체",
+      "ticker": "042700",
+      "price": "177,800",
+      "currency": "KRW",
+      "delta": "−1,800",
+      "percent": "−1.00",
+      "direction": "down",
+      "source": "daum-042700",
+      "additional_sources": [
+        "naver-042700",
+        "yna-capex"
+      ],
+      "as_of": "2026-12-18T15:30:00+09:00",
+      "session": "KRX 2026.12.18 정규장 종가 · NXT 프리마켓 12.21 08:23 KST 179,600원(+1,800, +1.01%, KRX 종가 대비, 네이버 표시)",
+      "range": {
+        "open": "179,700",
+        "high": "182,800",
+        "low": "176,000",
+        "prev_close": "179,600"
+      },
+      "reason": "메모리 대형사 설비투자 확대 전망이 나왔지만 美 수출통제·마이크론 약세로 반도체 장비주 심리가 엇갈린다(해석). NXT는 +1.01%다.",
+      "watch": "설비투자 재료가 하이닉스·삼성 주가 방향보다 강하게 작용하는지, 17일 +4.85% 뒤 이틀째 되밀림이 이어지는지 본다.",
+      "reason_sources": [
+        "yna-capex",
+        "yna-marketview",
+        "naver-042700"
+      ]
+    },
+    {
+      "name": "HD현대중공업",
+      "ticker": "329180",
+      "price": "275,000",
+      "currency": "KRW",
+      "delta": "+16,000",
+      "percent": "+6.18",
+      "direction": "up",
+      "source": "daum-329180",
+      "additional_sources": [
+        "naver-329180",
+        "yna-return",
+        "kr-close-report"
+      ],
+      "as_of": "2026-12-18T15:30:00+09:00",
+      "session": "KRX 2026.12.18 정규장 종가 · NXT 프리마켓 12.21 08:23 KST 279,000원(+4,000, +1.45%, KRX 종가 대비, 네이버 표시)",
+      "range": {
+        "open": "262,000",
+        "high": "282,000",
+        "low": "260,500",
+        "prev_close": "259,000"
+      },
+      "reason": "한미 정상회담 뒤 이 대통령이 21일 귀국했고 핵추진잠수함 건조 등 후속 성과가 과제로 꼽혔다. 18일 +6.18% 뒤 NXT +1.45%다.",
+      "watch": "구체적 후속 발표 없이 18일 급등분을 지키는지, 18일 고가 282,000원을 넘는지 본다. 트럼프 대통령의 무역적자 압박은 반대 재료다.",
+      "reason_sources": [
+        "yna-return",
+        "naver-329180"
+      ]
+    }
+  ],
+  "fx": {
+    "label": "원·달러 환율(글로벌 호가)",
+    "value": "1,342.22",
+    "unit": "원/USD",
+    "delta": "서울 18일 15:30 기준 1,338.1원 대비 +4.12원(직접 계산, 시장 다름)",
+    "direction": "up",
+    "source": "yf-krw",
+    "additional_sources": [
+      "kr-close-report"
+    ],
+    "as_of": "2026-12-21T08:12:13+09:00",
+    "session": "Yahoo KRW=X 12.21 08:12 KST 글로벌 호가 · 서울외환시장 12.18 15:30 기준 1,338.1원 · 서울 개장 전. 참고: 미 10년물 4.979%(12.18 마감 무렵, Yahoo)"
+  },
+  "next_checks": [
+    {
+      "label": "2026-12-21 09:00 KST",
+      "title": "한국 월요일 개장",
+      "detail": "야간선물 +1.16%와 EWY −2.64%·ADR −3.33%의 차이가 시가에 어떻게 정리되는지, 외국인 매도 12일째 여부, 코스피가 20일선(12.18 기준 5,118.36)과 18일 저가 5,113.76을 지키는지 본다."
+    },
+    {
+      "label": "확인 순서 · 2026-12-21(월, 현지)",
+      "title": "美 하원 수출통제법 표결",
+      "detail": "연합뉴스 보도상 21일 통과가 예상된다. 표결 시각과 법안의 한국 기업 적용 범위는 확인하지 못했다."
+    },
+    {
+      "label": "2026-12-23 22:30 KST",
+      "title": "미국 11월 PCE·3분기 GDP 확정치",
+      "detail": "PCE 전월 대비 보합·근원 +0.2% 예상보다 높으면 추가 긴축 경계와 10년물 5% 접근이 다시 부담이 될 수 있다."
+    },
+    {
+      "label": "2026-12-25(금)",
+      "title": "KRX·NYSE 성탄절 휴장",
+      "detail": "한국은 24일(목)까지 거래, 뉴욕은 24일 오후 1시(EST) 조기 폐장."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp",
+    "market_date": "2026-12-21",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-21T08:21:09+09:00",
+    "note": "KRX 공식 휴장일 페이지는 이번 실행 08:21 KST curl 조회가 HTTP 403이라 본문을 읽지 못했다(접근 우회 안 함). 12월 21일(월)은 법정 공휴일이 아니고, 보조 목록(CalendarLabs, 08:21 KST HTTP 200)상 12월 KRX 휴장은 25일(금)뿐이다. 08:21 KST 네이버 코스피·코스닥·코스피200 marketStatus PREOPEN(localTradedAt 2026-12-21T08:21), 종목 NXT PRE_MARKET OPEN(08:22~08:23), 다음 금융 일별에 2026-12-21 행 생성, 연합뉴스 장전 기사(08:16)가 21일 장을 다루는 것을 확인했다. 정상 거래일, 조기 폐장 아님.",
+    "additional_urls": [
+      "https://www.calendarlabs.com/krx-market-holidays-2026/",
+      "https://m.stock.naver.com/domestic/index/KOSPI/total",
+      "https://www.yna.co.kr/view/AKR20261221016600008"
+    ]
+  },
+  "execution": {
+    "trigger": "scheduled",
+    "scheduled_start_kst": "2026-12-21T08:20:00+09:00",
+    "scheduled_start_utc": "2026-12-20T23:20:00Z",
+    "actual_start_kst": "2026-12-21T08:20:39+09:00",
+    "actual_start_utc": "2026-12-20T23:20:39Z",
+    "start_offset_seconds": 39,
+    "delay_seconds": 39,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행 · Bash/Git, gh CLI(공개 저장소 REST, artifact 다운로드), 네이버·다음·Yahoo·PreKOSPI·CalendarLabs·연합뉴스 공개 페이지 HTTPS 조회. 카카오 발송은 docs/kakao-notify.md에 따라 GitHub Actions 워크플로가 수행한다.",
+    "model_setting": "not_verified",
+    "krx_analysis": {
+      "request_commit": "7effbfc244a95cda0cd49f749ed45f7afd9f5f0b",
+      "requested_end_date": "2026-12-18",
+      "run_id": 50694051451,
+      "status": "success",
+      "artifact": "krx-analysis-50694051451",
+      "digest_match": true,
+      "data_date": "2026-12-18",
+      "usage": "코스피 20일선 5,118.36·60일선 5,617.28, 상승 종목 비율 42.89%, 거래대금 직전 5일 평균 대비 1.19배(12.18 기준)를 배경으로만 사용. 확률 아님."
+    },
+    "extra_checks": {
+      "anonymous_http": "not_performed_by_user_instruction",
+      "browser": "not_performed_by_user_instruction",
+      "mobile_390_430": "not_performed_by_user_instruction",
+      "zoom_200_percent": "not_performed_by_user_instruction"
+    }
+  },
+  "calculation_notes": "국내 전일 대비·시고저는 다음 금융 KRX 일별 표시값. 전일 종가 = 종가 − 전일 대비(1,225,000 − 1,000 = 1,224,000; 178,100 + 900 = 179,000; 177,800 + 1,800 = 179,600; 275,000 − 16,000 = 259,000). 야간선물 791.60 − 782.55 = +9.05, ÷ 782.55 = +1.16%(PreKOSPI 표시와 같음; 야간 시가 대비는 +0.92%). NXT 등락은 KRX 12.18 종가 대비 네이버 표시값(예: 1,240,000 − 1,225,000 = +15,000, +1.22%). EWY는 Yahoo 일별 128.78→125.38, −2.64%(연합뉴스 2.64%와 같음). S&P500 전일 대비 7,301.33 − 7,196.60 = +104.73, 나스닥 24,888.18 − 24,420.18 = +468.00, 반도체 10,194.41 − 10,180.03 = +14.38(12.17 종가는 직전 회차·Yahoo). 원·달러 1,342.22 − 1,338.1 = +4.12원(글로벌 호가와 서울 기준가, 시장 다름). KRX 분석 산출물 지문(sha256) 일치 확인.",
+  "sources": [
+    {
+      "id": "calendar",
+      "label": "한국거래소 휴장일 안내",
+      "url": "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp",
+      "note": "12.21 08:21 KST curl 조회 HTTP 403으로 본문을 읽지 못했다. 읽었다고 기록하지 않는다(접근 우회 안 함).",
+      "queried_at": "2026-12-21T08:21:09+09:00"
+    },
+    {
+      "id": "calendar-labs",
+      "label": "CalendarLabs KRX Market Holidays 2026",
+      "url": "https://www.calendarlabs.com/krx-market-holidays-2026/",
+      "note": "보조 목록. 12월 KRX 휴장 25일(금).",
+      "queried_at": "2026-12-21T08:21:30+09:00"
+    },
+    {
+      "id": "naver-kospi",
+      "label": "네이버페이 증권 코스피",
+      "url": "https://m.stock.naver.com/domestic/index/KOSPI/total",
+      "note": "12.18 종가, 12.21 08:21 PREOPEN.",
+      "queried_at": "2026-12-21T08:21:07+09:00"
+    },
+    {
+      "id": "naver-kosdaq",
+      "label": "네이버페이 증권 코스닥",
+      "url": "https://m.stock.naver.com/domestic/index/KOSDAQ/total",
+      "note": "12.18 종가, 12.21 08:21 PREOPEN.",
+      "queried_at": "2026-12-21T08:21:08+09:00"
+    },
+    {
+      "id": "naver-kpi200",
+      "label": "네이버페이 증권 코스피200",
+      "url": "https://m.stock.naver.com/domestic/index/KPI200/total",
+      "note": "12.18 종가 790.88.",
+      "queried_at": "2026-12-21T08:21:09+09:00"
+    },
+    {
+      "id": "prekospi",
+      "label": "PreKOSPI 코스피200 야간선물·SK하이닉스 ADR",
+      "url": "https://www.prekospi.com/",
+      "note": "08:22 KST 표시. 야간 12.18 18:00~12.19 06:00, 791.60(정산가 782.55 대비 +1.16%), 시가 784.35·고가 799.80·저가 781.50. ADR 132.26달러(−3.33%). PCE 12/23 22:30 KST 일정.",
+      "queried_at": "2026-12-21T08:22:30+09:00"
+    },
+    {
+      "id": "daum-000660",
+      "label": "다음 금융 SK하이닉스 일별",
+      "url": "https://finance.daum.net/quotes/A000660",
+      "note": "KRX 12.18 일별 시고저종·전일 대비.",
+      "queried_at": "2026-12-21T08:25:00+09:00"
+    },
+    {
+      "id": "daum-005930",
+      "label": "다음 금융 삼성전자 일별",
+      "url": "https://finance.daum.net/quotes/A005930",
+      "note": "KRX 12.18 일별.",
+      "queried_at": "2026-12-21T08:25:00+09:00"
+    },
+    {
+      "id": "daum-042700",
+      "label": "다음 금융 한미반도체 일별",
+      "url": "https://finance.daum.net/quotes/A042700",
+      "note": "KRX 12.18·12.17 일별.",
+      "queried_at": "2026-12-21T08:25:00+09:00"
+    },
+    {
+      "id": "daum-329180",
+      "label": "다음 금융 HD현대중공업 일별",
+      "url": "https://finance.daum.net/quotes/A329180",
+      "note": "KRX 12.18 일별.",
+      "queried_at": "2026-12-21T08:25:00+09:00"
+    },
+    {
+      "id": "naver-000660",
+      "label": "네이버페이 증권 SK하이닉스",
+      "url": "https://m.stock.naver.com/domestic/stock/000660/total",
+      "note": "NXT 프리마켓 08:22:18 KST 1,240,000(+1.22%).",
+      "queried_at": "2026-12-21T08:22:18+09:00"
+    },
+    {
+      "id": "naver-005930",
+      "label": "네이버페이 증권 삼성전자",
+      "url": "https://m.stock.naver.com/domestic/stock/005930/total",
+      "note": "NXT 프리마켓 08:22:19 KST 180,200(+1.18%).",
+      "queried_at": "2026-12-21T08:22:19+09:00"
+    },
+    {
+      "id": "naver-042700",
+      "label": "네이버페이 증권 한미반도체",
+      "url": "https://m.stock.naver.com/domestic/stock/042700/total",
+      "note": "NXT 프리마켓 08:23:31 KST 179,600(+1.01%).",
+      "queried_at": "2026-12-21T08:23:31+09:00"
+    },
+    {
+      "id": "naver-329180",
+      "label": "네이버페이 증권 HD현대중공업",
+      "url": "https://m.stock.naver.com/domestic/stock/329180/total",
+      "note": "NXT 프리마켓 08:23:30 KST 279,000(+1.45%).",
+      "queried_at": "2026-12-21T08:23:30+09:00"
+    },
+    {
+      "id": "yf-gspc",
+      "label": "Yahoo Finance S&P 500",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "note": "12.18 종가 7,301.33.",
+      "queried_at": "2026-12-21T08:23:00+09:00"
+    },
+    {
+      "id": "yf-ixic",
+      "label": "Yahoo Finance 나스닥 종합",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "note": "12.18 종가 24,888.18.",
+      "queried_at": "2026-12-21T08:23:00+09:00"
+    },
+    {
+      "id": "yf-sox",
+      "label": "Yahoo Finance 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/%5ESOX/",
+      "note": "12.18 10,194.41, 12.17 10,180.03.",
+      "queried_at": "2026-12-21T08:23:00+09:00"
+    },
+    {
+      "id": "yf-ewy",
+      "label": "Yahoo Finance EWY",
+      "url": "https://finance.yahoo.com/quote/EWY/",
+      "note": "12.18 종가 125.38달러, 12.17 128.78달러. ETF 가격이며 지수 값 아님.",
+      "queried_at": "2026-12-21T08:23:00+09:00"
+    },
+    {
+      "id": "yf-mu",
+      "label": "Yahoo Finance 마이크론",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "note": "12.18 종가 806.37달러, 12.17 859.81달러.",
+      "queried_at": "2026-12-21T08:23:00+09:00"
+    },
+    {
+      "id": "yf-tnx",
+      "label": "Yahoo Finance 미 10년물",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/",
+      "note": "12.18 4.979%.",
+      "queried_at": "2026-12-21T08:23:00+09:00"
+    },
+    {
+      "id": "yf-krw",
+      "label": "Yahoo Finance USD/KRW",
+      "url": "https://finance.yahoo.com/quote/KRW%3DX/",
+      "note": "12.21 08:12:13 KST 1,342.22원.",
+      "queried_at": "2026-12-21T08:23:00+09:00"
+    },
+    {
+      "id": "yna-marketview",
+      "label": "연합뉴스 [마켓뷰] 美 반도체 수출통제법 통과…코스피 불확실성 지속",
+      "url": "https://www.yna.co.kr/view/AKR20261221016600008",
+      "note": "12.21 08:16 KST 송고.",
+      "queried_at": "2026-12-21T08:23:00+09:00"
+    },
+    {
+      "id": "yna-foreign",
+      "label": "연합뉴스 외국인 언제 돌아올까",
+      "url": "https://www.yna.co.kr/view/AKR20261219030200008",
+      "note": "12.20 06:10 KST 송고. 11거래일 누적 약 12조1천억원.",
+      "queried_at": "2026-12-21T08:25:00+09:00"
+    },
+    {
+      "id": "yna-capex",
+      "label": "연합뉴스 삼전닉스 설비투자 120조대 전망",
+      "url": "https://www.yna.co.kr/view/AKR20261220035300003",
+      "note": "12.21 06:01 KST 송고.",
+      "queried_at": "2026-12-21T08:25:00+09:00"
+    },
+    {
+      "id": "yna-weekly",
+      "label": "연합뉴스 뉴욕증시 주간전망",
+      "url": "https://www.yna.co.kr/view/AKR20261220005900009",
+      "note": "12.20 07:00 KST 송고. PCE 23일, 24일 조기 폐장, 25일 휴장.",
+      "queried_at": "2026-12-21T08:25:00+09:00"
+    },
+    {
+      "id": "yna-return",
+      "label": "연합뉴스 李대통령 귀국",
+      "url": "https://www.yna.co.kr/view/AKR20261220000600001",
+      "note": "12.21 07:03 KST 송고.",
+      "queried_at": "2026-12-21T08:24:00+09:00"
+    },
+    {
+      "id": "krx-analysis",
+      "label": "GitHub Actions KRX 일별 분석",
+      "url": "https://github.com/meangyulim/cost/actions/runs/50694051451",
+      "note": "data_date 2026-12-18, 산출물 지문 일치.",
+      "queried_at": "2026-12-21T08:24:30+09:00"
+    },
+    {
+      "id": "kr-close-report",
+      "label": "12월 18일 한국장 마감 브리핑",
+      "url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-18/",
+      "note": "지수 시고저·서울 환율 기준가.",
+      "queried_at": "2026-12-21T08:22:00+09:00"
+    },
+    {
+      "id": "us-close-report",
+      "label": "12월 18일 미국장 마감 브리핑",
+      "url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-18/",
+      "note": "미국 마감 수치 교차 확인.",
+      "queried_at": "2026-12-21T08:22:00+09:00"
+    }
+  ],
+  "reading": {
+    "headline": "美는 올랐지만 반도체엔 규제 소음",
+    "summary_points": [
+      "美 상원 대중 AI칩 수출통제법 통과.",
+      "야간선물 +1.16%, EWY −2.64%로 엇갈림.",
+      "NXT 하이닉스·삼성 +1%대, PCE는 23일."
+    ],
+    "notices": [
+      "국내 지수·종목은 12.18 KRX 정규장 종가 기준이다. 야간선물(12.19 06:00 마감)·ADR·NXT 프리마켓(08:22~08:23 KST)·원·달러 글로벌 호가는 별도 시장·구간 가격이다.",
+      "수출통제 법안은 연합뉴스 보도로 확인했고 법안 원문·하원 표결 시각·한국 기업 적용 범위는 확인하지 못했다. EWY 하락에 분배금 등 일회성 요인이 있었는지도 미확인이다."
+    ],
+    "issues": [
+      {
+        "title": "美 상원 수출통제법 통과",
+        "preview": "대중 AI칩·장비 통제, 하원 21일 표결 예상",
+        "points": [
+          "만장일치 통과, 하원 통과 예상(보도)."
+        ],
+        "meaning": "숫자 전에 심리부터 흔드는 반도체 규제 재료다."
+      },
+      {
+        "title": "美 지수 사흘째 상승",
+        "preview": "나스닥 +1.92%, 마이크론 −6.22%",
+        "points": [
+          "반도체지수는 장중 −3.3%에서 +0.14%로 회복."
+        ],
+        "meaning": "지수는 안도, 메모리는 아직 경계라는 신호다."
+      },
+      {
+        "title": "밤사이 신호 엇갈림",
+        "preview": "야간선물 +1.16% vs EWY −2.64%",
+        "points": [
+          "NXT 하이닉스 +1.22%, 삼성 +1.18%."
+        ],
+        "meaning": "시가 방향보다 장중 반도체 수급이 더 중요하다."
+      },
+      {
+        "title": "외국인 매도 축소",
+        "preview": "11일째 매도, 18일 2천억원대",
+        "points": [
+          "누적 12조1천억원 중 72%가 반도체 2종목."
+        ],
+        "meaning": "매도 멈춤 여부가 지수 회복의 열쇠다."
+      },
+      {
+        "title": "설비투자 120조원대",
+        "preview": "삼성 DS 76.8조, 하이닉스 40조원대 후반",
+        "points": [
+          "내년 투자는 더 늘어날 전망."
+        ],
+        "meaning": "장비주에는 기대 재료, 메모리 가격 우려와는 별개다."
+      },
+      {
+        "title": "이번 주 PCE·연말 휴장",
+        "preview": "23일 PCE, 25일 한미 휴장",
+        "points": [
+          "뉴욕은 24일 조기 폐장."
+        ],
+        "meaning": "거래가 얇아져 변동이 커질 수 있는 주간이다."
+      }
+    ],
+    "interpretation_points": [
+      "밤사이 엇갈린 신호가 시가에서 어느 쪽으로 정리되는지가 첫 확인이다.",
+      "외국인 매도가 12일째로 이어지는지, 코스피 20일선 5,118 부근을 지키는지 본다.",
+      "상승·하락 확률은 산출하지 않았다(검증 전)."
+    ],
+    "stocks": {
+      "000660": {
+        "reason": "수출통제·마이크론 약세에도 NXT +1.22%.",
+        "watch": "ADR −3.33%와의 차이, 18일 저가 1,194,000원."
+      },
+      "005930": {
+        "reason": "설비투자 확대 전망, NXT +1.18%.",
+        "watch": "외국인 매도 축소와 18일 고저 범위 이탈 여부."
+      },
+      "042700": {
+        "reason": "설비투자 기대 vs 수출통제 우려.",
+        "watch": "17일 급등 뒤 이틀째 되밀림 여부."
+      },
+      "329180": {
+        "reason": "18일 +6.18%, 정상회담 후속 기대.",
+        "watch": "후속 발표 없이 급등분 유지 여부."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "개장: 엇갈린 밤사이 신호",
+        "detail": "외국인 12일째 매도 여부와 20일선 5,118."
+      },
+      {
+        "title": "美 하원 수출통제법 표결",
+        "detail": "21일(현지) 예상, 시각 미확인."
+      },
+      {
+        "title": "美 PCE 12/23 22:30",
+        "detail": "예상(보합·근원 +0.2%)보다 높은지."
+      },
+      {
+        "title": "성탄절 휴장 12/25",
+        "detail": "한국 24일까지, 뉴욕 24일 조기 폐장."
+      }
+    ],
+    "key_figure": {
+      "value": "+1.16%",
+      "label": "코스피200 야간선물",
+      "note": "12.19 06:00 KST 마감 · 정산가 대비 · PreKOSPI",
+      "detail": "791.60 · 같은 밤 EWY는 −2.64%",
+      "direction": "up"
+    },
+    "view": {
+      "headline": "미국 지수는 사흘째 올랐지만 반도체엔 규제 소음이 붙었어요. 월요일은 '반도체 시험대'예요.",
+      "mood": {
+        "level": "caution",
+        "note": "지난주 후반 '안도'가 이어지긴 했지만 주말 수출통제법 통과와 메모리주 약세로 다시 '경계' 쪽으로 기울었어요. 공포까지는 아니에요."
+      },
+      "drivers": [
+        {
+          "title": "주말에 규제 뉴스가 나왔다.",
+          "text": "미 상원이 대중 AI칩 수출통제법을 만장일치로 통과시켰고 하원도 21일 통과가 예상돼요. 아직 숫자로 드러난 피해는 없지만, 반도체 비중이 큰 코스피에선 일단 조심하자는 심리로 받아들이기 쉬워요.",
+          "sources": [
+            "yna-marketview"
+          ]
+        },
+        {
+          "title": "지수는 좋고 메모리는 약했다.",
+          "text": "S&P500·나스닥은 사흘째 올랐지만 마이크론은 −6.22%, 샌디스크는 −4.38%였어요. AI 전체에 대한 안도와 메모리 업황에 대한 의심이 함께 있는 상태로 보여요.",
+          "sources": [
+            "yna-marketview",
+            "yf-mu"
+          ]
+        },
+        {
+          "title": "밤사이 신호가 서로 달랐다.",
+          "text": "야간선물은 +1.16%였지만 EWY는 −2.64%, 하이닉스 ADR은 −3.33%였어요. 그런데 아침 NXT에선 하이닉스·삼성이 +1%대라, 장전 매수자는 규제 소식을 크게 보지 않는 쪽으로 읽혀요.",
+          "sources": [
+            "prekospi",
+            "yf-ewy",
+            "naver-000660",
+            "naver-005930"
+          ]
+        },
+        {
+          "title": "외국인 매도가 줄고 있다.",
+          "text": "11일째 팔았지만 하루 매도 규모가 2조8천억원에서 2천억원대로 줄었어요. 투매가 끝나 가는 신호로 보는 시각과 연말 일회성 요인일 수 있다는 시각이 함께 있어요.",
+          "sources": [
+            "yna-foreign",
+            "yna-marketview"
+          ]
+        },
+        {
+          "title": "큰 이벤트는 지나고 PCE가 남았다.",
+          "text": "사상 최대 옵션 만기와 일본은행 인상은 지나갔고, 이번 주 핵심은 23일 미국 PCE예요. 연말 휴장으로 거래가 얇아 작은 뉴스에도 흔들리기 쉬운 주간이에요.",
+          "sources": [
+            "yna-marketview",
+            "yna-weekly"
+          ]
+        }
+      ],
+      "history": [],
+      "paths": {
+        "good": "장 초반 반도체가 NXT처럼 +1% 안팎을 지키고 외국인 순매도가 더 줄거나 매수로 돌면, 규제 소음을 이미 넘긴 것으로 읽을 수 있어요. 코스피가 20일선(5,118 부근) 위에서 18일 고가 5,236을 다시 시도하면 이번 주 산타 랠리 기대가 살아날 수 있어요.",
+        "caution": "시가와 종가는 별개예요. 18일에도 장 초반 5,236까지 올랐다가 반납했어요. ADR·EWY 약세가 늦게 반영돼 반도체가 장중 밀리고 외국인 매도가 다시 커지면, 코스피가 18일 저가 5,113.76과 20일선 아래로 내려갈 수 있어요. 21일(현지) 하원 표결과 23일 PCE가 예상보다 높게 나오는지가 이번 주 조심할 장면이에요."
+      },
+      "estimated_at": "2026-12-21T08:26:00+09:00",
+      "input_cutoff": "2026-12-21T08:25:30+09:00",
+      "added_later": false
+    },
+    "source_labels": {
+      "calendar": "한국거래소 휴장일 안내",
+      "calendar-labs": "CalendarLabs · KRX 2026 휴장일",
+      "naver-kospi": "네이버페이 증권 · 코스피",
+      "naver-kosdaq": "네이버페이 증권 · 코스닥",
+      "naver-kpi200": "네이버페이 증권 · 코스피200",
+      "prekospi": "PreKOSPI · 야간선물·ADR",
+      "daum-000660": "다음 금융 · SK하이닉스 일별",
+      "daum-005930": "다음 금융 · 삼성전자 일별",
+      "daum-042700": "다음 금융 · 한미반도체 일별",
+      "daum-329180": "다음 금융 · HD현대중공업 일별",
+      "naver-000660": "네이버페이 증권 · SK하이닉스",
+      "naver-005930": "네이버페이 증권 · 삼성전자",
+      "naver-042700": "네이버페이 증권 · 한미반도체",
+      "naver-329180": "네이버페이 증권 · HD현대중공업",
+      "yf-gspc": "Yahoo Finance · S&P 500",
+      "yf-ixic": "Yahoo Finance · 나스닥 종합",
+      "yf-sox": "Yahoo Finance · 필라델피아 반도체",
+      "yf-ewy": "Yahoo Finance · EWY",
+      "yf-mu": "Yahoo Finance · 마이크론",
+      "yf-tnx": "Yahoo Finance · 미 10년물",
+      "yf-krw": "Yahoo Finance · USD/KRW",
+      "yna-marketview": "연합뉴스 · 마켓뷰 12/21",
+      "yna-foreign": "연합뉴스 · 외국인 11일째 매도",
+      "yna-capex": "연합뉴스 · 삼전닉스 설비투자",
+      "yna-weekly": "연합뉴스 · 뉴욕증시 주간전망",
+      "yna-return": "연합뉴스 · 李대통령 귀국",
+      "krx-analysis": "한국거래소 통계정보 · 일별 분석",
+      "kr-close-report": "이전 회차 · 12/18 한국 마감",
+      "us-close-report": "이전 회차 · 12/18 미국 마감"
+    }
+  }
+}
