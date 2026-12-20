@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-pre-2026-12-21",
+  "status": "queued",
+  "queued_at_kst": "2026-12-21T08:27:12+09:00",
+  "queued_at_utc": "2026-12-20T23:27:12Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-21/",
+  "deployment_commit": "b75baaf3ba4545847b278234757cabb9f7c0534d",
+  "deployment_run_id": 50694609415,
+  "deployment_conclusion": "success",
+  "kakao_summary": "美 상원 대중 AI칩 수출통제법 통과·마이크론 −6.22%로 반도체 경계. 야간선물 +1.16%지만 EWY −2.64%로 신호 엇갈려, NXT 하이닉스·삼성 +1%대. 외국인 12일째 매도 여부·23일 PCE 주목",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
