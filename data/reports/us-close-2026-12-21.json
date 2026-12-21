@@ -1,0 +1,845 @@
+{
+  "id": "us-close-2026-12-21",
+  "title": "12월 21일 미국장 마감 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-12-21 09:30~16:00 EST 정규장(2026-12-21 23:30 ~ 12-22 06:00 KST)",
+  "market_date": "2026-12-21",
+  "session": "close",
+  "as_of": "2026-12-22T06:00:00+09:00",
+  "queried_at": "2026-12-22T06:27:35+09:00",
+  "is_test": false,
+  "summary": "지수 나흘째 상승, S&P500 +0.66%·나스닥 +0.52%… 앤트로픽 나스닥100 편입 첫날 −4.24%, 알파벳 +2.72%, 칩 장비주 −3%대, 10년물 5.01%",
+  "summary_detail": "12/21 정규장 S&P500 7,349.16(+0.66%), 나스닥 25,017.28(+0.52%), 나스닥100 27,897.92(+0.26%), 다우 49,799.83(+0.45%), 러셀2000 +0.32%, 필라델피아 반도체 10,125.62(−0.67%), VIX 16.92(−2.70%). 앤트로픽은 나스닥100 편입 첫날 장중 −11.87%까지 밀린 뒤 148.50USD(−4.24%). 알파벳은 제미나이 헬륨 호평에 290.16USD(+2.72%). 칩 수출통제 법안 하원 표결(16:00 EST, 결과 미확인)을 앞두고 AMAT −3.20% 등 장비주 약세. 미 10년물 5.010%로 2주 만에 5% 위.",
+  "interpretation": "반등은 나흘째 이어졌지만 장 초반 상승폭을 절반쯤 반납했고 반도체·장비주가 약해 힘은 줄었다(해석). 앤트로픽은 편입 전 급등분을 일부 되돌렸고, 칩 법안과 10년물 5%가 다음 부담이다. 거래 주체·옵션 포지션·분봉 자료는 확인하지 않았다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "7,349.16",
+      "unit": "pt",
+      "delta": "+47.83",
+      "percent": "+0.66",
+      "direction": "up",
+      "source": "yf_gspc",
+      "additional_sources": [],
+      "as_of": "2026-12-22T06:00:00+09:00",
+      "session": "2026-12-21 정규장 종가(16:00 EST = 12/22 06:00 KST) · 12/18 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 나흘째 상승",
+      "range": {
+        "open": "7,345.25",
+        "high": "7,366.67",
+        "low": "7,316.62",
+        "prev_close": "7,301.33"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "25,017.28",
+      "unit": "pt",
+      "delta": "+129.10",
+      "percent": "+0.52",
+      "direction": "up",
+      "source": "yf_ixic",
+      "additional_sources": [],
+      "as_of": "2026-12-22T06:00:00+09:00",
+      "session": "2026-12-21 정규장 종가(16:00 EST = 12/22 06:00 KST) · 12/18 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 장중 고가 25,174.38에서 밀려 마감",
+      "range": {
+        "open": "25,069.10",
+        "high": "25,174.38",
+        "low": "24,881.69",
+        "prev_close": "24,888.18"
+      }
+    },
+    {
+      "name": "나스닥100",
+      "value": "27,897.92",
+      "unit": "pt",
+      "delta": "+71.16",
+      "percent": "+0.26",
+      "direction": "up",
+      "source": "yf_ndx",
+      "additional_sources": [],
+      "as_of": "2026-12-22T06:00:00+09:00",
+      "session": "2026-12-21 정규장 종가(16:00 EST = 12/22 06:00 KST) · 12/18 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 12/21 개장부터 앤트로픽 편입(재구성)",
+      "range": {
+        "open": "27,916.17",
+        "high": "28,038.60",
+        "low": "27,682.31",
+        "prev_close": "27,826.76"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "49,799.83",
+      "unit": "pt",
+      "delta": "+225.20",
+      "percent": "+0.45",
+      "direction": "up",
+      "source": "yf_dji",
+      "additional_sources": [],
+      "as_of": "2026-12-22T06:00:00+09:00",
+      "session": "2026-12-21 정규장 종가(16:00 EST = 12/22 06:00 KST) · 12/18 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "range": {
+        "open": "49,717.33",
+        "high": "49,931.82",
+        "low": "49,654.39",
+        "prev_close": "49,574.63"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,695.67",
+      "unit": "pt",
+      "delta": "+8.50",
+      "percent": "+0.32",
+      "direction": "up",
+      "source": "yf_rut",
+      "additional_sources": [],
+      "as_of": "2026-12-22T06:00:00+09:00",
+      "session": "2026-12-21 정규장 종가(16:00 EST = 12/22 06:00 KST) · 12/18 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "range": {
+        "open": "2,692.46",
+        "high": "2,701.12",
+        "low": "2,683.38",
+        "prev_close": "2,687.17"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "10,125.62",
+      "unit": "pt",
+      "delta": "−68.79",
+      "percent": "−0.67",
+      "direction": "down",
+      "source": "yf_sox",
+      "additional_sources": [],
+      "as_of": "2026-12-22T06:00:00+09:00",
+      "session": "2026-12-21 정규장 종가(16:00 EST = 12/22 06:00 KST) · 12/18 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 장중 9,919.51(−2.70%)까지 하락",
+      "range": {
+        "open": "10,121.41",
+        "high": "10,202.37",
+        "low": "9,919.51",
+        "prev_close": "10,194.41"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "16.92",
+      "unit": "pt",
+      "delta": "−0.47",
+      "percent": "−2.70",
+      "direction": "down",
+      "source": "yf_vix",
+      "additional_sources": [],
+      "as_of": "2026-12-22T06:00:00+09:00",
+      "session": "2026-12-21 정규장 종가(16:00 EST = 12/22 06:00 KST) · 12/18 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 12/18 종가는 Yahoo 수정값 17.39(지난 회차 잠정 17.15) · Yahoo 마지막 갱신 15:01 EST",
+      "range": {
+        "open": "17.74",
+        "high": "17.94",
+        "low": "16.85",
+        "prev_close": "17.39"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "나흘째 상승, 장중 상승폭은 줄여",
+      "fact": "12/21 정규장 S&P500 7,349.16(+47.83pt, +0.66%), 나스닥 25,017.28(+129.10pt, +0.52%), 다우 49,799.83(+225.20pt, +0.45%), 러셀2000 2,695.67(+0.32%)(Yahoo 잠정). Yahoo 라이브는 세 지수가 나흘째 올랐고 장 초반엔 S&P500 +0.8%·나스닥 +1%였다고 전했다. 나스닥은 장중 고가 25,174.38에서 밀려 마감했다. VIX 16.92(−2.70%). 대형 기술주는 마이크로소프트 458.76USD(+1.46%), 애플 342.01USD(+1.26%), 아마존 269.62USD(+1.98%), 메타 722.49USD(+1.41%), 브로드컴 399.79USD(+2.24%)로 올랐다.",
+      "source": "yahoo_live",
+      "additional_sources": [
+        "cnbc_live",
+        "yf_gspc",
+        "yf_ixic",
+        "yf_dji",
+        "yf_rut",
+        "yf_vix",
+        "yf_mega"
+      ]
+    },
+    {
+      "title": "앤트로픽, 나스닥100 편입 첫날 −4.24%",
+      "fact": "앤트로픽은 12/21 개장부터 나스닥100에 편입됐다(CoreWeave 대체, Chip Dispatch). 장중 136.66USD(−11.87%)까지 밀린 뒤 148.50USD(−6.57, −4.24%)로 마감했다. Investing.com은 Claude Opus 차기 모델의 사전학습 연구 사용 제한 발표(12/18) 뒤 연구자·개발자들의 'DeClaude' 구독 해지 움직임이 퍼졌다고 전했고, 재무 영향은 불확실하다고 했다. JPMorgan은 편입 패시브 매수를 약 128억USD로 추정했으나 많이 선반영됐을 수 있다(Yahoo). 나스닥100은 27,897.92(+0.26%)로 나스닥 종합(+0.52%)보다 덜 올랐다.",
+      "source": "inv_ant",
+      "additional_sources": [
+        "yahoo_live",
+        "chipdispatch",
+        "yf_ant",
+        "yf_ndx"
+      ]
+    },
+    {
+      "title": "칩 수출통제 법안 하원 표결, 장비주 약세",
+      "fact": "상원이 12/20 만장일치로 통과시킨 AI Overwatch Act·MATCH Act·Chip Security Act 패키지의 하원 표결이 12/21 16:00 EST(12/22 06:00 KST) '규칙 적용 유예' 방식(3분의 2 찬성 필요)으로 잡혔다(CNBC). Crypto Briefing은 Reuters를 인용해 하원 통과(S.6088)를 보도했지만 게시 시각(11:56 EST)이 표결 예정 시각보다 이르고 표결 수가 없어, 결과는 미확인으로 둔다. 장비주 AMAT −3.20%, 램리서치 −3.07%, KLA −3.78%, 필라델피아 반도체 10,125.62(−0.67%, 장중 −2.70%). 엔비디아는 +0.16%, AMD 504.94USD(−1.54%), 마이크론 800.00USD(−0.79%), TSMC ADR 358.04USD(+0.84%). 중국 외교부는 '수출통제 남용'이라고 비판했다(Yahoo).",
+      "source": "cnbc_house",
+      "additional_sources": [
+        "cb_house",
+        "yahoo_live",
+        "cnbc_live",
+        "yf_sox",
+        "yf_amat",
+        "yf_semieq",
+        "yf_nvda",
+        "yf_chips"
+      ]
+    },
+    {
+      "title": "알파벳 +2.72%, 제미나이 헬륨 호평",
+      "fact": "알파벳은 12/18 공개한 제미나이 헬륨이 속도·비용·코딩에서 호평을 받아(TheFly) 장전부터 올랐고 290.16USD(+7.67, +2.72%)로 마감했다. 시가 294.52USD·장중 296.69USD보다는 낮게 끝났다. Reuters는 회사 고유 재료보다 연말 랠리 기대를 들었다(Chip Dispatch 인용).",
+      "source": "fly_googl",
+      "additional_sources": [
+        "chipdispatch",
+        "yf_googl"
+      ]
+    },
+    {
+      "title": "10년물 5.01%, 2주 만에 5% 위",
+      "fact": "미 10년물 5.010%(Yahoo ^TNX 13:59 EST, 12/18 4.979% 대비 +3.1bp), 30년물 5.40%(Yahoo 라이브). Yahoo는 12/23 PCE 등이 내년 최소 두 번 추가 인상 기대를 굳힐 수 있다고 전했고, Chip Dispatch는 CME FedWatch 1월 25bp 인상 확률을 약 83%로 전했다(시장 내재값). 달러지수 106.21(−0.08%), 금 근월물 3,635.6USD(−1.15%), 비트코인 44,889.54USD(06:16 KST, 하루 전 같은 시각 대비 Yahoo −3.27%).",
+      "source": "yahoo_live",
+      "additional_sources": [
+        "chipdispatch",
+        "yf_tnx",
+        "yf_dxy",
+        "yf_gc",
+        "yf_btc"
+      ]
+    },
+    {
+      "title": "개별 재료: ASTS·비스트라·카스닷컴",
+      "fact": "AST 스페이스모바일 32.83USD(+16.75%)는 통신 3사 합작사와 제휴(Yahoo). 비스트라 148.90USD(+6.46%)는 아마존과 원전 개발 협약(Chip Dispatch, 사업 미확정). 캐피털원이 카스닷컴을 약 9.93억USD 현금에 인수하기로 해 카스닷컴 16.93USD(+31.96%), 캐피털원 170.37USD(−0.34%)(Yahoo). 로블록스 78.02USD(+8.59%)는 이유를 확인하지 못했다.",
+      "source": "yahoo_live",
+      "additional_sources": [
+        "chipdispatch",
+        "yf_asts",
+        "yf_vst",
+        "yf_others"
+      ]
+    },
+    {
+      "title": "배경(12/18 일별): 상승 종목 67%, 다우·소형주 ETF는 아직 하락 추세 조건",
+      "fact": "12/18 일별 자료(분할 보정 가격수익률, 배당 미포함, ETF는 지수 값 아님, 12/21 자료는 미제공): SPY 20거래일 +1.61%로 20일선(718.09) 위·60일선(746.71) 아래 혼조, QQQ 20거래일 +5.09%(혼조), DIA +0.93%·IWM +0.98%는 하락 추세 조건. 업종 ETF의 20거래일 SPY 대비 상대 수익률은 커뮤니케이션 XLC +9.32%p, 반도체 SOXX +6.21%p, 정보기술 XLK +3.11%p로 강하고 에너지 XLE −2.99%p, 금융 XLF −2.81%p, 소재 XLB −2.54%p로 약했다. 12/18 OTC 제외 전체 증권(ETF·우선주·워런트 포함, 보통주 시장 폭 아님) 상승 8,385·하락 3,837(상승 비율 67.19%). 관찰 종목 20거래일: 마이크론 +16.79%, AMD +4.83%, 알파벳 +3.61%, 아마존 +2.72%(모두 혼조), 엔비디아 −3.26%, 램리서치 −3.19%, AMAT −3.15%(혼조).",
+      "source": "massive_run",
+      "additional_sources": []
+    }
+  ],
+  "stocks": [
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "148.50",
+      "currency": "USD",
+      "delta": "−6.57",
+      "percent": "−4.24",
+      "direction": "down",
+      "source": "yf_ant",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-22T06:00:00+09:00",
+      "session": "2026-12-21 정규장 종가(16:00 EST = 12/22 06:00 KST) · 12/18 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 나스닥100 편입 첫 거래일",
+      "reason": "12/21 개장부터 나스닥100에 편입됐지만 장중 136.66USD(−11.87%)까지 밀린 뒤 148.50USD(−4.24%)로 낙폭을 줄였다. Investing.com은 11/24 이후 가장 큰 장중 하락이라며, 12/18 발표한 차기 Claude Opus 모델의 사전학습 연구 사용 제한에 반발한 개발자·연구자들의 'DeClaude'(구독 해지) 움직임을 함께 전했다. 매출 영향은 불확실하다고 했다. JPMorgan은 편입에 따른 패시브 매수를 약 128억USD로 추정했지만 상당 부분이 이미 반영됐을 수 있다(Yahoo). 직전 6거래일 +33.5%였다.",
+      "watch": "편입 매수가 끝난 뒤 장중 저가 136.66USD를 지키는지, 구독 해지 움직임이 실제 매출 지표나 회사 발표로 확인되는지.",
+      "reason_sources": [
+        "inv_ant",
+        "yahoo_live",
+        "yf_ant"
+      ],
+      "range": {
+        "open": "150.56",
+        "high": "150.71",
+        "low": "136.66",
+        "prev_close": "155.07"
+      }
+    },
+    {
+      "name": "알파벳",
+      "ticker": "GOOGL",
+      "price": "290.16",
+      "currency": "USD",
+      "delta": "+7.67",
+      "percent": "+2.72",
+      "direction": "up",
+      "source": "yf_googl",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-22T06:00:00+09:00",
+      "session": "2026-12-21 정규장 종가(16:00 EST = 12/22 06:00 KST) · 12/18 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 장전 293.49USD(+3.89%, 09:04 EST, 오늘 장전 회차)보다 낮게 마감",
+      "reason": "12/18 공개한 제미나이 헬륨이 속도·비용·코딩에서 호평을 받아(TheFly) 장전부터 올랐고, 294.52USD로 출발해 장중 296.69USD까지 오른 뒤 290.16USD(+2.72%)로 마감했다. Reuters는 회사 고유 재료 대신 연말 랠리 기대를 이유로 들었다(Chip Dispatch 인용).",
+      "watch": "시가 294.52USD를 다시 넘는지, 제미나이 헬륨 사용·가격 관련 후속 발표.",
+      "reason_sources": [
+        "fly_googl",
+        "chipdispatch",
+        "yf_googl"
+      ],
+      "range": {
+        "open": "294.52",
+        "high": "296.69",
+        "low": "288.48",
+        "prev_close": "282.49"
+      }
+    },
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "141.44",
+      "currency": "USD",
+      "delta": "+0.22",
+      "percent": "+0.16",
+      "direction": "up",
+      "source": "yf_nvda",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-22T06:00:00+09:00",
+      "session": "2026-12-21 정규장 종가(16:00 EST = 12/22 06:00 KST) · 12/18 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 시가 145.02USD(+2.69%)에서 상승폭 대부분 반납",
+      "reason": "상원이 12/20 만장일치로 통과시킨 칩 수출통제 법안의 하원 표결이 12/21 16:00 EST(12/22 06:00 KST)로 잡혔다(CNBC). 6거래일간 약 25% 올랐고(Yahoo), Barclays는 3개월 약 40% 하락에도 아시아 공급망·고객 기반은 대체로 유지된다고 봤다(CNBC). 145.02USD로 출발해 141.44USD(+0.16%)로 마감했다.",
+      "watch": "하원 표결 결과(이번 실행에서 미확인)와 대통령 서명 여부, 6거래일 급반등 뒤 140USD 부근 지지.",
+      "reason_sources": [
+        "cnbc_house",
+        "yahoo_live",
+        "cnbc_live",
+        "yf_nvda"
+      ],
+      "range": {
+        "open": "145.02",
+        "high": "145.93",
+        "low": "140.19",
+        "prev_close": "141.22"
+      }
+    },
+    {
+      "name": "어플라이드 머티어리얼즈",
+      "ticker": "AMAT",
+      "price": "317.75",
+      "currency": "USD",
+      "delta": "−10.51",
+      "percent": "−3.20",
+      "direction": "down",
+      "source": "yf_amat",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-22T06:00:00+09:00",
+      "session": "2026-12-21 정규장 종가(16:00 EST = 12/22 06:00 KST) · 12/18 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 램리서치·KLA도 −3%대",
+      "reason": "하원 표결을 앞둔 법안 패키지에 적대국 기업에 대한 반도체 장비 판매를 막는 MATCH Act가 들어 있다(CNBC). 장비주가 동반 약세였다: AMAT 317.75USD(−3.20%), 램리서치 191.13USD(−3.07%), KLA 147.04USD(−3.78%). 법안과 주가 하락의 직접 인과는 확인되지 않은 해석이다.",
+      "watch": "하원 통과 여부와 동맹국 장비 판매 제한 범위, 장중 저가 310.01USD 지지.",
+      "reason_sources": [
+        "cnbc_house",
+        "yf_amat",
+        "yf_semieq"
+      ],
+      "range": {
+        "open": "324.66",
+        "high": "325.37",
+        "low": "310.01",
+        "prev_close": "328.26"
+      }
+    },
+    {
+      "name": "AST 스페이스모바일",
+      "ticker": "ASTS",
+      "price": "32.83",
+      "currency": "USD",
+      "delta": "+4.71",
+      "percent": "+16.75",
+      "direction": "up",
+      "source": "yf_asts",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-22T06:00:00+09:00",
+      "session": "2026-12-21 정규장 종가(16:00 EST = 12/22 06:00 KST) · 12/18 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "AT&T·버라이즌·T모바일 합작사와의 제휴 소식에 장중 35.46USD(+26.10%)까지 올랐고 32.83USD(+16.75%)로 마감했다. 올해 들어 아직 50% 넘게 하락한 상태다(Yahoo).",
+      "watch": "제휴의 계약 규모·일정 원문 공개와 급등 다음 날 되밀림.",
+      "reason_sources": [
+        "yahoo_live",
+        "yf_asts"
+      ],
+      "range": {
+        "open": "32.55",
+        "high": "35.46",
+        "low": "31.78",
+        "prev_close": "28.12"
+      }
+    },
+    {
+      "name": "비스트라",
+      "ticker": "VST",
+      "price": "148.90",
+      "currency": "USD",
+      "delta": "+9.04",
+      "percent": "+6.46",
+      "direction": "up",
+      "source": "yf_vst",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-22T06:00:00+09:00",
+      "session": "2026-12-21 정규장 종가(16:00 EST = 12/22 06:00 KST) · 12/18 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "아마존과 비버밸리 발전소의 원전 개발 협약 소식에 장전 +5.4%였고(Chip Dispatch) 정규장 148.90USD(+6.46%)로 마감했다. 사업 추진은 아직 확정되지 않았다.",
+      "watch": "협약의 투자 규모·일정 공시와 AI 전력 수요주 동반 강세가 이어지는지.",
+      "reason_sources": [
+        "chipdispatch",
+        "yf_vst"
+      ],
+      "range": {
+        "open": "146.49",
+        "high": "150.01",
+        "low": "144.63",
+        "prev_close": "139.86"
+      }
+    }
+  ],
+  "fx": {
+    "label": "원·달러 환율(글로벌 호가)",
+    "value": "1,332.80",
+    "unit": "원",
+    "delta": "−8.98원",
+    "direction": "down",
+    "source": "yf_krw",
+    "additional_sources": [
+      "yf_tnx",
+      "yf_dxy",
+      "yf_gc",
+      "yf_cl"
+    ],
+    "as_of": "2026-12-22T06:16:24+09:00",
+    "session": "Yahoo KRW=X 2026-12-21 16:16 EST(12/22 06:16 KST) 글로벌 호가 · 지난 미국 마감 회차 같은 시각 값 1,341.78원(12/19 06:15 KST) 대비 계산 · 서울 외환시장 종가 아님. 참고: 미 10년물 5.010%(13:59 EST, 12/18 4.979% 대비 +3.1bp), 달러지수 106.21(−0.08%), 금 근월물 3,635.6USD/온스(−1.15%), WTI 근월물 81.75USD/배럴(16:06 EST; 전일 대비는 Yahoo 일봉 +0.62%와 Yahoo 라이브 +1.31%가 달라 미확인)."
+  },
+  "next_checks": [
+    {
+      "label": "2026-12-22 09:00 KST",
+      "title": "한국장 개장(화)",
+      "detail": "미국 반도체 장비주 −3%대와 칩 수출통제 법안이 한국 장비·반도체주에 어떻게 반영되는지 본다. 12/21 코스피는 5,290.34(+2.72%)였다(지난 한국 마감 회차)."
+    },
+    {
+      "label": "확인 순서",
+      "title": "하원 칩 수출통제 법안 표결 결과",
+      "detail": "12/21 16:00 EST 표결 예정이었으나 결과는 이번 실행에서 미확인. 통과 시 대통령 서명과 장비주 반응을 본다."
+    },
+    {
+      "label": "12/22(미 동부) · 시각 확인 순서",
+      "title": "12월 콘퍼런스보드 소비자신뢰",
+      "detail": "미시간대 반등(56.4)과 같은 방향인지 본다(Yahoo 일정)."
+    },
+    {
+      "label": "12/23(미 동부) · 시각 확인 순서",
+      "title": "11월 PCE·3분기 GDP 확정치·내구재·신규주택",
+      "detail": "물가가 높게 나와 10년물이 5%를 더 넘는지 본다(Yahoo 일정)."
+    },
+    {
+      "label": "2026-12-25 03:00 KST",
+      "title": "미국 조기 폐장(12/24 13:00 EST)·12/25 휴장",
+      "detail": "NYSE 공식 달력 기준. 거래가 얇아 등락폭이 커질 수 있다."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://www.nyse.com/markets/hours-calendars",
+    "market_date": "2026-12-21",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-22T06:16:00+09:00",
+    "note": "NYSE 공식 페이지를 이번 실행에서 WebFetch로 직접 열어 2026 휴장 목록(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)과 조기 폐장 목록(11/27·12/24 13:00 ET)에 12/21(월)이 없음을 확인했다. 정규장 09:30~16:00 EST(12/21 23:30 ~ 12/22 06:00 KST). 미국 동부는 2026-11-01부터 EST(UTC−5)."
+  },
+  "calculation_notes": "Yahoo 차트 API(2026-12-22 06:16~06:18 KST 조회) 일봉의 12/21·12/18 정규장 종가로 계산: ^GSPC 7,349.16−7,301.33=+47.83(+0.66%); ^IXIC 25,017.28−24,888.18=+129.10(+0.52%); ^NDX 27,897.92−27,826.76=+71.16(+0.26%); ^DJI 49,799.83−49,574.63=+225.20(+0.45%); ^RUT 2,695.67−2,687.17=+8.50(+0.32%); ^SOX 10,125.62−10,194.41=−68.79(−0.67%), 장중 저가 9,919.51/10,194.41−1=−2.70%; ^VIX 16.92−17.39=−0.47(−2.70%); ^TNX 5.010−4.979=+0.031(+3.1bp); DX-Y.NYB 106.21−106.29=−0.08(−0.08%); GC=F 3,635.6−3,677.9=−42.3(−1.15%); KRW=X 1,332.80−1,341.78(12/19 06:15 KST 호가)=−8.98원; BTC-USD 44,889.54 vs Yahoo 하루 전 봉 46,406.33=−3.27%. 종목: ANT 148.50−155.07=−6.57(−4.24%), 장중 저가 136.66/155.07−1=−11.87%; GOOGL 290.16−282.49=+7.67(+2.72%); NVDA 141.44−141.22=+0.22(+0.16%), 시가 145.02/141.22−1=+2.69%; AMAT 317.75−328.26=−10.51(−3.20%); LRCX 191.13/197.18−1=−3.07%; KLAC 147.04/152.82−1=−3.78%; ASTS 32.83−28.12=+4.71(+16.75%), 장중 고가 35.46/28.12−1=+26.10%; VST 148.90−139.86=+9.04(+6.46%); AMD 504.94/512.84−1=−1.54%; MU 800.00/806.37−1=−0.79%; TSM 358.04/355.06−1=+0.84%; MSFT 458.76/452.15−1=+1.46%; AAPL 342.01/337.76−1=+1.26%; AMZN 269.62/264.38−1=+1.98%; META 722.49/712.46−1=+1.41%; AVGO 399.79/391.05−1=+2.24%; CARS 16.93/12.83−1=+31.96%; COF 170.37/170.95−1=−0.34%; RBLX 78.02/71.85−1=+8.59%. WTI는 Yahoo 일봉(81.25→81.75, +0.62%)과 Yahoo 라이브 표시(+1.06, +1.31%)가 달라 전일 대비 미사용.",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE · 거래시간·휴장일",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "note": "이번 실행(2026-12-22 06:16 KST 무렵) WebFetch로 원문 열람. 12/21(월) 휴장·조기 폐장 아님, 12/24 13:00 ET 조기 폐장, 12/25 휴장."
+    },
+    {
+      "id": "yahoo_live",
+      "label": "Yahoo Finance · 12/21 시장 라이브",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+      "note": "Grace O'Donnell·David Hollerith·Ines Ferré, 2026-12-21 15:05 CST 갱신, 12/22 06:2x KST 열람. 나흘째 상승, 장 초반 S&P +0.8%·나스닥 +1%, 앤트로픽 장 초반 −10% 넘게·JPMorgan 패시브 매수 약 128억USD 추정·6거래일 연속 상승 뒤·12/15 보호예수 해제, 엔비디아 6거래일 약 25%·Dan Niles, 상원 법안·하원 월요일 오후 표결·중국 외교부 비판, ASTS 제휴, 캐피털원-카스닷컴 약 9.93억USD, 10년물 5% 위·30년물 5.40%, 유가(이란·후티), 주간 일정(12/22 소비자신뢰, 12/23 PCE·GDP·내구재·신규주택)."
+    },
+    {
+      "id": "inv_ant",
+      "label": "Investing.com · 앤트로픽 나스닥100 첫날 하락, 'DeClaude'",
+      "url": "https://investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606",
+      "note": "Vlad Schepkov, 2026-12-21 10:45 게시·14:34 갱신(시간대 미표기). 장중 −12% 136.66USD(11/24 이후 최대 장중 하락), 오후 약 −7%, 공모가 83USD 대비 약 74% 위, 직전 6거래일 +33.5%, 사전학습 연구 사용 제한 발표와 구독 해지 움직임, 재무 영향 불확실."
+    },
+    {
+      "id": "cnbc_house",
+      "label": "CNBC · AI 칩 수출통제 법안 하원 표결",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "note": "Justin Papp, 2026-12-21 14:15 EST. AI Overwatch·MATCH·Chip Security Act, 상원 12/20 만장일치, 하원 12/21 16:00 ET 규칙 적용 유예(3분의 2), Megaspeed 논란. 결과 미보도."
+    },
+    {
+      "id": "cb_house",
+      "label": "Crypto Briefing · 하원 AI 칩 수출 법안 통과 보도",
+      "url": "https://cryptobriefing.com/us-house-passes-ai-chip-export-bill/",
+      "note": "John Chen, 2026-12-21 11:56 EST 표기. Reuters 인용 하원 통과·대통령 서명 대기, 표결 수 없음. 게시 시각이 예정 표결(16:00 ET)보다 일러 결과 확인 자료로 쓰지 않음."
+    },
+    {
+      "id": "cnbc_live",
+      "label": "CNBC · 12/21 시장 라이브",
+      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+      "note": "2026-12-21 16:15 EST 갱신 열람. 지수 마감, 알파벳 2% 넘게 상승, Barclays 엔비디아 공급망 평가, Megaspeed 인도네시아 법인 거래 제한, 브로드컴 +2% 이상, 10년물 4.9872%(시각 미표기), 코스피 +2.72%."
+    },
+    {
+      "id": "chipdispatch",
+      "label": "Chip Dispatch(MLQ.ai) · 앤트로픽 편입·알파벳 장전 상승",
+      "url": "https://chipdispatch.com/articles/anthropic-joins-nasdaq-100-as-alphabet-rises-3-7-without-a-catalyst",
+      "note": "Sophie Lindqvist, 2026-12-21. Reuters 인용: 알파벳 장전 +3.7% 고유 재료 없음·연말 랠리, 앤트로픽 CoreWeave 대체 편입, 비스트라 장전 +5.4%(아마존 원전 협약, 사업 미확정), CME FedWatch 1월 인상 약 83%."
+    },
+    {
+      "id": "fly_googl",
+      "label": "TheFly(TipRanks) · 알파벳 장전 상승, 제미나이 헬륨",
+      "url": "https://www.tipranks.com/news/the-fly/alphabet-shares-up-3-5-premarket-as-gemini-helium-receives-positive-reviews-thefly-news",
+      "note": "2026-12-21 12:55 UTC. 오늘 장전 회차(us-pre-2026-12-21)에서 열람, 이번 실행에서 다시 열지 않음. 12/18 공개, 초기 평가 긍정적."
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P 500",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥 종합",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_ndx",
+      "label": "Yahoo Finance · 나스닥100",
+      "url": "https://finance.yahoo.com/quote/%5ENDX/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/%5EDJI/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀 2000",
+      "url": "https://finance.yahoo.com/quote/%5ERUT/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/%5ESOX/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/%5EVIX/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미 10년물",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_dxy",
+      "label": "Yahoo Finance · 달러지수",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_gc",
+      "label": "Yahoo Finance · 금 선물",
+      "url": "https://finance.yahoo.com/quote/GC%3DF/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_cl",
+      "label": "Yahoo Finance · WTI 선물",
+      "url": "https://finance.yahoo.com/quote/CL%3DF/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_krw",
+      "label": "Yahoo Finance · 원/달러",
+      "url": "https://finance.yahoo.com/quote/KRW%3DX/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_btc",
+      "label": "Yahoo Finance · 비트코인",
+      "url": "https://finance.yahoo.com/quote/BTC-USD/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_ant",
+      "label": "Yahoo Finance · 앤트로픽",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_googl",
+      "label": "Yahoo Finance · 알파벳",
+      "url": "https://finance.yahoo.com/quote/GOOGL/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_amat",
+      "label": "Yahoo Finance · 어플라이드 머티어리얼즈",
+      "url": "https://finance.yahoo.com/quote/AMAT/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_semieq",
+      "label": "Yahoo Finance · 램리서치·KLA",
+      "url": "https://finance.yahoo.com/quote/LRCX/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음. LRCX·KLAC 일봉."
+    },
+    {
+      "id": "yf_chips",
+      "label": "Yahoo Finance · AMD·마이크론·TSMC ADR",
+      "url": "https://finance.yahoo.com/quote/AMD/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음. AMD·MU·TSM 일봉."
+    },
+    {
+      "id": "yf_asts",
+      "label": "Yahoo Finance · AST 스페이스모바일",
+      "url": "https://finance.yahoo.com/quote/ASTS/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_vst",
+      "label": "Yahoo Finance · 비스트라",
+      "url": "https://finance.yahoo.com/quote/VST/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음."
+    },
+    {
+      "id": "yf_mega",
+      "label": "Yahoo Finance · 대형 기술주",
+      "url": "https://finance.yahoo.com/quote/MSFT/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음. MSFT·AAPL·AMZN·META·AVGO 일봉."
+    },
+    {
+      "id": "yf_others",
+      "label": "Yahoo Finance · 카스닷컴·캐피털원·로블록스",
+      "url": "https://finance.yahoo.com/quote/CARS/",
+      "note": "Yahoo Finance 차트 API 일봉·meta, 2026-12-22 06:16~06:18 KST 조회. 장 마감 직후 잠정값이며 지연 시세일 수 있음. CARS·COF·RBLX 일봉."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석(12/18 기준)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/50901121839",
+      "note": "요청 커밋 b830533a6dcb0b51271ebf10c97f027d89bdfc20의 Collect US briefing inputs 실행 50901121839 성공. 산출물 us-analysis-50901121839 digest 일치, requested_end_date 2026-12-21이나 반환 data_date 2026-12-18(12/21 자료 미제공), queried_at 2026-12-22T06:25:25+09:00, 39개 요청. 제공업체 Massive(일별 집계·정규장 open-close). 관찰 종목 12/18 정규장 종가(GOOGL 282.49, NVDA 141.22, AMD 512.84, MU 806.37, AMAT 328.26, LRCX 197.18, AMZN 264.38)는 Yahoo 일봉과 일치. 전일 배경 분석으로만 사용.",
+      "show_public": false
+    }
+  ],
+  "reading": {
+    "headline": "나흘째 상승, 앤트로픽은 편입 첫날 하락",
+    "summary_points": [
+      "S&P500 +0.66%, 나스닥 +0.52%로 나흘째 올랐다.",
+      "앤트로픽은 나스닥100 편입 첫날 −4.24%였다.",
+      "칩 장비주 −3%대, 10년물은 5.01%로 올랐다."
+    ],
+    "notices": [
+      "업종·추세 배경은 12/18 일별 자료다(12/21 미제공). ETF는 지수 값이 아니고 시장 폭은 ETF·우선주 등 포함 전체 증권 기준이다.",
+      "지수·종목은 장 마감 직후 Yahoo로 확인한 잠정 종가다. 하원 칩 수출통제 법안 표결 결과는 이번 실행에서 확인하지 못했다.",
+      "유가 전일 대비는 자료 간 차이로 미확인, 원·달러는 서울 종가가 아닌 글로벌 호가다. 거래 주체·옵션·분봉 자료는 보지 않았다."
+    ],
+    "issues": [
+      {
+        "title": "나흘째 상승, 상승폭은 줄여",
+        "preview": "S&P500 +0.66%, 나스닥 +0.52%, 다우 +0.45%.",
+        "points": [
+          "장 초반 나스닥 +1%에서 절반쯤 반납.",
+          "MS·애플·아마존·메타 1%대 상승."
+        ],
+        "meaning": "반등은 이어졌지만 힘은 약해졌다."
+      },
+      {
+        "title": "앤트로픽 편입 첫날 −4.24%",
+        "preview": "장중 −11.87%까지 밀린 뒤 낙폭 축소.",
+        "points": [
+          "'DeClaude' 구독 해지 움직임이 퍼졌다(Investing.com).",
+          "나스닥100은 +0.26%로 종합지수보다 덜 올랐다."
+        ],
+        "meaning": "편입 기대가 미리 반영된 뒤 매물이 나왔다."
+      },
+      {
+        "title": "칩 수출통제 표결, 장비주 약세",
+        "preview": "AMAT −3.20%, 램리서치 −3.07%, KLA −3.78%.",
+        "points": [
+          "하원 표결은 16:00 EST 예정, 결과 미확인.",
+          "반도체 지수 −0.67%(장중 −2.70%)."
+        ],
+        "meaning": "장비 판매 제한 우려가 업종을 눌렀다(해석)."
+      },
+      {
+        "title": "알파벳 +2.72%",
+        "preview": "제미나이 헬륨 호평, 장전 +3.89%보다는 낮게.",
+        "points": [
+          "시가 294.52USD 아래에서 마감."
+        ],
+        "meaning": "AI 경쟁력 기대가 대형주를 받쳤다."
+      },
+      {
+        "title": "10년물 5.01%",
+        "preview": "2주 만에 다시 5% 위, 30년물 5.40%.",
+        "points": [
+          "12/23 PCE가 추가 인상 기대를 굳힐 수 있다(Yahoo)."
+        ],
+        "meaning": "금리가 고평가 성장주의 부담이다."
+      },
+      {
+        "title": "개별 재료",
+        "preview": "ASTS +16.75%, 비스트라 +6.46%, 카스닷컴 +31.96%.",
+        "points": [
+          "제휴·원전 협약·인수 소식이 이유다."
+        ],
+        "meaning": "지수와 별개로 재료주가 크게 움직였다."
+      },
+      {
+        "title": "배경: 12/18 일별 추세",
+        "preview": "상승 종목 67.19%, SPY는 20일선 위·60일선 아래.",
+        "points": [
+          "XLC +9.32%p, SOXX +6.21%p로 강했다.",
+          "DIA·IWM은 아직 하락 추세 조건."
+        ],
+        "meaning": "반등은 넓지만 긴 추세 회복은 아직이다."
+      }
+    ],
+    "interpretation_points": [
+      "하원 법안 결과가 한국 장비주에 번지는지.",
+      "앤트로픽 편입 매수 뒤 136.66USD 지지.",
+      "12/23 PCE 앞 10년물 5% 유지 여부."
+    ],
+    "stocks": {
+      "ANT": {
+        "reason": "편입 첫날 −4.24%, 장중 −11.87%.",
+        "watch": "장중 저가 136.66USD 지지."
+      },
+      "GOOGL": {
+        "reason": "제미나이 헬륨 호평에 +2.72%.",
+        "watch": "시가 294.52USD 회복."
+      },
+      "NVDA": {
+        "reason": "시가 +2.69%에서 +0.16%로 밀려.",
+        "watch": "하원 표결 결과."
+      },
+      "AMAT": {
+        "reason": "장비 수출 제한 우려 속 −3.20%.",
+        "watch": "법안 통과·범위."
+      },
+      "ASTS": {
+        "reason": "통신 3사 합작사 제휴에 +16.75%.",
+        "watch": "계약 원문·되밀림."
+      },
+      "VST": {
+        "reason": "아마존 원전 협약에 +6.46%.",
+        "watch": "투자 규모 공시."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "한국장 개장(화)",
+        "detail": "미국 장비주 약세가 한국 반도체 장비주로 번지는지 본다."
+      },
+      {
+        "title": "하원 칩 법안 표결 결과",
+        "detail": "결과 미확인. 통과 시 장비주 반응을 본다."
+      },
+      {
+        "title": "12월 소비자신뢰",
+        "detail": "미시간대 반등과 같은 방향인지 본다."
+      },
+      {
+        "title": "11월 PCE·GDP 확정치",
+        "detail": "10년물이 5%를 더 넘는지 본다."
+      },
+      {
+        "title": "조기 폐장·성탄 휴장",
+        "detail": "거래가 얇아 등락이 커질 수 있다."
+      }
+    ],
+    "key_figure": {
+      "value": "−4.24%",
+      "label": "앤트로픽 편입 첫날",
+      "detail": "148.50USD · 장중 −11.87%까지",
+      "direction": "down"
+    },
+    "view": {
+      "headline": "반등은 나흘째지만 힘이 빠지고 있어요. 금리 5%와 칩 법안이 다음 고비예요.",
+      "mood": {
+        "level": "relief",
+        "note": "나흘째 오르고 VIX가 16.92로 더 내려 안도는 이어졌어요. 다만 장 초반 상승폭을 절반쯤 반납했고 반도체가 밀려 12/18보다 힘은 약해졌어요(작성자 해석)."
+      },
+      "drivers": [
+        {
+          "title": "편입 이벤트는 '소문에 사고 뉴스에 판다'.",
+          "text": "앤트로픽은 편입 전 6거래일 +33.5% 오른 뒤 편입 첫날 장중 −11.87%까지 밀렸어요. 기대 매수가 먼저 들어온 이벤트에서 흔히 나오는 차익 실현으로 보이고, 구독 해지 움직임 보도가 불안을 더했어요. 실제 매도 주체는 확인하지 않았어요.",
+          "sources": [
+            "inv_ant",
+            "yahoo_live",
+            "yf_ant"
+          ]
+        },
+        {
+          "title": "칩 법안이 장비주를 눌렀다.",
+          "text": "장비 판매 제한(MATCH Act)이 든 법안의 하원 표결을 앞두고 AMAT·램리서치·KLA가 −3%대였어요. 법안이 통과하면 동맹국 장비 판매까지 영향을 받을 수 있다는 걱정이 반영된 것으로 보여요.",
+          "sources": [
+            "cnbc_house",
+            "yf_amat",
+            "yf_semieq"
+          ]
+        },
+        {
+          "title": "AI 기대는 알파벳으로 옮겨 갔다.",
+          "text": "제미나이 헬륨 호평에 알파벳이 +2.72%였고 대형 기술주가 1%대로 올라 지수를 받쳤어요. 다만 시가보다 낮게 끝나 장중 매수 힘은 약했어요.",
+          "sources": [
+            "fly_googl",
+            "yf_googl",
+            "yf_mega"
+          ]
+        },
+        {
+          "title": "10년물 5%는 계속 부담.",
+          "text": "10년물이 5.01%로 2주 만에 다시 5%를 넘었어요. 금리가 오르면 비싼 성장주의 매력이 줄어든다고 받아들이기 쉬워요. 12/23 PCE가 다음 고비예요.",
+          "sources": [
+            "yahoo_live",
+            "yf_tnx"
+          ]
+        }
+      ],
+      "history": [],
+      "paths": {
+        "good": "12/22 한국장에서 장비주가 미국 약세를 크게 따라가지 않고, 미국장에서 S&P500이 12/21 저가 7,316.62 위를 지키면 성탄 주간 반등이 이어질 수 있어요. 앤트로픽이 장중 저가 136.66USD 위에서 안정되면 편입 충격은 하루로 끝났다고 볼 수 있어요.",
+        "caution": "하원이 법안을 통과시키면 장비·반도체주가 장 초반부터 더 밀릴 수 있어요. 10년물이 12/23 PCE 뒤 5%를 더 넘거나, 앤트로픽이 136.66USD를 깨면 AI 대형주 전반의 차익 실현이 커질 수 있어요. 12/24 조기 폐장 전 얇은 거래는 등락을 키울 수 있어요."
+      },
+      "estimated_at": "2026-12-22T06:27:35+09:00",
+      "input_cutoff": "2026-12-22T06:27:35+09:00",
+      "added_later": false
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-12-21T16:15:00-05:00",
+      "kst": "2026-12-22T06:15:00+09:00",
+      "utc": "2026-12-21T21:15:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-12-21T16:15:35-05:00",
+      "kst": "2026-12-22T06:15:35+09:00",
+      "utc": "2026-12-21T21:15:35Z"
+    },
+    "start_offset_seconds": 35,
+    "delay_seconds": 35,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, gh api(REST), WebSearch·WebFetch(NYSE·Yahoo Finance·Investing.com·CNBC·Chip Dispatch 열람 성공, Benzinga·Proactive 403), Yahoo Finance 차트 API. 체크아웃 /home/user/cost, main을 origin/main으로 fast-forward.",
+    "model_setting": "not_verified",
+    "request_commit": "b830533a6dcb0b51271ebf10c97f027d89bdfc20",
+    "analysis_run_id": 50901121839,
+    "analysis_status": "success (artifact us-analysis-50901121839 지문 일치, 요청 end_date 2026-12-21·반환 data_date 2026-12-18, 전일 배경 분석으로 사용)",
+    "analysis_artifact": "us-analysis-50901121839",
+    "analysis_digest_match": true,
+    "analysis_data_date": "2026-12-18",
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-close-2026-12-21.json"
+  }
+}
