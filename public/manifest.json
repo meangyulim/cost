@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-pre-2026-12-21",
+  "latest_id": "kr-close-2026-12-21",
   "reports": [
+    {
+      "id": "kr-close-2026-12-21",
+      "is_test": false,
+      "market": "KR",
+      "session": "close",
+      "market_date": "2026-12-21",
+      "title": "12월 21일 한국장 마감",
+      "summary": "코스피 +2.72% 5,290.34… 반도체 매도 진정에 삼성전자 +4.21%, CES 기대에 현대차 +15.23%, 기관 +1.3조 매수·외국인 12거래일째 매도",
+      "as_of": "2026-12-21T15:30:00+09:00",
+      "queried_at": "2026-12-21T15:55:00+09:00",
+      "path": "reports/kr-close-2026-12-21/"
+    },
     {
       "id": "kr-pre-2026-12-21",
       "is_test": false,
