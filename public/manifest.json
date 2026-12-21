@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-close-2026-12-21",
+  "latest_id": "us-pre-2026-12-21",
   "reports": [
+    {
+      "id": "us-pre-2026-12-21",
+      "is_test": false,
+      "market": "US",
+      "session": "pre",
+      "market_date": "2026-12-21",
+      "title": "12월 21일 미국장 시작 전 브리핑",
+      "summary": "성탄 주간 첫날 선물 소폭 상승… 알파벳 장전 +3.89%(제미나이 헬륨), 엔비디아 +1.54%, 앤트로픽 나스닥100 편입일 −2.12%, 미 10년물 5% 돌파",
+      "as_of": "2026-12-19T06:00:00+09:00",
+      "queried_at": "2026-12-21T23:05:00+09:00",
+      "path": "reports/us-pre-2026-12-21/"
+    },
     {
       "id": "kr-close-2026-12-21",
       "is_test": false,

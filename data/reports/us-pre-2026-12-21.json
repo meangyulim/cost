@@ -1,0 +1,850 @@
+{
+  "id": "us-pre-2026-12-21",
+  "title": "12월 21일 미국장 시작 전 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-12-21 09:30~16:00 EST 정규장(2026-12-21 23:30 ~ 12-22 06:00 KST)",
+  "market_date": "2026-12-21",
+  "session": "pre",
+  "as_of": "2026-12-19T06:00:00+09:00",
+  "queried_at": "2026-12-21T23:05:00+09:00",
+  "is_test": false,
+  "summary": "성탄 주간 첫날 선물 소폭 상승… 알파벳 장전 +3.89%(제미나이 헬륨), 엔비디아 +1.54%, 앤트로픽 나스닥100 편입일 −2.12%, 미 10년물 5% 돌파",
+  "summary_detail": "12/18 정규장 S&P500 7,301.33(+1.46%), 나스닥 24,888.18(+1.92%), 다우 49,574.63(+1.23%), VIX 17.39(−14.67%). 12/21 08:54 EST 선물(3월물)은 S&P500 +0.49%, 나스닥100 +0.30%, 다우 +0.45%. 알파벳은 제미나이 헬륨 호평에 장전 293.49USD(+3.89%), 엔비디아는 상원 칩 수출통제 법안 통과에도 +1.54%, 앤트로픽은 나스닥100 편입 첫날 장전 −2.12%. 미 10년물 5.007%로 5%를 넘었고 WTI +1.30%. 이번 주는 3거래일(12/24 조기 폐장, 12/25 휴장), 12/23 PCE.",
+  "interpretation": "사흘 반등 뒤 선물이 한 번 더 오르며 연말 '산타 랠리' 기대가 이어지는 아침이다(해석). 다만 미 10년물이 5%를 넘고 중동 공격으로 유가가 다시 오르며, 상원이 엔비디아 논란 속 수출통제 법안을 통과시켜 하원 표결이 남았다. 앤트로픽은 편입 수요가 이미 금요일에 반영돼 장전 약세다. 성탄 주간은 거래가 얇아 작은 뉴스에도 흔들리기 쉽다. 거래 주체·옵션 포지션·분봉 자료는 확인하지 않았다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "7,301.33",
+      "unit": "pt",
+      "delta": "+104.73",
+      "percent": "+1.46",
+      "direction": "up",
+      "source": "yf_gspc",
+      "additional_sources": [],
+      "as_of": "2026-12-19T06:00:00+09:00",
+      "session": "2026-12-18 정규장 종가(16:00 EST = 12/19 06:00 KST) · 12/17 종가 기준 · Yahoo 일봉 · 주간 +3.33%",
+      "range": {
+        "open": "7,199.26",
+        "high": "7,317.13",
+        "low": "7,181.06",
+        "prev_close": "7,196.60"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "24,888.18",
+      "unit": "pt",
+      "delta": "+468.00",
+      "percent": "+1.92",
+      "direction": "up",
+      "source": "yf_ixic",
+      "additional_sources": [],
+      "as_of": "2026-12-19T06:00:00+09:00",
+      "session": "2026-12-18 정규장 종가(16:00 EST = 12/19 06:00 KST) · 12/17 종가 기준 · Yahoo 일봉 · Zacks: 사상 최고치보다 10.2% 낮음",
+      "range": {
+        "open": "24,399.77",
+        "high": "24,897.03",
+        "low": "24,312.74",
+        "prev_close": "24,420.18"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "49,574.63",
+      "unit": "pt",
+      "delta": "+600.84",
+      "percent": "+1.23",
+      "direction": "up",
+      "source": "yf_dji",
+      "additional_sources": [],
+      "as_of": "2026-12-19T06:00:00+09:00",
+      "session": "2026-12-18 정규장 종가(16:00 EST = 12/19 06:00 KST) · 12/17 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "49,158.93",
+        "high": "49,850.11",
+        "low": "49,019.63",
+        "prev_close": "48,973.79"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,687.17",
+      "unit": "pt",
+      "delta": "+19.31",
+      "percent": "+0.72",
+      "direction": "up",
+      "source": "yf_rut",
+      "additional_sources": [],
+      "as_of": "2026-12-19T06:00:00+09:00",
+      "session": "2026-12-18 정규장 종가(16:00 EST = 12/19 06:00 KST) · 12/17 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "2,659.12",
+        "high": "2,702.07",
+        "low": "2,654.67",
+        "prev_close": "2,667.86"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "10,194.41",
+      "unit": "pt",
+      "delta": "+14.38",
+      "percent": "+0.14",
+      "direction": "up",
+      "source": "yf_sox",
+      "additional_sources": [],
+      "as_of": "2026-12-19T06:00:00+09:00",
+      "session": "2026-12-18 정규장 종가(16:00 EST = 12/19 06:00 KST) · 12/17 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "9,993.87",
+        "high": "10,210.64",
+        "low": "9,844.50",
+        "prev_close": "10,180.03"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "17.39",
+      "unit": "pt",
+      "delta": "−2.99",
+      "percent": "−14.67",
+      "direction": "down",
+      "source": "yf_vix",
+      "additional_sources": [],
+      "as_of": "2026-12-19T06:00:00+09:00",
+      "session": "2026-12-18 정규장 종가(16:00 EST = 12/19 06:00 KST) · 12/17 종가 기준 · Yahoo 일봉 · 12/18 종가는 Yahoo 수정값 17.39(12/18 마감 회차 잠정 17.15) · 12/21 08:46 EST 17.38",
+      "range": {
+        "open": "21.19",
+        "high": "21.19",
+        "low": "17.15",
+        "prev_close": "20.38"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "성탄 주간 첫날, 선물 소폭 상승",
+      "fact": "12/21 08:54 EST(22:54 KST) 선물(12/18 만기 뒤 3월물, Yahoo, 전일 정산 대비): S&P500 7,408.25(+36.25, +0.49%), 나스닥100 28,202.25(+84.00, +0.30%), 다우 50,227(+224, +0.45%), 러셀2000 2,715.9(+8.5, +0.31%). Yahoo 라이브(07:00 CST)는 세 지수가 지난주 모두 올라 '산타 랠리' 가능성이 커졌다고 전했다. Zacks는 12/18 VIX 17.39로 11/4 이후 최저 종가, NYSE 상승·하락 종목 비 2.62대1, 나스닥은 하락 종목이 1.69대1로 많았다고 전했다. 이번 주는 12/24 13:00 EST 조기 폐장, 12/25 휴장(NYSE)으로 3거래일 반 남짓이다.",
+      "source": "yahoo_live",
+      "additional_sources": [
+        "zacks_1221",
+        "yahoo_ih",
+        "nyse",
+        "yf_es",
+        "yf_nq",
+        "yf_ym",
+        "yf_rty",
+        "yf_vix"
+      ]
+    },
+    {
+      "title": "알파벳 장전 +3.89%, 제미나이 헬륨 호평",
+      "fact": "구글이 12/18 공개한 제미나이 헬륨에 대해 초기 평가가 속도·비용 효율·코딩 능력을 중심으로 대체로 긍정적이었다(TheFly). 전작 대비 출력 토큰 40% 넘게 적고 중간 사고 설정의 코딩 비용 20~30% 낮다는 설명이며(회사 측 비교), API 가격은 입력 100만 토큰당 1.50USD·출력 7.50USD. 알파벳(GOOGL)은 12/18 종가 282.49USD(+0.92%)에서 12/21 09:04 EST 장전 293.49USD(+11.00, +3.89%). 메타도 장전 726.00USD(+1.90%).",
+      "source": "fly_googl",
+      "additional_sources": [
+        "yahoo_live",
+        "yf_googl",
+        "yf_meta"
+      ]
+    },
+    {
+      "title": "상원, 칩 수출통제 법안 만장일치 통과",
+      "fact": "상원은 12/20(일) 새벽 만장일치 동의로 AI Overwatch Act(최고 성능 AI 칩의 중국·이란 등 적대국 수출 금지), MATCH Act(적대국 기업에 반도체 장비 판매 차단, 동참하지 않는 동맹국에도 유사 제한), Chip Security Act(첨단 AI 칩 위치 확인)를 묶은 법안을 통과시켰다(CNBC). 젠슨 황 CEO가 중국 스파이 의혹 인물(고객사 Megaspeed 임원)과 관계가 있었다는 보도가 배경으로 거론됐다. 하원은 이르면 이번 주 다룰 수 있다(CNBC). 엔비디아는 12/18 141.22USD(+2.50%)에서 장전 143.40USD(+2.18, +1.54%)로 오히려 올랐고, AMD 507.50USD(−1.04%), 브로드컴 389.31USD(−0.45%), TSMC ADR 360.48USD(+1.53%)는 엇갈렸다(장전 09:04 EST).",
+      "source": "cnbc_chips",
+      "additional_sources": [
+        "yahoo_live",
+        "yf_nvda",
+        "yf_amd",
+        "yf_avgo",
+        "yf_tsm"
+      ]
+    },
+    {
+      "title": "앤트로픽, 나스닥100 편입 첫날 장전 약세",
+      "fact": "앤트로픽은 12/21 개장 전 나스닥100에 편입된다(CNBC 12/18: 지수 비중 약 2.4%, JPMorgan 추정 ETF 유입 약 187억USD). 12/18 종가 155.07USD(+17.57, +12.78%)로 편입 전 매수가 먼저 들어왔고, 12/21 09:04 EST 장전 151.79USD(−3.28, −2.12%)다. 12/11 종가 121.64USD 대비 12/18까지 +27.48%(Yahoo 일봉 계산). 시가총액은 완전 희석 기준 여부에 따라 수치가 달라 미확인으로 둔다.",
+      "source": "cnbc_ant",
+      "additional_sources": [
+        "yahoo_ih",
+        "yf_ant"
+      ]
+    },
+    {
+      "title": "미 10년물 5% 돌파, 유가 다시 상승",
+      "fact": "미 10년물 금리 5.007%(08:46 EST, 12/18 4.979% 대비 +2.8bp, Yahoo). 연준은 이달 25bp 올려 올해 두 번째 인상을 했고, 시장은 2027년 0.25%p 인상 두 번가량을 반영 중이라고 전했다(Yahoo·InvestorsHub). Bloomberg는 이란이 이라크 앞바다·호르무즈 해협 인근 선박 공격을 늘리고 후티 반군이 사우디 지잔항을 공격해 브렌트유가 90USD를 넘었다고 전했다(지난주 +6% 넘게 상승). WTI 2월물 81.70USD(+1.01, +1.25%, 08:54 EST, Yahoo). 금 2월물 3,643.3USD(−0.94%), 달러지수 106.148(−0.14%), 비트코인 45,146.78USD(09:01 EST, Yahoo 전일 종가 46,405.54 대비 −2.71%).",
+      "source": "yf_tnx",
+      "additional_sources": [
+        "yahoo_ih",
+        "bbg_oil",
+        "yahoo_live",
+        "yf_cl",
+        "yf_gc",
+        "yf_dxy",
+        "yf_btc"
+      ]
+    },
+    {
+      "title": "이번 주 일정: PCE·GDP는 12/23",
+      "fact": "Yahoo 일정: 12/22(화) 10:00 12월 콘퍼런스보드 소비자신뢰, 12/23(수) 08:30 11월 PCE 물가·3분기 GDP 확정치·11월 내구재 주문, 10:00 11월 신규주택판매(미 동부 시각으로 표기된 일정). Yahoo 라이브는 GDP·PCE가 내년 최소 두 번 추가 인상 기대를 굳힐 수 있다고 전했다. 12/18 미시간대 12월 소비자심리 확정치 56.4(예비 55.7), 1년 기대인플레 3.5%(직전 3.7%)(Zacks).",
+      "source": "yahoo_live",
+      "additional_sources": [
+        "zacks_1221",
+        "nyse"
+      ]
+    },
+    {
+      "title": "배경(12/18 일별): 상승 종목 67%, 다우·소형주 ETF는 아직 하락 추세 조건",
+      "fact": "12/18 일별 자료(분할 보정 가격수익률, 배당 미포함, ETF는 지수 값 아님): SPY 하루 +1.15%, 5거래일 +3.13%, 20거래일 +1.61%로 20일선(718.09) 위·60일선(746.71) 아래 혼조. QQQ 20거래일 +5.09%(혼조, 60일선 689.64 아래), DIA +0.93%·IWM +0.98%는 20·60일선 아래 하락 추세 조건. 업종 ETF의 20거래일 SPY 대비 상대 수익률은 커뮤니케이션 XLC +9.32%p(상승 추세 조건), 반도체 SOXX +6.21%p, 정보기술 XLK +3.11%p로 강하고 에너지 XLE −2.99%p, 금융 XLF −2.81%p, 소재 XLB −2.54%p로 약했다. 12/18 OTC 제외 전체 증권(ETF·우선주·워런트 포함, 보통주 시장 폭 아님) 상승 8,385·하락 3,837(상승 비율 67.19%). 관찰 종목 20거래일: 메타 +19.50%, 마이크론 +16.79%, 알파벳 +3.61%, 엔비디아 −3.26%(60일선 183.79 아래), 엑슨모빌 −2.91%(하락 추세 조건, 거래량 직전 5거래일 평균의 2.29배). 앤트로픽은 상장 후 거래일이 65일에 못 미쳐 분석에서 제외했다.",
+      "source": "massive_run",
+      "additional_sources": []
+    }
+  ],
+  "stocks": [
+    {
+      "name": "알파벳",
+      "ticker": "GOOGL",
+      "price": "282.49",
+      "currency": "USD",
+      "delta": "+2.57",
+      "percent": "+0.92",
+      "direction": "up",
+      "source": "yf_googl",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-19T06:00:00+09:00",
+      "session": "2026-12-18 정규장 종가(16:00 EST = 12/19 06:00 KST) · 12/17 종가 기준 · Yahoo 일봉 · 2026-12-21 장전(Yahoo 1분봉 마지막 체결 09:04 EST = 23:04 KST: 293.49USD(+11.00, +3.89%)), 12/18 종가 대비, 장전 거래 얇음·체결 규모 미확인",
+      "reason": "12/18 공개한 제미나이 헬륨이 속도·비용·코딩에서 호평을 받아 장전 +3.89%다. 12/18에는 거래량 5,929만 주로 평소보다 많았다(Yahoo).",
+      "watch": "정규장에서 장전 293USD 부근을 지키는지, 12/18 고가 283.27USD 위에서 마감하는지.",
+      "reason_sources": [
+        "fly_googl",
+        "yahoo_live",
+        "yf_googl"
+      ],
+      "range": {
+        "open": "279.32",
+        "high": "283.27",
+        "low": "276.03",
+        "prev_close": "279.92"
+      }
+    },
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "141.22",
+      "currency": "USD",
+      "delta": "+3.45",
+      "percent": "+2.50",
+      "direction": "up",
+      "source": "yf_nvda",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-19T06:00:00+09:00",
+      "session": "2026-12-18 정규장 종가(16:00 EST = 12/19 06:00 KST) · 12/17 종가 기준 · Yahoo 일봉 · 2026-12-21 장전(Yahoo 1분봉 마지막 체결 09:04 EST = 23:04 KST: 143.40USD(+2.18, +1.54%)), 12/18 종가 대비, 장전 거래 얇음·체결 규모 미확인",
+      "reason": "상원이 젠슨 황 CEO 논란 속 칩 수출통제 법안을 통과시켰지만 장전 +1.54%로 올랐다. 법안 전문과 하원 표결 일정은 아직 확인되지 않았다.",
+      "watch": "하원 표결 소식에 장중 되밀리는지, 12/18 고가 141.72USD 위를 지키는지.",
+      "reason_sources": [
+        "cnbc_chips",
+        "yahoo_live",
+        "yf_nvda"
+      ],
+      "range": {
+        "open": "137.69",
+        "high": "141.72",
+        "low": "134.57",
+        "prev_close": "137.77"
+      }
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "155.07",
+      "currency": "USD",
+      "delta": "+17.57",
+      "percent": "+12.78",
+      "direction": "up",
+      "source": "yf_ant",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-19T06:00:00+09:00",
+      "session": "2026-12-18 정규장 종가(16:00 EST = 12/19 06:00 KST) · 12/17 종가 기준 · Yahoo 일봉 · 2026-12-21 장전(Yahoo 1분봉 마지막 체결 09:04 EST = 23:04 KST: 151.79USD(−3.28, −2.12%)), 12/18 종가 대비, 장전 거래 얇음·체결 규모 미확인",
+      "reason": "오늘 개장 전 나스닥100에 편입된다. 편입 매수가 12/18 마감에 몰려(거래량 5억6,406만 주) 하루 +12.78% 뒤 장전 약세다.",
+      "watch": "편입 첫날 정규장에서 12/18 시가 137.66USD 쪽으로 되돌림이 커지는지, 150USD 부근에서 버티는지.",
+      "reason_sources": [
+        "cnbc_ant",
+        "yahoo_ih",
+        "yf_ant"
+      ],
+      "range": {
+        "open": "137.66",
+        "high": "155.99",
+        "low": "136.09",
+        "prev_close": "137.50"
+      }
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "806.37",
+      "currency": "USD",
+      "delta": "−53.44",
+      "percent": "−6.22",
+      "direction": "down",
+      "source": "yf_mu",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-19T06:00:00+09:00",
+      "session": "2026-12-18 정규장 종가(16:00 EST = 12/19 06:00 KST) · 12/17 종가 기준 · Yahoo 일봉 · 2026-12-21 장전(Yahoo 1분봉 마지막 체결 09:04 EST = 23:04 KST: 804.48USD(−1.89, −0.23%)), 12/18 종가 대비, 장전 거래 얇음·체결 규모 미확인",
+      "reason": "실적 뒤 12/18 −6.22%(장중 −11.10%)로 밀린 뒤 장전 보합권이다. 수출통제 법안의 장비 판매 제한도 업종 부담 요인으로 남았다.",
+      "watch": "12/18 장중 저가 764.38USD를 다시 시험하는지, 12/16 종가 801.79USD 위를 지키는지.",
+      "reason_sources": [
+        "cnbc_chips",
+        "yf_mu"
+      ],
+      "range": {
+        "open": "797.88",
+        "high": "812.74",
+        "low": "764.38",
+        "prev_close": "859.81"
+      }
+    },
+    {
+      "name": "엑슨모빌",
+      "ticker": "XOM",
+      "price": "154.31",
+      "currency": "USD",
+      "delta": "+4.18",
+      "percent": "+2.78",
+      "direction": "up",
+      "source": "yf_xom",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-19T06:00:00+09:00",
+      "session": "2026-12-18 정규장 종가(16:00 EST = 12/19 06:00 KST) · 12/17 종가 기준 · Yahoo 일봉 · 2026-12-21 장전(Yahoo 1분봉 마지막 체결 09:00 EST = 23:00 KST: 155.72USD(+1.41, +0.91%)), 12/18 종가 대비, 장전 거래 얇음·체결 규모 미확인",
+      "reason": "이란의 선박 공격 확대와 후티의 사우디 지잔항 공격으로 유가가 다시 올라 장전 +0.91%다. 12/18 에너지 업종(XLE)은 +2.3%였다(Zacks).",
+      "watch": "브렌트 90USD 위 유지 여부와 함께 12/18 고가 154.51USD 위에서 버티는지.",
+      "reason_sources": [
+        "bbg_oil",
+        "zacks_1221",
+        "yf_xom",
+        "yf_cl"
+      ],
+      "range": {
+        "open": "152.09",
+        "high": "154.51",
+        "low": "151.16",
+        "prev_close": "150.13"
+      }
+    }
+  ],
+  "fx": {
+    "label": "원·달러 환율(글로벌 호가)",
+    "value": "1,334.50",
+    "unit": "원",
+    "delta": "−9.52원",
+    "direction": "down",
+    "source": "yf_krw",
+    "additional_sources": [
+      "yf_tnx",
+      "yf_dxy",
+      "yf_cl",
+      "yf_gc"
+    ],
+    "as_of": "2026-12-21T23:01:00+09:00",
+    "session": "Yahoo KRW=X 2026-12-21 09:01 EST(23:01 KST) 글로벌 호가 · Yahoo 전일 종가 1,344.02원 대비 계산 · 서울 외환시장 종가 아님. 참고: 미 10년물 5.007%(08:46 EST, 12/18 4.979% 대비 +2.8bp), 달러지수 106.148(08:51 EST, 전일 106.292 대비 −0.14%), WTI 2월물 81.70USD/배럴(+1.25%), 금 2월물 3,643.3USD/온스(−0.94%)(Yahoo 08:54 EST, 전일 정산 대비)."
+  },
+  "next_checks": [
+    {
+      "label": "2026-12-21 23:30 KST",
+      "title": "미국 정규장 개장(09:30 EST)·앤트로픽 편입 첫날",
+      "detail": "알파벳 장전 상승이 유지되는지, 앤트로픽 되돌림이 나스닥100에 부담이 되는지 본다."
+    },
+    {
+      "label": "확인 순서",
+      "title": "하원의 칩 수출통제 법안 처리",
+      "detail": "상정·표결 날짜와 시각은 미확인. 통과 시 엔비디아·장비주 반응을 본다."
+    },
+    {
+      "label": "2026-12-23 00:00 KST",
+      "title": "12월 콘퍼런스보드 소비자신뢰(12/22 10:00 EST)",
+      "detail": "미시간대 반등(56.4)과 같은 방향인지 본다."
+    },
+    {
+      "label": "2026-12-23 22:30 KST",
+      "title": "11월 PCE·3분기 GDP 확정치·내구재(12/23 08:30 EST)",
+      "detail": "물가가 높게 나와 10년물이 5%를 더 넘는지 본다."
+    },
+    {
+      "label": "2026-12-25 03:00 KST",
+      "title": "12/24 조기 폐장(13:00 EST), 12/25 휴장",
+      "detail": "거래가 얇은 날이라 등락폭이 커질 수 있다."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://www.nyse.com/markets/hours-calendars",
+    "market_date": "2026-12-21",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-21T23:00:00+09:00",
+    "note": "NYSE 공식 페이지를 이번 실행에서 WebFetch로 직접 열어 2026 휴장 목록(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)과 조기 폐장 목록(11/27·12/24 13:00 ET)에 12/21(월)이 없음을 확인했다. 직전 거래일 12/18(금)도 목록에 없어 정상 거래일. 정규장 09:30~16:00 EST(12/21 23:30 ~ 12/22 06:00 KST). 미국 동부는 2026-11-01부터 EST(UTC−5), 실행 시각 08:59 EST = 22:59 KST. 이번 주 12/24 조기 폐장, 12/25 휴장."
+  },
+  "calculation_notes": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 지수 12/18 종가 − 12/17 종가: S&P500 7,301.33−7,196.60=+104.73(+1.46%); 나스닥 24,888.18−24,420.18=+468.00(+1.92%); 다우 49,574.63−48,973.79=+600.84(+1.23%); 러셀 2,687.17−2,667.86=+19.31(+0.72%); SOX 10,194.41−10,180.03=+14.38(+0.14%); VIX 17.39−20.38=−2.99(−14.67%). S&P500 주간 7,301.33/7,066.17−1=+3.33%. 선물(3월물, meta previousClose 대비, 08:54 EST): ES 7,408.25−7,372.00=+36.25(+0.49%); NQ 28,202.25−28,118.25=+84.00(+0.30%); YM 50,227−50,003=+224(+0.45%); RTY 2,715.9−2,707.4=+8.5(+0.31%). 종목 12/18 변동: GOOGL 282.49−279.92=+2.57(+0.92%); NVDA 141.22−137.77=+3.45(+2.50%); ANT 155.07−137.50=+17.57(+12.78%); MU 806.37−859.81=−53.44(−6.22%); XOM 154.31−150.13=+4.18(+2.78%). 장전(12/18 종가 대비, 09:04 EST, XOM 09:00): GOOGL 293.49(+11.00, +3.89%); NVDA 143.3999≈143.40(+2.18, +1.54%); ANT 151.7899≈151.79(−3.28, −2.12%); MU 804.48(−1.89, −0.23%); XOM 155.72(+1.41, +0.91%); META 726.00(712.46 대비 +13.54, +1.90%); AMD 507.50(512.84 대비 −5.34, −1.04%); AVGO 389.3059≈389.31(391.05 대비 −1.74, −0.45%); TSM 360.48(355.06 대비 +5.42, +1.53%). ANT 155.07/121.64(12/11 종가)−1=+27.48%. 10년물 5.007−4.979=+0.028%p. 달러지수 106.148−106.292=−0.144(−0.14%). WTI 81.70−80.69=+1.01(+1.25%). 금 3,643.3−3,677.9=−34.6(−0.94%). 비트코인 45,146.78−46,405.54=−1,258.76(−2.71%). 원·달러 1,334.50−1,344.02=−9.52.",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE · 거래시간·휴장일",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "note": "이번 실행(2026-12-21 23:00 KST 무렵) WebFetch로 원문 열람. 2026 휴장 목록·조기 폐장(11/27, 12/24)에 12/18·12/21 없음, 12/25 휴장."
+    },
+    {
+      "id": "yahoo_live",
+      "label": "Yahoo Finance · 12/21 시장 라이브",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+      "note": "Grace O'Donnell·David Hollerith·Ines Ferré, 2026-12-21 07:00 CST 갱신. 선물 다우 +0.4%·S&P +0.5%·나스닥100 +0.4%, 산타 랠리, 상원 칩 수출통제 강화·하원 신속 처리 예상, 유가(이란 공격·후티 사우디 항구), 주간 일정(12/22 소비자신뢰, 12/23 PCE·GDP·내구재·신규주택), RBC 'AI 인프라 지출 버블' 보고서 언급."
+    },
+    {
+      "id": "zacks_1221",
+      "label": "Zacks(Yahoo) · 12/21 시장 뉴스",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-21-083200828.html",
+      "note": "Zacks Equity Research, 2026-12-21 02:32 CST. 12/18 마감: VIX 17.39(11/4 이후 최저), 거래량 269.9억 주, NYSE 상승:하락 2.62:1, 나스닥 하락 우위 1.69:1, XLC +2.65%·XLE +2.3%·XLY +2%, 미시간대 확정치 56.4, 1년 기대인플레 3.5%."
+    },
+    {
+      "id": "yahoo_ih",
+      "label": "Yahoo(InvestorsHub) · 선물 상승, 기술주 회복",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-technology-114537153.html",
+      "note": "Fiona Craig, 2026-12-21 05:45 CST. 05:37 ET 나스닥100 +0.7%·S&P +0.5%·다우 +0.2%, 앤트로픽 장전 2% 넘게 하락·나스닥100 편입, 브렌트 90USD 부근, 연준 이달 25bp 인상(올해 두 번째), 2027년 두 번 인상 반영, 12/24 조기 폐장·12/25 휴장."
+    },
+    {
+      "id": "cnbc_chips",
+      "label": "CNBC · 상원 칩 수출통제 법안 통과",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "note": "Garrett Downs, 2026-12-20 12:39 EST(15:06 갱신). 만장일치 동의, AI Overwatch·MATCH·Chip Security Act, Megaspeed 논란, 하원 이르면 다음 주 처리. 엔비디아 입장 없음."
+    },
+    {
+      "id": "cnbc_ant",
+      "label": "CNBC · 앤트로픽 나스닥100 편입",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "note": "Tobias Burns, 2026-12-18 08:25 EST(10:00 갱신). 월요일부터 나스닥100 거래, 비중 약 2.4%, JPMorgan 추정 ETF 유입 약 187억USD."
+    },
+    {
+      "id": "fly_googl",
+      "label": "TheFly(TipRanks) · 알파벳 장전 +3.5%, 제미나이 헬륨",
+      "url": "https://www.tipranks.com/news/the-fly/alphabet-shares-up-3-5-premarket-as-gemini-helium-receives-positive-reviews-thefly-news",
+      "note": "2026-12-21 12:55 UTC. 12/18 공개, 초기 평가 긍정적, 출력 토큰 40% 넘게 감소, 코딩 비용 20~30% 절감, 입력 1.50USD·출력 7.50USD/100만 토큰."
+    },
+    {
+      "id": "bbg_oil",
+      "label": "Bloomberg(Energy Connects) · 중동 선박·사우디 항구 공격에 유가 상승",
+      "url": "https://www.energyconnects.com/news/oil/2026/december/oil-extends-climb-as-vessels-and-saudi-port-targeted-in-mideast/",
+      "note": "2026-12-21, 게재 시각 미표기. 브렌트 90USD 위, WTI 2월물 81USD 부근, 지난주 6% 넘게 상승, 올해 +49%, 후티 지잔항 공격(사우디 연합군 발표), 이란 선박 공격 확대."
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P 500",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥 종합",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/%5EDJI/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀 2000",
+      "url": "https://finance.yahoo.com/quote/%5ERUT/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/%5ESOX/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/%5EVIX/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_es",
+      "label": "Yahoo Finance · S&P500 선물",
+      "url": "https://finance.yahoo.com/quote/ES%3DF/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_nq",
+      "label": "Yahoo Finance · 나스닥100 선물",
+      "url": "https://finance.yahoo.com/quote/NQ%3DF/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_ym",
+      "label": "Yahoo Finance · 다우 선물",
+      "url": "https://finance.yahoo.com/quote/YM%3DF/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_rty",
+      "label": "Yahoo Finance · 러셀2000 선물",
+      "url": "https://finance.yahoo.com/quote/RTY%3DF/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미 10년물 금리",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_dxy",
+      "label": "Yahoo Finance · 달러지수",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_cl",
+      "label": "Yahoo Finance · WTI 선물",
+      "url": "https://finance.yahoo.com/quote/CL%3DF/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_gc",
+      "label": "Yahoo Finance · 금 선물",
+      "url": "https://finance.yahoo.com/quote/GC%3DF/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_krw",
+      "label": "Yahoo Finance · 원·달러",
+      "url": "https://finance.yahoo.com/quote/KRW%3DX/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_btc",
+      "label": "Yahoo Finance · 비트코인",
+      "url": "https://finance.yahoo.com/quote/BTC-USD/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_googl",
+      "label": "Yahoo Finance · 알파벳",
+      "url": "https://finance.yahoo.com/quote/GOOGL/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_ant",
+      "label": "Yahoo Finance · 앤트로픽",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_mu",
+      "label": "Yahoo Finance · 마이크론",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_xom",
+      "label": "Yahoo Finance · 엑슨모빌",
+      "url": "https://finance.yahoo.com/quote/XOM/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_meta",
+      "label": "Yahoo Finance · 메타",
+      "url": "https://finance.yahoo.com/quote/META/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_amd",
+      "label": "Yahoo Finance · AMD",
+      "url": "https://finance.yahoo.com/quote/AMD/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_avgo",
+      "label": "Yahoo Finance · 브로드컴",
+      "url": "https://finance.yahoo.com/quote/AVGO/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "yf_tsm",
+      "label": "Yahoo Finance · TSMC ADR",
+      "url": "https://finance.yahoo.com/quote/TSM/",
+      "note": "Yahoo 차트 API(2026-12-21 23:01~23:05 KST 조회). 일봉 정규장 OHLC와 1분봉(장전 포함) 마지막 체결, 선물은 meta previousClose(전일 정산) 대비."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석(12/18 기준)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/50818042039",
+      "note": "요청 커밋 0f171fae04a0e6391dac62a3a0358627f46bb045의 Collect US briefing inputs 실행 50818042039 성공. 산출물 us-analysis-50818042039 digest 일치, requested_end_date·data_date 2026-12-18, queried_at 2026-12-21T23:13:23+09:00, 33개 요청. 제공업체 Massive(일별 집계·정규장 open-close). 관찰 종목 5개 정규장 종가는 Yahoo 일봉과 일치. 첫 요청(88b22663, 실행 50817062953)은 ANT 거래일 이력 부족으로 실패해 ANT를 빼고 다시 요청.",
+      "show_public": false
+    }
+  ],
+  "reading": {
+    "headline": "선물 소폭 상승, 10년물은 5% 돌파",
+    "summary_points": [
+      "사흘 반등 뒤 선물이 0.3~0.5% 더 올랐다.",
+      "알파벳이 새 AI 모델 호평에 장전 +3.9%.",
+      "10년물 5%·유가 상승·칩 법안이 부담이다."
+    ],
+    "notices": [
+      "종목 장전 가격은 거래가 얇은 09:00~09:04 EST(23:00~23:04 KST) 마지막 체결이며 정규장 가격이 아니다. 선물은 12/18 만기 뒤 3월물로 바뀐 값이며 08:54 EST 기준이다.",
+      "원·달러는 서울 종가가 아닌 글로벌 호가다. 칩 법안의 전문과 하원 표결 날짜는 미확인이다. 거래 주체·옵션 포지션·분봉 경로 자료는 보지 않았다.",
+      "이번 주는 12/24 13:00 EST 조기 폐장, 12/25 휴장이라 거래가 얇을 수 있다. 업종·추세 배경은 12/18 일별 자료이며 ETF는 지수 값이 아니고, 시장 폭은 ETF·우선주 등을 포함한 전체 증권 기준이다."
+    ],
+    "issues": [
+      {
+        "title": "선물 소폭 상승",
+        "preview": "S&P500 +0.49%, 나스닥100 +0.30%.",
+        "points": [
+          "12/18 VIX 17.39로 11/4 이후 최저 종가.",
+          "나스닥은 하락 종목이 더 많았다."
+        ],
+        "meaning": "반등이 이어지지만 지수 안쪽은 아직 고르지 않다."
+      },
+      {
+        "title": "알파벳 장전 +3.89%",
+        "preview": "제미나이 헬륨 속도·비용 호평.",
+        "points": [
+          "코딩 비용 20~30% 절감(회사 측 비교).",
+          "메타도 장전 +1.90%."
+        ],
+        "meaning": "AI 경쟁에서 '싸고 빠른 모델'이 주가 재료가 되고 있다."
+      },
+      {
+        "title": "상원 칩 수출통제 통과",
+        "preview": "엔비디아 논란 속 만장일치, 하원으로.",
+        "points": [
+          "AI 칩·장비 수출 금지, 칩 위치 확인 의무.",
+          "엔비디아는 장전 +1.54%로 반응이 작다."
+        ],
+        "meaning": "하원 표결 전까지 반도체에 잠재 부담으로 남는다."
+      },
+      {
+        "title": "앤트로픽 편입 첫날",
+        "preview": "금요일 +12.78% 뒤 장전 −2.12%.",
+        "points": [
+          "비중 약 2.4%, ETF 유입 추정 187억USD."
+        ],
+        "meaning": "편입 수요가 먼저 반영돼 첫날은 되돌림이 나올 수 있다."
+      },
+      {
+        "title": "10년물 5%·유가 상승",
+        "preview": "10년물 5.007%, WTI +1.25%.",
+        "points": [
+          "이란 선박 공격·후티 사우디 항구 공격.",
+          "연준은 이달 인상, 내년 두 번 더 반영."
+        ],
+        "meaning": "금리와 유가가 함께 오르면 반등의 폭이 제한될 수 있다."
+      },
+      {
+        "title": "이번 주 일정",
+        "preview": "12/23 PCE·GDP, 12/24 조기 폐장.",
+        "points": [
+          "12/22 소비자신뢰, 12/23 내구재·신규주택."
+        ],
+        "meaning": "PCE가 높으면 금리 부담이 커질 수 있다."
+      },
+      {
+        "title": "배경: 12/18 일별 추세",
+        "preview": "상승 비율 67%, 커뮤니케이션 ETF 가장 강해.",
+        "points": [
+          "DIA·IWM은 아직 20·60일선 아래.",
+          "에너지 XLE는 20거래일 SPY보다 2.99%p 약해."
+        ],
+        "meaning": "기술·커뮤니케이션 중심 반등이라 추세 전환으로 보기엔 이르다."
+      }
+    ],
+    "interpretation_points": [
+      "알파벳 장전 상승이 정규장에서도 유지되는지.",
+      "10년물이 5% 위에 자리 잡는지.",
+      "하원 칩 법안 소식에 반도체가 흔들리는지."
+    ],
+    "stocks": {
+      "GOOGL": {
+        "reason": "제미나이 헬륨 호평, 장전 +3.89%.",
+        "watch": "12/18 고가 283.27USD 위 마감 여부."
+      },
+      "NVDA": {
+        "reason": "칩 수출통제 법안에도 장전 +1.54%.",
+        "watch": "하원 소식에 되밀리는지, 141.72USD 위 유지."
+      },
+      "ANT": {
+        "reason": "나스닥100 편입 첫날, 장전 −2.12%.",
+        "watch": "150USD 부근 지지 여부."
+      },
+      "MU": {
+        "reason": "실적 뒤 −6.22% 다음 날, 장전 보합.",
+        "watch": "12/18 저가 764.38USD 재시험 여부."
+      },
+      "XOM": {
+        "reason": "중동 공격에 유가 상승, 장전 +0.91%.",
+        "watch": "브렌트 90USD 유지와 154.51USD 위 유지."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "미국 정규장 개장(09:30 EST)·앤트로픽 편입 첫날",
+        "detail": "알파벳 장전 상승이 유지되는지, 앤트로픽 되돌림이 나스닥100에 부담이 되는지 본다."
+      },
+      {
+        "title": "하원의 칩 수출통제 법안 처리",
+        "detail": "상정·표결 날짜와 시각은 미확인. 통과 시 엔비디아·장비주 반응을 본다."
+      },
+      {
+        "title": "12월 콘퍼런스보드 소비자신뢰(12/22 10:00 EST)",
+        "detail": "미시간대 반등(56.4)과 같은 방향인지 본다."
+      },
+      {
+        "title": "11월 PCE·3분기 GDP 확정치·내구재(12/23 08:30 EST)",
+        "detail": "물가가 높게 나와 10년물이 5%를 더 넘는지 본다."
+      },
+      {
+        "title": "12/24 조기 폐장(13:00 EST), 12/25 휴장",
+        "detail": "거래가 얇은 날이라 등락폭이 커질 수 있다."
+      }
+    ],
+    "key_figure": {
+      "value": "5.007%",
+      "label": "미 10년물 금리",
+      "note": "장전",
+      "detail": "08:46 EST · 12/18 대비 +2.8bp",
+      "direction": "up"
+    },
+    "view": {
+      "headline": "반등은 이어지지만 금리 5%가 천장 역할을 해요.",
+      "mood": {
+        "level": "relief",
+        "note": "지난 금요일 저녁과 같은 '안도'로 봐요. 선물이 한 번 더 오르고 VIX가 17대라 불안은 줄었지만, 10년물이 5%를 넘어 들뜬 분위기까지는 아니에요(작성자 해석)."
+      },
+      "drivers": [
+        {
+          "title": "'싸고 빠른 AI'가 반가운 소식.",
+          "text": "구글 제미나이 헬륨이 코딩 비용을 20~30% 줄였다는 호평에 알파벳이 장전 +3.89%예요. AI 투자가 돈이 된다는 증거로 받아들여지기 쉬워 기술주 심리를 받쳐 주는 모습이에요.",
+          "sources": [
+            "fly_googl",
+            "yf_googl"
+          ]
+        },
+        {
+          "title": "금리 5%는 무시하기 어렵다.",
+          "text": "미 10년물이 5.007%로 5%를 넘었고 연준은 이달 올린 데 이어 내년 두 번 더 올릴 것으로 시장이 보고 있어요. 성장주가 비싸 보이게 만드는 숫자라 반등 폭을 줄이는 쪽으로 작용하기 쉬워요.",
+          "sources": [
+            "yf_tnx",
+            "yahoo_ih"
+          ]
+        },
+        {
+          "title": "중동 공격, 유가가 다시 고개를 든다.",
+          "text": "이란의 선박 공격 확대와 후티의 사우디 지잔항 공격으로 브렌트가 90USD를 넘었어요. 에너지주엔 좋지만 물가·금리 걱정을 키워 시장 전체엔 부담이 될 수 있어요.",
+          "sources": [
+            "bbg_oil",
+            "yf_cl"
+          ]
+        },
+        {
+          "title": "칩 법안, 아직은 '먼 비'.",
+          "text": "상원이 엔비디아 논란 속 수출통제 법안을 만장일치로 통과시켰지만 엔비디아는 장전에 올랐어요. 하원 표결 전까지는 시장이 크게 걱정하지 않는 모습이지만, 날짜가 잡히면 반도체가 흔들릴 수 있어요.",
+          "sources": [
+            "cnbc_chips",
+            "yf_nvda"
+          ]
+        },
+        {
+          "title": "편입 이벤트는 대개 '소문에 사고'.",
+          "text": "앤트로픽은 편입 전 금요일 마감에 매수가 몰려 +12.78% 오른 뒤 장전 −2.12%예요. 지수 매수가 끝나면 차익 실현이 나오기 쉬운 구조로 보이지만, 누가 파는지는 확인한 자료가 없어요.",
+          "sources": [
+            "cnbc_ant",
+            "yahoo_ih",
+            "yf_ant"
+          ]
+        }
+      ],
+      "history": [],
+      "paths": {
+        "good": "개장 뒤 알파벳이 장전 293USD 부근을 지키고 S&P500이 12/18 고가 7,317 위로 올라서면 사흘 반등이 연말까지 이어질 여지가 커요. 12/23 PCE가 예상보다 낮게 나와 10년물이 5% 아래로 내려오면 성장주 부담도 덜해요.",
+        "caution": "10년물이 5%를 넘어 계속 오르거나 하원이 칩 법안 표결 날짜를 잡으면 반도체부터 되밀릴 수 있어요. 앤트로픽이 편입 첫날 크게 밀리면 나스닥100에 작은 부담이 될 수 있고, 장 초반 상승이 오후에 꺾이는지도 봐야 해요. 12/24 조기 폐장 전후는 거래가 얇아 작은 뉴스에도 크게 움직일 수 있어요."
+      },
+      "estimated_at": "2026-12-21T23:12:00+09:00",
+      "input_cutoff": "2026-12-21T23:05:00+09:00",
+      "added_later": true
+    },
+    "source_labels": {
+      "nyse": "NYSE · 거래시간·휴장일",
+      "yahoo_live": "Yahoo Finance · 12/21 시장 라이브",
+      "zacks_1221": "Zacks(Yahoo) · 12/21 시장 뉴스",
+      "yahoo_ih": "Yahoo(InvestorsHub) · 선물 상승, 기술주 회복",
+      "cnbc_chips": "CNBC · 상원 칩 수출통제 법안 통과",
+      "cnbc_ant": "CNBC · 앤트로픽 나스닥100 편입",
+      "fly_googl": "TheFly(TipRanks) · 알파벳 장전 +3.5%, 제미나이 헬륨",
+      "bbg_oil": "Bloomberg(Energy Connects) · 중동 선박·사우디 항구 공격에 유가 상승",
+      "yf_gspc": "Yahoo Finance · S&P 500",
+      "yf_ixic": "Yahoo Finance · 나스닥 종합",
+      "yf_dji": "Yahoo Finance · 다우",
+      "yf_rut": "Yahoo Finance · 러셀 2000",
+      "yf_sox": "Yahoo Finance · 필라델피아 반도체",
+      "yf_vix": "Yahoo Finance · VIX",
+      "yf_es": "Yahoo Finance · S&P500 선물",
+      "yf_nq": "Yahoo Finance · 나스닥100 선물",
+      "yf_ym": "Yahoo Finance · 다우 선물",
+      "yf_rty": "Yahoo Finance · 러셀2000 선물",
+      "yf_tnx": "Yahoo Finance · 미 10년물 금리",
+      "yf_dxy": "Yahoo Finance · 달러지수",
+      "yf_cl": "Yahoo Finance · WTI 선물",
+      "yf_gc": "Yahoo Finance · 금 선물",
+      "yf_krw": "Yahoo Finance · 원·달러",
+      "yf_btc": "Yahoo Finance · 비트코인",
+      "yf_googl": "Yahoo Finance · 알파벳",
+      "yf_nvda": "Yahoo Finance · 엔비디아",
+      "yf_ant": "Yahoo Finance · 앤트로픽",
+      "yf_mu": "Yahoo Finance · 마이크론",
+      "yf_xom": "Yahoo Finance · 엑슨모빌",
+      "yf_meta": "Yahoo Finance · 메타",
+      "yf_amd": "Yahoo Finance · AMD",
+      "yf_avgo": "Yahoo Finance · 브로드컴",
+      "yf_tsm": "Yahoo Finance · TSMC ADR",
+      "massive_run": "Massive · 미국 일별 분석(12/18 기준)"
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-12-21T08:59:00-05:00",
+      "kst": "2026-12-21T22:59:00+09:00",
+      "utc": "2026-12-21T13:59:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-12-21T08:59:39-05:00",
+      "kst": "2026-12-21T22:59:39+09:00",
+      "utc": "2026-12-21T13:59:39Z"
+    },
+    "start_offset_seconds": 39,
+    "delay_seconds": 39,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, gh api(REST), WebSearch·WebFetch(NYSE·Yahoo·CNBC·TipRanks·Energy Connects 열람 성공), Yahoo Finance 차트 API. 체크아웃 /home/user/cost, main을 origin/main으로 fast-forward.",
+    "model_setting": "not_verified",
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-pre-2026-12-21.json",
+    "request_commit": "0f171fae04a0e6391dac62a3a0358627f46bb045",
+    "analysis_run_id": 50818042039,
+    "analysis_status": "success (artifact us-analysis-50818042039 지문 일치, 요청·반환 data_date 2026-12-18, 전일 정규장 배경 분석으로 사용). 첫 요청 88b22663 실행 50817062953은 ANT 이력 부족으로 실패",
+    "analysis_artifact": "us-analysis-50818042039",
+    "analysis_digest_match": true,
+    "analysis_data_date": "2026-12-18"
+  }
+}
