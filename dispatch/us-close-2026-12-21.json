@@ -1,6 +1,6 @@
 {
   "report_id": "us-close-2026-12-21",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-22T06:29:07+09:00",
   "queued_at_utc": "2026-12-21T21:29:07Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-21/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "12/21 미국장: S&P500 +0.66%·나스닥 +0.52% 나흘째 상승. 앤트로픽 나스닥100 편입 첫날 −4.24%(장중 −11.87%), 알파벳 +2.72%, 칩 장비주 −3%대, 10년물 5.01%.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-22T06:29:20+09:00",
+  "attempted_at_utc": "2026-12-21T21:29:20Z",
+  "workflow_run_id": 50903478781
 }
