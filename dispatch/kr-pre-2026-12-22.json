@@ -1,6 +1,6 @@
 {
   "report_id": "kr-pre-2026-12-22",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-22T08:26:49+09:00",
   "queued_at_utc": "2026-12-21T23:26:49Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-22/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "코스피 +2.72% 급반등 다음 날. 美 하원도 대중 AI칩 수출통제법 가결(서명만 남음). 야간선물 −0.72%·EWY +1.62% 엇갈림. NXT 하이닉스 −1.12%, 현대차 +2.07%. PCE 23일 밤.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-22T08:27:05+09:00",
+  "attempted_at_utc": "2026-12-21T23:27:05Z",
+  "workflow_run_id": 50925082654
 }
