@@ -1,6 +1,6 @@
 {
   "report_id": "kr-close-2026-12-21",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-21T15:56:33+09:00",
   "queued_at_utc": "2026-12-21T06:56:33Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-21/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 50746859025,
   "deployment_conclusion": "success",
   "kakao_summary": "12/21 코스피 5,290.34(+2.72%) 급등. 반도체 매도 진정에 삼성전자 +4.21%, CES 로봇 기대에 현대차 +15.23%. 기관 +1.3조 매수, 외국인 12일째 매도(잠정). 원·달러 1,332.4원. 美 하원 수출통제법 표결·23일 PCE 확인.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-21T15:56:55+09:00",
   "attempted_at_utc": "2026-12-21T06:56:55Z",
-  "workflow_run_id": 50747039498
+  "workflow_run_id": 50747039498,
+  "message_length": 200,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-21T15:56:58+09:00",
+  "result_recorded_at_utc": "2026-12-21T06:56:58Z"
 }
