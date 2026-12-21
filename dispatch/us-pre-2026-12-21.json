@@ -1,6 +1,6 @@
 {
   "report_id": "us-pre-2026-12-21",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-21T23:15:38+09:00",
   "queued_at_utc": "2026-12-21T14:15:38Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-21/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 50819659120,
   "deployment_conclusion": "success",
   "kakao_summary": "[미국 장전 12/21] 선물 소폭 상승(S&P +0.49%). 알파벳 제미나이 헬륨 호평에 장전 +3.9%, 엔비디아 +1.5%, 앤트로픽 나스닥100 편입일 −2.1%. 미 10년물 5% 돌파·유가 상승 부담. 12/23 PCE, 12/24 조기 폐장.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-21T23:15:54+09:00",
   "attempted_at_utc": "2026-12-21T14:15:54Z",
-  "workflow_run_id": 50819921494
+  "workflow_run_id": 50819921494,
+  "message_length": 200,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-21T23:15:58+09:00",
+  "result_recorded_at_utc": "2026-12-21T14:15:58Z"
 }
