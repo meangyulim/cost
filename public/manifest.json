@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-pre-2026-12-22",
+  "latest_id": "kr-close-2026-12-22",
   "reports": [
+    {
+      "id": "kr-close-2026-12-22",
+      "is_test": false,
+      "market": "KR",
+      "session": "close",
+      "market_date": "2026-12-22",
+      "title": "12월 22일 한국장 마감",
+      "summary": "코스피 −2.21% 5,173.41… 美 하원 대중 반도체 수출통제법 가결에 SK하이닉스 −5.21%·삼성전자 −3.61%, 외국인 1.1조 매도 13거래일째, 바이오·방산은 강세",
+      "as_of": "2026-12-22T15:30:00+09:00",
+      "queried_at": "2026-12-22T15:54:00+09:00",
+      "path": "reports/kr-close-2026-12-22/"
+    },
     {
       "id": "kr-pre-2026-12-22",
       "is_test": false,
