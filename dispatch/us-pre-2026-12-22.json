@@ -1,6 +1,6 @@
 {
   "report_id": "us-pre-2026-12-22",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-22T23:11:34+09:00",
   "queued_at_utc": "2026-12-22T14:11:34Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-22/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 51078344223,
   "deployment_conclusion": "success",
   "kakao_summary": "美 하원 칩 수출통제법 331−0 통과에 장전 엔비디아 −5.05%·AMD −5.63%·램리서치 −7.26%. 나스닥100 선물 −1.47%, 다우 선물 보합. 10년물 5.02%.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-22T23:11:51+09:00",
   "attempted_at_utc": "2026-12-22T14:11:51Z",
-  "workflow_run_id": 51078676964
+  "workflow_run_id": 51078676964,
+  "message_length": 162,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-22T23:11:54+09:00",
+  "result_recorded_at_utc": "2026-12-22T14:11:54Z"
 }
