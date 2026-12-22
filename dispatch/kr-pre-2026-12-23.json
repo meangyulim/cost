@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-pre-2026-12-23",
+  "status": "queued",
+  "queued_at_kst": "2026-12-23T08:26:52+09:00",
+  "queued_at_utc": "2026-12-22T23:26:52Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-23/",
+  "deployment_commit": "b637793d7a26c1d5cfb12bac138253c0d9f89532",
+  "deployment_run_id": 51197341489,
+  "deployment_conclusion": "success",
+  "kakao_summary": "12/23 장전: 美 반도체 −4.57%·엔비디아 등급 강등에도 야간선물 −0.18%로 선반영. NXT 하이닉스 +0.08%. 외국인 13일째 매도 뒤 코스피 20일선 5,155 시험, 중국 '반격' 예고·유가 급등·오늘 밤 PCE.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
