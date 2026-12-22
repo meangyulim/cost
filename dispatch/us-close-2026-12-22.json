@@ -1,6 +1,6 @@
 {
   "report_id": "us-close-2026-12-22",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-23T06:28:09+09:00",
   "queued_at_utc": "2026-12-22T21:28:09Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-22/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "12/22 미국장: 칩 수출통제 확정 수순에 반도체 −4.57%, 나스닥 −1.08%로 나흘 상승 끝, S&P500 −0.42%·다우 보합. 엔비디아 등급 강등 속 −4.60%, 코히런트 −12.62%, 앤트로픽 −7.17%.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-23T06:28:33+09:00",
+  "attempted_at_utc": "2026-12-22T21:28:33Z",
+  "workflow_run_id": 51174436960
 }
