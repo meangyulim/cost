@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-close-2026-12-22",
+  "status": "queued",
+  "queued_at_kst": "2026-12-22T15:55:51+09:00",
+  "queued_at_utc": "2026-12-22T06:55:51Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-22/",
+  "deployment_commit": "a5730e2e46e94e1dd41ffe94aaf08eee1013db49",
+  "deployment_run_id": 50994802888,
+  "deployment_conclusion": "success",
+  "kakao_summary": "[한국장 마감 12/22] 코스피 5,173.41(−2.21%)·코스닥 744.27(−1.97%). 美 수출통제법 가결에 SK하이닉스 −5.21%·삼성전자 −3.61%, 외국인 1.1조 매도 13일째. 삼성에피스 +14%·KAI +7%.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
