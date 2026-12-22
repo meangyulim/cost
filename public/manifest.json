@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-close-2026-12-22",
+  "latest_id": "kr-pre-2026-12-23",
   "reports": [
+    {
+      "id": "kr-pre-2026-12-23",
+      "is_test": false,
+      "market": "KR",
+      "session": "pre",
+      "market_date": "2026-12-23",
+      "title": "12월 23일 한국장 시작 전 브리핑",
+      "summary": "美 반도체 −4.57%·엔비디아 등급 강등에도 야간선물 −0.18%로 선반영… 외국인 13일째 매도 뒤 코스피 20일선 5,155 시험, 중국 '반격' 예고·유가 3%대 급등·오늘 밤 PCE",
+      "as_of": "2026-12-22T15:30:00+09:00",
+      "queried_at": "2026-12-23T08:25:00+09:00",
+      "path": "reports/kr-pre-2026-12-23/"
+    },
     {
       "id": "us-close-2026-12-22",
       "is_test": false,
