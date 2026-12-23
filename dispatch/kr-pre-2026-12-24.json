@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-pre-2026-12-24",
+  "status": "queued",
+  "queued_at_kst": "2026-12-24T08:28:53+09:00",
+  "queued_at_utc": "2026-12-23T23:28:53Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-24/",
+  "deployment_commit": "080c015bb2f2877b20744d36f51f5d54513768eb",
+  "deployment_run_id": 51463530221,
+  "deployment_conclusion": "success",
+  "kakao_summary": "[12/24 장전] 美 칩주 +1.75%·미중 휴전 연장에 야간선물 +1.58%. 하이닉스 13.4조 AI펀드 출자, NXT 반도체 +2%대. 어제처럼 장중 반납할지, 외국인 매수 지속이 관건.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
