@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-pre-2026-12-23",
+  "latest_id": "kr-close-2026-12-23",
   "reports": [
+    {
+      "id": "kr-close-2026-12-23",
+      "is_test": false,
+      "market": "KR",
+      "session": "close",
+      "market_date": "2026-12-23",
+      "title": "12월 23일 한국장 마감",
+      "summary": "코스피 +0.97% 5,223.44… 美 반도체 급락에도 기관 9,596억 매수로 반등, 장중 +2.69%에서 상승분 64% 반납·외국인은 사실상 균형, 건설·원전·포스코인터 급등",
+      "as_of": "2026-12-23T15:30:00+09:00",
+      "queried_at": "2026-12-23T15:55:00+09:00",
+      "path": "reports/kr-close-2026-12-23/"
+    },
     {
       "id": "kr-pre-2026-12-23",
       "is_test": false,
