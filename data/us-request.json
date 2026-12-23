@@ -1,13 +1,13 @@
 {
-  "end_date": "2026-12-22",
+  "end_date": "2026-12-23",
   "watch": [
-    "MP",
     "NVDA",
-    "TSM",
-    "KBH",
-    "UAL",
-    "MRVL",
-    "MU"
+    "ANT",
+    "MP",
+    "USAR",
+    "AVGO",
+    "DIS",
+    "KBH"
   ],
-  "requested_at": "2026-12-23T23:00:28+09:00"
+  "requested_at": "2026-12-24T06:16:46+09:00"
 }
