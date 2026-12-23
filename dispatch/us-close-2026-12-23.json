@@ -1,0 +1,14 @@
+{
+  "report_id": "us-close-2026-12-23",
+  "status": "queued",
+  "queued_at_kst": "2026-12-24T06:34:44+09:00",
+  "queued_at_utc": "2026-12-23T21:34:44Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-23/",
+  "deployment_commit": "1cb36d92f9884791d20e3cb3b2f7524cc55cbbdf",
+  "deployment_run_id": 51443234838,
+  "deployment_conclusion": "success",
+  "kakao_summary": "[미국 마감 12/23] 대통령 칩 법안 비판에 반도체 +1.75% 반등. 나스닥 +1.14%, S&P500 +0.82%, 다우 5만 회복. 근원 PCE 3년 최고에도 무덤덤. 엔비디아 +4.36%, 앤트로픽 +10.92%, MP 장중 +11% 뒤 −1.84%.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
