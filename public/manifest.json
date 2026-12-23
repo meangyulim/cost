@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-close-2026-12-23",
+  "latest_id": "us-pre-2026-12-23",
   "reports": [
+    {
+      "id": "us-pre-2026-12-23",
+      "is_test": false,
+      "market": "US",
+      "session": "pre",
+      "market_date": "2026-12-23",
+      "title": "12월 23일 미국장 시작 전 브리핑",
+      "summary": "근원 PCE 3.4% 예상 부합·헤드라인 3.8%로 소폭 상회… 선물은 다우 강세·나스닥 약보합, 중국 희토류 보복 검토 보도에 MP 장전 +6.51%, 반도체 낙폭은 둔화",
+      "as_of": "2026-12-23T06:00:00+09:00",
+      "queried_at": "2026-12-23T23:09:09+09:00",
+      "path": "reports/us-pre-2026-12-23/"
+    },
     {
       "id": "kr-close-2026-12-23",
       "is_test": false,
