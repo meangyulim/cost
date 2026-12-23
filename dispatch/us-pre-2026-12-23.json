@@ -1,6 +1,6 @@
 {
   "report_id": "us-pre-2026-12-23",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-23T23:11:35+09:00",
   "queued_at_utc": "2026-12-23T14:11:35Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-23/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "美 11월 근원 PCE 3.4% 예상 부합, 헤드라인 3.8%로 소폭 상회. 선물 다우 +0.22%·나스닥100 −0.21%. 중국 희토류 보복 검토 보도에 MP 장전 +6.51%, 반도체 낙폭은 둔화.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-23T23:11:49+09:00",
+  "attempted_at_utc": "2026-12-23T14:11:49Z",
+  "workflow_run_id": 51352664688
 }
