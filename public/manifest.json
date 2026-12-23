@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-pre-2026-12-23",
+  "latest_id": "us-close-2026-12-23",
   "reports": [
+    {
+      "id": "us-close-2026-12-23",
+      "is_test": false,
+      "market": "US",
+      "session": "close",
+      "market_date": "2026-12-23",
+      "title": "12월 23일 미국장 마감 브리핑",
+      "summary": "대통령 칩 법안 비판에 반도체 +1.75% 반등… 나스닥 +1.14%·S&P500 +0.82%·다우 5만 회복, 근원 PCE 3년 최고에도 무덤덤, 엔비디아 +4.36%·앤트로픽 +10.92%, MP는 장중 +11% 뒤 −1.84%",
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "queried_at": "2026-12-24T06:33:13+09:00",
+      "path": "reports/us-close-2026-12-23/"
+    },
     {
       "id": "us-pre-2026-12-23",
       "is_test": false,

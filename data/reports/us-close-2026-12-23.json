@@ -1,0 +1,881 @@
+{
+  "id": "us-close-2026-12-23",
+  "title": "12월 23일 미국장 마감 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-12-23 09:30~16:00 EST 정규장(2026-12-23 23:30 ~ 12-24 06:00 KST)",
+  "market_date": "2026-12-23",
+  "session": "close",
+  "as_of": "2026-12-24T06:00:00+09:00",
+  "queried_at": "2026-12-24T06:33:13+09:00",
+  "is_test": false,
+  "summary": "대통령 칩 법안 비판에 반도체 +1.75% 반등… 나스닥 +1.14%·S&P500 +0.82%·다우 5만 회복, 근원 PCE 3년 최고에도 무덤덤, 엔비디아 +4.36%·앤트로픽 +10.92%, MP는 장중 +11% 뒤 −1.84%",
+  "summary_detail": "12/23 정규장 S&P500 7,378.44(+0.82%), 나스닥 24,745.98→25,028.96(+1.14%), 나스닥100 27,865.04(+1.22%), 다우 50,106.46(+0.65%), 필라델피아 반도체 9,831.26(+1.75%), VIX 15.75(−9.22%). 11월 PCE 전년 3.8%, 근원 3.4%(BEA). 대통령은 칩 수출통제 법안이 무역전쟁을 부를 수 있다고 말했다(CNBC). 엔비디아 140.81USD(+4.36%), 브로드컴 +2.75%, 앤트로픽 +10.92%. 중국 희토류 보복 검토(로이터)와 휴전 6개월 연장(CNBC) 속 MP는 장중 +11.17% 뒤 −1.84%. 신규주택판매 56.2만 건(−11.1%), WTI −3.63%, 10년물 5.028%.",
+  "interpretation": "칩 법안이 거부될 수 있다는 신호에 전날 낙폭을 상당 부분 되찾았고, 물가 지표는 이미 반영된 걱정으로 넘겼다(해석). 서명 결정과 중국 대응이 남아 있어 반등이 굳었다고 보기는 이르다. 거래 주체·옵션 포지션·분봉 자료는 확인하지 않았다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "7,378.44",
+      "unit": "pt",
+      "delta": "+60.37",
+      "percent": "+0.82",
+      "direction": "up",
+      "source": "yf_gspc",
+      "additional_sources": [],
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 고가 부근 마감",
+      "range": {
+        "open": "7,316.93",
+        "high": "7,380.31",
+        "low": "7,301.82",
+        "prev_close": "7,318.07"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "25,028.96",
+      "unit": "pt",
+      "delta": "+282.98",
+      "percent": "+1.14",
+      "direction": "up",
+      "source": "yf_ixic",
+      "additional_sources": [],
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "range": {
+        "open": "24,705.98",
+        "high": "25,039.29",
+        "low": "24,659.30",
+        "prev_close": "24,745.98"
+      }
+    },
+    {
+      "name": "나스닥100",
+      "value": "27,865.04",
+      "unit": "pt",
+      "delta": "+336.79",
+      "percent": "+1.22",
+      "direction": "up",
+      "source": "yf_ndx",
+      "additional_sources": [],
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "range": {
+        "open": "27,469.87",
+        "high": "27,879.91",
+        "low": "27,413.82",
+        "prev_close": "27,528.26"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "50,106.46",
+      "unit": "pt",
+      "delta": "+325.23",
+      "percent": "+0.65",
+      "direction": "up",
+      "source": "yf_dji",
+      "additional_sources": [],
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 5만선 회복",
+      "range": {
+        "open": "49,840.13",
+        "high": "50,118.84",
+        "low": "49,794.08",
+        "prev_close": "49,781.23"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,688.78",
+      "unit": "pt",
+      "delta": "+11.91",
+      "percent": "+0.45",
+      "direction": "up",
+      "source": "yf_rut",
+      "additional_sources": [],
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "range": {
+        "open": "2,679.34",
+        "high": "2,689.76",
+        "low": "2,669.77",
+        "prev_close": "2,676.87"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "9,831.26",
+      "unit": "pt",
+      "delta": "+168.63",
+      "percent": "+1.75",
+      "direction": "up",
+      "source": "yf_sox",
+      "additional_sources": [],
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 장중 저가 9,499.32(12/22 저가 9,494.75 바로 위)",
+      "range": {
+        "open": "9,559.72",
+        "high": "9,857.64",
+        "low": "9,499.32",
+        "prev_close": "9,662.64"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "15.75",
+      "unit": "pt",
+      "delta": "−1.60",
+      "percent": "−9.22",
+      "direction": "down",
+      "source": "yf_vix",
+      "additional_sources": [],
+      "as_of": "2026-12-24T06:05:00+09:00",
+      "session": "2026-12-23 16:05 EST(12/24 06:05 KST) 무렵 Yahoo 마지막 값 · 12/22 종가 17.35 기준(지난 회차 잠정값 17.27에서 Yahoo 일봉이 17.35로 바뀜)",
+      "range": {
+        "open": "17.50",
+        "high": "17.50",
+        "low": "15.72",
+        "prev_close": "17.35"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "칩주 하루 만에 반등, 반도체 +1.75%",
+      "fact": "필라델피아 반도체 9,831.26(+168.63pt, +1.75%)으로 12/22 −4.57% 가운데 일부를 되찾았다. 장중 저가 9,499.32는 12/22 저가 9,494.75 바로 위였다. 엔비디아 140.81USD(+4.36%), 브로드컴 399.65USD(+2.75%), AMD 487.62USD(+2.52%), 코히런트 261.73USD(+5.27%), 마이크론 771.03USD(−0.37%). CNBC는 대통령이 의회를 통과한 칩 수출통제 법안에 대해 '반도체주를 크게 떨어뜨릴 수 있고 우리는 칩을 만들고 있어 좋지 않다', '대규모 무역전쟁을 부를 것'이라고 말했다고 전했다. Yahoo는 서명을 주저하는 신호로 법안 운명이 불확실하다고 썼다.",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "yahoo_live",
+        "yf_sox",
+        "yf_nvda",
+        "yf_avgo",
+        "yf_semi"
+      ]
+    },
+    {
+      "title": "근원 PCE 3.4%, 3년 만의 최고",
+      "fact": "BEA(12/23 08:30 EST = 22:30 KST): 11월 PCE 물가 전월 대비 +0.1%, 전년 대비 +3.8%, 근원 전월 +0.2%, 전년 +3.4%. 개인소득 +0.3%. CNBC는 헤드라인 예상 3.7%를 소폭 웃돌았고 근원은 3년 만의 최고라고 했다. 근원 예상치는 자료마다 다르다(Yahoo 3.3%, 지난 장전 회차 piQ 3.4%). Yahoo는 CME FedWatch 기준 1월 인상 확률 82.7%를 전했다. 10년물 5.028%(15:59 EST, 12/22 5.011% 대비 +1.7bp)로 5% 위를 유지했지만 주가는 개의치 않았다.",
+      "source": "bea_pce",
+      "additional_sources": [
+        "cnbc_live",
+        "yahoo_live",
+        "yf_tnx"
+      ]
+    },
+    {
+      "title": "희토류주 급등 뒤 엇갈린 마감",
+      "fact": "로이터는 중국이 칩 법안 보복으로 희토류 수출 제한 확대(전면 금지 포함)를 검토한다고 보도했다(12/23). 같은 날 CNBC는 미국이 대중 무역 휴전 6개월 연장을 발표했다고 전했다(연장 조건은 미확인). MP 머티리얼즈는 장중 45.39USD(+11.17%)까지 올랐다가 40.08USD(−1.84%)로 하락 마감했다. 크리티컬 메탈스 2.88USD(+14.29%), USA 레어어스 5.82USD(+4.30%, 장중 +25.27%), 니오코프 2.45USD(−3.54%).",
+      "source": "reuters_re",
+      "additional_sources": [
+        "cnbc_live",
+        "yahoo_live",
+        "yf_mp",
+        "yf_usar",
+        "yf_crml"
+      ]
+    },
+    {
+      "title": "지수 고가권 마감, 다우 5만 회복",
+      "fact": "S&P500 7,378.44(+60.37pt, +0.82%), 나스닥 25,028.96(+282.98pt, +1.14%), 나스닥100 27,865.04(+1.22%), 다우 50,106.46(+325.23pt, +0.65%), 러셀2000 2,688.78(+0.45%)(Yahoo 잠정). S&P500은 12/22 하락분(−31.09pt)을 모두 되찾았다. VIX 15.75(−9.22%). AP는 연휴로 짧아진 주의 마지막 정규 거래일에 칩주가 회복하고 유가가 내려 항공주가 올랐다고 전했다.",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "ap_wrap",
+        "yf_gspc",
+        "yf_ixic",
+        "yf_ndx",
+        "yf_dji",
+        "yf_rut",
+        "yf_vix"
+      ]
+    },
+    {
+      "title": "앤트로픽 +10.92%, 나스닥100 1위",
+      "fact": "앤트로픽 152.91USD(+15.06, +10.92%). Yahoo는 6거래일 30% 넘는 급등 뒤 이틀 약 11% 차익 실현 이후의 반등이라고 전했다. 12/15 최대 3.03억 주에 이어 1/5에 3.03억 주의 보호예수가 추가로 풀린다(Yahoo).",
+      "source": "yahoo_live",
+      "additional_sources": [
+        "yf_ant"
+      ]
+    },
+    {
+      "title": "신규주택판매 4년여 만의 최저",
+      "fact": "인구조사국(12/23): 11월 신규 단독주택 판매 연율 56.2만 건, 10월 63.2만 건 대비 −11.1%(±11.5%), 전년 대비 −25.8%(±9.5%). 중간 가격 41.18만 달러, 재고 10.1개월. Yahoo는 예상 65만 건을 크게 밑돌았다고 했다. KB 홈은 39.59USD(+2.30%)로 올랐다.",
+      "source": "census_nhs",
+      "additional_sources": [
+        "yahoo_live",
+        "yf_kbh"
+      ]
+    },
+    {
+      "title": "유가 −3%대, 항공주 강세",
+      "fact": "WTI 2월물 81.28USD(16:10 EST, Yahoo, 12/22 84.34 대비 −3.63%, 정산가 아님), 브렌트 88.39USD(−3.23%). CNBC는 대통령이 이란에 대해 '당장의 계획은 없다'고 말했다고 전했다. 유나이티드 항공 107.30USD(+2.18%), 델타 83.60USD(+1.59%). 금 3,638.3USD(+0.86%).",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "ap_wrap",
+        "yf_cl",
+        "yf_bz",
+        "yf_ual",
+        "yf_dal",
+        "yf_gc"
+      ]
+    },
+    {
+      "title": "배경(12/22 일별): 급등주·하락 추세 혼재",
+      "fact": "12/22 일별 자료(분할 보정 가격수익률, 배당 미포함, ETF는 지수 값 아님): 엔비디아는 20거래일 −18.25%, 20일선 138.68·60일선 180.83 아래로 하락 추세 조건이었다(12/23 종가 140.81USD는 12/22 기준 20일선 위). 브로드컴은 20거래일 +24.04%로 상승 추세 조건, MP는 12/22 하루 +13.95%·5거래일 +23.06%에 거래량이 직전 5일 평균의 4.31배였다. KB 홈은 20거래일 −16.50% 하락 추세 조건. 반도체 ETF SOXX는 20거래일 SPY 대비 −0.61%p. 12/22 OTC 제외 전체 증권(ETF·우선주·워런트 포함, 보통주 시장 폭 아님) 12,514개 중 상승 4,978개(39.78%). 12/23 자료는 아니다.",
+      "source": "massive_run",
+      "additional_sources": []
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "140.81",
+      "currency": "USD",
+      "delta": "+5.88",
+      "percent": "+4.36",
+      "direction": "up",
+      "source": "yf_nvda",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "12/22 칩 수출통제 법안·S&P글로벌 등급 강등(AA→AA−)에 −4.60% 밀린 뒤 하루 만에 140.81USD(+4.36%)로 대부분 되찾았다. CNBC는 대통령이 법안에 대해 '반도체주를 크게 떨어뜨릴 수 있고 대규모 무역전쟁을 부를 것'이라고 말했다고 전했다. 서명 여부는 아직 정해지지 않았다(Yahoo). 시가 133.91USD로 12/22 저가 133.89USD 근처에서 출발해 장중 저가 133.61USD를 찍은 뒤 고가 부근에서 마감했다.",
+      "watch": "대통령 서명·거부 결정과 12/22 종가 전 수준(141.44USD) 회복 여부.",
+      "reason_sources": [
+        "cnbc_live",
+        "yahoo_live",
+        "yf_nvda"
+      ],
+      "range": {
+        "open": "133.91",
+        "high": "141.15",
+        "low": "133.61",
+        "prev_close": "134.93"
+      }
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "152.91",
+      "currency": "USD",
+      "delta": "+15.06",
+      "percent": "+10.92",
+      "direction": "up",
+      "source": "yf_ant",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "Yahoo는 앤트로픽이 나스닥100에서 가장 많이 올랐고, 6거래일 30% 넘는 상승 뒤 월·화 이틀 약 11% 하락분을 되찾는 반등이라고 전했다. 12/15에 최대 3.03억 주의 보호예수가 풀렸고 1/5에 3.03억 주가 추가로 풀린다(Yahoo). 140.51USD로 출발해 153.07USD 고가 부근에서 마감했다.",
+      "watch": "1/5 추가 보호예수 해제 전후 매물, 12/21 종가 148.50USD 위 유지.",
+      "reason_sources": [
+        "yahoo_live",
+        "yf_ant"
+      ],
+      "range": {
+        "open": "140.51",
+        "high": "153.07",
+        "low": "140.45",
+        "prev_close": "137.85"
+      }
+    },
+    {
+      "name": "MP 머티리얼즈",
+      "ticker": "MP",
+      "price": "40.08",
+      "currency": "USD",
+      "delta": "−0.75",
+      "percent": "−1.84",
+      "direction": "down",
+      "source": "yf_mp",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 장중 고가 대비 −11.70%",
+      "reason": "로이터가 전한 중국의 희토류 수출 제한 확대 검토에 장전부터 올라 43.01USD로 출발, 장중 45.39USD(+11.17%)까지 갔다가 40.08USD(−1.84%)로 하락 마감했다. CNBC는 미국이 대중 무역 휴전을 6개월 연장한다고 발표했다고 전했다. 오후 되밀림의 직접 원인은 확인하지 못했다. 12/22 하루 +13.95%, 5거래일 +23.06%로 이미 급등한 상태였다(12/22 일별 자료).",
+      "watch": "중국의 실제 조치 발표, 휴전 연장의 희토류 조건, 12/23 저가 38.79USD 지지.",
+      "reason_sources": [
+        "reuters_re",
+        "cnbc_live",
+        "yahoo_live",
+        "yf_mp",
+        "massive_run"
+      ],
+      "range": {
+        "open": "43.01",
+        "high": "45.39",
+        "low": "38.79",
+        "prev_close": "40.83"
+      }
+    },
+    {
+      "name": "브로드컴",
+      "ticker": "AVGO",
+      "price": "399.65",
+      "currency": "USD",
+      "delta": "+10.71",
+      "percent": "+2.75",
+      "direction": "up",
+      "source": "yf_avgo",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "칩 반등 속에 399.65USD(+2.75%)로 올라 12/22 하락분(−2.71%)을 되찾았다(CNBC). 시가 384.74USD에서 고가 400.58USD 부근으로 마감했다.",
+      "watch": "400USD 안착과 법안 결정 뒤 AI 네트워크 칩 수요 설명.",
+      "reason_sources": [
+        "cnbc_live",
+        "fool_mid",
+        "yf_avgo"
+      ],
+      "range": {
+        "open": "384.74",
+        "high": "400.58",
+        "low": "384.00",
+        "prev_close": "388.94"
+      }
+    },
+    {
+      "name": "디즈니",
+      "ticker": "DIS",
+      "price": "134.94",
+      "currency": "USD",
+      "delta": "+2.79",
+      "percent": "+2.11",
+      "direction": "up",
+      "source": "yf_dis",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · 장 마감 직후 Yahoo 잠정값",
+      "reason": "모건스탠리가 디즈니를 'AI에 안전한 종목'으로 꼽았다는 소식에 52주 신고가를 기록했다(Motley Fool). 134.94USD(+2.11%)로 마감했다.",
+      "watch": "AI 우려 업종에서 비AI 대형주로의 이동이 이어지는지.",
+      "reason_sources": [
+        "fool_mid",
+        "yf_dis"
+      ],
+      "range": {
+        "open": "133.48",
+        "high": "135.44",
+        "low": "133.00",
+        "prev_close": "132.15"
+      }
+    },
+    {
+      "name": "KB 홈",
+      "ticker": "KBH",
+      "price": "39.59",
+      "currency": "USD",
+      "delta": "+0.89",
+      "percent": "+2.30",
+      "direction": "up",
+      "source": "yf_kbh",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · 장 마감 직후 Yahoo 잠정값 · 장전 37.52USD(−3.05%, 09:01 EST, 지난 장전 회차)",
+      "reason": "4분기 주문 −24% 실적에 장전 37.52USD(−3.05%, 지난 장전 회차)였으나 정규장은 39.59USD(+2.30%)로 반대로 올랐다. 같은 날 11월 신규주택판매는 연율 56.2만 건(10월 대비 −11.1%, 전년 대비 −25.8%)으로 약했다(인구조사국).",
+      "watch": "모기지 금리 7%대(MBA 약 7.3%, Yahoo)와 1분기 저점 전망이 맞는지.",
+      "reason_sources": [
+        "kbh_pr",
+        "census_nhs",
+        "yahoo_live",
+        "yf_kbh"
+      ],
+      "range": {
+        "open": "39.01",
+        "high": "39.92",
+        "low": "38.55",
+        "prev_close": "38.70"
+      }
+    }
+  ],
+  "fx": {
+    "label": "원·달러 환율(글로벌 호가)",
+    "value": "1,337.31",
+    "unit": "원",
+    "delta": "+0.50원",
+    "direction": "up",
+    "source": "yf_krw",
+    "additional_sources": [
+      "yf_tnx",
+      "yf_cl",
+      "yf_dxy",
+      "yf_gc"
+    ],
+    "as_of": "2026-12-24T06:20:00+09:00",
+    "session": "Yahoo KRW=X 2026-12-23 16:20 EST(12/24 06:20 KST) 글로벌 호가 · 지난 미국 마감 회차 같은 시각 값 1,336.81원(12/23 06:18 KST) 대비 계산 · 서울 외환시장 종가 아님. 참고: 미 10년물 5.028%(15:59 EST, 12/22 5.011% 대비 +1.7bp), WTI 2월물 81.28USD/배럴(16:10 EST, −3.63%, 정산가 아님), 브렌트 88.39USD(−3.23%), 달러지수 106.33(+0.21%), 금 2월물 3,638.3USD/온스(+0.86%)."
+  },
+  "next_checks": [
+    {
+      "label": "2026-12-24 09:00 KST",
+      "title": "한국장 개장(목)",
+      "detail": "미국 반도체 +1.75% 반등이 삼성전자·SK하이닉스와 장비주에 이어지는지 본다. 한국 ETF EWY는 12/23 127.34USD(+2.19%, Yahoo)."
+    },
+    {
+      "label": "확인 순서",
+      "title": "대통령 서명 여부·중국 희토류 조치",
+      "detail": "대통령은 법안에 부정적 발언을 했다(CNBC). 서명·거부 결정과 중국의 실제 조치, 휴전 연장 조건을 본다."
+    },
+    {
+      "label": "2026-12-25 03:00 KST",
+      "title": "조기 폐장(12/24 13:00 EST)·12/25 휴장",
+      "detail": "NYSE 공식 달력 기준. 12/24 23:30 KST 개장, 12/25 03:00 KST 마감. 거래가 얇아 등락이 커질 수 있다."
+    },
+    {
+      "label": "2027-01-05(미 동부) · 확인 순서",
+      "title": "앤트로픽 2차 보호예수 해제",
+      "detail": "Yahoo 기준 3.03억 주. 해제 전후 매물 부담을 본다."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://www.nyse.com/markets/hours-calendars",
+    "market_date": "2026-12-23",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-24T06:16:00+09:00",
+    "note": "NYSE 공식 페이지를 이번 실행에서 WebFetch로 직접 열어 2026 휴장 목록(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)과 조기 폐장 목록(11/27·12/24 13:00 ET)에 12/23(수)이 없음을 확인했다. 정규장 09:30~16:00 EST(12/23 23:30 ~ 12/24 06:00 KST). 미국 동부는 2026-11-01부터 EST(UTC−5)."
+  },
+  "calculation_notes": "Yahoo 차트 API(2026-12-24 06:20 KST 조회) chartPreviousClose(12/22 종가)와 regularMarketPrice(12/23 종가)로 계산: ^GSPC 7378.44−7318.07=+60.37(+0.82%); ^IXIC 25028.96−24745.98=+282.98(+1.14%); ^NDX 27865.04−27528.26=+336.79(+1.22%); ^DJI 50106.46−49781.23=+325.23(+0.65%); ^RUT 2688.78−2676.87=+11.91(+0.45%); ^SOX 9831.26−9662.64=+168.63(+1.75%, 원값 9831.265−9662.635); ^VIX 15.75−17.35=−1.60(−9.22%); NVDA 140.81−134.93=+5.88(+4.36%); ANT 152.91−137.85=+15.06(+10.92%); MP 40.08−40.83=−0.75(−1.84%); AVGO 399.65−388.94=+10.71(+2.75%); DIS 134.94−132.15=+2.79(+2.11%); KBH 39.59−38.70=+0.89(+2.30%); AMD 487.62−475.64=+11.98(+2.52%); COHR 261.73−248.63=+13.10(+5.27%); MU 771.03−773.915=−2.885(−0.37%); USAR 5.82−5.58=+0.24(+4.30%); CRML 2.88−2.52=+0.36(+14.29%); NB 2.45−2.54=−0.09(−3.54%); UAL 107.30−105.01=+2.29(+2.18%); DAL 83.60−82.29=+1.31(+1.59%); EWY 127.34/124.61−1=+2.19%; CL=F 81.28−84.34=−3.06(−3.63%); BZ=F 88.39−91.34=−2.95(−3.23%); ^TNX 5.028−5.011=+0.017(+1.7bp); KRW=X 1,337.31−1,336.81(12/23 06:18 KST 호가)=+0.50원. 장중: MP 고가 45.39/40.83−1=+11.17%, 종가/고가 40.08/45.39−1=−11.70%; USAR 고가 6.99/5.58−1=+25.27%; S&P500 12/22 하락분 −31.09pt 대비 12/23 +60.37pt. 12/22 종가는 지난 회차 잠정값과 같고 VIX만 17.27→17.35로 바뀜.",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE · 거래시간·휴장일",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "note": "이번 실행(2026-12-24 06:16 KST 무렵) WebFetch로 원문 열람. 12/23(수) 휴장·조기 폐장 아님, 12/24 13:00 ET 조기 폐장, 12/25 휴장."
+    },
+    {
+      "id": "cnbc_live",
+      "label": "CNBC · 12/23 시장 라이브",
+      "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+      "note": "Sean Conlon·Hugh Leask·Lee Ying Shan·Deena Zaidi, 2026-12-23 16:09 EST 갱신, 12/24 06:2x KST 열람. S&P500 +0.8% 7,378.44, 나스닥 +1.1% 25,028.96, 다우 +325pt 50,106.46. 엔비디아 +4%, 브로드컴 약 +3%. PCE 3.8%(예상 3.7%), 근원 3.4% 3년 만의 최고. 대통령의 칩 법안 발언('could drive these stocks down very substantially', 'likely cause a large-scale trade war'). 로이터 희토류 보도에 희토류주 상승, '워싱턴이 무역 휴전 6개월 연장 발표'. 이란 '당장의 계획 없음' 뒤 유가 하락. 신규주택판매 4년여 최저. eToro: 1월 추가 인상 반영."
+    },
+    {
+      "id": "yahoo_live",
+      "label": "Yahoo Finance · 12/23 시장 라이브",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+      "note": "Grace O'Donnell·Ines Ferré·David Hollerith 외, 2026-12-23 15:02 CST 갱신. 근원 PCE 예상 3.3%로 표기, FedWatch 1월 인상 82.7%, 칩 법안 서명 주저·운명 불확실, MP 약 +6%·USA 레어어스 약 +7%(장중 시점), 앤트로픽 나스닥100 1위·6일 30%↑ 뒤 이틀 11%↓·보호예수 12/15 최대 3.03억 주·1/5 3.03억 주, 신규주택판매 56.2만(예상 65만), MBA 30년 약 7.3%, VIX 15.77(−9.11%, 기사 시점)."
+    },
+    {
+      "id": "ap_wrap",
+      "label": "AP(BNN Bloomberg) · 12/23 마감",
+      "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/23/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week",
+      "note": "Stan Choe(AP), 2026-12-23 16:14 EST 갱신. S&P500 +0.8%, 다우 +0.7%, 나스닥 +1.1%, 칩주 회복, 유가 하락에 항공주 상승, 국채금리 안정."
+    },
+    {
+      "id": "bea_pce",
+      "label": "BEA · 11월 개인소득·지출",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "note": "2026-12-23 08:30 EST 발표. PCE 전월 +0.1%, 전년 +3.8%, 근원 전월 +0.2%, 전년 +3.4%, 개인소득 +943억 달러(+0.3%), 지출 +960억 달러."
+    },
+    {
+      "id": "census_nhs",
+      "label": "미 인구조사국 · 11월 신규주택판매",
+      "url": "https://www.census.gov/construction/nrs/current/index.html",
+      "note": "2026-12-23 발표. 연율 56.2만 건, 10월 63.2만 대비 −11.1%(±11.5%), 전년 75.7만 대비 −25.8%(±9.5%), 중간 가격 411,800달러, 재고 10.1개월."
+    },
+    {
+      "id": "reuters_re",
+      "label": "로이터(The Standard) · 중국 희토류 검토",
+      "url": "https://www.thestandard.com.hk/finance/article/352166/China-weighs-broader-rare-earth-export-curbs-in-showdown-over-US-chip-bill-sources-say",
+      "note": "12/23 소식통 2명 인용, 중국이 칩 법안 보복으로 희토류 수출 제한 확대(전면 금지 포함)와 중국산 희토류 포함 외국 장비 통제를 검토, 미결정. 지난 장전 회차에서 확인한 원문."
+    },
+    {
+      "id": "fool_mid",
+      "label": "Motley Fool · 12/23 장중",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-midday-dec-23-markets-edge-higher-disney-sets-new-52-week-high/",
+      "note": "Emma Newbery, 2026-12-23 12:27 EST. 디즈니 모건스탠리 'AI-safe stock' 선정에 52주 신고가, 엔비디아 +4.36%, 브로드컴 +2.81%(시세 상자). 허브그룹 감사인 사임·강등."
+    },
+    {
+      "id": "kbh_pr",
+      "label": "KB 홈 · 4분기 실적",
+      "url": "https://www.prnewswire.com/news-releases/kb-home-reports-2026-fourth-quarter-and-full-year-results-302973236.html",
+      "note": "12/22 16:10 EST 발표. 매출 15.4억달러(−9%), 순주문 −24%, 1분기 총이익률 11.2~12.8% 전망. 지난 장전 회차에서 확인한 원문."
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P500",
+      "url": "https://finance.yahoo.com/quote/^GSPC/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥",
+      "url": "https://finance.yahoo.com/quote/^IXIC/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_ndx",
+      "label": "Yahoo Finance · 나스닥100",
+      "url": "https://finance.yahoo.com/quote/^NDX/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/^DJI/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀2000",
+      "url": "https://finance.yahoo.com/quote/^RUT/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/^SOX/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/^VIX/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_ant",
+      "label": "Yahoo Finance · 앤트로픽",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_mp",
+      "label": "Yahoo Finance · MP 머티리얼즈",
+      "url": "https://finance.yahoo.com/quote/MP/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_usar",
+      "label": "Yahoo Finance · USA 레어어스",
+      "url": "https://finance.yahoo.com/quote/USAR/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_crml",
+      "label": "Yahoo Finance · 크리티컬 메탈스",
+      "url": "https://finance.yahoo.com/quote/CRML/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_avgo",
+      "label": "Yahoo Finance · 브로드컴",
+      "url": "https://finance.yahoo.com/quote/AVGO/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_dis",
+      "label": "Yahoo Finance · 디즈니",
+      "url": "https://finance.yahoo.com/quote/DIS/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_kbh",
+      "label": "Yahoo Finance · KB 홈",
+      "url": "https://finance.yahoo.com/quote/KBH/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_semi",
+      "label": "Yahoo Finance · AMD·코히런트·마이크론",
+      "url": "https://finance.yahoo.com/quote/AMD/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가. AMD 487.62(+2.52%), 코히런트 261.73(+5.27%), 마이크론 771.03(−0.37%)."
+    },
+    {
+      "id": "yf_ual",
+      "label": "Yahoo Finance · 유나이티드 항공",
+      "url": "https://finance.yahoo.com/quote/UAL/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_dal",
+      "label": "Yahoo Finance · 델타",
+      "url": "https://finance.yahoo.com/quote/DAL/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_cl",
+      "label": "Yahoo Finance · WTI",
+      "url": "https://finance.yahoo.com/quote/CL=F/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_bz",
+      "label": "Yahoo Finance · 브렌트",
+      "url": "https://finance.yahoo.com/quote/BZ=F/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미 10년물",
+      "url": "https://finance.yahoo.com/quote/^TNX/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_krw",
+      "label": "Yahoo Finance · 원·달러",
+      "url": "https://finance.yahoo.com/quote/KRW=X/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_dxy",
+      "label": "Yahoo Finance · 달러지수",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "yf_gc",
+      "label": "Yahoo Finance · 금",
+      "url": "https://finance.yahoo.com/quote/GC=F/",
+      "note": "Yahoo 차트 API로 2026-12-24 06:20 KST 무렵 조회한 12/23 정규장 종가(장 마감 직후 잠정)와 12/22 종가·당일 시가/고가/저가."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석(12/22 기준)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/51441253680",
+      "note": "요청 커밋 166b31c0e2ca967a249c957da4c8679bb4d588b3의 Collect US briefing inputs 실행 51441253680 성공(첫 요청 8d85a94의 실행 51440100582는 ANT 거래 이력 부족으로 실패해 ANT를 빼고 재요청). 산출물 us-analysis-51441253680 digest 일치, requested_end_date 2026-12-23이나 반환 data_date 2026-12-22(12/23 자료 미제공), queried_at 2026-12-24T06:31:23+09:00, 39개 요청. 제공업체 Massive(일별 집계·정규장 open-close). 관찰 종목 12/22 정규장 종가(NVDA 134.93, MP 40.83, USAR 5.58, AVGO 388.94, DIS 132.15, KBH 38.70, COHR 248.63)는 Yahoo 일봉과 일치. 전일 배경 분석으로만 사용.",
+      "show_public": false
+    }
+  ],
+  "reading": {
+    "headline": "칩주 반등, 나스닥 +1.14%",
+    "summary_points": [
+      "나스닥 +1.14%, S&P500 +0.82%로 하루 만에 반등했다.",
+      "대통령의 칩 법안 비판에 반도체 +1.75%.",
+      "근원 PCE 3년 최고에도 주가는 개의치 않았다."
+    ],
+    "notices": [
+      "업종·추세 배경은 12/22 일별 자료다(12/23 미제공). ETF는 지수 값이 아니고 시장 폭은 ETF·우선주 등 포함 전체 증권 기준이다.",
+      "지수·종목은 장 마감 직후 Yahoo로 확인한 잠정 종가다. WTI는 정산가가 아닌 16:10 EST 값이다. 원·달러는 서울 종가가 아닌 글로벌 호가다.",
+      "대통령 서명 여부와 휴전 연장의 기간·조건(CNBC 전언)은 별도 원문으로 확인하지 못했다. 거래 주체·옵션·분봉 자료는 보지 않았다."
+    ],
+    "issues": [
+      {
+        "title": "칩주 하루 만에 반등",
+        "preview": "반도체 +1.75%, 엔비디아 +4.36%.",
+        "points": [
+          "대통령이 법안이 무역전쟁을 부를 수 있다고 말했다(CNBC).",
+          "서명 여부는 아직 불확실하다."
+        ],
+        "meaning": "규제 확정 우려가 한발 물러나며 전날 낙폭을 일부 되찾았다."
+      },
+      {
+        "title": "근원 PCE 3년 최고",
+        "preview": "헤드라인 3.8%(예상 3.7%), 근원 3.4%.",
+        "points": [
+          "1월 인상 확률 82.7%(FedWatch, Yahoo).",
+          "10년물 5.028%로 5% 위."
+        ],
+        "meaning": "인상 예상은 굳었지만 이미 반영돼 주가 충격은 없었다."
+      },
+      {
+        "title": "희토류주 급등 뒤 엇갈려",
+        "preview": "MP 장중 +11.17% → 종가 −1.84%.",
+        "points": [
+          "중국 수출 제한 확대 검토(로이터).",
+          "미국이 휴전 6개월 연장 발표(CNBC, 조건 미확인)."
+        ],
+        "meaning": "보복 우려와 휴전 연장 소식이 같은 날 부딪혔다."
+      },
+      {
+        "title": "지수 고가권 마감",
+        "preview": "다우 50,106 회복, VIX 15.75.",
+        "points": [
+          "S&P500은 전날 하락분을 모두 되찾았다."
+        ],
+        "meaning": "전날 경계가 하루 만에 누그러졌다."
+      },
+      {
+        "title": "앤트로픽 +10.92%",
+        "preview": "나스닥100 상승 1위.",
+        "points": [
+          "이틀 약 11% 하락 뒤 반등(Yahoo).",
+          "1/5 추가 보호예수 해제."
+        ],
+        "meaning": "차익 실현 뒤 저가 매수가 들어온 모습이다(해석)."
+      },
+      {
+        "title": "신규주택판매 급감",
+        "preview": "연율 56.2만 건, 4년여 최저.",
+        "points": [
+          "10월 대비 −11.1%, 전년 대비 −25.8%."
+        ],
+        "meaning": "고금리가 주택 수요를 누르고 있다."
+      },
+      {
+        "title": "유가 −3%대",
+        "preview": "WTI 81.28USD, 항공주 강세.",
+        "points": [
+          "대통령 '이란에 당장 계획 없음'(CNBC)."
+        ],
+        "meaning": "물가·비용 부담이 조금 덜어졌다."
+      },
+      {
+        "title": "배경: 12/22 일별 추세",
+        "preview": "MP 5거래일 +23.06%, 엔비디아 20일 −18.25%.",
+        "points": [
+          "MP는 급등 직후라 차익 매물이 나오기 쉬운 자리였다(해석).",
+          "ETF는 지수 값이 아니다."
+        ],
+        "meaning": "급등주와 하락 추세주가 섞인 가운데의 반등이다."
+      }
+    ],
+    "interpretation_points": [
+      "대통령 서명·거부가 반도체 반등을 지키는지.",
+      "필라델피아 반도체 12/22·23 저가(9,494~9,499) 지지.",
+      "10년물 5% 위에서 1월 인상 예상이 유지되는지."
+    ],
+    "stocks": {
+      "NVDA": {
+        "reason": "법안 비판 발언 속 +4.36% 반등.",
+        "watch": "서명 결정·141.44USD 회복."
+      },
+      "ANT": {
+        "reason": "이틀 급락 뒤 +10.92%.",
+        "watch": "1/5 보호예수 해제."
+      },
+      "MP": {
+        "reason": "장중 +11% 뒤 −1.84% 마감.",
+        "watch": "중국 실제 조치·38.79USD."
+      },
+      "AVGO": {
+        "reason": "칩 반등에 +2.75%.",
+        "watch": "400USD 안착."
+      },
+      "DIS": {
+        "reason": "'AI 안전주' 꼽혀 52주 신고가.",
+        "watch": "비AI 대형주 선호 지속."
+      },
+      "KBH": {
+        "reason": "약한 실적·주택판매에도 +2.30%.",
+        "watch": "모기지 금리 7%대."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "한국장 개장(목)",
+        "detail": "미국 반도체 반등이 한국 반도체·장비주로 이어지는지 본다."
+      },
+      {
+        "title": "대통령 서명·중국 조치",
+        "detail": "서명 여부, 희토류 조치, 휴전 조건을 본다."
+      },
+      {
+        "title": "조기 폐장·성탄 휴장",
+        "detail": "거래가 얇아 등락이 커질 수 있다."
+      },
+      {
+        "title": "앤트로픽 2차 보호예수",
+        "detail": "1/5 해제 전후 매물을 본다."
+      }
+    ],
+    "key_figure": {
+      "value": "+1.75%",
+      "label": "필라델피아 반도체",
+      "detail": "9,831.26 · 전날 −4.57% 뒤 반등",
+      "direction": "up"
+    },
+    "source_labels": {
+      "nyse": "NYSE · 휴장일",
+      "cnbc_live": "CNBC · 12/23 시장 라이브",
+      "yahoo_live": "Yahoo · 12/23 시장 라이브",
+      "ap_wrap": "AP · 12/23 마감",
+      "bea_pce": "BEA · 11월 PCE",
+      "census_nhs": "인구조사국 · 신규주택판매",
+      "reuters_re": "로이터 · 중국 희토류",
+      "fool_mid": "Motley Fool · 장중",
+      "kbh_pr": "KB 홈 · 4분기 실적"
+    },
+    "view": {
+      "headline": "하루 만에 칩 공포가 누그러졌어요. 다만 법안 결정은 아직이라 '안도 확인' 단계예요.",
+      "mood": {
+        "level": "relief",
+        "note": "12/22 '경계'에서 '안도' 쪽으로 옮겨 왔어요. VIX가 15대로 내려왔지만 서명 여부가 남아 들뜬 분위기는 아니에요(작성자 해석)."
+      },
+      "drivers": [
+        {
+          "title": "대통령이 법안에 부정적이었다.",
+          "text": "대통령이 칩 법안이 반도체주를 크게 떨어뜨리고 무역전쟁을 부를 수 있다고 말했다고 CNBC가 전했어요. 시장은 '확정된 규제'에서 '거부될 수도 있는 규제'로 받아들인 것으로 보여요.",
+          "sources": [
+            "cnbc_live",
+            "yahoo_live",
+            "yf_sox"
+          ]
+        },
+        {
+          "title": "나쁜 물가에도 버텼다.",
+          "text": "근원 PCE가 3년 만의 최고였고 1월 인상 확률도 80%대로 전해졌지만 지수는 고가권에서 마감했어요. 이미 알려진 걱정이라 새 충격으로 보지 않은 것으로 읽혀요.",
+          "sources": [
+            "bea_pce",
+            "cnbc_live",
+            "yahoo_live"
+          ]
+        },
+        {
+          "title": "휴전 연장과 희토류 보복이 맞섰다.",
+          "text": "중국의 희토류 보복 검토 보도에 희토류주가 급등했다가, 미국의 휴전 6개월 연장 발표(CNBC) 뒤 MP는 하락 마감했어요. MP는 직전 5거래일 +23%로 많이 오른 뒤라 차익 실현이 나오기 쉬웠던 것으로 보여요. 직접 원인은 확인하지 못했어요.",
+          "sources": [
+            "reuters_re",
+            "cnbc_live",
+            "yf_mp",
+            "massive_run"
+          ]
+        },
+        {
+          "title": "유가 하락이 숨통을 틔웠다.",
+          "text": "이란에 대한 '당장 계획 없음' 발언 뒤 WTI가 3%대 내려 항공주가 올랐어요. 물가 걱정을 조금 덜어주는 재료예요.",
+          "sources": [
+            "cnbc_live",
+            "ap_wrap",
+            "yf_cl"
+          ]
+        }
+      ],
+      "history": [],
+      "paths": {
+        "good": "한국장(12/24 09:00 KST)에서 반도체주가 미국 반등을 따라가고, 미국 조기 폐장일(12/24)에 엔비디아가 12/22 종가 전 수준 141.44USD를 넘으면 '규제 충격 소화'로 굳어질 수 있어요. 대통령이 서명을 미루거나 거부하면 장비·광통신주 부담이 더 줄어요.",
+        "caution": "서명 발표나 중국의 실제 희토류 조치가 나오면 이틀 사이 되찾은 폭을 다시 내줄 수 있어요. 반도체 지수가 12/22·23 저가(9,494~9,499)를 깨면 반등이 일회성이었다는 신호예요. 조기 폐장으로 거래가 얇아 장 초반 급등락이 커질 수 있어요."
+      },
+      "estimated_at": "2026-12-24T06:33:13+09:00",
+      "input_cutoff": "2026-12-24T06:33:13+09:00",
+      "added_later": false
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-12-23T16:15:00-05:00",
+      "kst": "2026-12-24T06:15:00+09:00",
+      "utc": "2026-12-23T21:15:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-12-23T16:15:23-05:00",
+      "kst": "2026-12-24T06:15:23+09:00",
+      "utc": "2026-12-23T21:15:23Z"
+    },
+    "start_offset_seconds": 23,
+    "delay_seconds": 23,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, gh api(REST), WebSearch·WebFetch(NYSE·CNBC·Yahoo Finance·AP(BNN)·BEA·Census·Motley Fool 열람 성공), Yahoo Finance 차트 API. 체크아웃 /home/user/cost, main을 origin/main으로 fast-forward.",
+    "model_setting": "not_verified",
+    "request_commit": "166b31c0e2ca967a249c957da4c8679bb4d588b3",
+    "first_request_commit": "8d85a9485df52b62dc64b6c82b84f90f0bec4ff0",
+    "first_analysis_run_id": 51440100582,
+    "first_analysis_status": "failure (ANT: 기준 시장과 거래일 이력이 다름)",
+    "analysis_run_id": 51441253680,
+    "analysis_status": "success (artifact us-analysis-51441253680 지문 일치, 요청 end_date 2026-12-23·반환 data_date 2026-12-22, 전일 배경 분석으로 사용)",
+    "analysis_artifact": "us-analysis-51441253680",
+    "analysis_digest_match": true,
+    "analysis_data_date": "2026-12-22",
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-close-2026-12-23.json"
+  }
+}
