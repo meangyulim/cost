@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-close-2026-12-23",
+  "latest_id": "kr-pre-2026-12-24",
   "reports": [
+    {
+      "id": "kr-pre-2026-12-24",
+      "is_test": false,
+      "market": "KR",
+      "session": "pre",
+      "market_date": "2026-12-24",
+      "title": "12월 24일 한국장 시작 전 브리핑",
+      "summary": "美 칩주 +1.75% 반등·미중 휴전 6개월 연장에 야간선물 +1.58%… 하이닉스 13.4조 AI펀드 출자 공시·NXT 반도체 +2%대, 외국인 매수 지속과 어제 고점 5,312 돌파가 관건",
+      "as_of": "2026-12-23T15:30:00+09:00",
+      "queried_at": "2026-12-24T08:27:00+09:00",
+      "path": "reports/kr-pre-2026-12-24/"
+    },
     {
       "id": "us-close-2026-12-23",
       "is_test": false,
