@@ -2,12 +2,12 @@
   "end_date": "2026-12-23",
   "watch": [
     "NVDA",
-    "ANT",
     "MP",
     "USAR",
     "AVGO",
     "DIS",
-    "KBH"
+    "KBH",
+    "COHR"
   ],
-  "requested_at": "2026-12-24T06:16:46+09:00"
+  "requested_at": "2026-12-24T06:22:51+09:00"
 }
