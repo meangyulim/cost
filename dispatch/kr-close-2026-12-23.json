@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-close-2026-12-23",
+  "status": "queued",
+  "queued_at_kst": "2026-12-23T15:55:16+09:00",
+  "queued_at_utc": "2026-12-23T06:55:16Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-23/",
+  "deployment_commit": "2da4db776d6516866d56d72829581432e44a0849",
+  "deployment_run_id": 51270442691,
+  "deployment_conclusion": "success",
+  "kakao_summary": "[한국장 마감 12/23] 코스피 5,223.44(+0.97%)·코스닥 740.53(−0.50%). 기관 9,596억 매수로 반등, 장중 +2.69%서 밀림·외국인 사실상 균형. 현대건설 +8.55%·포스코인터 +11.07%.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
