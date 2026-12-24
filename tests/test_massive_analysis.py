@@ -111,6 +111,41 @@ class MassiveTests(unittest.TestCase):
         self.assertEqual(req.get_header('Authorization'), 'Bearer test-key')
         self.assertNotIn('test-key', req.full_url)
 
+    def fake_client(self, short=()):
+        days = [date(2026, 6, 1) + timedelta(days=i) for i in range(70)]
+        stamp = lambda d: int(datetime(d.year, d.month, d.day, 12, tzinfo=m.NY).timestamp() * 1000)
+
+        class Fake:
+            requests = 0
+
+            def bars(self, ticker, end):
+                rows = [(d, 100 + i, 1000) for i, d in enumerate(days) if d <= end]
+                return rows[-10:] if ticker in short else rows
+
+            def fetch(self, path, params):
+                day = date.fromisoformat(path.rsplit('/', 1)[-1])
+                if '/grouped/' in path:
+                    return {'adjusted': True, 'results': [{'T': 'AAA', 't': stamp(day), 'c': 10 + day.day, 'v': 5}]}
+                ticker = path.split('/')[3]
+                return {'symbol': ticker, 'from': day.isoformat(), 'close': 50 + day.day}
+        return Fake(), days[-1]
+
+    def test_watch_ticker_with_short_history_is_skipped(self):
+        client, end = self.fake_client(short={'ANT'})
+        with patch('builtins.print'):
+            payload = m.collect(client, end, ['NVDA', 'ANT'])
+        self.assertEqual([x['ticker'] for x in payload['watch']], ['NVDA'])
+        self.assertEqual([x['ticker'] for x in payload['skipped_watch']], ['ANT'])
+
+    def test_benchmark_with_short_history_still_fails(self):
+        client, end = self.fake_client(short={'QQQ'})
+        with patch('builtins.print'), self.assertRaisesRegex(m.DataError, 'QQQ'):
+            m.collect(client, end, ['NVDA'])
+
+    def test_all_watch_tickers_short_fails(self):
+        client, end = self.fake_client(short={'ANT'})
+        with patch('builtins.print'), self.assertRaisesRegex(m.DataError, '관찰 티커'):
+            m.collect(client, end, ['ANT'])
 
 if __name__ == '__main__':
     unittest.main()

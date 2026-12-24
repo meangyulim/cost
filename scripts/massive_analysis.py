@@ -234,13 +234,23 @@ def collect(client, requested_end, watch):
         raise DataError('시장 기준 65거래일 이력이 부족합니다.')
     expected_days = [x[0] for x in history]
     result = {'SPY': metrics('SPY', history, BENCHMARKS['SPY'])}
+    skipped_watch = []
     for ticker in dict.fromkeys(list(BENCHMARKS) + list(SECTORS) + watch):
         if ticker == 'SPY':
             continue
         points = client.bars(ticker, data_day)[-65:]
         if [x[0] for x in points] != expected_days:
-            raise DataError(f'{ticker}: 기준 시장과 거래일 이력이 다릅니다.')
+            if ticker in BENCHMARKS or ticker in SECTORS:
+                raise DataError(f'{ticker}: 기준 시장과 거래일 이력이 다릅니다.')
+            # A watch ticker with a short or gappy history (a new listing, a
+            # halt) is left out instead of stopping the whole briefing input.
+            print(f'관찰 티커 제외 {ticker}: 기준 시장과 거래일 이력이 다릅니다.')
+            skipped_watch.append({'ticker': ticker, 'reason': '기준 시장과 거래일 이력이 다름(신규 상장·거래정지 등)'})
+            continue
         result[ticker] = metrics(ticker, points, BENCHMARKS.get(ticker, SECTORS.get(ticker, ticker)))
+    watch = [t for t in watch if t in result]
+    if not watch:
+        raise DataError('비교 가능한 관찰 티커가 없습니다.')
     sector_metrics = []
     for ticker in SECTORS:
         row = dict(result[ticker])
@@ -273,6 +283,7 @@ def collect(client, requested_end, watch):
             'benchmarks': [result[t] for t in BENCHMARKS],
             'sectors': sorted(sector_metrics, key=lambda x: x['relative_to_spy_20_pct_points'], reverse=True),
             'watch': [dict(result[t], regular_session=regular[t]) for t in watch],
+            'skipped_watch': skipped_watch,
             'breadth': breadth(*market_rows), 'forecast_probability': None, 'backtest_status': 'not_validated',
             'limitations': ['일별 자료이며 장중·장전 실시간 시세 아님', 'ETF 가격은 지수 값이 아님',
                             '분할 보정 가격수익률이며 배당 재투자 총수익률 아님',
