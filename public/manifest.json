@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-pre-2026-12-24",
+  "latest_id": "kr-close-2026-12-24",
   "reports": [
+    {
+      "id": "kr-close-2026-12-24",
+      "is_test": false,
+      "market": "KR",
+      "session": "close",
+      "market_date": "2026-12-24",
+      "title": "12월 24일 한국장 마감",
+      "summary": "코스피 +0.44% 5,246.43… 미중 휴전 연장에 +1.34% 출발했지만 외국인 3,930억 다시 매도, 기관 1.5조로 버텨·하이닉스 상승분 반납, CES 앞 현대차 +3.16%·LG전자 +5.52%",
+      "as_of": "2026-12-24T15:30:00+09:00",
+      "queried_at": "2026-12-24T15:58:00+09:00",
+      "path": "reports/kr-close-2026-12-24/"
+    },
     {
       "id": "kr-pre-2026-12-24",
       "is_test": false,
