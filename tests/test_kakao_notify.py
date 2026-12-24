@@ -294,6 +294,30 @@ class HttpLayerTests(unittest.TestCase):
         self.assertEqual(run.call_args.kwargs['input'], 'new-refresh')
         self.assertEqual(run.call_args.kwargs['env']['GH_TOKEN'], 'gh')
 
+    def test_token_refresh_retries_network_errors(self):
+        calls = []
+
+        def flaky(url, fields, token=None, timeout=20):
+            calls.append(url)
+            if len(calls) < 3:
+                raise urllib.error.URLError('timed out')
+            return 200, {'access_token': 'new-access'}
+
+        with patch.dict('os.environ', {'KAKAO_REST_API_KEY': 'rest', 'KAKAO_REFRESH_TOKEN': 'refresh'}), \
+                patch.object(k, 'post_form', side_effect=flaky), \
+                patch.object(k.time, 'sleep') as sleep, patch('sys.stderr', new=io.StringIO()):
+            self.assertEqual(k.refresh_access_token(), ('new-access', None))
+        self.assertEqual(len(calls), 3)
+        self.assertEqual([c.args[0] for c in sleep.call_args_list], [5, 10])
+
+    def test_token_refresh_gives_up_after_three_network_errors(self):
+        with patch.dict('os.environ', {'KAKAO_REST_API_KEY': 'rest', 'KAKAO_REFRESH_TOKEN': 'refresh'}), \
+                patch.object(k, 'post_form', side_effect=urllib.error.URLError('timed out')) as post, \
+                patch.object(k.time, 'sleep'), patch('sys.stderr', new=io.StringIO()):
+            with self.assertRaises(k.KakaoError) as caught:
+                k.refresh_access_token()
+        self.assertEqual(caught.exception.reason, 'network_error')
+        self.assertEqual(post.call_count, 3)
 
 if __name__ == '__main__':
     unittest.main()
