@@ -1,0 +1,826 @@
+{
+  "id": "us-pre-2026-12-24",
+  "title": "12월 24일 미국장 시작 전 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-12-24 09:30~13:00 EST 조기 폐장 정규장 예정(2026-12-24 23:30 ~ 12-25 03:00 KST) · 기준 12/23 정규장 종가",
+  "market_date": "2026-12-24",
+  "session": "pre",
+  "as_of": "2026-12-24T06:00:00+09:00",
+  "queried_at": "2026-12-24T23:09:28+09:00",
+  "is_test": false,
+  "summary": "미·중 휴전 2027년 7월까지 연장에 희토류주 장전 급락(MP −5.44%·USAR −8.25%)… 선물 S&P500·나스닥100 +0.29%, 칩 법안 1/1 결정 대기, 비트코인 48,000달러대에 HOOD·MSTR +4%대, 13:00 EST 조기 폐장",
+  "summary_detail": "12/23 정규장 S&P500 7,378.44(+0.82%), 나스닥 25,028.96(+1.14%), 다우 50,106.46(+0.65%), 필라델피아 반도체 9,831.27(+1.75%). TheFly·Bloomberg: 미·중 무역 휴전 6개월 연장(대통령 발언 기준 2027-07-10까지, 중국 확인 전)에 MP 장전 37.90USD(−5.44%), USAR 5.34USD(−8.25%). 로이터: 대통령은 칩 수출통제 법안을 1/1까지 서명·거부해야 하며 무조치면 법률화. 엔비디아 장전 −0.60%. 08:50 EST 선물 S&P500 +0.29%, 나스닥100 +0.29%, 다우 +0.34%. 비트코인 48,498USD에 HOOD +4.37%, MSTR +4.05%. WTI 80.53USD(−0.93%), 10년물 5.026%. 오늘 주요 지표 없음, 13:00 EST 조기 폐장.",
+  "interpretation": "휴전 연장으로 미·중 긴장의 한 축이 풀리며 희토류주에 쌓였던 기대가 빠지고, 시장 전체는 조기 폐장을 앞두고 차분하다(해석). 칩 법안 결정이 1/1까지 남아 있어 반도체 방향이 굳었다고 보기는 이르다. 장전 가격은 얇은 거래이며 거래 주체·옵션·분봉 자료는 확인하지 않았다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "7,378.44",
+      "unit": "pt",
+      "delta": "+60.37",
+      "percent": "+0.82",
+      "direction": "up",
+      "source": "yf_gspc",
+      "additional_sources": [],
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · Yahoo 일봉 · 장전 S&P500 선물(3월물) 7,463.00(08:50 EST = 22:50 KST, 직전 세션 종가 7,441.50 대비 +21.50, +0.29%)",
+      "range": {
+        "open": "7,316.93",
+        "high": "7,380.31",
+        "low": "7,301.82",
+        "prev_close": "7,318.07"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "25,028.96",
+      "unit": "pt",
+      "delta": "+282.98",
+      "percent": "+1.14",
+      "direction": "up",
+      "source": "yf_ixic",
+      "additional_sources": [],
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "24,721.83",
+        "high": "25,039.29",
+        "low": "24,659.30",
+        "prev_close": "24,745.98"
+      }
+    },
+    {
+      "name": "나스닥100",
+      "value": "27,865.04",
+      "unit": "pt",
+      "delta": "+336.78",
+      "percent": "+1.22",
+      "direction": "up",
+      "source": "yf_ndx",
+      "additional_sources": [],
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · Yahoo 일봉 · 장전 나스닥100 선물(3월물) 28,224.50(08:50 EST, 직전 세션 종가 28,142.50 대비 +82.00, +0.29%)",
+      "range": {
+        "open": "27,488.59",
+        "high": "27,879.91",
+        "low": "27,413.82",
+        "prev_close": "27,528.26"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "50,106.46",
+      "unit": "pt",
+      "delta": "+325.23",
+      "percent": "+0.65",
+      "direction": "up",
+      "source": "yf_dji",
+      "additional_sources": [],
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · Yahoo 일봉 · 장전 다우 선물(3월물) 50,655(08:50 EST, 직전 세션 종가 50,484 대비 +171, +0.34%)",
+      "range": {
+        "open": "49,840.13",
+        "high": "50,118.84",
+        "low": "49,794.08",
+        "prev_close": "49,781.23"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,688.78",
+      "unit": "pt",
+      "delta": "+11.91",
+      "percent": "+0.44",
+      "direction": "up",
+      "source": "yf_rut",
+      "additional_sources": [],
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "2,679.34",
+        "high": "2,689.76",
+        "low": "2,669.77",
+        "prev_close": "2,676.87"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "9,831.27",
+      "unit": "pt",
+      "delta": "+168.63",
+      "percent": "+1.75",
+      "direction": "up",
+      "source": "yf_sox",
+      "additional_sources": [],
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "9,559.72",
+        "high": "9,857.64",
+        "low": "9,499.32",
+        "prev_close": "9,662.64"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "15.68",
+      "unit": "pt",
+      "delta": "−1.67",
+      "percent": "−9.63",
+      "direction": "down",
+      "source": "yf_vix",
+      "additional_sources": [],
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 종가 · 12/22 17.35 기준 · Yahoo 일봉 · 12/24 08:45 EST(22:45 KST) 15.42(−1.66%)",
+      "range": {
+        "open": "17.26",
+        "high": "17.50",
+        "low": "15.68",
+        "prev_close": "17.35"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "미·중 휴전 2027년 7월까지 연장, 희토류주 급락",
+      "fact": "TheFly(12/24 08:35 EST = 22:35 KST)에 따르면 베선트 재무장관이 미·중 무역 휴전 6개월 연장을 밝혔고, 장전 MP 머티리얼즈 −5%, USA 레어어스 −9%였다. Yahoo는 대통령이 합의가 2027-07-10까지라고 말했고 중국은 즉시 확인하지 않았다고 전했다. Bloomberg(ThePrint 전재)는 미국이 고율 관세 동결을 유지하고 중국은 희토류 수출 통제를 미루며 미국산 농산물 구매를 늘린다고 했다. 호주 라이너스 장중 −4.8%, 중국희토 −5.8%. Yahoo 1분봉(09:00 EST, 12/23 종가 대비): MP 37.90USD(−5.44%), USAR 5.34USD(−8.25%), 크리티컬 메탈스 2.68USD(−6.96%, 08:59 EST).",
+      "source": "thefly",
+      "additional_sources": [
+        "print_bbg",
+        "yahoo_live",
+        "investing_re",
+        "yf_mp",
+        "yf_usar",
+        "yf_crml"
+      ]
+    },
+    {
+      "title": "칩 수출통제 법안, 1월 1일까지 결정",
+      "fact": "로이터(12/24 02:52 KST 게재): 대통령은 의회 기록상 12/21 법안을 받았고 1/1까지 서명 또는 거부해야 한다. 아무 조치가 없으면 서명 없이 법이 되며, 상원은 '보류 거부(pocket veto)'를 막으려 연휴 중 짧은 회의를 연다. 거부 시 양원 3분의 2로 뒤집어야 하며 법안은 12월 양원 만장일치로 통과됐다. 1/3 회기 종료 전 재의결이 없으면 폐기된다. 대통령은 '두고 보자'고 했고 최첨단 엔비디아 칩만 막고 '나머지는 다 팔라'고 말했다. 법안은 AI 칩 수출에 대한 의회 감독 확대, 밀반출 방지 추적, 동맹국의 장비 수출 제한 압박을 담는다. 엔비디아 장전 139.96USD(−0.60%, 09:00 EST).",
+      "source": "reuters_chip",
+      "additional_sources": [
+        "investinglive",
+        "yf_nvda"
+      ]
+    },
+    {
+      "title": "선물 +0.3% 안팎, 산타 랠리 기간 시작",
+      "fact": "Yahoo 선물(08:50 EST = 22:50 KST, 직전 세션 종가 대비): S&P500 7,463.00(+0.29%), 나스닥100 28,224.50(+0.29%), 다우 50,655(+0.34%), 러셀2000 2,716.60(+0.28%). 12/23 정규장은 S&P500 +0.82%, 나스닥 +1.14%, 반도체 +1.75%로 마감했다. Yahoo는 산타 랠리 기간을 12/24~1/5로 보고, S&P500이 최근 세 번의 같은 기간에 모두 하락했다고 전했다. 오늘 주요 경제지표는 없다(Yahoo·investingLive).",
+      "source": "yahoo_live",
+      "additional_sources": [
+        "investinglive",
+        "yf_gspc",
+        "yf_ixic",
+        "yf_sox"
+      ]
+    },
+    {
+      "title": "비트코인 48,000달러대, 암호화폐주 강세",
+      "fact": "비트코인 48,498USD(Yahoo, 09:00 EST, Yahoo 일봉 12/24 00:00 UTC(12/23 19:00 EST) 시가 47,000.47 대비 +3.19%). Yahoo는 앤트로픽 게시물이 양자컴퓨팅 걱정을 덜어 밤새 2% 넘게 올랐고 연초 대비 약 50% 하락 상태라고 했다. CNBC는 12/22 앤트로픽이 GitHub에 '양자컴퓨팅이 비트코인 암호에 당장 위협이 아니다'라는 연구를 올린 뒤 비트코인이 8% 올랐다고 보도했다. TheFly는 유가 하락·기술주 반등을 이유로 들며 COIN 3%, MSTR 4%, CRCL 4%, HOOD 4% 상승을 전했다.",
+      "source": "yahoo_live",
+      "additional_sources": [
+        "cnbc_btc",
+        "thefly",
+        "yf_btc",
+        "yf_coin"
+      ]
+    },
+    {
+      "title": "유가 이틀째 하락, 금리 5%대 유지",
+      "fact": "WTI 2월물 80.53USD(Yahoo, 08:50 EST, 12/23 정산가 81.29 대비 −0.93%, 정산가는 investingLive). investingLive는 대통령이 이란 추가 군사행동 가능성을 낮춘 것이 이틀째 하락 배경이라고 했다. 미 10년물 5.026%(Yahoo ^TNX 08:45 EST, 12/23 5.028%), 2년물 4.8662%(investingLive). 금 2월물 3,657.8USD(+1.08%). 애틀랜타 연은 GDPNow 4분기 0.8%(12/17 1.5%).",
+      "source": "investinglive",
+      "additional_sources": [
+        "yf_cl",
+        "yf_tnx",
+        "yf_gc"
+      ]
+    },
+    {
+      "title": "배경(12/23 일별): 반도체 20일 강세, 희토류주 거래량 급증",
+      "fact": "12/23 일별 자료(분할 보정 가격수익률, 배당 미포함, ETF는 지수 값 아님): 반도체 ETF SOXX는 하루 +1.79%, 20거래일 +11.28%로 SPY 대비 +9.10%p, 커뮤니케이션 XLC는 +9.47%p로 상승 추세 조건이었다. 필수소비재 XLP −6.00%p, 헬스케어 XLV −4.86%p로 약했다. OTC 제외 전체 증권(ETF·우선주·워런트 포함) 12,454개 가운데 상승 8,195개(65.8%), 하락 3,918개. SPY 거래량은 직전 5일 평균의 0.51배로 연휴 앞 한산했다. USAR은 5거래일 +30.49%에 거래량 4.64배였지만 20일선 6.26·60일선 8.61 아래 하락 추세 조건, MP는 5거래일 +23.25%·거래량 3.66배. MSTR은 20거래일 −20.81%로 하락 추세 조건, HOOD는 20거래일 +15.40%.",
+      "source": "massive_run",
+      "additional_sources": []
+    }
+  ],
+  "stocks": [
+    {
+      "name": "MP 머티리얼즈",
+      "ticker": "MP",
+      "price": "40.08",
+      "currency": "USD",
+      "delta": "−0.75",
+      "percent": "−1.84",
+      "direction": "down",
+      "source": "yf_mp",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · Yahoo 일봉 · 2026-12-24 장전(Yahoo 1분봉 마지막 체결 09:00 EST = 23:00 KST): 37.90USD(−2.18, −5.44%), 12/23 종가 대비, 장전 거래 얇음·체결 규모 미확인",
+      "reason": "베선트 재무장관이 미·중 무역 휴전 6개월 연장(2027-07-10까지)을 밝히자, 중국의 희토류 수출 통제 걱정이 줄며 장전 −5.44%다(TheFly·Bloomberg). 12/23 정규장에서도 장중 +11.17%에서 −1.84%로 밀려 마감했다.",
+      "watch": "장 초반 12/23 저가 38.79USD 아래로 밀리는지, 칩 법안 결정 뒤 중국의 맞대응 언급이 다시 나오는지.",
+      "reason_sources": [
+        "thefly",
+        "print_bbg",
+        "investing_re",
+        "yf_mp"
+      ],
+      "range": {
+        "open": "43.01",
+        "high": "45.39",
+        "low": "38.79",
+        "prev_close": "40.83"
+      }
+    },
+    {
+      "name": "USA 레어어스",
+      "ticker": "USAR",
+      "price": "5.82",
+      "currency": "USD",
+      "delta": "+0.24",
+      "percent": "+4.30",
+      "direction": "up",
+      "source": "yf_usar",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · Yahoo 일봉 · 2026-12-24 장전(Yahoo 1분봉 마지막 체결 09:00 EST = 23:00 KST): 5.34USD(−0.48, −8.25%), 12/23 종가 대비, 장전 거래 얇음·체결 규모 미확인",
+      "reason": "같은 휴전 연장 소식에 장전 −8.25%로 희토류주 가운데 낙폭이 크다(Yahoo 장전 거래 상위). 12/23엔 장중 +25.27%까지 올랐다가 +4.30%로 마감했다.",
+      "watch": "급등분을 얼마나 되돌리는지, 12/22 종가 5.58USD 아래로 내려가는지.",
+      "reason_sources": [
+        "thefly",
+        "investing_re",
+        "yahoo_live",
+        "yf_usar"
+      ],
+      "range": {
+        "open": "5.97",
+        "high": "6.99",
+        "low": "5.70",
+        "prev_close": "5.58"
+      }
+    },
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "140.81",
+      "currency": "USD",
+      "delta": "+5.88",
+      "percent": "+4.36",
+      "direction": "up",
+      "source": "yf_nvda",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · Yahoo 일봉 · 2026-12-24 장전(Yahoo 1분봉 마지막 체결 09:00 EST = 23:00 KST): 139.96USD(−0.85, −0.60%), 12/23 종가 대비, 장전 거래 얇음·체결 규모 미확인",
+      "reason": "대통령은 12/21 받은 AI 칩 수출통제 법안을 1/1까지 서명·거부해야 하고, 아무것도 안 하면 법이 된다(로이터). 대통령은 '두고 보자'면서도 최첨단 칩만 막고 '나머지는 다 팔라'고 말했다. 12/23 +4.36% 반등 뒤 장전은 −0.60%로 쉬어간다.",
+      "watch": "12/22 종가 전 수준 141.44USD 회복 여부와 서명·거부 발표.",
+      "reason_sources": [
+        "reuters_chip",
+        "yahoo_live",
+        "yf_nvda"
+      ],
+      "range": {
+        "open": "133.91",
+        "high": "141.33",
+        "low": "133.61",
+        "prev_close": "134.93"
+      }
+    },
+    {
+      "name": "로빈후드",
+      "ticker": "HOOD",
+      "price": "75.76",
+      "currency": "USD",
+      "delta": "+0.45",
+      "percent": "+0.60",
+      "direction": "up",
+      "source": "yf_hood",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · Yahoo 일봉 · 2026-12-24 장전(Yahoo 1분봉 마지막 체결 09:00 EST = 23:00 KST): 79.07USD(+3.31, +4.37%), 12/23 종가 대비, 장전 거래 얇음·체결 규모 미확인",
+      "reason": "비트코인이 48,000달러대로 오르며 암호화폐 관련주가 함께 오른다(TheFly: COIN·MSTR·CRCL·HOOD 3~4%). Yahoo는 테네브 CEO의 성과연동 보상(최대 170억 달러 이상 가치, 2038년까지 5단계)도 함께 전했다.",
+      "watch": "장전 상승이 정규장에서 유지되는지, 비트코인이 48,000달러 위에 머무는지.",
+      "reason_sources": [
+        "thefly",
+        "yahoo_live",
+        "yf_hood"
+      ],
+      "range": {
+        "open": "75.84",
+        "high": "76.36",
+        "low": "74.16",
+        "prev_close": "75.31"
+      }
+    },
+    {
+      "name": "스트래티지",
+      "ticker": "MSTR",
+      "price": "61.41",
+      "currency": "USD",
+      "delta": "−0.10",
+      "percent": "−0.16",
+      "direction": "down",
+      "source": "yf_mstr",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · Yahoo 일봉 · 2026-12-24 장전(Yahoo 1분봉 마지막 체결 09:00 EST = 23:00 KST): 63.90USD(+2.49, +4.05%), 12/23 종가 대비, 장전 거래 얇음·체결 규모 미확인",
+      "reason": "비트코인 보유 기업으로 비트코인 반등에 장전 +4.05%다. Yahoo는 앤트로픽의 양자컴퓨팅 연구 게시물이 걱정을 덜어 비트코인이 밤새 2% 넘게 올랐다고 했고, TheFly는 유가 하락·기술주 반등을 이유로 들었다.",
+      "watch": "비트코인이 연초 대비 약 50% 하락한 상태라 반등이 이어지는지, 장 초반 상승폭 유지 여부.",
+      "reason_sources": [
+        "yahoo_live",
+        "thefly",
+        "cnbc_btc",
+        "yf_mstr",
+        "yf_btc"
+      ],
+      "range": {
+        "open": "60.90",
+        "high": "61.71",
+        "low": "58.44",
+        "prev_close": "61.51"
+      }
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "152.91",
+      "currency": "USD",
+      "delta": "+15.06",
+      "percent": "+10.92",
+      "direction": "up",
+      "source": "yf_ant",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "session": "2026-12-23 정규장 종가(16:00 EST = 12/24 06:00 KST) · 12/22 종가 기준 · Yahoo 일봉 · 2026-12-24 장전(Yahoo 1분봉 마지막 체결 09:00 EST = 23:00 KST): 154.72USD(+1.81, +1.19%), 12/23 종가 대비, 장전 거래 얇음·체결 규모 미확인",
+      "reason": "12/23 나스닥100 상승 1위(+10.92%)로 이틀 약 11% 하락분을 되찾았고 장전에도 +1.19%다. Yahoo는 1/5에 최대 3.03억 주의 보호예수가 추가로 풀린다고 전했다.",
+      "watch": "급반등 다음 날 차익 매물 여부와 1/5 보호예수 해제 전 흐름.",
+      "reason_sources": [
+        "yahoo_live_1223",
+        "yahoo_live",
+        "yf_ant"
+      ],
+      "range": {
+        "open": "140.52",
+        "high": "153.07",
+        "low": "140.38",
+        "prev_close": "137.85"
+      }
+    }
+  ],
+  "fx": {
+    "label": "원·달러 환율(글로벌 호가)",
+    "value": "1,333.86",
+    "unit": "원",
+    "delta": "−3.45원",
+    "direction": "down",
+    "source": "yf_krw",
+    "additional_sources": [
+      "yf_tnx",
+      "yf_cl",
+      "yf_gc",
+      "yf_dxy"
+    ],
+    "as_of": "2026-12-24T23:00:53+09:00",
+    "session": "Yahoo KRW=X 2026-12-24 09:00 EST(23:00 KST) 글로벌 호가 · 지난 미국 마감 회차 값 1,337.31원(12/24 06:20 KST) 대비 계산 · 서울 외환시장 종가 아님. 참고: 미 10년물 5.026%(08:45 EST), 2년물 4.8662%(investingLive), WTI 2월물 80.53USD/배럴(08:50 EST, 12/23 정산 81.29 대비 −0.93%), 금 2월물 3,657.8USD/온스(08:50 EST, 12/23 3,618.6 대비 +1.08%), 달러지수 106.156(08:50 EST, 12/23 106.37 대비 −0.20%)."
+  },
+  "next_checks": [
+    {
+      "label": "2026-12-24 23:30 KST",
+      "title": "미국 정규장 개장(09:30 EST)",
+      "detail": "희토류주 낙폭이 장전보다 커지는지, 반도체가 12/23 반등을 지키는지 본다."
+    },
+    {
+      "label": "2026-12-25 03:00 KST",
+      "title": "조기 폐장(12/24 13:00 EST)·12/25 휴장",
+      "detail": "NYSE 공식 달력 기준. 채권은 14:00 EST 조기 마감 권고. 다음 미국장은 12/28(월) 23:30 KST 개장."
+    },
+    {
+      "label": "2027-01-01(미 동부) · 확인 순서",
+      "title": "칩 수출통제 법안 서명·거부 기한",
+      "detail": "무조치면 법이 된다. 거부 시 1/3 전 재의결 여부를 본다(로이터)."
+    },
+    {
+      "label": "2027-01-05(미 동부) · 확인 순서",
+      "title": "앤트로픽 2차 보호예수 해제·산타 랠리 기간 끝",
+      "detail": "최대 3.03억 주 해제(Yahoo). 같은 날 산타 랠리 기간이 끝난다."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://www.nyse.com/markets/hours-calendars",
+    "market_date": "2026-12-24",
+    "is_trading_day": true,
+    "early_close": true,
+    "early_close_time": "13:00 EST (2026-12-25 03:00 KST)",
+    "checked_at": "2026-12-24T23:00:10+09:00",
+    "note": "NYSE 공식 페이지를 이번 실행에서 WebFetch로 직접 열어 2026 휴장 목록(1/1, 1/19, 2/16, 4/3, 5/25, 6/19, 7/3, 9/7, 11/26, 12/25)과 조기 폐장 목록(11/27·12/24 13:00 ET, 옵션 일부 13:15)을 확인했다. 12/24(목)은 거래일이며 13:00 EST 조기 폐장, 12/25(금) 휴장. 정규장 09:30~13:00 EST(12/24 23:30 ~ 12/25 03:00 KST). 이전 거래일 12/23(수). 미국 동부는 2026-11-01부터 EST(UTC−5)."
+  },
+  "calculation_notes": "Yahoo 차트 API(2026-12-24 23:00~23:01 KST 조회) 12/23·12/22 정규장 종가로 계산: ^GSPC 7378.44−7318.07=+60.37(+0.82%); ^IXIC 25028.96−24745.98=+282.98(+1.14%); ^NDX 27865.04−27528.26=+336.78(+1.22%); ^DJI 50106.46−49781.23=+325.23(+0.65%); ^RUT 2688.78−2676.87=+11.91(+0.44%); ^SOX 9831.27−9662.64=+168.63(+1.75%); ^VIX 15.68−17.35=−1.67(−9.63%). 종목: NVDA 140.81−134.93=+5.88(+4.36%); MP 40.08−40.83=−0.75(−1.84%); USAR 5.82−5.58=+0.24(+4.30%); HOOD 75.76−75.31=+0.45(+0.60%); MSTR 61.41−61.51=−0.10(−0.16%); ANT 152.91−137.85=+15.06(+10.92%). 장전(12/23 종가 대비): MP 37.9005/40.08−1=−5.44%; USAR 5.34/5.82−1=−8.25%; NVDA 139.96/140.81−1=−0.60%; HOOD 79.0699/75.76−1=+4.37%; MSTR 63.90/61.41−1=+4.05%; ANT 154.7234/152.91−1=+1.19%; CRML 2.6795/2.88−1=−6.96%; COIN 101.87/98.23−1=+3.71%. 선물(직전 세션 종가 대비, 08:50 EST): ES 7463.0/7441.5−1=+0.29%; NQ 28224.5/28142.5−1=+0.29%; YM 50655/50484−1=+0.34%; RTY 2716.6/2709.1−1=+0.28%. WTI 80.53/81.29−1=−0.93%; 금 3657.8/3618.6−1=+1.08%; 원·달러 1333.86−1337.31=−3.45원; 비트코인 48498.4/47000.47−1=+3.19%(Yahoo 일봉 12/24 00:00 UTC 시가 기준).",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE · 거래시간·휴장일",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "note": "이번 실행(2026-12-24 23:00 KST 무렵) WebFetch로 원문 열람. 12/24 13:00 ET 조기 폐장, 12/25 휴장."
+    },
+    {
+      "id": "yahoo_live",
+      "label": "Yahoo · 12/24 시장 라이브",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
+      "note": "23:0x KST 열람. 선물 +0.2~0.3%, 휴전 2027-07-10까지(대통령, 중국 미확인), 칩 법안 서명·거부 대기, 희토류주 되밀림, HOOD CEO 보상(최대 170억 달러 이상, 2,075만 PSU), 산타 랠리 12/24~1/5(최근 3번 하락), 비트코인 앤트로픽 게시물에 2% 넘게 상승, 오늘 주요 지표 없음."
+    },
+    {
+      "id": "yahoo_live_1223",
+      "label": "Yahoo · 12/23 시장 라이브",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+      "note": "이번 실행 23:0x KST 재열람. 앤트로픽 12/15 최대 3.03억 주, 1/5 최대 3.03억 주 보호예수 해제; 12/23 나스닥100 상승 1위."
+    },
+    {
+      "id": "thefly",
+      "label": "TheFly · 12/24 아침 특징주",
+      "url": "https://tipranks.com/news/the-fly/morning-movers-rare-earth-stocks-drop-after-u-s-china-agree-to-extend-truce-thefly-news",
+      "note": "2026-12-24 08:35 EST 게재. 베선트 재무장관 휴전 6개월 연장 발언, MP −5%, USAR −9%, COIN 3%·MSTR·CRCL·HOOD 4%, XIFR +96%(아레스 인수), MNOV −6%."
+    },
+    {
+      "id": "print_bbg",
+      "label": "Bloomberg(ThePrint) · 희토류주 하락",
+      "url": "https://theprint.in/world/rare-earth-stocks-fall-after-us-china-trade-truce-extension/3135271/",
+      "note": "2026-12-24 13:55 IST 게재, Bloomberg 기사 자동 전재. 관세 동결 유지·중국 희토류 통제 유보·농산물 구매 확대, 라이너스 −4.8%, 중국희토 −5.8%."
+    },
+    {
+      "id": "investing_re",
+      "label": "Investing.com · 희토류주 장전 하락",
+      "url": "https://investing.com/news/stock-market-news/premarket-movers-rare-earth-stocks-fall-on-uschina-trade-truce-5103801",
+      "note": "2026-12-24 07:17 게재(시간대 미표기). USAR 약 −9%, MP 약 −5%, CRML −4.5%."
+    },
+    {
+      "id": "reuters_chip",
+      "label": "로이터(코리아타임스) · 칩 법안 결정 기한",
+      "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions",
+      "note": "2026-12-24 02:52 KST 게재 로이터 해설. 12/21 수령, 1/1 기한, 무조치 시 법률화, 1/3 회기 종료."
+    },
+    {
+      "id": "investinglive",
+      "label": "investingLive · 북미 아침 정리",
+      "url": "https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-rise-and-the-usd-slips-as-traders-head-into-christmas/",
+      "note": "2026-12-24 게재. 미 국채 2년 4.8662%·10년 5.0297%, WTI 2월물 80.68(전일 정산 81.29), 휴전 2027-07-10까지, 1/1 칩 법안 기한, GDPNow 0.8%, 오늘 주요 지표 없음, 채권 14:00 ET 조기 마감."
+    },
+    {
+      "id": "cnbc_btc",
+      "label": "CNBC · 앤트로픽 연구 뒤 비트코인 반등(12/22)",
+      "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+      "note": "2026-12-22 18:17 EST 게재. 비트코인 8% 상승 48,411.44USD(Coin Metrics), MSTR 시간외 +4%."
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P 500",
+      "url": "https://finance.yahoo.com/quote/^GSPC/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥 종합",
+      "url": "https://finance.yahoo.com/quote/^IXIC/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_ndx",
+      "label": "Yahoo Finance · 나스닥100",
+      "url": "https://finance.yahoo.com/quote/^NDX/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/^DJI/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀 2000",
+      "url": "https://finance.yahoo.com/quote/^RUT/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/^SOX/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/^VIX/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_mp",
+      "label": "Yahoo Finance · MP 머티리얼즈",
+      "url": "https://finance.yahoo.com/quote/MP/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_usar",
+      "label": "Yahoo Finance · USA 레어어스",
+      "url": "https://finance.yahoo.com/quote/USAR/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_crml",
+      "label": "Yahoo Finance · 크리티컬 메탈스",
+      "url": "https://finance.yahoo.com/quote/CRML/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_hood",
+      "label": "Yahoo Finance · 로빈후드",
+      "url": "https://finance.yahoo.com/quote/HOOD/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_mstr",
+      "label": "Yahoo Finance · 스트래티지",
+      "url": "https://finance.yahoo.com/quote/MSTR/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_coin",
+      "label": "Yahoo Finance · 코인베이스",
+      "url": "https://finance.yahoo.com/quote/COIN/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_ant",
+      "label": "Yahoo Finance · 앤트로픽",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_btc",
+      "label": "Yahoo Finance · 비트코인",
+      "url": "https://finance.yahoo.com/quote/BTC-USD/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_cl",
+      "label": "Yahoo Finance · WTI 선물",
+      "url": "https://finance.yahoo.com/quote/CL=F/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미 10년물",
+      "url": "https://finance.yahoo.com/quote/^TNX/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_gc",
+      "label": "Yahoo Finance · 금 선물",
+      "url": "https://finance.yahoo.com/quote/GC=F/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_krw",
+      "label": "Yahoo Finance · 원·달러",
+      "url": "https://finance.yahoo.com/quote/KRW=X/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "yf_dxy",
+      "label": "Yahoo Finance · 달러지수",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-24 23:00~23:01 KST 조회. 일봉 12/21~12/23과 12/24 장전 1분봉."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석(12/23 기준)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/51600080869",
+      "note": "요청 커밋 16338ad7b1eff53fe6b72bf759826c0dfad7897c의 Collect US briefing inputs 실행 51600080869 성공. 산출물 us-analysis-51600080869 digest(sha256) 일치, requested_end_date·data_date 2026-12-23, queried_at 2026-12-24T23:09:05+09:00, 37개 요청. 제공업체 Massive(일별 집계·정규장 open-close). ANT는 거래일 이력 차이로 제외됨. 관찰 종목 12/23 정규장 종가(NVDA 140.81, MP 40.08, USAR 5.82, HOOD 75.76, MSTR 61.41, DIS 134.94)와 전일 종가는 Yahoo 일봉과 일치.",
+      "show_public": false
+    }
+  ],
+  "reading": {
+    "headline": "휴전 연장에 희토류 급락, 선물은 강보합",
+    "summary_points": [
+      "미·중 휴전이 2027년 7월까지 연장, 희토류주 장전 −5~−8%.",
+      "선물은 S&P500·나스닥100 +0.29%로 조기 폐장 앞두고 차분.",
+      "비트코인 48,000달러대 회복에 HOOD·MSTR 장전 +4%대."
+    ],
+    "notices": [
+      "종목 장전 가격은 거래가 얇은 09:00 EST(23:00 KST) 무렵 마지막 체결, 선물은 08:50 EST 값이다. 정규장 가격이 아니다.",
+      "오늘은 13:00 EST(12/25 03:00 KST) 조기 폐장, 12/25 휴장이다. 중국은 휴전 연장을 즉시 확인하지 않았다(Yahoo). 원·달러는 서울 종가가 아닌 글로벌 호가다."
+    ],
+    "issues": [
+      {
+        "title": "휴전 연장, 희토류주 급락",
+        "preview": "2027-07-10까지 연장, MP −5.44%·USAR −8.25%.",
+        "points": [
+          "중국은 희토류 통제를 미루고 미국은 관세 동결 유지(Bloomberg).",
+          "중국 정부 확인은 아직이다."
+        ],
+        "meaning": "희토류 공급 걱정으로 오른 몫이 빠지는 중이다."
+      },
+      {
+        "title": "칩 법안 1/1까지 결정",
+        "preview": "무조치면 법이 된다. 대통령은 '두고 보자'.",
+        "points": [
+          "최첨단 칩만 막고 나머지는 팔라는 입장.",
+          "엔비디아 장전 −0.60%."
+        ],
+        "meaning": "반도체의 남은 큰 변수다."
+      },
+      {
+        "title": "선물 강보합, 산타 랠리 시작",
+        "preview": "S&P500·나스닥100 선물 +0.29%, 지표 없음.",
+        "points": [
+          "Yahoo: 최근 세 번의 산타 랠리 기간엔 모두 하락."
+        ],
+        "meaning": "얇은 거래 속 방향보다 변동에 주의할 날이다."
+      },
+      {
+        "title": "비트코인 반등, 암호화폐주 강세",
+        "preview": "48,498USD, HOOD +4.37%·MSTR +4.05%.",
+        "points": [
+          "앤트로픽 양자 연구 게시물이 걱정을 덜었다는 해석(Yahoo·CNBC)."
+        ],
+        "meaning": "연초 대비 반토막 상태라 반등 지속은 확인이 필요하다."
+      },
+      {
+        "title": "유가 이틀째 하락",
+        "preview": "WTI 80.53USD(−0.93%), 10년물 5.026%.",
+        "points": [
+          "이란 추가 군사행동 가능성을 낮춘 발언이 배경."
+        ],
+        "meaning": "물가 부담은 줄지만 금리는 5% 위에 있다."
+      },
+      {
+        "title": "배경: 12/23 일별 추세",
+        "preview": "상승 종목 65.8%, SPY 거래량 평소의 절반.",
+        "points": [
+          "SOXX 20거래일 SPY 대비 +9.10%p.",
+          "USAR 5일 +30%에 거래량 4.6배(ETF는 지수 값 아님)."
+        ],
+        "meaning": "반등은 넓게 퍼졌지만 거래는 한산했다."
+      }
+    ],
+    "interpretation_points": [
+      "희토류주가 장전 낙폭에서 더 밀리는지.",
+      "반도체가 12/23 반등을 지키는지.",
+      "비트코인 48,000달러 유지 여부."
+    ],
+    "stocks": {
+      "MP": {
+        "reason": "휴전 연장에 장전 −5.44%.",
+        "watch": "12/23 저가 38.79USD 방어."
+      },
+      "USAR": {
+        "reason": "같은 이유로 장전 −8.25%.",
+        "watch": "12/22 종가 5.58USD 아래 여부."
+      },
+      "NVDA": {
+        "reason": "칩 법안 결정 대기, 장전 −0.60%.",
+        "watch": "141.44USD 회복과 서명·거부."
+      },
+      "HOOD": {
+        "reason": "비트코인 반등에 장전 +4.37%.",
+        "watch": "정규장 상승 유지."
+      },
+      "MSTR": {
+        "reason": "비트코인 48,000달러대에 장전 +4.05%.",
+        "watch": "비트코인 흐름."
+      },
+      "ANT": {
+        "reason": "+10.92% 반등 뒤 장전 +1.19%.",
+        "watch": "1/5 보호예수 해제 전 매물."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "정규장 개장",
+        "detail": "희토류주 낙폭 확대와 반도체 유지 여부."
+      },
+      {
+        "title": "조기 폐장·성탄 휴장",
+        "detail": "13:00 EST 마감, 다음 장 12/28(월)."
+      },
+      {
+        "title": "칩 법안 기한",
+        "detail": "1/1까지 서명·거부, 무조치면 법률화."
+      },
+      {
+        "title": "앤트로픽 보호예수·산타 랠리 끝",
+        "detail": "1/5 최대 3.03억 주 해제."
+      }
+    ],
+    "key_figure": {
+      "value": "2027.7.10",
+      "label": "미·중 무역 휴전 연장 시한",
+      "note": "중국 확인 전",
+      "detail": "6개월 연장 · 희토류주 장전 −5~−8%",
+      "direction": "down"
+    },
+    "source_labels": {
+      "nyse": "NYSE · 휴장일",
+      "yahoo_live": "Yahoo · 12/24 시장 라이브",
+      "yahoo_live_1223": "Yahoo · 12/23 시장 라이브",
+      "thefly": "TheFly · 아침 특징주",
+      "print_bbg": "Bloomberg · 희토류주 하락",
+      "investing_re": "Investing.com · 희토류주",
+      "reuters_chip": "로이터 · 칩 법안 기한",
+      "investinglive": "investingLive · 아침 정리",
+      "cnbc_btc": "CNBC · 비트코인(12/22)"
+    },
+    "view": {
+      "headline": "미·중 긴장이 한 고비 풀렸어요. 칩 법안 결정만 남은 조용한 반나절이에요.",
+      "mood": {
+        "level": "relief",
+        "note": "12/22 반도체 급락 뒤 '경계'였지만, 12/23 반등과 휴전 연장으로 '안도' 쪽으로 옮겨 왔어요. 칩 법안이 남아 있어 들뜬 분위기는 아니에요(작성자 해석)."
+      },
+      "drivers": [
+        {
+          "title": "휴전 연장으로 공급 걱정이 줄었다.",
+          "text": "미·중이 휴전을 6개월 늘려 중국이 희토류 통제를 미룬다고 전해졌어요. 공급 차질 기대로 오른 희토류주에는 '프리미엄이 빠지는' 소식으로 읽혀 장전 −5~−8%예요. 중국 정부 확인은 아직이에요. USAR은 12/23까지 5거래일 +30%에 거래량이 평소의 4.6배였어요.",
+          "sources": [
+            "thefly",
+            "print_bbg",
+            "yahoo_live",
+            "yf_mp",
+            "yf_usar",
+            "massive_run"
+          ]
+        },
+        {
+          "title": "칩 법안은 아직 열린 문제.",
+          "text": "대통령이 1/1까지 서명이나 거부를 정해야 하고, 무조치면 법이 돼요. 거부 쪽에 무게를 두는 발언이 나와 12/23 반도체가 반등했지만, 결정 전까지는 불확실성이 남아 있는 것으로 보여요.",
+          "sources": [
+            "reuters_chip",
+            "yf_nvda",
+            "yf_sox"
+          ]
+        },
+        {
+          "title": "비트코인 반등이 위험 선호를 살린다.",
+          "text": "비트코인이 48,000달러대로 올라 암호화폐 관련주가 장전 3~4% 올랐어요. 양자컴퓨팅 걱정이 줄었다는 해석이 붙었지만 연초 대비 약 50% 하락한 상태라 '바닥 확인'으로 보기엔 일러요.",
+          "sources": [
+            "yahoo_live",
+            "cnbc_btc",
+            "thefly",
+            "yf_btc"
+          ]
+        },
+        {
+          "title": "얇은 연휴 거래.",
+          "text": "13:00 EST 조기 폐장에 주요 지표도 없어요. 거래가 적은 날은 작은 주문에도 가격이 크게 움직이기 쉬워 장전 등락이 그대로 이어진다고 보긴 어려워요. 12/23 SPY 거래량도 직전 5일 평균의 절반 수준이었어요.",
+          "sources": [
+            "nyse",
+            "investinglive",
+            "yahoo_live",
+            "massive_run"
+          ]
+        }
+      ],
+      "history": [],
+      "paths": {
+        "good": "희토류주가 장전 낙폭에서 더 밀리지 않고, 반도체 지수가 12/23 종가(9,831.27) 부근을 지키면 반등 흐름이 연휴 뒤로 이어질 수 있어요. 비트코인이 48,000달러 위에 머물면 암호화폐주 강세도 유지되기 쉬워요.",
+        "caution": "희토류주는 이틀간 급등분이 커서 장 초반 매도가 더 커질 수 있어요(MP 12/23 저가 38.79USD). 12/28(월) 재개장 전후 칩 법안 서명 소식이 나오면 반도체가 다시 흔들릴 수 있고, 1/5 앤트로픽 보호예수 해제도 부담이에요."
+      },
+      "estimated_at": "2026-12-24T23:09:28+09:00",
+      "input_cutoff": "2026-12-24T23:09:28+09:00",
+      "added_later": false
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-12-24T08:59:00-05:00",
+      "kst": "2026-12-24T22:59:00+09:00",
+      "utc": "2026-12-24T13:59:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-12-24T08:59:38-05:00",
+      "kst": "2026-12-24T22:59:38+09:00",
+      "utc": "2026-12-24T13:59:38Z"
+    },
+    "start_offset_seconds": 38,
+    "delay_seconds": 38,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, gh api(REST), WebSearch·WebFetch(NYSE·Yahoo·investingLive·TipRanks(TheFly)·ThePrint·Investing.com·코리아타임스·CNBC 열람 성공, MLQ·Benzinga 403, US News 503), Yahoo Finance 차트 API. 체크아웃 /home/user/cost, main을 origin/main으로 fast-forward.",
+    "model_setting": "not_verified",
+    "request_commit": "16338ad7b1eff53fe6b72bf759826c0dfad7897c",
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-pre-2026-12-24.json",
+    "analysis_run_id": 51600080869,
+    "analysis_status": "success (artifact us-analysis-51600080869 지문 일치, 요청·반환 data_date 2026-12-23, 전일 정규장 배경 분석으로 사용)",
+    "analysis_artifact": "us-analysis-51600080869",
+    "analysis_digest_match": true,
+    "analysis_data_date": "2026-12-23"
+  }
+}

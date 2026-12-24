@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-close-2026-12-24",
+  "latest_id": "us-pre-2026-12-24",
   "reports": [
+    {
+      "id": "us-pre-2026-12-24",
+      "is_test": false,
+      "market": "US",
+      "session": "pre",
+      "market_date": "2026-12-24",
+      "title": "12월 24일 미국장 시작 전 브리핑",
+      "summary": "미·중 휴전 2027년 7월까지 연장에 희토류주 장전 급락(MP −5.44%·USAR −8.25%)… 선물 S&P500·나스닥100 +0.29%, 칩 법안 1/1 결정 대기, 비트코인 48,000달러대에 HOOD·MSTR +4%대, 13:00 EST 조기 폐장",
+      "as_of": "2026-12-24T06:00:00+09:00",
+      "queried_at": "2026-12-24T23:09:28+09:00",
+      "path": "reports/us-pre-2026-12-24/"
+    },
     {
       "id": "kr-close-2026-12-24",
       "is_test": false,
