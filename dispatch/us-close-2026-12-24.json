@@ -1,0 +1,14 @@
+{
+  "report_id": "us-close-2026-12-24",
+  "status": "queued",
+  "queued_at_kst": "2026-12-25T06:27:06+09:00",
+  "queued_at_utc": "2026-12-24T21:27:06Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-24/",
+  "deployment_commit": "1037a07cc9738d230cd7a49c627437183ed34a30",
+  "deployment_run_id": 51669773201,
+  "deployment_conclusion": "success",
+  "kakao_summary": "[미국 마감 12/24 조기폐장] 휴전 연장에 다우 +0.86%, S&P500 +0.71%. 마감 무렵 '칩 법안 서명' 보도에 반도체 −0.90%, 엔비디아 시간외 −0.70%. 희토류주는 장전 급락 뒤 MP +3.69% 반전, 스트래티지 +7.31%.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
