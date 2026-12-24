@@ -1,0 +1,14 @@
+{
+  "report_id": "us-pre-2026-12-24",
+  "status": "queued",
+  "queued_at_kst": "2026-12-24T23:11:01+09:00",
+  "queued_at_utc": "2026-12-24T14:11:01Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-24/",
+  "deployment_commit": "c0c97d42f3f7b89f9eeb5ab37b8ea3c555226837",
+  "deployment_run_id": 51601623952,
+  "deployment_conclusion": "success",
+  "kakao_summary": "美 휴전 2027년 7월까지 연장에 희토류주 장전 급락(MP −5.44%·USAR −8.25%). 선물 S&P500·나스닥100 +0.29%. 칩 법안 1/1 결정 대기, 비트코인 반등에 HOOD·MSTR +4%대. 13시(EST) 조기 폐장.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
