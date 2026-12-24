@@ -1,6 +1,6 @@
 {
   "report_id": "us-pre-2026-12-24",
-  "status": "attempted",
+  "status": "failed",
   "queued_at_kst": "2026-12-24T23:11:01+09:00",
   "queued_at_utc": "2026-12-24T14:11:01Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-24/",
@@ -13,5 +13,11 @@
   "retry_count": 0,
   "attempted_at_kst": "2026-12-24T23:11:28+09:00",
   "attempted_at_utc": "2026-12-24T14:11:28Z",
-  "workflow_run_id": 51601822042
+  "workflow_run_id": 51601822042,
+  "kakao_result": "failed",
+  "kakao_http_status": null,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-24T23:12:46+09:00",
+  "result_recorded_at_utc": "2026-12-24T14:12:46Z",
+  "failure_reason": "token_network_error"
 }
