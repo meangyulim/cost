@@ -1,6 +1,6 @@
 {
   "report_id": "kr-close-2026-12-24",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-24T16:00:30+09:00",
   "queued_at_utc": "2026-12-24T07:00:30Z",
   "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-24/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "12/24 코스피 5,246.43(+0.44%). 휴전 연장에 +1.34% 출발했지만 외국인 3,930억 매도(잠정)에 상승분 반납, 기관 1.5조 매수로 버팀. 현대차 +3.16%·LG전자 +5.52%, 하이닉스 +0.08%. 다음 장 28일(월).",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-24T16:00:45+09:00",
+  "attempted_at_utc": "2026-12-24T07:00:45Z",
+  "workflow_run_id": 51531737245
 }
