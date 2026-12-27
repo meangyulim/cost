@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-pre-2026-12-28",
+  "status": "queued",
+  "queued_at_kst": "2026-12-28T08:27:32+09:00",
+  "queued_at_utc": "2026-12-27T23:27:32Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-28/",
+  "deployment_commit": "b54ed340715d195ba1ca3ac44697502cf5609ff9",
+  "deployment_run_id": 52187971033,
+  "deployment_conclusion": "success",
+  "kakao_summary": "칩 통제법 서명 없이 발효 수순, NXT 하이닉스 −1.70%·삼성전자 −1.09%. 오늘 배당 매수·대주주 회피 매도 마감, 29일 배당락(약 60p 추정). 현대차 NXT +1.07%. 코스피 5,230선·외국인 매도 확인.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
