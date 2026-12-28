@@ -1,13 +1,13 @@
 {
-  "end_date": "2026-12-24",
+  "end_date": "2026-12-28",
   "watch": [
     "NVDA",
     "MU",
     "USAR",
     "MP",
+    "INTC",
     "COIN",
-    "CCL",
-    "CRWV"
+    "MRNA"
   ],
-  "requested_at": "2026-12-28T23:01:02+09:00"
+  "requested_at": "2026-12-29T06:16:42+09:00"
 }
