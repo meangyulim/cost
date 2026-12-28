@@ -1,0 +1,14 @@
+{
+  "report_id": "us-pre-2026-12-28",
+  "status": "queued",
+  "queued_at_kst": "2026-12-28T23:11:41+09:00",
+  "queued_at_utc": "2026-12-28T14:11:41Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-28/",
+  "deployment_commit": "e30c782f31581e0981f3462c60cda37b170f74e0",
+  "deployment_run_id": 52312084559,
+  "deployment_conclusion": "success",
+  "kakao_summary": "美 쿠바 공습·칩 통제법 발효 수순에 선물 약세(나스닥100 −0.68%). 장전 마이크론 −4.2%·엔비디아 −1.9%, 희토류 USAR +7.9%. 11월 상품 무역적자 사상 최대. 23:30 개장.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
