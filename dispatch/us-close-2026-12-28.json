@@ -1,0 +1,14 @@
+{
+  "report_id": "us-close-2026-12-28",
+  "status": "queued",
+  "queued_at_kst": "2026-12-29T06:27:10+09:00",
+  "queued_at_utc": "2026-12-28T21:27:10Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-28/",
+  "deployment_commit": "3b9dd709bd8080222c857fd1e537ecaca4395eb5",
+  "deployment_run_id": 52388932753,
+  "deployment_conclusion": "success",
+  "kakao_summary": "[미국 마감 12/28] 쿠바 공습·칩 통제법에 S&P500 −0.16%, 나스닥 −0.38%. 반도체 지수는 장중 약세를 뒤집어 +0.84%. 마이크론은 중국 CXMT 소식에 −1.83%, 희토류 USAR +13.13%.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
