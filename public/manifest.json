@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-pre-2026-12-28",
+  "latest_id": "us-close-2026-12-28",
   "reports": [
+    {
+      "id": "us-close-2026-12-28",
+      "is_test": false,
+      "market": "US",
+      "session": "close",
+      "market_date": "2026-12-28",
+      "title": "12월 28일 미국장 마감 브리핑",
+      "summary": "쿠바 공습·칩 통제법에 S&P500 −0.16%·나스닥 −0.38%… 반도체 지수는 장중 −1.76%를 뒤집어 +0.84%, 마이크론은 중국 CXMT 명단 제외에 −1.83%, 희토류주 USAR +13.13%",
+      "as_of": "2026-12-29T06:00:00+09:00",
+      "queried_at": "2026-12-29T06:25:46+09:00",
+      "path": "reports/us-close-2026-12-28/"
+    },
     {
       "id": "us-pre-2026-12-28",
       "is_test": false,
