@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-pre-2026-12-28",
+  "latest_id": "kr-close-2026-12-28",
   "reports": [
+    {
+      "id": "kr-close-2026-12-28",
+      "is_test": false,
+      "market": "KR",
+      "session": "close",
+      "market_date": "2026-12-28",
+      "title": "12월 28일 한국장 마감",
+      "summary": "코스피 −2.05% 5,139.09… 외국인 5,692억·기관 1.7조 샀지만 개인이 2.17조 매도, 칩 통제법 발효 수순에 하이닉스 −3.74%·삼성전자 −2.72%, 내일은 배당락",
+      "as_of": "2026-12-28T15:30:00+09:00",
+      "queried_at": "2026-12-28T15:52:56+09:00",
+      "path": "reports/kr-close-2026-12-28/"
+    },
     {
       "id": "kr-pre-2026-12-28",
       "is_test": false,
