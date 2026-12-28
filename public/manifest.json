@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-close-2026-12-28",
+  "latest_id": "us-pre-2026-12-28",
   "reports": [
+    {
+      "id": "us-pre-2026-12-28",
+      "is_test": false,
+      "market": "US",
+      "session": "pre",
+      "market_date": "2026-12-28",
+      "title": "12월 28일 미국장 시작 전 브리핑",
+      "summary": "미국의 쿠바 공습과 칩 통제법 발효 수순에 선물 약세(나스닥100 −0.68%)… 마이크론 −4.23%·엔비디아 −1.86%, 희토류주 USAR +7.93% 급등, 11월 상품 무역적자 사상 최대",
+      "as_of": "2026-12-25T03:00:00+09:00",
+      "queried_at": "2026-12-28T23:10:15+09:00",
+      "path": "reports/us-pre-2026-12-28/"
+    },
     {
       "id": "kr-close-2026-12-28",
       "is_test": false,
