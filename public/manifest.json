@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-pre-2026-12-29",
+  "latest_id": "us-close-2026-12-29",
   "reports": [
+    {
+      "id": "us-close-2026-12-29",
+      "is_test": false,
+      "market": "US",
+      "session": "close",
+      "market_date": "2026-12-29",
+      "title": "12월 29일 미국장 마감 브리핑",
+      "summary": "7년물 국채 입찰 부진과 구글 AI 코드 도난에 S&P500 −0.34%·나스닥 −0.61%… 마이크론 −4.54%로 반도체 지수 −1.94%, 아이온큐 +8.39%, S&P500은 1년 8개월 만에 데스크로스",
+      "as_of": "2026-12-30T06:00:00+09:00",
+      "queried_at": "2026-12-30T06:25:37+09:00",
+      "path": "reports/us-close-2026-12-29/"
+    },
     {
       "id": "us-pre-2026-12-29",
       "is_test": false,
