@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-close-2026-12-29",
+  "status": "queued",
+  "queued_at_kst": "2026-12-29T15:56:05+09:00",
+  "queued_at_utc": "2026-12-29T06:56:05Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-29/",
+  "deployment_commit": "2f00127b3e177b03ee25a29da992a3e80b794c0a",
+  "deployment_run_id": 52468310672,
+  "deployment_conclusion": "success",
+  "kakao_summary": "12/29 코스피 5,238.44(+1.93%), 코스닥 +3.27%. 배당락에도 개인 5,248억 매수, 외국인 4,195억 매도(잠정). 하이닉스 +2.03%, 삼성SDI +11.89%, 태양광·방산 급등. 30일 폐장.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
