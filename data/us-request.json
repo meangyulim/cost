@@ -1,13 +1,13 @@
 {
-  "end_date": "2026-12-28",
+  "end_date": "2026-12-29",
   "watch": [
-    "IONQ",
-    "NVDA",
     "MU",
-    "TSLA",
+    "NVDA",
+    "GOOGL",
+    "IONQ",
     "COIN",
-    "XRX",
-    "USAR"
+    "MRNA",
+    "XRX"
   ],
-  "requested_at": "2026-12-29T23:00:45+09:00"
+  "requested_at": "2026-12-30T06:16:15+09:00"
 }
