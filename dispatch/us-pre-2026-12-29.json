@@ -1,6 +1,6 @@
 {
   "report_id": "us-pre-2026-12-29",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-29T23:11:30+09:00",
   "queued_at_utc": "2026-12-29T14:11:30Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-29/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "미 10년물 금리 5.06%, 30일 03시 7년물 입찰이 변수. 선물은 나스닥100 −0.2%로 조용. 장전 아이온큐 +8.4%(지수 편입), 마이크론 −0.8%, 제록스 +13%. 쿠바 안보리 00시. 23:30 개장.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-29T23:11:46+09:00",
+  "attempted_at_utc": "2026-12-29T14:11:46Z",
+  "workflow_run_id": 52538365412
 }
