@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-pre-2026-12-30",
+  "status": "queued",
+  "queued_at_kst": "2026-12-30T08:28:31+09:00",
+  "queued_at_utc": "2026-12-29T23:28:31Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-pre-2026-12-30/",
+  "deployment_commit": "ae19ef14b719f9c63a85ed8d4fc43bbfeed6e864",
+  "deployment_run_id": 52636789343,
+  "deployment_conclusion": "success",
+  "kakao_summary": "[장전 12/30] 올해 마지막 거래일, 야간선물 −2.33%로 약세 출발 신호. NXT 하이닉스 −2.94%·삼성전자 −2.26%, 메모리 둔화 전망 영향. 종가 5,221이 12월 상승·하락 기준선. 1/4 10시 재개장",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
