@@ -1,6 +1,6 @@
 {
   "report_id": "us-close-2026-12-29",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-30T06:26:47+09:00",
   "queued_at_utc": "2026-12-29T21:26:47Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-29/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "[미국 마감 12/29] 7년물 국채 입찰 부진과 구글 AI 코드 도난에 S&P500 −0.34%, 나스닥 −0.61%. 마이크론 −4.54%, 반도체 지수 −1.94%. 아이온큐 +8.39%. 31일 04시 FOMC 의사록.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-30T06:27:16+09:00",
+  "attempted_at_utc": "2026-12-29T21:27:16Z",
+  "workflow_run_id": 52617364607
 }
