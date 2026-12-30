@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-close-2026-12-30",
+  "latest_id": "us-pre-2026-12-30",
   "reports": [
+    {
+      "id": "us-pre-2026-12-30",
+      "is_test": false,
+      "market": "US",
+      "session": "pre",
+      "market_date": "2026-12-30",
+      "title": "12월 30일 미국장 시작 전 브리핑",
+      "summary": "오늘 밤 FOMC 의사록 대기 속 나스닥100 선물 +0.51% 반등 시도… 1월 인상 확률 85%, SK하이닉스 ASML 장비 9.3조원 계약, 보안주 이틀째 강세, WTI −2.48%",
+      "as_of": "2026-12-30T06:00:00+09:00",
+      "queried_at": "2026-12-30T23:10:38+09:00",
+      "path": "reports/us-pre-2026-12-30/"
+    },
     {
       "id": "kr-close-2026-12-30",
       "is_test": false,

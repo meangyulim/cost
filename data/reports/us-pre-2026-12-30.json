@@ -1,0 +1,1212 @@
+{
+  "id": "us-pre-2026-12-30",
+  "title": "12월 30일 미국장 시작 전 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-12-30 09:30~16:00 EST 정규장 예정(2026-12-30 23:30 ~ 12-31 06:00 KST) · 기준 12/29 정규장 종가",
+  "market_date": "2026-12-30",
+  "session": "pre",
+  "as_of": "2026-12-30T06:00:00+09:00",
+  "queried_at": "2026-12-30T23:10:38+09:00",
+  "is_test": false,
+  "summary": "오늘 밤 FOMC 의사록 대기 속 나스닥100 선물 +0.51% 반등 시도… 1월 인상 확률 85%, SK하이닉스 ASML 장비 9.3조원 계약, 보안주 이틀째 강세, WTI −2.48%",
+  "summary_detail": "12/29 정규장 S&P500 7,393.40(−0.34%), 나스닥 24,936.33(−0.61%), 다우 50,455.94(−0.05%), 필라델피아 반도체 9,634.80(−1.94%). 09:00 EST(23:00 KST) 선물 S&P500 +0.14%, 나스닥100 +0.51%, 다우 +0.04%. 10년물 5.076%, 14:00 EST FOMC 의사록. 장전 MU +1.05%, NVDA +0.81%, AVGO +1.15%, ORCL +0.84%, OKTA +3.67%, NRG +3.61%, JNJ −0.17%. WTI 76.97USD, 비트코인 48,747달러.",
+  "interpretation": "이틀 하락 뒤의 장전 반등은 의사록 전까지의 잠정적인 움직임으로 보인다(해석). 장전 가격은 얇은 거래이며 거래 주체·옵션 자료는 확인하지 않았다. 12/29 일별 자료(분할 보정 가격수익률, 배당 미포함)로는 OTC 제외 전체 증권(ETF·우선주 등 포함) 12,467개 중 32.08%만 올라, 지수 낙폭보다 내린 종목이 많았다. 28일의 34.36%보다도 낮다. 반도체 ETF SOXX는 5거래일 −5.12%이고, 20거래일로는 +1.49%로 SPY보다 1.04%포인트 앞선다. 커뮤니케이션 ETF XLC가 20거래일 기준 SPY보다 5.73%포인트 앞서 가장 강했고, 소형주 ETF IWM은 20일·60일 평균을 모두 밑돌았다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "7,393.40",
+      "unit": "pt",
+      "delta": "−25.57",
+      "percent": "−0.34",
+      "direction": "down",
+      "source": "yf_gspc",
+      "additional_sources": [],
+      "as_of": "2026-12-30T06:00:00+09:00",
+      "session": "2026-12-29 정규장 종가(16:00 EST = 12/30 06:00 KST) · 12/28 종가 기준 · Yahoo 일봉 · 장전 S&P500 선물(3월물) 7,465.25(09:00 EST(23:00 KST), 직전 세션 종가 7,455.00 대비 +0.14%)",
+      "range": {
+        "open": "7,406.85",
+        "high": "7,418.03",
+        "low": "7,376.74",
+        "prev_close": "7,418.97"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "24,936.33",
+      "unit": "pt",
+      "delta": "−154.30",
+      "percent": "−0.61",
+      "direction": "down",
+      "source": "yf_ixic",
+      "additional_sources": [],
+      "as_of": "2026-12-30T06:00:00+09:00",
+      "session": "2026-12-29 정규장 종가(16:00 EST = 12/30 06:00 KST) · 12/28 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "25,056.54",
+        "high": "25,114.65",
+        "low": "24,882.17",
+        "prev_close": "25,090.63"
+      }
+    },
+    {
+      "name": "나스닥100",
+      "value": "27,755.77",
+      "unit": "pt",
+      "delta": "−168.86",
+      "percent": "−0.60",
+      "direction": "down",
+      "source": "yf_ndx",
+      "additional_sources": [],
+      "as_of": "2026-12-30T06:00:00+09:00",
+      "session": "2026-12-29 정규장 종가(16:00 EST = 12/30 06:00 KST) · 12/28 종가 기준 · Yahoo 일봉 · 장전 나스닥100 선물(3월물) 28,162.50(09:00 EST(23:00 KST), 직전 세션 종가 28,020.75 대비 +0.51%)",
+      "range": {
+        "open": "27,864.54",
+        "high": "27,943.50",
+        "low": "27,697.76",
+        "prev_close": "27,924.63"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "50,455.94",
+      "unit": "pt",
+      "delta": "−25.98",
+      "percent": "−0.05",
+      "direction": "down",
+      "source": "yf_dji",
+      "additional_sources": [],
+      "as_of": "2026-12-30T06:00:00+09:00",
+      "session": "2026-12-29 정규장 종가(16:00 EST = 12/30 06:00 KST) · 12/28 종가 기준 · Yahoo 일봉 · 장전 다우 선물(3월물) 50,831.00(09:00 EST(23:00 KST), 직전 세션 종가 50,812.00 대비 +0.04%)",
+      "range": {
+        "open": "50,456.11",
+        "high": "50,584.99",
+        "low": "50,344.04",
+        "prev_close": "50,481.92"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,686.33",
+      "unit": "pt",
+      "delta": "−5.86",
+      "percent": "−0.22",
+      "direction": "down",
+      "source": "yf_rut",
+      "additional_sources": [],
+      "as_of": "2026-12-30T06:00:00+09:00",
+      "session": "2026-12-29 정규장 종가(16:00 EST = 12/30 06:00 KST) · 12/28 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "2,690.02",
+        "high": "2,697.44",
+        "low": "2,678.43",
+        "prev_close": "2,692.19"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "9,634.80",
+      "unit": "pt",
+      "delta": "−190.27",
+      "percent": "−1.94",
+      "direction": "down",
+      "source": "yf_sox",
+      "additional_sources": [],
+      "as_of": "2026-12-30T06:00:00+09:00",
+      "session": "2026-12-29 정규장 종가(16:00 EST = 12/30 06:00 KST) · 12/28 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "9,727.12",
+        "high": "9,789.49",
+        "low": "9,600.18",
+        "prev_close": "9,825.07"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "15.55",
+      "unit": "pt",
+      "delta": "+0.12",
+      "percent": "+0.78",
+      "direction": "up",
+      "source": "yf_vix",
+      "additional_sources": [],
+      "as_of": "2026-12-30T06:00:00+09:00",
+      "session": "2026-12-29 종가 · 12/28 종가 기준 · Yahoo 일봉 · 12/30 장전 15.60(08:55 EST(22:55 KST))",
+      "range": {
+        "open": "15.55",
+        "high": "16.06",
+        "low": "15.41",
+        "prev_close": "15.43"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "오늘 밤 의사록, 1월 인상 확률 85%",
+      "fact": "연준은 12월 8~9일 회의 의사록을 14:00 EST(12/31 04:00 KST)에 공개한다. 그 회의에서 만장일치로 금리를 4.00~4.25%로 올렸다. 시장은 1월 26~27일 회의의 0.25%포인트 추가 인상 확률을 85%로 본다(CME 페드워치, CNBC 인용). 전날 장전 회차의 83%보다 높다. 10년물 금리는 5.076%(08:55 EST(22:55 KST)), 29일 마지막 값은 5.064%였다. 전날 이후 한때 5.105%로 12월 4일 이후 가장 높았다. 중간값 전망은 내년 두 번 인상이고 8명은 세 번을 적었다.",
+      "source": "cnbc_yield",
+      "additional_sources": [
+        "fxempire",
+        "kaohoon",
+        "reuters_dxy",
+        "xtb_cal",
+        "yf_tnx",
+        "us_pre_prev"
+      ]
+    },
+    {
+      "title": "반도체 반등 시도, SK하이닉스는 ASML에 9.3조원",
+      "fact": "지수가 이틀 하락한 뒤 나스닥100 선물이 +0.51%로 S&P500 선물(+0.14%)보다 강하다. SK하이닉스는 30일 저녁 ASML의 DUV 노광장비를 9조3,135억원(65억3천만 유로)에 산다고 공시했다. 지난해 말 자산의 5.3%이며 마지막 장비는 2028년 말에 들어온다. 3월 EUV 계약까지 합치면 올해 21조2,632억원이다. 금액과 일정은 바뀔 수 있다. 장전 ASML +0.81%(09:10 EST(23:10 KST)), 마이크론 +1.05%, 미국 상장 SK하이닉스 +1.61%, AMD +1.11%, 샌디스크 +2.14%, 램리서치 +1.04%.",
+      "source": "zdnet_asml",
+      "additional_sources": [
+        "cloud_asml",
+        "yf_nq",
+        "yf_es",
+        "yf_asml",
+        "yf_mu",
+        "yf_skhy",
+        "yf_amd",
+        "yf_sndk",
+        "yf_lrcx"
+      ]
+    },
+    {
+      "title": "오라클 칩 자금 157억 달러, 빌려준 곳은 브로드컴",
+      "fact": "디인포메이션은 오라클이 브로드컴에서 최대 157억 달러를 빌려 오픈AI의 '할라페뇨' 칩을 산다고 보도했다. 이달 초 엔비디아가 자금을 댔다는 세마포 보도와 다르다. 두 회사는 공시에서 거래 규모를 밝혔지만 상대 이름은 적지 않았다. 금리는 연 5.5% 고정이고 11월 30일까지 인출은 없었다. 로이터는 보도를 바로 확인하지 못했다고 전해졌다(AI Weekly). 장전 브로드컴 +1.15%, 오라클 +0.84%, 엔비디아 +0.81%.",
+      "source": "yahoo_avgo",
+      "additional_sources": [
+        "techzine_orcl",
+        "aiweekly_orcl",
+        "yf_avgo",
+        "yf_orcl",
+        "yf_nvda"
+      ]
+    },
+    {
+      "title": "보안주 이틀째 강세",
+      "fact": "구글이 제미나이 4 모델 2종의 코드 도난을 밝힌 뒤 보안주로 관심이 이어졌다. 침입자는 직원 계정 정보와 관련된 취약점을 이용했다. 모델의 핵심인 가중치까지 유출됐는지는 구글이 밝히지 않았다(The New Stack 제목). 장전 옥타 +3.67%, 센티넬원 +3.20%, 크라우드스트라이크 +3.52%, 팔로알토 +2.94%, 알파벳 +0.16%.",
+      "source": "cnbc_movers",
+      "additional_sources": [
+        "yahoo_google",
+        "newstack",
+        "yf_okta",
+        "yf_s",
+        "yf_crwd",
+        "yf_panw",
+        "yf_googl"
+      ]
+    },
+    {
+      "title": "유가 2%대 하락, 재고가 공격 소식을 눌렀다",
+      "fact": "미국석유협회(API)는 지난주 미국 원유 재고가 850만 배럴 늘었다고 집계했다. 예멘 후티가 사우디 자잔·나지란과 얀부 인근 송유 펌프장을 공격했다고 주장했지만 유가는 내렸다. WTI 2월물 76.97달러(−2.48%, 09:00 EST(23:00 KST)). 정부(EIA) 통계는 10:30 EST(12/31 00:30 KST)에 나오며 예상은 210만 배럴 감소로 API와 방향이 반대다. 쿠바에 대한 추가 공습 보도는 확인하지 못했다.",
+      "source": "oilprice",
+      "additional_sources": [
+        "xtb_cal",
+        "abc_cuba",
+        "yf_cl"
+      ]
+    },
+    {
+      "title": "NRG, AI 데이터센터에 1GW 전력 장기 공급",
+      "fact": "NRG에너지는 30일 투자등급의 클라우드·AI 대기업과 전력 공급 계약을 맺었다고 발표했다. 텍사스 도니에 1.2GW 가스발전소를 짓고 1GW는 고객에게, 200MW는 전력망에 보낸다. 총투자 약 32억 달러, 완전 가동 때 연간 조정 EBITDA 약 5억 달러다. 첫 설비는 2029년 말, 전체 용량은 2030년 초 목표다. 고객 이름은 밝히지 않았다. 10억 달러 자사주 조기 매입도 곧 시작한다. 장전 NRG +3.61%, 비스트라 +0.81%, 컨스텔레이션 +0.49%(08:52 EST(22:52 KST)).",
+      "source": "nrg_8k",
+      "additional_sources": [
+        "cnbc_movers",
+        "utility_nrg",
+        "yf_nrg",
+        "yf_vst",
+        "yf_ceg"
+      ]
+    },
+    {
+      "title": "J&J, 55억 달러 활석 소송 합의 추진",
+      "fact": "존슨앤드존슨은 난소암 소송 약 7만 6천 건을 대상으로 한 합의를 진행하기로 했다. 첫 30억 달러를 내년 1분기에 낸다. 원고 측은 58억 달러까지 될 수 있다고 본다. 지급 총액에 상한은 없고, 앞으로 제기될 소송은 대상이 아니다. 7월에 내건 참여율 95% 조건을 채웠는지는 확인하지 못했다. 장전 −0.17%.",
+      "source": "ins_jnj",
+      "additional_sources": [
+        "cnbc_movers",
+        "yf_jnj"
+      ]
+    },
+    {
+      "title": "달러 22개월 만의 최고, 금은 약세",
+      "fact": "달러지수는 30일 한때 107.02까지 올랐고 106.90(09:00 EST(23:00 KST))다. CNBC는 2025년 3월 이후 가장 높은 수준이라고 전했다. 금 2월물은 3,552.9달러(−0.32%)이고 올해 18% 넘게 내려 2013년 이후 가장 나쁜 해가 될 상황이다. 원·달러 글로벌 호가는 1,332.89원, 비트코인은 48,747달러다.",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "reuters_dxy",
+        "yf_dxy",
+        "yf_gc",
+        "yf_krw",
+        "yf_btc"
+      ]
+    },
+    {
+      "title": "칩 통제법·중국 공장 허가, 이번 주가 시한",
+      "fact": "수출통제현대화법은 대통령 서명 없이 1월 1일 무렵(1월 2일이라는 보도도 있음) 법이 될 전망이다. 삼성전자 시안, SK하이닉스 우시·다롄 공장에 미국 장비를 들여올 수 있는 연간 허가는 31일 끝난다. 29일까지 2027년분 갱신은 공개되지 않았다. 갱신이 늦어도 공장이 바로 멈추지는 않지만 장비 교체와 공정 전환이 밀릴 수 있다. 중국의 구체적인 대응도 아직 확인되지 않았다.",
+      "source": "asiatoday",
+      "additional_sources": [
+        "us_pre_prev",
+        "kr_close"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "712.35",
+      "currency": "USD",
+      "delta": "−33.91",
+      "percent": "−4.54",
+      "direction": "down",
+      "source": "yf_mu",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-30T06:00:00+09:00",
+      "session": "2026-12-29 정규장 종가(16:00 EST = 12/30 06:00 KST) · 12/28 종가 기준 · Yahoo 일봉 · 2026-12-30 장전(Yahoo 1분봉 마지막 체결 09:10 EST(23:10 KST)): 719.85USD(+1.05%, 12/29 종가 대비), 장전 거래 얇음·체결 규모 미확인",
+      "reason": "29일 −4.54%로 반도체 하락을 이끈 뒤 장전 +1.05%로 일부만 되찾았다. SK하이닉스가 2028년까지 ASML 장비 9조3,135억원어치를 산다고 공시해 메모리 투자는 이어지는 모습이지만, D램 값 상승이 둔해진다는 29일 전망은 그대로다. 29일까지 5거래일 동안 이미 10.96% 빠졌다.",
+      "watch": "12/29 저가 708.87USD를 지키는지, 12/28 저가였던 725.32USD를 되찾는지.",
+      "reason_sources": [
+        "zdnet_asml",
+        "us_close",
+        "yf_mu",
+        "massive_run"
+      ],
+      "range": {
+        "open": "739.08",
+        "high": "746.87",
+        "low": "708.87",
+        "prev_close": "746.26"
+      }
+    },
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "140.11",
+      "currency": "USD",
+      "delta": "−1.74",
+      "percent": "−1.23",
+      "direction": "down",
+      "source": "yf_nvda",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-30T06:00:00+09:00",
+      "session": "2026-12-29 정규장 종가(16:00 EST = 12/30 06:00 KST) · 12/28 종가 기준 · Yahoo 일봉 · 2026-12-30 장전(Yahoo 1분봉 마지막 체결 09:10 EST(23:10 KST)): 141.24USD(+0.81%, 12/29 종가 대비), 장전 거래 얇음·체결 규모 미확인",
+      "reason": "장전 +0.81%. 오라클의 칩 구매 자금을 댄 곳이 엔비디아가 아니라 브로드컴이라는 보도가 나왔다. 오라클은 엔비디아에 직접 대출을 원했지만 엔비디아는 보증을 선호해 조건이 맞지 않았다고 한다. 29일까지 20거래일 동안은 −8.15%로 약했다.",
+      "watch": "12/28 저가 137.71USD와 12/29 고가 143.15USD 가운데 어느 쪽을 벗어나는지.",
+      "reason_sources": [
+        "yahoo_avgo",
+        "yf_nvda",
+        "massive_run"
+      ],
+      "range": {
+        "open": "141.86",
+        "high": "143.15",
+        "low": "139.33",
+        "prev_close": "141.85"
+      }
+    },
+    {
+      "name": "브로드컴",
+      "ticker": "AVGO",
+      "price": "397.98",
+      "currency": "USD",
+      "delta": "−6.14",
+      "percent": "−1.52",
+      "direction": "down",
+      "source": "yf_avgo",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-30T06:00:00+09:00",
+      "session": "2026-12-29 정규장 종가(16:00 EST = 12/30 06:00 KST) · 12/28 종가 기준 · Yahoo 일봉 · 2026-12-30 장전(Yahoo 1분봉 마지막 체결 09:10 EST(23:10 KST)): 402.56USD(+1.15%, 12/29 종가 대비), 장전 거래 얇음·체결 규모 미확인",
+      "reason": "오라클에 최대 157억 달러를 빌려주고, 오라클은 그 돈으로 브로드컴이 오픈AI와 만든 칩을 산다는 보도다. 매출에는 좋지만 고객의 빚을 떠안는 구조다. 29일 −1.52%, 장전 +1.15%. 29일까지 20거래일 +22.72%로 이미 크게 오른 상태다.",
+      "watch": "12/29 저가 397.50USD와 12/28 종가 404.12USD.",
+      "reason_sources": [
+        "yahoo_avgo",
+        "techzine_orcl",
+        "yf_avgo",
+        "massive_run"
+      ],
+      "range": {
+        "open": "400.00",
+        "high": "405.65",
+        "low": "397.50",
+        "prev_close": "404.12"
+      }
+    },
+    {
+      "name": "오라클",
+      "ticker": "ORCL",
+      "price": "115.26",
+      "currency": "USD",
+      "delta": "−2.45",
+      "percent": "−2.08",
+      "direction": "down",
+      "source": "yf_orcl",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-30T06:00:00+09:00",
+      "session": "2026-12-29 정규장 종가(16:00 EST = 12/30 06:00 KST) · 12/28 종가 기준 · Yahoo 일봉 · 2026-12-30 장전(Yahoo 1분봉 마지막 체결 09:10 EST(23:10 KST)): 116.23USD(+0.84%, 12/29 종가 대비), 장전 거래 얇음·체결 규모 미확인",
+      "reason": "브로드컴에서 연 5.5% 고정금리로 최대 157억 달러를 빌려 오픈AI용 칩을 산다는 보도다. 11월 말까지 실제로 쓴 돈은 없다. 29일 −2.08%, 장전 +0.84%. 29일까지 5거래일 −4.73%다.",
+      "watch": "12/29 저가 114.79USD를 지키는지. 회사 측 확인이 나오는지.",
+      "reason_sources": [
+        "yahoo_avgo",
+        "aiweekly_orcl",
+        "techzine_orcl",
+        "yf_orcl",
+        "massive_run"
+      ],
+      "range": {
+        "open": "118.15",
+        "high": "118.97",
+        "low": "114.79",
+        "prev_close": "117.71"
+      }
+    },
+    {
+      "name": "옥타",
+      "ticker": "OKTA",
+      "price": "242.50",
+      "currency": "USD",
+      "delta": "+11.53",
+      "percent": "+4.99",
+      "direction": "up",
+      "source": "yf_okta",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-30T06:00:00+09:00",
+      "session": "2026-12-29 정규장 종가(16:00 EST = 12/30 06:00 KST) · 12/28 종가 기준 · Yahoo 일봉 · 2026-12-30 장전(Yahoo 1분봉 마지막 체결 09:09 EST(23:09 KST)): 251.40USD(+3.67%, 12/29 종가 대비), 장전 거래 얇음·체결 규모 미확인",
+      "reason": "구글이 제미나이 코드 도난을 밝힌 뒤 보안주 강세가 이어졌다. 침입에는 직원 계정 관련 취약점이 쓰였고, 옥타는 로그인 보안 회사다. 29일 +4.99%, 장전 +3.67%. 새 계약이나 실적 소식은 아니다. 29일까지 20거래일 +12.16%, 29일 거래량은 직전 5일 평균의 1.53배였다.",
+      "watch": "12/29 고가 243.50USD 위를 지키는지. 장전 고가는 253.80USD다.",
+      "reason_sources": [
+        "cnbc_movers",
+        "yahoo_google",
+        "yf_okta",
+        "massive_run"
+      ],
+      "range": {
+        "open": "234.64",
+        "high": "243.50",
+        "low": "233.20",
+        "prev_close": "230.97"
+      }
+    },
+    {
+      "name": "NRG에너지",
+      "ticker": "NRG",
+      "price": "107.61",
+      "currency": "USD",
+      "delta": "−0.11",
+      "percent": "−0.10",
+      "direction": "down",
+      "source": "yf_nrg",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-30T06:00:00+09:00",
+      "session": "2026-12-29 정규장 종가(16:00 EST = 12/30 06:00 KST) · 12/28 종가 기준 · Yahoo 일봉 · 2026-12-30 장전(Yahoo 1분봉 마지막 체결 09:10 EST(23:10 KST)): 111.50USD(+3.61%, 12/29 종가 대비), 장전 거래 얇음·체결 규모 미확인",
+      "reason": "대형 클라우드·AI 회사와 데이터센터용 전력 약 1GW를 공급하는 장기 계약을 맺었다. 텍사스에 32억 달러를 들여 1.2GW 가스발전소를 짓는다. 완전 가동 때 연 5억 달러의 조정 EBITDA를 예상하지만 첫 가동은 2029년 말이다. 장전 +3.61%. 29일까지 20거래일 +11.98%로 먼저 오른 뒤의 발표다.",
+      "watch": "12/28 고가 109.50USD 위에서 마감하는지. 8월에 이미 큰 틀이 알려진 계약이라 되돌림도 본다.",
+      "reason_sources": [
+        "nrg_8k",
+        "utility_nrg",
+        "cnbc_movers",
+        "yf_nrg",
+        "massive_run"
+      ],
+      "range": {
+        "open": "106.98",
+        "high": "108.63",
+        "low": "106.97",
+        "prev_close": "107.72"
+      }
+    },
+    {
+      "name": "존슨앤드존슨",
+      "ticker": "JNJ",
+      "price": "259.80",
+      "currency": "USD",
+      "delta": "+0.67",
+      "percent": "+0.26",
+      "direction": "up",
+      "source": "yf_jnj",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-30T06:00:00+09:00",
+      "session": "2026-12-29 정규장 종가(16:00 EST = 12/30 06:00 KST) · 12/28 종가 기준 · Yahoo 일봉 · 2026-12-30 장전(Yahoo 1분봉 마지막 체결 09:00 EST(23:00 KST)): 259.35USD(−0.17%, 12/29 종가 대비), 장전 거래 얇음·체결 규모 미확인",
+      "reason": "난소암 활석(탤크) 소송을 약 55억 달러에 합의하는 안을 밀고 가기로 했다. 첫 30억 달러는 1분기에 낸다. 총액에 상한이 없고 최종 참여율은 공개하지 않았다. 장전 −0.17%로 반응은 작다. 29일까지 5거래일은 +2.11%, 20거래일은 −4.12%다.",
+      "watch": "최종 참여율 공개 여부와 12/29 저가 257.77USD.",
+      "reason_sources": [
+        "ins_jnj",
+        "cnbc_movers",
+        "yf_jnj",
+        "massive_run"
+      ],
+      "range": {
+        "open": "258.19",
+        "high": "259.93",
+        "low": "257.77",
+        "prev_close": "259.13"
+      }
+    }
+  ],
+  "fx": {
+    "label": "원·달러 환율(글로벌 호가)",
+    "value": "1,332.89",
+    "unit": "원",
+    "delta": "−0.11원",
+    "direction": "down",
+    "source": "yf_krw",
+    "additional_sources": [
+      "kr_close",
+      "yf_tnx",
+      "yf_cl",
+      "yf_gc",
+      "yf_dxy"
+    ],
+    "as_of": "2026-12-30T23:10:00+09:00",
+    "session": "Yahoo KRW=X 09:10 EST(23:10 KST) 글로벌 호가 · 12/30 서울 15:30 기준가 1,333.0원 대비 계산 · 서울 외환시장 종가 아님. 참고: 미 10년물 5.076%, WTI 2월물 76.97USD/배럴(−2.48%), 금 2월물 3,552.9USD/온스(−0.32%), 달러지수 106.90(+0.08%)."
+  },
+  "next_checks": [
+    {
+      "label": "2026-12-30(수) 23:30 KST",
+      "title": "미국 정규장 개장(09:30 EST)",
+      "detail": "반도체의 장전 반등과 보안주·NRG 상승이 정규장에서도 남는지 본다."
+    },
+    {
+      "label": "2026-12-30(수) 23:45 KST",
+      "title": "12월 시카고 PMI(09:45 EST)",
+      "detail": "예상 56.0 안팎, 이전 57.4."
+    },
+    {
+      "label": "2026-12-31(목) 00:30 KST",
+      "title": "미국 주간 원유 재고(10:30 EST)",
+      "detail": "EIA 통계 예상은 210만 배럴 감소다. API의 850만 배럴 증가와 엇갈려 어느 쪽이든 유가가 움직일 수 있다."
+    },
+    {
+      "label": "2026-12-31(목) 04:00 KST",
+      "title": "12월 FOMC 의사록(12/30 14:00 EST)",
+      "detail": "1월 인상은 이미 많이 반영됐다. 내년 두 번보다 더 올려야 한다는 의견이 얼마나 많았는지, 10년물이 5.105%를 넘는지 본다."
+    },
+    {
+      "label": "2026-12-31(목) 22:30 KST",
+      "title": "주간 신규 실업수당 청구(08:30 EST)",
+      "detail": "예상 18만 9천 건, 이전 18만 1천 건(전일 마감 회차 인용). 31일 미국장은 정상 마감이다."
+    },
+    {
+      "label": "2026-12-31(현지) · 시각 미확인",
+      "title": "중국 공장 장비 허가 만료",
+      "detail": "삼성전자·SK하이닉스의 2027년분 갱신이 발표되는지 본다."
+    },
+    {
+      "label": "2027-01-01(미 동부) · 확인 순서",
+      "title": "미국 휴장 · 칩 통제법 발효 전망",
+      "detail": "첫 거래일은 미국 1월 4일, 한국 1월 4일 10시다. 휴장 중 중국의 대응이 나올 수 있다."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx",
+    "market_date": "2026-12-30",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-30T23:00:30+09:00",
+    "note": "NYSE Group 공식 발표(2025-12-23) 원문을 이번 실행에서 열람해 2026 휴장 10일과 조기 폐장(11/27, 12/24)을 확인했다. 12/30(수)는 어느 목록에도 없는 정상 거래일이다. 정규장 09:30~16:00 EST(23:30 ~ 12/31 06:00 KST). 이전 거래일 12/29(화). 12/31(목) 정상 거래, 2027-01-01 휴장. EST=UTC−5."
+  },
+  "calculation_notes": "종가 등락은 Yahoo 일봉 12/29 종가와 12/28 종가의 차이. MU 712.35−746.26; NVDA 140.11−141.85; AVGO 397.98−404.12; ORCL 115.26−117.71; OKTA 242.5−230.97; NRG 107.61−107.72; JNJ 259.8−259.13. 장전·선물(최근 값/12-29 종가−1): ^VIX 15.6/15.55=+0.32%(12-30 08:55 EST); ES=F 7465.25/7455.0=+0.14%(12-30 09:00 EST); NQ=F 28162.5/28020.75=+0.51%(12-30 09:00 EST); YM=F 50831.0/50812.0=+0.04%(12-30 09:00 EST); ^TNX 5.076/5.064=+0.24%(12-30 08:55 EST); CL=F 76.97/78.93=−2.48%(12-30 09:00 EST); GC=F 3552.8999/3564.2=−0.32%(12-30 09:00 EST); DX-Y.NYB 106.898/106.81=+0.08%(12-30 09:00 EST); MU 719.85/712.35=+1.05%(12-30 09:10 EST); NVDA 141.24/140.11=+0.81%(12-30 09:10 EST); AVGO 402.56/397.98=+1.15%(12-30 09:10 EST); ORCL 116.23/115.26=+0.84%(12-30 09:10 EST); OKTA 251.4/242.5=+3.67%(12-30 09:09 EST); NRG 111.5/107.61=+3.61%(12-30 09:10 EST); JNJ 259.35/259.8=−0.17%(12-30 09:00 EST); ASML 1386.3857/1375.28=+0.81%(12-30 09:10 EST); SKHY 119.21/117.32=+1.61%(12-30 09:10 EST); AMD 482.23/476.95=+1.11%(12-30 09:10 EST); SNDK 88.37/86.52=+2.14%(12-30 09:10 EST); LRCX 183.11/181.22=+1.04%(12-30 09:09 EST); S 37.75/36.58=+3.20%(12-30 09:10 EST); CRWD 272.4/263.13=+3.52%(12-30 09:10 EST); PANW 522.66/507.71=+2.94%(12-30 09:10 EST); GOOGL 286.01/285.55=+0.16%(12-30 09:09 EST); VST 148.0/146.81=+0.81%(12-30 08:58 EST); CEG 280.1846/278.82=+0.49%(12-30 08:52 EST). VIX 12/29 값은 일봉 15.55로, 전일 마감 회차의 15.50(장 마감 직후 값)과 다르다. 원·달러는 1332.89−1333.00(12/30 서울 15:30 기준가). 과거 사례 S&P500: 4700.58/4793.54−1=−1.94%, 4696.05/4700.58−1=−0.10%, 4326.51/4700.58−1=−7.96%, 4589.38/4700.58−1=−2.37%. 나스닥 15100.17/15622.72−1=−3.34%. 5·20거래일 수익률과 시장 폭(상승 3,999/비교 12,467=32.08%)은 12/29 일별 분석 산출물 값.",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE Group · 2026~2028 휴장·조기 폐장 일정",
+      "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx",
+      "note": "이번 실행 WebFetch 열람. 12/30·12/31은 휴장·조기 폐장 목록에 없음. 2027-01-01 휴장."
+    },
+    {
+      "id": "cnbc_live",
+      "label": "CNBC · 12/30 시장 라이브",
+      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+      "note": "08:55 EST 갱신본. 선물, 달러지수, 금, 의사록 14:00 ET."
+    },
+    {
+      "id": "cnbc_movers",
+      "label": "CNBC · 12/30 특징주",
+      "url": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
+      "note": "08:42 EST 갱신본. NRG·옥타·센티넬원·크라우드스트라이크·팔로알토·J&J."
+    },
+    {
+      "id": "cnbc_yield",
+      "label": "CNBC · 국채 금리와 의사록",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "note": "10년물 5.081%, 1월 인상 확률 85%(CME 페드워치)."
+    },
+    {
+      "id": "yahoo_live",
+      "label": "Yahoo Finance · 12/30 시장 라이브",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+      "note": "07:42 CST(08:42 EST) 갱신본. 선물, 시카고 PMI 예상 56, 31일 개장·1일 휴장."
+    },
+    {
+      "id": "fxempire",
+      "label": "FXEmpire · 29일 마감과 의사록",
+      "url": "https://fxempire.com/forecasts/article/dow-jones-sp-500-and-nasdaq-100-fed-minutes-in-focus-after-tech-slide-1656238",
+      "note": "10년물 5.105%(12/4 이후 최고), S&P500 50일선 7,393.87·200일선 7,398.87."
+    },
+    {
+      "id": "kaohoon",
+      "label": "Kaohoon International · 12/30 선물",
+      "url": "https://www.kaohooninternational.com/markets/597444",
+      "note": "10년물 5.105%, 중간값 내년 2회·8명 3회. 위원 수는 19명으로 적음(로이터 기사는 18명)."
+    },
+    {
+      "id": "reuters_dxy",
+      "label": "로이터(Yahoo) · 달러 22개월 최고",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-stands-strong-strikes-cuba-010313791.html",
+      "note": "12/29 기사. 8명이 세 번째 인상 전망, 의사록 12/30."
+    },
+    {
+      "id": "xtb_cal",
+      "label": "XTB · 12/30 경제 일정",
+      "url": "https://www.xtb.com/en/market-analysis/economic-calendar-december-fomc-meeting-minutes-in-the-spotlight-30-12-2026",
+      "note": "유럽 시각 표기 15:45/16:30/20:00을 EST로 환산. 원유 재고 예상 −210만 배럴."
+    },
+    {
+      "id": "zdnet_asml",
+      "label": "지디넷코리아 · SK하이닉스 DUV 장비 도입",
+      "url": "https://zdnet.co.kr/view/?no=20261230203239",
+      "note": "12/30 20:51 KST 입력. 9조3,135억원, 자산의 5.3%, 최종 인도 2028-12-31, 3월 EUV 합산 21조2,632억원."
+    },
+    {
+      "id": "cloud_asml",
+      "label": "Cloud News · SK하이닉스 공시 해설",
+      "url": "https://cloudnews.tech/sk-hynix-asml-duv-scanners-6-53-billion-euros-filing/",
+      "note": "대수·기종·공장 미공개, 일정과 금액 변경 가능."
+    },
+    {
+      "id": "yahoo_avgo",
+      "label": "Yahoo Finance · 브로드컴이 오라클 자금 제공",
+      "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
+      "note": "12/30 06:59 CST. 디인포메이션 보도 인용."
+    },
+    {
+      "id": "techzine_orcl",
+      "label": "Techzine · 오라클 대출 조건",
+      "url": "https://www.techzine.com/news/infrastructure/146878/oracle-borrows-15-7-billion-from-broadcom-for-openai-chip/",
+      "note": "연 5.5% 고정, 2029-03-29까지 인출, 인출별 5년 분기 상환."
+    },
+    {
+      "id": "aiweekly_orcl",
+      "label": "AI Weekly · 오라클·브로드컴 대출",
+      "url": "https://aiweekly.co/alerts/oracle-to-borrow-157b-from-broadcom-for-openai-jalapeo-chips",
+      "note": "11/30까지 미인출. 로이터 미확인 사실 인용."
+    },
+    {
+      "id": "yahoo_google",
+      "label": "Yahoo Finance · 구글 코드 도난",
+      "url": "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html",
+      "note": "검색 결과로 확인. 제미나이 4 2종, 직원 계정 관련 취약점."
+    },
+    {
+      "id": "newstack",
+      "label": "The New Stack · 제미나이 가중치 유출 여부",
+      "url": "https://thenewstack.io/google-gemini-code-theft",
+      "note": "본문 접속은 막혀 검색 결과의 제목·요약만 확인."
+    },
+    {
+      "id": "oilprice",
+      "label": "OilPrice · 재고 급증에 유가 하락",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html",
+      "note": "API 850만 배럴 증가, 후티의 사우디 시설 공격 주장."
+    },
+    {
+      "id": "abc_cuba",
+      "label": "ABC · 쿠바 라이브",
+      "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+      "note": "12/29까지의 내용."
+    },
+    {
+      "id": "nrg_8k",
+      "label": "SEC · NRG에너지 발표문(8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926141492/tm2632852d1_ex99-1.htm",
+      "note": "12/30 발표문 원문 열람."
+    },
+    {
+      "id": "utility_nrg",
+      "label": "Utility Dive · 8월 NRG 협상 보도",
+      "url": "https://www.utilitydive.com/news/nrg-nears-12-gw-hyperscaler-deal-amid-Texas-data-center-pause/827212/",
+      "note": "2026-08-06. 주요 조건 합의·최종 계약 전 단계였음."
+    },
+    {
+      "id": "ins_jnj",
+      "label": "Insurance Journal · J&J 합의 추진",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/29/897358.htm",
+      "note": "12/29. 첫 지급 30억 달러, 상한 없음, 참여 로펌 313곳."
+    },
+    {
+      "id": "asiatoday",
+      "label": "Asia Today · 중국 공장 허가 만료",
+      "url": "https://asiatoday.id/read/samsung-sk-hynix-china-fab-licences-expire-dec-31-renewal-unreported",
+      "note": "12/29 기준 2027년 갱신 미공개."
+    },
+    {
+      "id": "cnbc_2022",
+      "label": "CNBC · 2022-01-05 마감",
+      "url": "https://www.cnbc.com/amp/2022/01/04/stock-market-futures-open-to-close-news.html",
+      "note": "S&P500 −1.94% 4,700.58, 나스닥 −3.34%, 의사록 영향."
+    },
+    {
+      "id": "us_pre_prev",
+      "label": "주식 브리핑 · 12/29 미국 장전",
+      "url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-29/",
+      "note": "전일 페드워치 83%, 칩 통제법."
+    },
+    {
+      "id": "us_close",
+      "label": "주식 브리핑 · 12/29 미국 마감",
+      "url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-29/",
+      "note": "12/29 마감 원인, 실업수당 예상, 데스크로스."
+    },
+    {
+      "id": "kr_close",
+      "label": "주식 브리핑 · 12/30 한국 마감",
+      "url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-30/",
+      "note": "삼성전자·SK하이닉스 종가, 원·달러 15:30 1,333.0원."
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P500",
+      "url": "https://finance.yahoo.com/quote/^GSPC/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥",
+      "url": "https://finance.yahoo.com/quote/^IXIC/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_ndx",
+      "label": "Yahoo Finance · 나스닥100",
+      "url": "https://finance.yahoo.com/quote/^NDX/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/^DJI/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀2000",
+      "url": "https://finance.yahoo.com/quote/^RUT/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/^SOX/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/^VIX/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미 10년물",
+      "url": "https://finance.yahoo.com/quote/^TNX/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_es",
+      "label": "Yahoo Finance · S&P500 선물",
+      "url": "https://finance.yahoo.com/quote/ES=F/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_nq",
+      "label": "Yahoo Finance · 나스닥100 선물",
+      "url": "https://finance.yahoo.com/quote/NQ=F/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_ym",
+      "label": "Yahoo Finance · 다우 선물",
+      "url": "https://finance.yahoo.com/quote/YM=F/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_cl",
+      "label": "Yahoo Finance · WTI",
+      "url": "https://finance.yahoo.com/quote/CL=F/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_gc",
+      "label": "Yahoo Finance · 금",
+      "url": "https://finance.yahoo.com/quote/GC=F/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_dxy",
+      "label": "Yahoo Finance · 달러지수",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_krw",
+      "label": "Yahoo Finance · 원·달러",
+      "url": "https://finance.yahoo.com/quote/KRW=X/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_btc",
+      "label": "Yahoo Finance · 비트코인",
+      "url": "https://finance.yahoo.com/quote/BTC-USD/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_mu",
+      "label": "Yahoo Finance · 마이크론",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_avgo",
+      "label": "Yahoo Finance · 브로드컴",
+      "url": "https://finance.yahoo.com/quote/AVGO/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_orcl",
+      "label": "Yahoo Finance · 오라클",
+      "url": "https://finance.yahoo.com/quote/ORCL/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_okta",
+      "label": "Yahoo Finance · 옥타",
+      "url": "https://finance.yahoo.com/quote/OKTA/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_nrg",
+      "label": "Yahoo Finance · NRG에너지",
+      "url": "https://finance.yahoo.com/quote/NRG/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_jnj",
+      "label": "Yahoo Finance · 존슨앤드존슨",
+      "url": "https://finance.yahoo.com/quote/JNJ/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_asml",
+      "label": "Yahoo Finance · ASML",
+      "url": "https://finance.yahoo.com/quote/ASML/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_skhy",
+      "label": "Yahoo Finance · SK하이닉스 미국 상장",
+      "url": "https://finance.yahoo.com/quote/SKHY/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_amd",
+      "label": "Yahoo Finance · AMD",
+      "url": "https://finance.yahoo.com/quote/AMD/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_sndk",
+      "label": "Yahoo Finance · 샌디스크",
+      "url": "https://finance.yahoo.com/quote/SNDK/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_lrcx",
+      "label": "Yahoo Finance · 램리서치",
+      "url": "https://finance.yahoo.com/quote/LRCX/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_s",
+      "label": "Yahoo Finance · 센티넬원",
+      "url": "https://finance.yahoo.com/quote/S/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_crwd",
+      "label": "Yahoo Finance · 크라우드스트라이크",
+      "url": "https://finance.yahoo.com/quote/CRWD/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_panw",
+      "label": "Yahoo Finance · 팔로알토",
+      "url": "https://finance.yahoo.com/quote/PANW/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_googl",
+      "label": "Yahoo Finance · 알파벳",
+      "url": "https://finance.yahoo.com/quote/GOOGL/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_vst",
+      "label": "Yahoo Finance · 비스트라",
+      "url": "https://finance.yahoo.com/quote/VST/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "yf_ceg",
+      "label": "Yahoo Finance · 컨스텔레이션",
+      "url": "https://finance.yahoo.com/quote/CEG/",
+      "note": "Yahoo 차트 API(v8 chart) 2026-12-30T23:10:38+09:00 조회. 일봉 12/28·12/29와 12/30 장전 1분봉."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석(12/29 기준)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/52765299436",
+      "note": "요청 커밋 40b219f80b36fe33e79087470cbd3f3c9f988ac6의 Collect US briefing inputs 실행 52765299436 성공. 산출물 us-analysis-52765299436 digest(sha256) 일치, requested_end_date·data_date 2026-12-29, queried_at 2026-12-30T23:09:30+09:00, 39개 요청. 제공업체 Massive(일별 집계·정규장 open-close). 관찰 종목 7개 12/29·12/28 정규장 종가가 Yahoo 일봉과 일치.",
+      "show_public": false
+    }
+  ],
+  "reading": {
+    "headline": "의사록 앞둔 반도체 반등 시도",
+    "summary_points": [
+      "나스닥100 선물 +0.51%, 이틀 하락 뒤 반등 시도.",
+      "한국시간 새벽 4시 의사록, 1월 인상 확률 85%.",
+      "SK하이닉스는 ASML 장비 9.3조원 구매를 공시."
+    ],
+    "notices": [
+      "지수·종목은 12/29 정규장 종가(16:00 EST = 12/30 06:00 KST)이고 장전 등락률은 그 종가 대비다. 장전 시세는 09:00 EST(23:00 KST) 전후 값이며 거래가 얇다.",
+      "오라클·브로드컴 거래 상대는 언론 보도이고 두 회사가 확인하지 않았다. API 원유 재고는 정부 통계가 아니며, 2027년 중국 공장 장비 허가는 확인되지 않았다. 5·20거래일 수익률은 12/29까지의 일별 자료다."
+    ],
+    "issues": [
+      {
+        "title": "오늘 밤 의사록이 가장 큰 변수",
+        "preview": "1월 추가 인상 확률 85%, 10년물 5.08%.",
+        "points": [
+          "12월 인상은 만장일치였다.",
+          "내년 중간값은 두 번, 8명은 세 번 인상을 봤다."
+        ],
+        "meaning": "1월 인상보다 그 뒤 몇 번 더 올릴지가 새 정보다."
+      },
+      {
+        "title": "반도체 반등 시도",
+        "preview": "SK하이닉스, ASML 장비 9.3조원 구매 공시.",
+        "points": [
+          "마지막 장비는 2028년 말에 들어온다.",
+          "마이크론 장전 +1.05%, 전날 하락의 일부만 회복."
+        ],
+        "meaning": "메모리 투자는 이어지지만 값 상승 둔화 걱정을 지운 것은 아니다."
+      },
+      {
+        "title": "오라클 칩 자금은 브로드컴이 댔다",
+        "preview": "최대 157억 달러 대출, 엔비디아가 아니었다.",
+        "points": [
+          "오라클이 오픈AI용 칩을 사는 데 쓴다.",
+          "아직 인출된 돈은 없다(11월 말 기준)."
+        ],
+        "meaning": "칩을 파는 회사가 살 돈까지 빌려주는 구조라 뒷말이 남는다."
+      },
+      {
+        "title": "보안주 이틀째 강세",
+        "preview": "옥타 +3.67%, 팔로알토 +2.94%(장전).",
+        "points": [
+          "구글 코드 도난 여파다.",
+          "핵심 가중치 유출 여부는 밝혀지지 않았다."
+        ],
+        "meaning": "사고가 보안 지출을 늘릴 것이라는 기대이며 계약이 확인된 것은 아니다."
+      },
+      {
+        "title": "유가 하락, 재고가 더 컸다",
+        "preview": "WTI 76.97달러(−2.48%).",
+        "points": [
+          "원유 재고 850만 배럴 증가(API).",
+          "후티의 사우디 시설 공격 주장에도 내렸다."
+        ],
+        "meaning": "유가가 내리면 물가 걱정은 조금 덜 수 있다."
+      },
+      {
+        "title": "NRG, AI 전력 장기 계약",
+        "preview": "32억 달러 가스발전소, 장전 +3.61%.",
+        "points": [
+          "1GW를 데이터센터에 공급한다.",
+          "첫 가동은 2029년 말이다."
+        ],
+        "meaning": "AI 투자가 전력회사 계약으로 이어진 사례지만 이익은 먼 뒤다."
+      },
+      {
+        "title": "J&J, 활석 소송 합의 추진",
+        "preview": "약 55억 달러, 첫 30억은 1분기 지급.",
+        "points": [
+          "총액 상한이 없고 최종 참여율은 비공개다."
+        ],
+        "meaning": "오래된 부담을 줄이는 소식이지만 끝난 것은 아니다."
+      },
+      {
+        "title": "달러 22개월 최고, 금 약세",
+        "preview": "달러지수 107 부근, 금은 올해 18% 넘게 하락.",
+        "points": [
+          "미국 금리가 더 오를 것이라는 기대가 배경이다."
+        ],
+        "meaning": "원화와 해외 매출이 큰 기업에는 부담이 될 수 있다."
+      },
+      {
+        "title": "칩 통제법·중국 공장 허가 시한",
+        "preview": "2027년분 장비 허가는 아직 공개되지 않았다.",
+        "points": [
+          "올해분은 31일 끝난다.",
+          "공장이 바로 멈추는 것은 아니다."
+        ],
+        "meaning": "휴장 중에 결과가 나오면 1월 4일 한꺼번에 반영된다."
+      }
+    ],
+    "interpretation_points": [
+      "의사록 뒤 10년물이 5.105%를 넘는지.",
+      "S&P500이 12/29 저가 7,376.74를 지키는지.",
+      "마이크론이 725.32USD를 되찾는지."
+    ],
+    "stocks": {
+      "MU": {
+        "reason": "전날 −4.54% 뒤 장전 +1.05%.",
+        "watch": "708.87USD 방어, 725.32USD 회복."
+      },
+      "NVDA": {
+        "reason": "오라클 자금을 댄 곳은 엔비디아가 아니라는 보도.",
+        "watch": "137.71~143.15USD 가운데 벗어나는 쪽."
+      },
+      "AVGO": {
+        "reason": "오라클에 최대 157억 달러를 빌려준다는 보도.",
+        "watch": "397.50USD 방어, 404.12USD 회복."
+      },
+      "ORCL": {
+        "reason": "빌린 돈으로 오픈AI용 칩을 산다는 보도.",
+        "watch": "114.79USD 방어, 회사 확인."
+      },
+      "OKTA": {
+        "reason": "구글 해킹 여파로 이틀째 강세, 장전 +3.67%.",
+        "watch": "243.50USD 위 유지."
+      },
+      "NRG": {
+        "reason": "AI 데이터센터 1GW 장기 계약, 장전 +3.61%.",
+        "watch": "109.50USD 위 마감."
+      },
+      "JNJ": {
+        "reason": "활석 소송 55억 달러 합의를 밀고 간다.",
+        "watch": "최종 참여율, 257.77USD."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "미국 정규장 개장",
+        "detail": "반도체·보안주의 장전 상승이 남는지 본다."
+      },
+      {
+        "title": "12월 시카고 PMI",
+        "detail": "예상 56.0 안팎, 이전 57.4."
+      },
+      {
+        "title": "미국 주간 원유 재고",
+        "detail": "예상은 210만 배럴 감소, API는 850만 증가."
+      },
+      {
+        "title": "12월 FOMC 의사록",
+        "detail": "내년 두 번보다 더 올리자는 의견이 많았는지."
+      },
+      {
+        "title": "주간 신규 실업수당 청구",
+        "detail": "예상 18만 9천 건, 이전 18만 1천 건."
+      },
+      {
+        "title": "중국 공장 장비 허가 만료",
+        "detail": "삼성전자·SK하이닉스 2027년분이 나오는지."
+      },
+      {
+        "title": "미국 휴장 · 칩 통제법 발효 전망",
+        "detail": "1월 4일 첫 거래. 휴장 중 중국 대응을 본다."
+      }
+    ],
+    "key_figure": {
+      "value": "85%",
+      "label": "1월 추가 금리 인상 확률",
+      "note": "CME 페드워치",
+      "detail": "하루 전 83% · 의사록은 새벽 4시(한국시간)",
+      "direction": "up"
+    },
+    "source_labels": {
+      "nyse": "NYSE Group · 2026~2028 휴장·조기 폐장 일정",
+      "cnbc_live": "CNBC · 12/30 시장 라이브",
+      "cnbc_movers": "CNBC · 12/30 특징주",
+      "cnbc_yield": "CNBC · 국채 금리와 의사록",
+      "yahoo_live": "Yahoo · 12/30 시장 라이브",
+      "fxempire": "FXEmpire · 29일 마감과 의사록",
+      "kaohoon": "Kaohoon International · 12/30 선물",
+      "reuters_dxy": "로이터(Yahoo) · 달러 22개월 최고",
+      "xtb_cal": "XTB · 12/30 경제 일정",
+      "zdnet_asml": "지디넷코리아 · SK하이닉스 DUV 장비 도입",
+      "cloud_asml": "Cloud News · SK하이닉스 공시 해설",
+      "yahoo_avgo": "Yahoo · 브로드컴이 오라클 자금 제공",
+      "techzine_orcl": "Techzine · 오라클 대출 조건",
+      "aiweekly_orcl": "AI Weekly · 오라클·브로드컴 대출",
+      "yahoo_google": "Yahoo · 구글 코드 도난",
+      "newstack": "The New Stack · 제미나이 가중치 유출 여부",
+      "oilprice": "OilPrice · 재고 급증에 유가 하락",
+      "abc_cuba": "ABC · 쿠바 라이브",
+      "nrg_8k": "SEC · NRG에너지 발표문(8-K)",
+      "utility_nrg": "Utility Dive · 8월 NRG 협상 보도",
+      "ins_jnj": "Insurance Journal · J&J 합의 추진",
+      "asiatoday": "Asia Today · 중국 공장 허가 만료",
+      "cnbc_2022": "CNBC · 2022-01-05 마감",
+      "us_pre_prev": "주식 브리핑 · 12/29 미국 장전",
+      "us_close": "주식 브리핑 · 12/29 미국 마감",
+      "kr_close": "주식 브리핑 · 12/30 한국 마감",
+      "yf_gspc": "Yahoo · S&P500",
+      "yf_ixic": "Yahoo · 나스닥",
+      "yf_ndx": "Yahoo · 나스닥100",
+      "yf_dji": "Yahoo · 다우",
+      "yf_rut": "Yahoo · 러셀2000",
+      "yf_sox": "Yahoo · 필라델피아 반도체",
+      "yf_vix": "Yahoo · VIX",
+      "yf_tnx": "Yahoo · 미 10년물",
+      "yf_es": "Yahoo · S&P500 선물",
+      "yf_nq": "Yahoo · 나스닥100 선물",
+      "yf_ym": "Yahoo · 다우 선물",
+      "yf_cl": "Yahoo · WTI",
+      "yf_gc": "Yahoo · 금",
+      "yf_dxy": "Yahoo · 달러지수",
+      "yf_krw": "Yahoo · 원·달러",
+      "yf_btc": "Yahoo · 비트코인",
+      "yf_mu": "Yahoo · 마이크론",
+      "yf_nvda": "Yahoo · 엔비디아",
+      "yf_avgo": "Yahoo · 브로드컴",
+      "yf_orcl": "Yahoo · 오라클",
+      "yf_okta": "Yahoo · 옥타",
+      "yf_nrg": "Yahoo · NRG에너지",
+      "yf_jnj": "Yahoo · 존슨앤드존슨",
+      "yf_asml": "Yahoo · ASML",
+      "yf_skhy": "Yahoo · SK하이닉스 미국 상장",
+      "yf_amd": "Yahoo · AMD",
+      "yf_sndk": "Yahoo · 샌디스크",
+      "yf_lrcx": "Yahoo · 램리서치",
+      "yf_s": "Yahoo · 센티넬원",
+      "yf_crwd": "Yahoo · 크라우드스트라이크",
+      "yf_panw": "Yahoo · 팔로알토",
+      "yf_googl": "Yahoo · 알파벳",
+      "yf_vst": "Yahoo · 비스트라",
+      "yf_ceg": "Yahoo · 컨스텔레이션"
+    },
+    "view": {
+      "headline": "반등하려는 마음은 있는데, 다들 의사록을 보고 움직이려는 아침이에요. 반도체가 정말 돌아섰는지는 아직 몰라요.",
+      "mood": {
+        "level": "caution",
+        "note": "마감 때의 ‘경계’가 이어져요. 선물이 조금 오르고 VIX도 15.6 안팎으로 조용하지만, 금리가 5%대라 ‘안도’라고 부르기엔 일러요."
+      },
+      "drivers": [
+        {
+          "title": "인상은 다 알아요. 몇 번인지가 문제예요.",
+          "text": "1월 인상 확률이 이미 85%라 ‘또 올린다’는 말만으로는 크게 놀라지 않을 수 있어요. 하지만 내년에 세 번 이상 올리자는 목소리가 컸다면, 금리가 곧 멈출 거라던 기대가 흔들리기 쉬워요.",
+          "sources": [
+            "cnbc_yield",
+            "reuters_dxy",
+            "kaohoon"
+          ]
+        },
+        {
+          "title": "메모리 회사는 계속 돈을 쓴다.",
+          "text": "전날은 D램 값이 덜 오른다는 말에 팔았는데, SK하이닉스는 장비를 9.3조원어치 더 사기로 했어요. ‘수요가 꺾인 건 아니구나’ 하는 안심을 주기 쉬워요. 다만 늘어난 생산이 나중에 값을 누를 수 있다는 걱정도 함께 남아요. 마이크론은 장전 +1.05%로 조심스러워요.",
+          "sources": [
+            "zdnet_asml",
+            "us_close",
+            "yf_mu"
+          ]
+        },
+        {
+          "title": "AI 투자, 누구 돈으로 하나.",
+          "text": "칩을 판 브로드컴이 칩을 살 돈까지 빌려준다는 보도예요. 거래가 커 보이는 만큼 ‘서로 돈을 돌려 쓰는 것 아니냐’는 의심도 커지기 쉬워요. 그래도 장전에 두 종목이 오른 걸 보면 아직은 겁보다 반등 쪽이 앞선 것으로 보여요.",
+          "sources": [
+            "yahoo_avgo",
+            "techzine_orcl",
+            "yf_avgo",
+            "yf_orcl"
+          ]
+        },
+        {
+          "title": "무서운 사고가 누군가에겐 기회로 읽힌다.",
+          "text": "구글마저 뚫렸다는 소식이 ‘보안에 돈을 더 쓰겠지’라는 생각으로 이어졌어요. 보안주는 이틀째 올라요. 새 계약이 나온 건 아니라서, 개장 직후 따라 산 돈이 빨리 식을 수도 있어요.",
+          "sources": [
+            "cnbc_movers",
+            "yahoo_google",
+            "yf_okta",
+            "yf_panw"
+          ]
+        },
+        {
+          "title": "공격 소식에도 유가가 내렸다.",
+          "text": "후티가 사우디 시설을 공격했다고 주장했지만 시장은 늘어난 재고를 더 크게 봤어요. 기름값이 내리면 물가와 금리 걱정이 조금 덜어지는 느낌을 줘요. 다만 정부 재고 통계가 반대로 나오면 금방 뒤집힐 수 있어요.",
+          "sources": [
+            "oilprice",
+            "xtb_cal",
+            "yf_cl"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "title": "2022년 1월 5일, 12월 의사록에 놀란 날",
+          "then": "12월 회의 의사록에서 금리를 더 빨리 올리고 보유 자산도 줄이자는 논의가 드러났어요. S&P500은 −1.94%인 4,700.58, 나스닥은 −3.34%였어요. 다우는 그날 장중 최고치를 찍은 뒤 밀렸어요.",
+          "next": "6일 S&P500은 0.10% 더 내렸어요.",
+          "after": "1월 27일 4,326.51까지 7.96% 밀렸다가 2월 2일 4,589.38로 일부 회복했어요.",
+          "difference": "그때는 금리 인상이 시작되기 전이었고 이틀 전 지수가 4,796.56까지 오른 상태였어요. 지금은 이미 올리는 중이고 1월 인상도 85% 반영돼 있어서, 놀랄 거리는 ‘인상’ 자체보다 ‘횟수’예요.",
+          "sources": [
+            "cnbc_2022",
+            "yf_gspc"
+          ]
+        }
+      ],
+      "paths": {
+        "good": "의사록 뒤에도 10년물이 전날 고점 5.105%를 넘지 않고 S&P500이 50일·200일선이 모인 7,394~7,399 위에서 끝나면, 이틀 하락은 숨 고르기였다고 볼 여지가 커져요. 마이크론이 725달러를 되찾으면 반도체 반등에도 힘이 실려요.",
+        "caution": "새벽 4시 의사록 직후가 가장 흔들리기 쉬워요. 처음 움직임과 종가가 다를 수 있으니 한 번의 급등락으로 판단하지 않는 게 좋아요. S&P500이 7,376.74 아래로 끝나면 사흘째 하락과 함께 받쳐 주던 자리가 무너져요. 1월 1일부터 주말까지 쉬는 동안 칩 통제법과 중국 공장 허가 소식이 나올 수 있다는 점도 기억하세요."
+      },
+      "estimated_at": "2026-12-30T23:10:38+09:00",
+      "input_cutoff": "2026-12-30T23:10:38+09:00",
+      "added_later": false
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-12-30T08:59:00-05:00",
+      "kst": "2026-12-30T22:59:00+09:00",
+      "utc": "2026-12-30T13:59:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-12-30T08:59:33-05:00",
+      "kst": "2026-12-30T22:59:33+09:00",
+      "utc": "2026-12-30T13:59:33Z"
+    },
+    "start_offset_seconds": 33,
+    "delay_seconds": 33,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, gh api(REST), WebSearch·WebFetch, Yahoo Finance 차트 API. 체크아웃 /home/user/cost, main을 origin/main으로 fast-forward.",
+    "model_setting": "not_verified",
+    "request_commit": "40b219f80b36fe33e79087470cbd3f3c9f988ac6",
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-pre-2026-12-30.json",
+    "analysis_run_id": 52765299436,
+    "analysis_status": "success (artifact us-analysis-52765299436 지문 일치, 요청·반환 data_date 2026-12-29, 이전 거래일 배경 분석으로 사용)",
+    "analysis_artifact": "us-analysis-52765299436",
+    "analysis_digest_match": true,
+    "analysis_data_date": "2026-12-29"
+  }
+}
