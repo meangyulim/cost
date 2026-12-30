@@ -1,6 +1,6 @@
 {
   "report_id": "us-pre-2026-12-30",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2026-12-30T23:12:07+09:00",
   "queued_at_utc": "2026-12-30T14:12:07Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-30/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 52767012162,
   "deployment_conclusion": "success",
   "kakao_summary": "새벽 4시 FOMC 의사록 대기, 1월 인상 확률 85%. 장전 나스닥100 선물 +0.51%, 마이크론 +1.05%. SK하이닉스 ASML 장비 9.3조원 구매. 옥타·NRG 3%대 강세, WTI −2.48%.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2026-12-30T23:12:25+09:00",
   "attempted_at_utc": "2026-12-30T14:12:25Z",
-  "workflow_run_id": 52767251899
+  "workflow_run_id": 52767251899,
+  "message_length": 179,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2026-12-30T23:12:29+09:00",
+  "result_recorded_at_utc": "2026-12-30T14:12:29Z"
 }
