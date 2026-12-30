@@ -1,0 +1,14 @@
+{
+  "report_id": "us-close-2026-12-30",
+  "status": "queued",
+  "queued_at_kst": "2026-12-31T06:26:40+09:00",
+  "queued_at_utc": "2026-12-30T21:26:40Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-30/",
+  "deployment_commit": "056c0c8bfc36233ed57a7593e3f532508d9abfe2",
+  "deployment_run_id": 52843135524,
+  "deployment_conclusion": "success",
+  "kakao_summary": "S&P500 −0.84% 사흘째 하락, 장중 종목 92% 하락. 의사록은 거의 모두 추가 인상 지지. 엔비디아 −2.46%, 하이닉스 미국주 −1.06%, 보안주 옥타 +4.76%. WTI −3.26%. 한국 개장 1/4 10시.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
