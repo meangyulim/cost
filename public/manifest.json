@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "kr-pre-2026-12-30",
+  "latest_id": "kr-close-2026-12-30",
   "reports": [
+    {
+      "id": "kr-close-2026-12-30",
+      "is_test": false,
+      "market": "KR",
+      "session": "close",
+      "market_date": "2026-12-30",
+      "title": "12월 30일 한국장 마감",
+      "summary": "코스피 −1.16% 5,177.80으로 올해 마감, 코스닥은 +2.27%… 메모리 둔화 전망에 삼성전자 −2.76%·SK하이닉스 −2.85%, 기관 9,194억 순매도, 삼성바이오로직스 +8.45%",
+      "as_of": "2026-12-30T15:30:00+09:00",
+      "queried_at": "2026-12-30T15:55:12+09:00",
+      "path": "reports/kr-close-2026-12-30/"
+    },
     {
       "id": "kr-pre-2026-12-30",
       "is_test": false,
