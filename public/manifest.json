@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-pre-2026-12-30",
+  "latest_id": "us-close-2026-12-30",
   "reports": [
+    {
+      "id": "us-close-2026-12-30",
+      "is_test": false,
+      "market": "US",
+      "session": "close",
+      "market_date": "2026-12-30",
+      "title": "12월 30일 미국장 마감 브리핑",
+      "summary": "S&P500 −0.84% 사흘째 하락, 장중 종목 약 92%가 내렸다… 의사록은 거의 모두 추가 인상 지지, 엔비디아 −2.46%·아이렌 −7.65%, 보안주는 루브릭 +10.17% 등 강세, WTI −3.26%",
+      "as_of": "2026-12-31T06:00:00+09:00",
+      "queried_at": "2026-12-31T06:25:27+09:00",
+      "path": "reports/us-close-2026-12-30/"
+    },
     {
       "id": "us-pre-2026-12-30",
       "is_test": false,

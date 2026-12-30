@@ -1,0 +1,1398 @@
+{
+  "id": "us-close-2026-12-30",
+  "title": "12월 30일 미국장 마감 브리핑",
+  "market": "US",
+  "venue": "NYSE·Nasdaq · 2026-12-30 09:30~16:00 EST 정규장(2026-12-30 23:30 ~ 12-31 06:00 KST)",
+  "market_date": "2026-12-30",
+  "session": "close",
+  "as_of": "2026-12-31T06:00:00+09:00",
+  "queried_at": "2026-12-31T06:25:27+09:00",
+  "is_test": false,
+  "summary": "S&P500 −0.84% 사흘째 하락, 장중 종목 약 92%가 내렸다… 의사록은 거의 모두 추가 인상 지지, 엔비디아 −2.46%·아이렌 −7.65%, 보안주는 루브릭 +10.17% 등 강세, WTI −3.26%",
+  "summary_detail": "12/30 S&P500 7,331.44(−0.84%), 나스닥 24,729.82(−0.83%), 다우 49,962.51(−0.98%), 러셀2000 2,645.17(−1.53%), 필라델피아 반도체 9,491.35(−1.49%). 12월 FOMC 의사록에서 거의 모든 참가자가 추가 인상이 적절할 것으로 봤다. 10년물 5.056%, 1월 인상 확률 85%. 엔비디아 136.67USD(−2.46%), 마이크론 698.22USD(−1.98%), 옥타 254.05USD(+4.76%), 스페이스X 151.00USD(−2.27%), 스냅 5.90USD(+5.73%), 아이렌 13.04USD(−7.65%), NRG 106.74USD(−0.81%), 애보트 111.44USD(+4.17%). WTI 정산가 76.36USD(−3.26%).",
+  "interpretation": "의사록이 하락의 출발점은 아니었다. 주가는 발표 전에 대부분 내렸고 금리는 거의 움직이지 않아, 연휴와 칩 통제법을 앞두고 위험을 줄인 움직임에 가까워 보인다(해석). 거래 주체·옵션 자료는 확인하지 않았다. 배경으로 12/29 일별 자료(분할 보정 가격수익률, 배당 미포함)를 보면 OTC 제외 전체 증권(ETF·우선주 등 포함) 12,467개 중 32.08%만 올라 하루 전부터 내린 종목이 훨씬 많았다. 소형주 ETF IWM(266.58USD)은 20일 평균(267.82)과 60일 평균(272.94)을 모두 밑돌았고, 반도체 ETF SOXX는 5거래일 −5.12%였다. 엔비디아는 20거래일 −8.15%, 옥타는 +12.16%, NRG는 +11.98%였다. 12/30 일별 자료는 아직 제공되지 않았다.",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "7,331.44",
+      "unit": "pt",
+      "delta": "−61.96",
+      "percent": "−0.84",
+      "direction": "down",
+      "source": "yf_gspc",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-31T06:00:00+09:00",
+      "session": "2026-12-30 정규장 종가(16:00 EST = 12/31 06:00 KST) · 12/29 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "7,397.32",
+        "high": "7,401.70",
+        "low": "7,300.64",
+        "prev_close": "7,393.40"
+      }
+    },
+    {
+      "name": "나스닥 종합",
+      "value": "24,729.82",
+      "unit": "pt",
+      "delta": "−206.51",
+      "percent": "−0.83",
+      "direction": "down",
+      "source": "yf_ixic",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-31T06:00:00+09:00",
+      "session": "2026-12-30 정규장 종가(16:00 EST = 12/31 06:00 KST) · 12/29 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "24,973.02",
+        "high": "24,999.65",
+        "low": "24,565.92",
+        "prev_close": "24,936.33"
+      }
+    },
+    {
+      "name": "나스닥100",
+      "value": "27,555.18",
+      "unit": "pt",
+      "delta": "−200.59",
+      "percent": "−0.72",
+      "direction": "down",
+      "source": "yf_ndx",
+      "additional_sources": [],
+      "as_of": "2026-12-31T06:00:00+09:00",
+      "session": "2026-12-30 정규장 종가(16:00 EST = 12/31 06:00 KST) · 12/29 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "27,832.73",
+        "high": "27,887.64",
+        "low": "27,374.35",
+        "prev_close": "27,755.77"
+      }
+    },
+    {
+      "name": "다우",
+      "value": "49,962.51",
+      "unit": "pt",
+      "delta": "−493.43",
+      "percent": "−0.98",
+      "direction": "down",
+      "source": "yf_dji",
+      "additional_sources": [
+        "cnbc_live"
+      ],
+      "as_of": "2026-12-31T06:00:00+09:00",
+      "session": "2026-12-30 정규장 종가(16:00 EST = 12/31 06:00 KST) · 12/29 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "50,448.66",
+        "high": "50,495.69",
+        "low": "49,858.83",
+        "prev_close": "50,455.94"
+      }
+    },
+    {
+      "name": "러셀 2000",
+      "value": "2,645.17",
+      "unit": "pt",
+      "delta": "−41.16",
+      "percent": "−1.53",
+      "direction": "down",
+      "source": "yf_rut",
+      "additional_sources": [],
+      "as_of": "2026-12-31T06:00:00+09:00",
+      "session": "2026-12-30 정규장 종가(16:00 EST = 12/31 06:00 KST) · 12/29 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "2,685.46",
+        "high": "2,685.65",
+        "low": "2,634.96",
+        "prev_close": "2,686.33"
+      }
+    },
+    {
+      "name": "필라델피아 반도체",
+      "value": "9,491.35",
+      "unit": "pt",
+      "delta": "−143.45",
+      "percent": "−1.49",
+      "direction": "down",
+      "source": "yf_sox",
+      "additional_sources": [],
+      "as_of": "2026-12-31T06:00:00+09:00",
+      "session": "2026-12-30 정규장 종가(16:00 EST = 12/31 06:00 KST) · 12/29 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "9,689.24",
+        "high": "9,714.92",
+        "low": "9,418.35",
+        "prev_close": "9,634.80"
+      }
+    },
+    {
+      "name": "VIX",
+      "value": "16.83",
+      "unit": "pt",
+      "delta": "+1.28",
+      "percent": "+8.23",
+      "direction": "up",
+      "source": "yf_vix",
+      "additional_sources": [],
+      "as_of": "2026-12-31T06:00:00+09:00",
+      "session": "2026-12-30 16:10 EST 마지막 값 · 12/29 종가 기준 · Yahoo 일봉",
+      "range": {
+        "open": "15.78",
+        "high": "17.51",
+        "low": "15.34",
+        "prev_close": "15.55"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "title": "S&P500 사흘째 하락, 이번에는 거의 다 내렸다",
+      "fact": "S&P500은 7,331.44(−0.84%), 나스닥은 24,729.82(−0.83%), 다우는 49,962.51(−0.98%), 러셀2000은 2,645.17(−1.53%)로 마쳤다. 14:42 EST 기준 S&P500 종목의 약 92%가 내렸다(AP, 장중 수치). 29일 비슷한 시각에는 약 68%였다. 업종 ETF 11개가 모두 내렸고 소재 −1.70%, 유틸리티 −1.35%, 커뮤니케이션 −1.31% 순으로 약했다. 동일가중 ETF는 −0.92%로 지수보다 조금 더 내렸다. S&P500은 28~29일에 버티던 7,376.74를 밑돌아 마감했다. 12월 들어서는 11월 종가 7,344.73보다 0.18% 낮아, 31일에 이 선을 되찾지 못하면 넉 달 연속 하락한 달이 된다.",
+      "source": "cnbc_live",
+      "additional_sources": [
+        "ap_close",
+        "us_close",
+        "yf_gspc",
+        "yf_ixic",
+        "yf_dji",
+        "yf_rut",
+        "yf_rsp",
+        "yf_xle",
+        "yf_xlf",
+        "yf_xlu",
+        "yf_xlv",
+        "yf_xlk",
+        "yf_xlp",
+        "yf_xly",
+        "yf_xlc",
+        "yf_xli",
+        "yf_xlb",
+        "yf_xlre"
+      ]
+    },
+    {
+      "title": "FOMC 의사록: 거의 모두가 추가 인상, 빅스텝 언급도",
+      "fact": "연준이 14:00 EST에 공개한 12월 8~9일 의사록에서 거의 모든 참가자가 추가 금리 인상이 적절할 것으로 봤다. 두어 명은 12월에 0.50%포인트 인상도 장점이 있다고 했지만 0.25%포인트에 동의했다. 대부분은 물가를 2%로 낮추는 진전이 멈췄다고 판단했다. 내년에 물가가 뚜렷하게 내려오지 않으면 한 번에 0.25%포인트보다 크게 올릴 수 있다는 의견도 두어 명 있었다(Yahoo). 1월 26~27일 회의 인상 확률은 85%(CME 페드워치)로 장전과 같았다. 10년물은 발표 직전 5.062%에서 5.056%(14:59 EST)로 거의 움직이지 않았다. S&P500은 발표 직전에 이미 −1.03%(7,317.49)였고, 14:40 EST 무렵 저가 7,300.64를 찍은 뒤 발표 직전보다 14포인트 높게 마쳤다.",
+      "source": "fomc_minutes",
+      "additional_sources": [
+        "yahoo_minutes",
+        "cnbc_yield",
+        "yf_gspc",
+        "yf_tnx"
+      ]
+    },
+    {
+      "title": "칩주 이틀째 약세, 엔비디아가 끌어내렸다",
+      "fact": "필라델피아 반도체 지수는 9,491.35(−1.49%)로 이틀째 내렸다. 장전에 올랐던 엔비디아는 −2.46%, 마이크론은 −1.98%로 마쳤다. 램리서치 −2.97%, Arm −2.44%, 어플라이드 −2.32%, 퀄컴 −1.66%, 인텔 −1.62%, 브로드컴 −1.08%, 샌디스크 −1.12%, 미국 상장 SK하이닉스 −1.06%, AMD −0.82%, ASML −0.55%. AP는 금요일 발효되는 대중국 칩·장비 통제법을 앞둔 약세라고 전했다. 삼성전자·SK하이닉스 중국 공장의 장비 반입 허가도 31일 끝나는데 2027년분 갱신은 확인하지 못했다.",
+      "source": "ap_close",
+      "additional_sources": [
+        "cnbc_live",
+        "asiatoday",
+        "yf_sox",
+        "yf_nvda",
+        "yf_mu",
+        "yf_lrcx",
+        "yf_arm",
+        "yf_amat",
+        "yf_qcom",
+        "yf_intc",
+        "yf_avgo",
+        "yf_sndk",
+        "yf_skhy",
+        "yf_amd",
+        "yf_asml"
+      ]
+    },
+    {
+      "title": "보안주는 달렸다, 다만 고점에서는 밀렸다",
+      "fact": "구글 제미나이 코드 도난에 이어 와이오밍주가 사이버 공격으로 비상사태를 선포하고, 영국 RS그룹도 사고를 공시했다. 블랙베리 +11.66%, 루브릭 +10.17%, 센티넬원 +7.74%, 옥타 +4.76%, 크라우드스트라이크 +3.41%, 포티넷 +3.27%, 팔로알토 +3.00%. 옥타는 장중 264달러로 52주 최고가를 쓴 뒤 254.05달러로 내려왔고, 크라우드스트라이크도 고가 280.66달러에서 272.10달러로 물러났다. 미즈호의 조던 클라인은 이미 많은 투자자가 보유하고 있고 값이 비싸다고 경계했다. 실제 주문이 늘었는지는 1월 말~2월 실적에서나 알 수 있다.",
+      "source": "yahoo_cyber",
+      "additional_sources": [
+        "yahoo_wyoming",
+        "fm_cyber",
+        "cnbc_movers",
+        "yf_bb",
+        "yf_rbrk",
+        "yf_s",
+        "yf_okta",
+        "yf_crwd",
+        "yf_ftnt",
+        "yf_panw"
+      ]
+    },
+    {
+      "title": "AI 데이터센터 임대주 급락",
+      "fact": "빚을 내 AI 서버를 짓는 종목이 크게 내렸다. 테라울프 −7.73%, 아이렌 −7.65%, 코어위브 −4.68%, 네비우스 −3.19%. 아이렌은 텍사스 전력망 당국이 칠드러스 부지 150MW를 기저 부하 분류에서 뺀 결정에 이의를 제기했다. 보증금을 마감보다 하루 늦게 낸 것이 발단이다. 2027년 6월까지 약 60억 달러를 더 구해야 하고, 한 증권사는 목표주가를 47달러에서 24달러로 낮췄다(Investing.com).",
+      "source": "inv_iren",
+      "additional_sources": [
+        "cnbc_live",
+        "yf_wulf",
+        "yf_iren",
+        "yf_crwv",
+        "yf_nbis"
+      ]
+    },
+    {
+      "title": "스페이스X, 앤트로픽 AI로 그록 훈련 보도",
+      "fact": "뉴욕타임스는 스페이스X 직원들이 앤트로픽 모델을 몰래 써서 그록을 훈련했고, 항의를 받은 뒤 관련 프로젝트를 닫았다고 보도했다. 머스크는 보도에 “절반의 진실과 거짓”이 있다고 반박하면서 데이터 소유권 다툼으로 접속을 잠시 끊었지만 며칠 안에 풀렸고, 테슬라가 지난주 앤트로픽과 장기 계약을 맺었다고 밝혔다. 스페이스X −2.27%, 앤트로픽 +2.02%, 테슬라 +0.86%.",
+      "source": "yahoo_musk",
+      "additional_sources": [
+        "yahoo_live",
+        "cnbc_live",
+        "yf_spcx",
+        "yf_ant",
+        "yf_tsla"
+      ]
+    },
+    {
+      "title": "유가 닷새째 하락, 재고가 뜻밖에 늘었다",
+      "fact": "WTI 2월물은 76.36달러(−3.26%), 브렌트 2월물은 87.03달러(−2.62%)로 정산됐다. 미국 정부(EIA) 집계 원유 재고가 500만 배럴 늘어 예상(210만 배럴 감소)과 반대였다. WTI는 닷새 연속 내려 6월 이후 가장 길게 하락했다(블룸버그, 장중 기사). 연료비 부담이 줄어드는 항공주는 유나이티드항공 +1.91%, 아메리칸항공 +1.64%로 올랐고 에너지 업종 ETF는 −0.70%였다.",
+      "source": "kt_oil",
+      "additional_sources": [
+        "bbg_wrap",
+        "cnbc_movers",
+        "yf_ual",
+        "yf_aal",
+        "yf_xle"
+      ]
+    },
+    {
+      "title": "어제의 급등주 되돌림, NRG는 장전 상승을 모두 반납",
+      "fact": "크리티컬 메탈스는 이틀 연속 19%대로 오른 뒤 −13.16%, USA 레어어스는 −8.43%로 내렸다. 회사 소식보다는 차익 실현이라는 설명이다(모틀리풀, USA 레어어스). 제록스도 −10.46%로 이틀째 급락했다. NRG는 AI 데이터센터 전력 계약 발표로 장전 +3.61%였지만 고가 112.37달러에서 밀려 −0.81%로 마쳤다. 반대로 아이온큐는 +5.83%로 더 올랐다.",
+      "source": "fool_usar",
+      "additional_sources": [
+        "us_pre",
+        "us_close",
+        "yf_crml",
+        "yf_usar",
+        "yf_xrx",
+        "yf_nrg",
+        "yf_ionq"
+      ]
+    },
+    {
+      "title": "시카고 제조업 지표, 예상보다 크게 둔화",
+      "fact": "12월 시카고 PMI는 53.9로 11월 57.4와 예상 56.6을 밑돌았다(예상치는 조사에 따라 56.0~56.6). 50을 넘어 확장은 이어졌지만 속도가 느려졌다. 전국 지표인 ISM 제조업지수는 1월 5일 나온다.",
+      "source": "nsq_pmi",
+      "additional_sources": [
+        "yahoo_live",
+        "admiral"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "136.67",
+      "currency": "USD",
+      "delta": "−3.44",
+      "percent": "−2.46",
+      "direction": "down",
+      "source": "yf_nvda",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-31T06:00:00+09:00",
+      "session": "2026-12-30 정규장 종가(16:00 EST = 12/31 06:00 KST) · 12/29 종가 기준 · Yahoo 일봉 · 시간외 136.46USD(16:25 EST 무렵, Yahoo 5분봉, 거래 얇음)",
+      "reason": "장전 +0.81%였지만 개장 직후부터 밀려 135.24달러까지 내렸다가 136.67달러로 마쳤다. 지난 회차에서 본 12/28 저가 137.71달러를 종가로 밑돌았다. 대중국 칩 통제법이 금요일 발효된다. 올해 하락률은 약 27%다(AP).",
+      "watch": "137.71USD를 되찾는지, 30일 저가 135.24USD를 지키는지.",
+      "reason_sources": [
+        "ap_close",
+        "us_pre",
+        "yf_nvda"
+      ],
+      "range": {
+        "open": "140.39",
+        "high": "140.48",
+        "low": "135.24",
+        "prev_close": "140.11"
+      }
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "698.22",
+      "currency": "USD",
+      "delta": "−14.13",
+      "percent": "−1.98",
+      "direction": "down",
+      "source": "yf_mu",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-31T06:00:00+09:00",
+      "session": "2026-12-30 정규장 종가(16:00 EST = 12/31 06:00 KST) · 12/29 종가 기준 · Yahoo 일봉 · 시간외 697.03USD(16:25 EST 무렵, Yahoo 5분봉, 거래 얇음)",
+      "reason": "장전 +1.05% 반등이 이어지지 않고 700달러 아래로 내려왔다. 12/29 저가 708.87달러도 밑돌았다. 회사가 새로 내놓은 나쁜 소식은 확인하지 못했다. 업종 전체가 약했다.",
+      "watch": "708.87USD를 되찾는지, 30일 저가 694.16USD를 지키는지.",
+      "reason_sources": [
+        "ap_close",
+        "us_pre",
+        "yf_mu"
+      ],
+      "range": {
+        "open": "716.28",
+        "high": "720.25",
+        "low": "694.16",
+        "prev_close": "712.35"
+      }
+    },
+    {
+      "name": "옥타",
+      "ticker": "OKTA",
+      "price": "254.05",
+      "currency": "USD",
+      "delta": "+11.55",
+      "percent": "+4.76",
+      "direction": "up",
+      "source": "yf_okta",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-31T06:00:00+09:00",
+      "session": "2026-12-30 정규장 종가(16:00 EST = 12/31 06:00 KST) · 12/29 종가 기준 · Yahoo 일봉 · 시간외 255.75USD(16:21 EST 무렵, Yahoo 5분봉, 거래 얇음)",
+      "reason": "보안주 강세로 장중 264달러, 52주 최고가를 썼다가 종가는 254.05달러였다. 이틀 동안 약 10% 올랐다. 새 계약이나 실적 소식은 아니며, 기대가 먼저 반영된 상태다.",
+      "watch": "30일 저가 247.99USD를 지키는지. 264.00USD를 다시 넘는지.",
+      "reason_sources": [
+        "yahoo_cyber",
+        "cnbc_movers",
+        "us_close",
+        "yf_okta"
+      ],
+      "range": {
+        "open": "248.07",
+        "high": "264.00",
+        "low": "247.99",
+        "prev_close": "242.50"
+      }
+    },
+    {
+      "name": "스페이스X",
+      "ticker": "SPCX",
+      "price": "151.00",
+      "currency": "USD",
+      "delta": "−3.50",
+      "percent": "−2.27",
+      "direction": "down",
+      "source": "yf_spcx",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-31T06:00:00+09:00",
+      "session": "2026-12-30 정규장 종가(16:00 EST = 12/31 06:00 KST) · 12/29 종가 기준 · Yahoo 일봉 · 시간외 151.00USD(16:25 EST 무렵, Yahoo 5분봉, 거래 얇음)",
+      "reason": "앤트로픽 모델로 그록을 훈련했다는 뉴욕타임스 보도에 장중 148.19달러까지 내렸다. 머스크가 갈등은 며칠 만에 풀렸다고 밝힌 뒤 낙폭을 조금 줄였다. 보도의 핵심 내용은 명확히 부인하지 않았다.",
+      "watch": "148.19USD를 지키는지. 앤트로픽 쪽 설명이 나오는지.",
+      "reason_sources": [
+        "yahoo_musk",
+        "yahoo_live",
+        "yf_spcx"
+      ],
+      "range": {
+        "open": "154.49",
+        "high": "155.24",
+        "low": "148.19",
+        "prev_close": "154.50"
+      }
+    },
+    {
+      "name": "스냅",
+      "ticker": "SNAP",
+      "price": "5.90",
+      "currency": "USD",
+      "delta": "+0.32",
+      "percent": "+5.73",
+      "direction": "up",
+      "source": "yf_snap",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-31T06:00:00+09:00",
+      "session": "2026-12-30 정규장 종가(16:00 EST = 12/31 06:00 KST) · 12/29 종가 기준 · Yahoo 일봉 · 시간외 5.87USD(16:24 EST 무렵, Yahoo 5분봉, 거래 얇음)",
+      "reason": "청소년 보호 소송을 최대 5억 달러에 합의했다. 38개 주·지역 등에 약 3억5천만 달러를 8년에 나눠 내고, 참여 주가 늘면 5억 달러까지 커진다. 액수가 정해지면서 불확실성이 줄었다는 쪽으로 읽힌 듯하다(해석). 10대 사용 시간 제한은 이용자 수에 부담이 될 수 있다.",
+      "watch": "각 주 법원의 승인과 4분기 비용 반영 규모. 장중 고가 5.95USD.",
+      "reason_sources": [
+        "cnbc_snap",
+        "yf_snap"
+      ],
+      "range": {
+        "open": "5.58",
+        "high": "5.95",
+        "low": "5.54",
+        "prev_close": "5.58"
+      }
+    },
+    {
+      "name": "아이렌",
+      "ticker": "IREN",
+      "price": "13.04",
+      "currency": "USD",
+      "delta": "−1.08",
+      "percent": "−7.65",
+      "direction": "down",
+      "source": "yf_iren",
+      "additional_sources": [],
+      "venue": "Nasdaq",
+      "as_of": "2026-12-31T06:00:00+09:00",
+      "session": "2026-12-30 정규장 종가(16:00 EST = 12/31 06:00 KST) · 12/29 종가 기준 · Yahoo 일봉 · 시간외 13.08USD(16:24 EST 무렵, Yahoo 5분봉, 거래 얇음)",
+      "reason": "텍사스 전력 150MW 분쟁, 2027년 6월까지 약 60억 달러 조달 부담, 목표주가 하향이 겹쳤다. 장중 14.55달러까지 올랐다가 거의 저가인 13.04달러로 마쳤다.",
+      "watch": "30일 저가 13.01USD와 전력 분쟁 결과, 자금 조달 방식.",
+      "reason_sources": [
+        "inv_iren",
+        "yf_iren"
+      ],
+      "range": {
+        "open": "14.46",
+        "high": "14.55",
+        "low": "13.01",
+        "prev_close": "14.12"
+      }
+    },
+    {
+      "name": "NRG에너지",
+      "ticker": "NRG",
+      "price": "106.74",
+      "currency": "USD",
+      "delta": "−0.87",
+      "percent": "−0.81",
+      "direction": "down",
+      "source": "yf_nrg",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-31T06:00:00+09:00",
+      "session": "2026-12-30 정규장 종가(16:00 EST = 12/31 06:00 KST) · 12/29 종가 기준 · Yahoo 일봉 · 시간외 106.74USD(16:08 EST 무렵, Yahoo 5분봉, 거래 얇음)",
+      "reason": "AI 데이터센터에 1GW를 공급하는 계약을 발표해 장전 +3.61%였지만 정규장에서 모두 되돌렸다. 첫 설비 가동이 2029년 말이고, 8월에 큰 틀이 알려진 계약이라 새로움이 적었던 것으로 보인다(해석).",
+      "watch": "30일 저가 106.21USD를 지키는지, 109.50USD를 되찾는지.",
+      "reason_sources": [
+        "us_pre",
+        "yf_nrg"
+      ],
+      "range": {
+        "open": "110.65",
+        "high": "112.37",
+        "low": "106.21",
+        "prev_close": "107.61"
+      }
+    },
+    {
+      "name": "애보트",
+      "ticker": "ABT",
+      "price": "111.44",
+      "currency": "USD",
+      "delta": "+4.46",
+      "percent": "+4.17",
+      "direction": "up",
+      "source": "yf_abt",
+      "additional_sources": [],
+      "venue": "NYSE",
+      "as_of": "2026-12-31T06:00:00+09:00",
+      "session": "2026-12-30 정규장 종가(16:00 EST = 12/31 06:00 KST) · 12/29 종가 기준 · Yahoo 일봉 · 시간외 111.44USD(16:11 EST 무렵, Yahoo 5분봉, 거래 얇음)",
+      "reason": "두 가지 이유가 함께 거론된다. 미국 공공의료보험이 대장암 검사 콜로가드 플러스의 지급액을 올렸고, 경쟁사 레킷이 미숙아 분유 소송 1만5천여 건을 최대 4억2,500만 달러에 합의해 애보트의 소송 부담도 가늠하기 쉬워졌다. 애보트는 아직 약 1만2,700명분의 청구가 남아 있다.",
+      "watch": "30일 저가 109.43USD를 지키는지. 남은 분유 소송 합의 여부.",
+      "reason_sources": [
+        "yahoo_abt",
+        "guru_abt",
+        "yf_abt"
+      ],
+      "range": {
+        "open": "110.52",
+        "high": "113.34",
+        "low": "109.43",
+        "prev_close": "106.98"
+      }
+    }
+  ],
+  "fx": {
+    "label": "원·달러 환율(글로벌 호가)",
+    "value": "1,335.36",
+    "unit": "원",
+    "delta": "+4.06원",
+    "direction": "up",
+    "source": "yf_krw",
+    "additional_sources": [
+      "yf_tnx",
+      "kt_oil",
+      "yf_dxy",
+      "yf_gc",
+      "us_close"
+    ],
+    "as_of": "2026-12-31T06:25:00+09:00",
+    "session": "Yahoo KRW=X 16:25 EST(12/31 06:25 KST) 글로벌 호가 · 전일 미국 마감 회차 값 1,331.30원(12/30 06:25 KST) 대비 계산 · 서울 외환시장 종가 아님. 참고: 미 10년물 5.056%(14:59 EST, 12/29 5.064%), WTI 2월물 정산가 76.36USD/배럴(−3.26%), 달러지수 106.99, 금 2월물 3,532.40USD/온스(−0.89%, 16:04 EST)."
+  },
+  "next_checks": [
+    {
+      "label": "2026-12-31(목) 22:30 KST",
+      "title": "주간 신규 실업수당 청구(08:30 EST)",
+      "detail": "예상 18만 9천 건, 이전 18만 1천 건(이전 회차 인용). 경기 둔화 신호가 이어지는지 본다."
+    },
+    {
+      "label": "2027-01-01(금) 06:00 KST",
+      "title": "올해 마지막 미국장 마감(12/31 16:00 EST)",
+      "detail": "조기 폐장 없이 정상 거래한다. S&P500이 11월 종가 7,344.73을 되찾지 못하면 넉 달 연속 하락한 달이 된다."
+    },
+    {
+      "label": "2026-12-31(현지) · 시각 미확인",
+      "title": "중국 공장 장비 허가 만료",
+      "detail": "삼성전자·SK하이닉스의 2027년분 갱신이 나오는지 본다. 이번 조회에서는 갱신 발표를 확인하지 못했다."
+    },
+    {
+      "label": "2027-01-01(미 동부) · 확인 순서",
+      "title": "미국 휴장 · 칩 통제법 발효",
+      "detail": "대중국 칩·장비 통제법이 시행된다. 휴장 중 중국의 대응이 나올 수 있다."
+    },
+    {
+      "label": "2027-01-04(월) 10:00 KST",
+      "title": "한국 새해 첫 거래",
+      "detail": "미국의 12/30·31 이틀치 움직임과 연휴 소식이 한꺼번에 반영된다. 같은 날 23:30 KST 미국도 새해 첫 거래를 연다."
+    },
+    {
+      "label": "2027-01-06(수) 00:00 KST",
+      "title": "미국 12월 ISM 제조업지수(1/5 10:00 EST)",
+      "detail": "이른 예상 55.0, 이전 55.4(Admiral Markets). 시카고 지표의 둔화가 전국에서도 보이는지 확인한다."
+    },
+    {
+      "label": "2027-01-08(금) 22:30 KST",
+      "title": "미국 12월 고용보고서(08:30 EST)",
+      "detail": "11월 고용은 6천 명 감소였다. 1월 26~27일 FOMC 전 마지막 고용 지표다."
+    }
+  ],
+  "calendar_evidence": {
+    "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx",
+    "market_date": "2026-12-30",
+    "is_trading_day": true,
+    "early_close": false,
+    "checked_at": "2026-12-31T06:15:50+09:00",
+    "note": "NYSE Group 공식 발표 원문을 이번 실행에서 열람해 2026 휴장 목록과 조기 폐장(11/27, 12/24)을 확인했다. 12/30(수)는 정상 거래일. 정규장 09:30~16:00 EST. 다음 거래일 12/31(목)도 정상 거래, 2027-01-01 휴장. EST=UTC−5."
+  },
+  "calculation_notes": "Yahoo 일봉 12/30 종가−12/29 종가: ^GSPC 7,331.44−7,393.40=−61.96(−0.84%); ^IXIC 24,729.82−24,936.33=−206.51(−0.83%); ^NDX 27,555.18−27,755.77=−200.59(−0.72%); ^DJI 49,962.51−50,455.94=−493.43(−0.98%); ^RUT 2,645.17−2,686.33=−41.16(−1.53%); ^SOX 9,491.35−9,634.80=−143.45(−1.49%); ^VIX 16.83−15.55=+1.28(+8.23%); MU 698.22−712.35=−14.13(−1.98%); NVDA 136.67−140.11=−3.44(−2.46%); SPCX 151.00−154.50=−3.50(−2.27%); OKTA 254.05−242.50=+11.55(+4.76%); IREN 13.04−14.12=−1.08(−7.65%); SNAP 5.90−5.58=+0.32(+5.73%); NRG 106.74−107.61=−0.87(−0.81%); ABT 111.44−106.98=+4.46(+4.17%); AMD 473.05−476.95=−3.90(−0.82%); AVGO 393.69−397.98=−4.29(−1.08%); LRCX 175.84−181.22=−5.38(−2.97%); AMAT 291.13−298.04=−6.91(−2.32%); ASML 1,367.67−1,375.28=−7.61(−0.55%); INTC 56.57−57.50=−0.93(−1.62%); ARM 175.40−179.79=−4.39(−2.44%); QCOM 160.38−163.08=−2.70(−1.66%); SNDK 85.55−86.52=−0.97(−1.12%); SKHY 116.08−117.32=−1.24(−1.06%); CRWD 272.10−263.13=+8.97(+3.41%); PANW 522.92−507.71=+15.21(+3.00%); FTNT 214.82−208.01=+6.81(+3.27%); S 39.41−36.58=+2.83(+7.74%); RBRK 164.62−149.42=+15.20(+10.17%); BB 14.46−12.95=+1.51(+11.66%); GOOGL 282.05−285.55=−3.50(−1.23%); META 705.19−722.07=−16.88(−2.34%); AAPL 339.98−343.40=−3.42(−1.00%); MSFT 462.17−461.84=+0.33(+0.07%); TSLA 387.54−384.24=+3.30(+0.86%); ANT 153.37−150.34=+3.03(+2.02%); CRWV 53.82−56.46=−2.64(−4.68%); WULF 9.79−10.61=−0.82(−7.73%); NBIS 88.20−91.11=−2.91(−3.19%); IONQ 33.92−32.05=+1.87(+5.83%); CRML 3.63−4.18=−0.55(−13.16%); USAR 6.63−7.24=−0.61(−8.43%); MP 42.05−42.77=−0.72(−1.68%); XRX 1.37−1.53=−0.16(−10.46%); MRNA 259.88−251.00=+8.88(+3.54%); EWY 123.73−124.86=−1.13(−0.91%); AAL 12.37−12.17=+0.20(+1.64%); UAL 109.94−107.88=+2.06(+1.91%); RSP 215.38−217.38=−2.00(−0.92%); XLE 62.67−63.11=−0.44(−0.70%); XLB 49.13−49.98=−0.85(−1.70%); XLV 180.70−181.71=−1.01(−0.56%); XLF 55.43−55.97=−0.54(−0.96%); XLU 43.00−43.59=−0.59(−1.35%); XLK 165.25−166.30=−1.05(−0.63%); XLP 88.10−89.24=−1.14(−1.28%); XLY 117.68−118.42=−0.74(−0.62%); XLC 114.50−116.02=−1.52(−1.31%); XLI 167.89−169.13=−1.24(−0.73%); XLRE 44.29−44.87=−0.58(−1.29%). 원·달러 1,335.36−1,331.30=+4.06. VIX 전일 종가는 Yahoo 일봉 15.55(전일 회차의 16:10 EST 값 15.50과 다름). S&P500 월간 7,331.44/7,344.73−1=−0.18%(11/30 종가), 최고 종가 7,818.93 대비 −6.23%. 의사록 직전 7,317.49는 Yahoo 5분봉 13:55 EST 봉 종가: 7,317.49/7,393.40−1=−1.03%, 종가−직전=+13.95. 저가 7,300.64는 14:40 EST 봉. 10년물 13:55 EST 봉 5.062%, 14:55 봉 5.056%. 과거(Yahoo 일봉): 2024-12-30 5,906.94, 12-31 5,881.63(−0.43%), 2025-01-10 5,827.04(12-30 대비 −1.35%), 01-23 6,118.71(+3.59%). CRWD(분할 보정) 2020-12-17 46.31, 12-18 50.94(+10.00%), 12-21 52.66(+3.38%), 12-22 56.22, 2021-01-04 50.12(−10.85%), 02-16 60.60(12-18 대비 +18.96%); PANW(분할 보정) 55.23→59.26(+7.30%). WTI·브렌트는 보도된 정산가를 썼고 Yahoo의 정산 이후 호가(77.07)와 다름.",
+  "sources": [
+    {
+      "id": "nyse",
+      "label": "NYSE Group · 2026 휴장·조기 폐장 일정",
+      "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx",
+      "note": "이번 실행 WebFetch 열람. 12/30·31은 휴장·조기 폐장 목록에 없음."
+    },
+    {
+      "id": "cnbc_live",
+      "label": "CNBC · 12/30 시장 라이브",
+      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+      "note": "16:15 EST 갱신본. 지수 종가, 사흘 연속 하락, 넉 달 연속 월간 하락 가능성, 특징주."
+    },
+    {
+      "id": "ap_close",
+      "label": "AP(WTOP) · 12/30 증시",
+      "url": "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/",
+      "note": "16:06 EST 갱신. 하락 종목 약 92%는 14:42 EST 장중 수치. 칩 통제법 금요일 발효, 1월 인상 확률 85%."
+    },
+    {
+      "id": "bbg_wrap",
+      "label": "swissinfo(블룸버그) · 시장 종합",
+      "url": "https://www.swissinfo.ch/eng/stocks-fall-as-fed-minutes-show-support-for-hikes:-markets-wrap/92612489",
+      "note": "14:55 EST 기준 장중 기사. WTI 5일 연속 하락."
+    },
+    {
+      "id": "yahoo_live",
+      "label": "Yahoo · 12/30 시장 라이브",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+      "note": "마감 뒤 갱신본. 의사록 뒤 금리 변화 미미, 스페이스X 보도."
+    },
+    {
+      "id": "cnbc_movers",
+      "label": "CNBC · 12/30 특징주",
+      "url": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
+      "note": "12:51 EST 갱신본. 보안주·항공주."
+    },
+    {
+      "id": "fomc_minutes",
+      "label": "연준 · 12월 8~9일 FOMC 의사록",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "note": "공식 원문 열람. 추가 인상, 0.50%포인트 언급, 물가 진전 정체."
+    },
+    {
+      "id": "yahoo_minutes",
+      "label": "Yahoo · 의사록 해설",
+      "url": "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html",
+      "note": "2027년 0.25%포인트 초과 인상 가능성."
+    },
+    {
+      "id": "cnbc_yield",
+      "label": "CNBC · 국채 금리",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "note": "1월 인상 확률 85%(CME 페드워치)."
+    },
+    {
+      "id": "yahoo_cyber",
+      "label": "Yahoo · 보안주 강세",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-rise-premarket-ai-122451428.html",
+      "note": "구글 코드 도난, RS그룹 사고, 미즈호 경계 발언. 본문 주가는 장중 값."
+    },
+    {
+      "id": "yahoo_wyoming",
+      "label": "Yahoo · 와이오밍 사이버 비상사태",
+      "url": "https://finance.yahoo.com/markets/article/wyomings-cyberattack-emergency-puts-cybersecurity-stocks-in-the-spotlight-122933664.html",
+      "note": "주지사 비상사태 선포(12/28), 주정부 급여 시스템 장애."
+    },
+    {
+      "id": "fm_cyber",
+      "label": "FinancialMarkets.com · 보안주와 주문",
+      "url": "https://www.financialmarkets.com/article/cybersecurity-stocks-jumped-as-the-rest-of-the-market-fell-the-orders-that-would",
+      "note": "4분기 실적은 1월 말~2월, 주문 확인 필요."
+    },
+    {
+      "id": "inv_iren",
+      "label": "Investing.com · 아이렌 하락",
+      "url": "https://in.investing.com/news/stock-market-news/why-is-iren-stock-sliding-today-93CH-5776093",
+      "note": "150MW 분쟁, 약 60억 달러 필요, 목표주가 47→24달러."
+    },
+    {
+      "id": "yahoo_musk",
+      "label": "Yahoo · 머스크의 반박",
+      "url": "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html",
+      "note": "뉴욕타임스 보도 내용과 머스크의 설명."
+    },
+    {
+      "id": "cnbc_snap",
+      "label": "CNBC · 스냅 합의",
+      "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "note": "약 3억5천만 달러 8년 분할, 최대 5억 달러, 38개 주·지역 등, 법원 승인 필요."
+    },
+    {
+      "id": "kt_oil",
+      "label": "코리아타임스 · 유가 정산",
+      "url": "https://www.koreatimes.co.kr/world/20261231/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year",
+      "note": "WTI 76.36·브렌트 87.03 정산, EIA 재고 +500만 배럴(예상 −210만)."
+    },
+    {
+      "id": "yahoo_abt",
+      "label": "Yahoo · 애보트와 레킷 합의",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/abbott-rises-4-reckitt-425-152702335.html",
+      "note": "레킷 4억2,500만 달러 합의, 애보트 잔여 약 1만2,700명."
+    },
+    {
+      "id": "guru_abt",
+      "label": "GuruFocus · 애보트 검사 수가",
+      "url": "https://www.gurufocus.com/news/9275778/why-is-abbott-abt-stock-up-today-cms-raises-cologuard-plus-payment",
+      "note": "CMS의 콜로가드 플러스 지급액 인상."
+    },
+    {
+      "id": "fool_usar",
+      "label": "모틀리풀 · USA 레어어스",
+      "url": "https://www.fool.com/investing/2026/12/30/usa-rare-earth-stock-is-falling-today-what-comes-next/",
+      "note": "회사 소식 없는 차익 실현 설명."
+    },
+    {
+      "id": "nsq_pmi",
+      "label": "Newsquawk · 시카고 PMI",
+      "url": "https://www.newsquawk.com/headlines/us-chicago-pmi-dec-539-vs-exp-566-prev-574",
+      "note": "53.9, 예상 56.6, 이전 57.4."
+    },
+    {
+      "id": "asiatoday",
+      "label": "AsiaToday.id · 중국 공장 허가",
+      "url": "https://asiatoday.id/read/samsung-sk-hynix-china-fab-licences-expire-dec-31-renewal-unreported",
+      "note": "12/29까지 2027년 갱신 미공개. 이번 실행에서는 검색 결과 요약으로 재확인."
+    },
+    {
+      "id": "admiral",
+      "label": "Admiral Markets · 1월 첫 주 일정",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027",
+      "note": "ISM 1/5 16:00 베를린 시각(10:00 EST), 이른 예상 55.0. 11월 고용 −6,000명."
+    },
+    {
+      "id": "bls",
+      "label": "미 노동통계국 · 고용보고서 일정",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "note": "12월분 2027-01-08 08:30 EST."
+    },
+    {
+      "id": "us_pre",
+      "label": "주식 브리핑 · 12/30 미국 장전",
+      "url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-30/",
+      "note": "장전 등락률과 NRG 계약 내용."
+    },
+    {
+      "id": "us_close",
+      "label": "주식 브리핑 · 12/29 미국 마감",
+      "url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-29/",
+      "note": "전일 마감 회차 확인값과 실업수당 예상."
+    },
+    {
+      "id": "kitco_2024",
+      "label": "Kitco(로이터) · 2024-12-30 마감",
+      "url": "https://www.kitco.com/news/off-the-wire/2024-12-30/wall-street-ends-sharply-lower-penultimate-trading-day-strong-2024",
+      "note": "S&P500 −1.07% 5,906.94, 11개 업종 모두 하락, 연말 세금·밸류에이션·금리."
+    },
+    {
+      "id": "inv_2020",
+      "label": "Investing.com(로이터) · 2020-12-18 보안주",
+      "url": "https://www.investing.com/news/technology-news/cyber-technology-shares-soar-as-security-attacks-pile-up-2372000",
+      "note": "파이어아이·크라우드스트라이크·팔로알토 급등과 이유(장중 수치)."
+    },
+    {
+      "id": "massive_run",
+      "label": "Massive · 미국 일별 분석(12/29 기준)",
+      "url": "https://github.com/meangyulim/cost/actions/runs/52841617583",
+      "note": "요청 커밋 2a31a186c6662d3f11166426f59c85ee4f9d463a의 Collect US briefing inputs 실행 52841617583 성공. 산출물 us-analysis-52841617583 digest(sha256) 일치, requested_end_date 2026-12-30이나 반환 data_date 2026-12-29(12/30 자료 미제공), queried_at 2026-12-31T06:24:46+09:00, 39개 요청. 제공업체 Massive(일별 집계·정규장 open-close). 관찰 종목 7개 12/29 정규장 종가가 Yahoo 일봉과 일치. 이전 거래일 배경 분석으로만 사용.",
+      "show_public": false
+    },
+    {
+      "id": "yf_aal",
+      "label": "Yahoo Finance · 아메리칸항공",
+      "url": "https://finance.yahoo.com/quote/AAL/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_abt",
+      "label": "Yahoo Finance · 애보트",
+      "url": "https://finance.yahoo.com/quote/ABT/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_amat",
+      "label": "Yahoo Finance · 어플라이드 머티어리얼즈",
+      "url": "https://finance.yahoo.com/quote/AMAT/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_amd",
+      "label": "Yahoo Finance · AMD",
+      "url": "https://finance.yahoo.com/quote/AMD/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_ant",
+      "label": "Yahoo Finance · 앤트로픽",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_arm",
+      "label": "Yahoo Finance · Arm",
+      "url": "https://finance.yahoo.com/quote/ARM/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_asml",
+      "label": "Yahoo Finance · ASML",
+      "url": "https://finance.yahoo.com/quote/ASML/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_avgo",
+      "label": "Yahoo Finance · 브로드컴",
+      "url": "https://finance.yahoo.com/quote/AVGO/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_bb",
+      "label": "Yahoo Finance · 블랙베리",
+      "url": "https://finance.yahoo.com/quote/BB/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_crml",
+      "label": "Yahoo Finance · 크리티컬 메탈스",
+      "url": "https://finance.yahoo.com/quote/CRML/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_crwd",
+      "label": "Yahoo Finance · 크라우드스트라이크",
+      "url": "https://finance.yahoo.com/quote/CRWD/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회. 2024~2025년과 2020~2021년 과거 일봉도 같은 API로 조회."
+    },
+    {
+      "id": "yf_crwv",
+      "label": "Yahoo Finance · 코어위브",
+      "url": "https://finance.yahoo.com/quote/CRWV/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_dji",
+      "label": "Yahoo Finance · 다우",
+      "url": "https://finance.yahoo.com/quote/^DJI/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_dxy",
+      "label": "Yahoo Finance · 달러지수",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_ftnt",
+      "label": "Yahoo Finance · 포티넷",
+      "url": "https://finance.yahoo.com/quote/FTNT/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_gc",
+      "label": "Yahoo Finance · 금 선물",
+      "url": "https://finance.yahoo.com/quote/GC=F/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_gspc",
+      "label": "Yahoo Finance · S&P 500",
+      "url": "https://finance.yahoo.com/quote/^GSPC/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회. 2024~2025년과 2020~2021년 과거 일봉도 같은 API로 조회."
+    },
+    {
+      "id": "yf_intc",
+      "label": "Yahoo Finance · 인텔",
+      "url": "https://finance.yahoo.com/quote/INTC/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_ionq",
+      "label": "Yahoo Finance · 아이온큐",
+      "url": "https://finance.yahoo.com/quote/IONQ/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_iren",
+      "label": "Yahoo Finance · 아이렌",
+      "url": "https://finance.yahoo.com/quote/IREN/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_ixic",
+      "label": "Yahoo Finance · 나스닥 종합",
+      "url": "https://finance.yahoo.com/quote/^IXIC/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_krw",
+      "label": "Yahoo Finance · 원·달러",
+      "url": "https://finance.yahoo.com/quote/KRW=X/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_lrcx",
+      "label": "Yahoo Finance · 램리서치",
+      "url": "https://finance.yahoo.com/quote/LRCX/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_mu",
+      "label": "Yahoo Finance · 마이크론",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_nbis",
+      "label": "Yahoo Finance · 네비우스",
+      "url": "https://finance.yahoo.com/quote/NBIS/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_ndx",
+      "label": "Yahoo Finance · 나스닥100",
+      "url": "https://finance.yahoo.com/quote/^NDX/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_nrg",
+      "label": "Yahoo Finance · NRG에너지",
+      "url": "https://finance.yahoo.com/quote/NRG/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_nvda",
+      "label": "Yahoo Finance · 엔비디아",
+      "url": "https://finance.yahoo.com/quote/NVDA/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_okta",
+      "label": "Yahoo Finance · 옥타",
+      "url": "https://finance.yahoo.com/quote/OKTA/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_panw",
+      "label": "Yahoo Finance · 팔로알토",
+      "url": "https://finance.yahoo.com/quote/PANW/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회. 2024~2025년과 2020~2021년 과거 일봉도 같은 API로 조회."
+    },
+    {
+      "id": "yf_qcom",
+      "label": "Yahoo Finance · 퀄컴",
+      "url": "https://finance.yahoo.com/quote/QCOM/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_rbrk",
+      "label": "Yahoo Finance · 루브릭",
+      "url": "https://finance.yahoo.com/quote/RBRK/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_rsp",
+      "label": "Yahoo Finance · S&P500 동일가중 ETF",
+      "url": "https://finance.yahoo.com/quote/RSP/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_rut",
+      "label": "Yahoo Finance · 러셀 2000",
+      "url": "https://finance.yahoo.com/quote/^RUT/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_s",
+      "label": "Yahoo Finance · 센티넬원",
+      "url": "https://finance.yahoo.com/quote/S/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_skhy",
+      "label": "Yahoo Finance · SK하이닉스 미국 상장",
+      "url": "https://finance.yahoo.com/quote/SKHY/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_snap",
+      "label": "Yahoo Finance · 스냅",
+      "url": "https://finance.yahoo.com/quote/SNAP/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_sndk",
+      "label": "Yahoo Finance · 샌디스크",
+      "url": "https://finance.yahoo.com/quote/SNDK/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_sox",
+      "label": "Yahoo Finance · 필라델피아 반도체",
+      "url": "https://finance.yahoo.com/quote/^SOX/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_spcx",
+      "label": "Yahoo Finance · 스페이스X",
+      "url": "https://finance.yahoo.com/quote/SPCX/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_tnx",
+      "label": "Yahoo Finance · 미 10년물 금리",
+      "url": "https://finance.yahoo.com/quote/^TNX/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_tsla",
+      "label": "Yahoo Finance · 테슬라",
+      "url": "https://finance.yahoo.com/quote/TSLA/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_ual",
+      "label": "Yahoo Finance · 유나이티드항공",
+      "url": "https://finance.yahoo.com/quote/UAL/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_usar",
+      "label": "Yahoo Finance · USA 레어어스",
+      "url": "https://finance.yahoo.com/quote/USAR/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_vix",
+      "label": "Yahoo Finance · VIX",
+      "url": "https://finance.yahoo.com/quote/^VIX/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_wulf",
+      "label": "Yahoo Finance · 테라울프",
+      "url": "https://finance.yahoo.com/quote/WULF/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_xlb",
+      "label": "Yahoo Finance · 소재 업종 ETF",
+      "url": "https://finance.yahoo.com/quote/XLB/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_xlc",
+      "label": "Yahoo Finance · 커뮤니케이션 업종 ETF",
+      "url": "https://finance.yahoo.com/quote/XLC/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_xle",
+      "label": "Yahoo Finance · 에너지 업종 ETF",
+      "url": "https://finance.yahoo.com/quote/XLE/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_xlf",
+      "label": "Yahoo Finance · 금융 업종 ETF",
+      "url": "https://finance.yahoo.com/quote/XLF/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_xli",
+      "label": "Yahoo Finance · 산업재 업종 ETF",
+      "url": "https://finance.yahoo.com/quote/XLI/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_xlk",
+      "label": "Yahoo Finance · 기술 업종 ETF",
+      "url": "https://finance.yahoo.com/quote/XLK/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_xlp",
+      "label": "Yahoo Finance · 필수소비재 업종 ETF",
+      "url": "https://finance.yahoo.com/quote/XLP/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_xlre",
+      "label": "Yahoo Finance · 부동산 업종 ETF",
+      "url": "https://finance.yahoo.com/quote/XLRE/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_xlu",
+      "label": "Yahoo Finance · 유틸리티 업종 ETF",
+      "url": "https://finance.yahoo.com/quote/XLU/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_xlv",
+      "label": "Yahoo Finance · 헬스케어 업종 ETF",
+      "url": "https://finance.yahoo.com/quote/XLV/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_xly",
+      "label": "Yahoo Finance · 임의소비재 업종 ETF",
+      "url": "https://finance.yahoo.com/quote/XLY/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    },
+    {
+      "id": "yf_xrx",
+      "label": "Yahoo Finance · 제록스",
+      "url": "https://finance.yahoo.com/quote/XRX/",
+      "note": "이번 실행에서 Yahoo 차트 API로 12/29·12/30 일봉과 장중 봉 조회."
+    }
+  ],
+  "reading": {
+    "headline": "사흘째 하락, 이번엔 시장 전체",
+    "summary_points": [
+      "S&P500 −0.84%, 장중 종목의 약 92%가 내렸다.",
+      "의사록은 거의 모두 추가 인상 쪽이었다.",
+      "보안주는 올랐지만 칩주는 이틀째 약했다."
+    ],
+    "notices": [
+      "지수·종목은 12/30 정규장 종가(16:00 EST = 12/31 06:00 KST), 등락률은 12/29 종가 대비다. 시간외 가격은 마감 직후 값으로 거래가 얇다.",
+      "하락 종목 약 92%(AP)는 14:42 EST 장중 수치다. WTI·브렌트는 정산가, 원·달러는 글로벌 호가로 서울 종가가 아니다. 추세·업종 배경은 12/29 일별 자료다(12/30 미제공)."
+    ],
+    "issues": [
+      {
+        "title": "사흘째 하락, 거의 다 내렸다",
+        "preview": "장중 S&P500 종목의 약 92%가 하락.",
+        "points": [
+          "업종 ETF 11개가 모두 내렸다.",
+          "12월 성적은 −0.18%로 마이너스가 됐다."
+        ],
+        "meaning": "기술주 중심의 하락에서 시장 전체의 하락으로 번졌다."
+      },
+      {
+        "title": "의사록은 매파적, 그런데 놀라지는 않았다",
+        "preview": "거의 모두 추가 인상 지지, 10년물은 5.056%로 잠잠.",
+        "points": [
+          "두어 명은 0.50%포인트 인상도 검토했다.",
+          "주가 하락은 대부분 발표 전에 나왔다."
+        ],
+        "meaning": "인상 자체보다 “오래, 더 크게”가 새 걱정거리다."
+      },
+      {
+        "title": "칩주 이틀째 약세",
+        "preview": "엔비디아 −2.46%, 미국 상장 SK하이닉스 −1.06%.",
+        "points": [
+          "장전 반등은 정규장에서 사라졌다.",
+          "금요일 대중국 칩 통제법이 발효된다."
+        ],
+        "meaning": "한국 반도체는 이 하락을 1월 4일에 한꺼번에 반영한다."
+      },
+      {
+        "title": "보안주는 달렸다",
+        "preview": "루브릭 +10.17%, 옥타 +4.76%. 고점에서는 후퇴.",
+        "points": [
+          "와이오밍주는 사이버 비상사태를 선포했다.",
+          "아직 새 주문이 확인된 것은 아니다."
+        ],
+        "meaning": "불안한 장에서 이유가 분명한 곳으로 관심이 몰렸다."
+      },
+      {
+        "title": "AI 서버 임대주 급락",
+        "preview": "아이렌 −7.65%, 테라울프 −7.73%, 코어위브 −4.68%.",
+        "points": [
+          "아이렌은 전력 150MW를 놓고 분쟁 중이다.",
+          "2027년 6월까지 약 60억 달러가 더 필요하다."
+        ],
+        "meaning": "금리가 높게 유지되면 빚으로 짓는 회사부터 부담이 커진다."
+      },
+      {
+        "title": "스페이스X, 그록 훈련 논란",
+        "preview": "스페이스X −2.27%, 앤트로픽 +2.02%.",
+        "points": [
+          "앤트로픽 모델을 몰래 썼다는 뉴욕타임스 보도다.",
+          "머스크는 반박하며 갈등은 풀렸다고 했다."
+        ],
+        "meaning": "AI 모델을 누가 어디까지 쓸 수 있느냐가 주가 재료가 됐다."
+      },
+      {
+        "title": "유가 닷새째 하락",
+        "preview": "WTI 76.36달러(−3.26%), 항공주는 상승.",
+        "points": [
+          "미국 원유 재고가 500만 배럴 늘었다.",
+          "시장은 감소를 예상했다."
+        ],
+        "meaning": "물가 걱정을 덜어 줄 재료지만 이날 주가를 살리지는 못했다."
+      },
+      {
+        "title": "급등주는 되돌려졌다",
+        "preview": "크리티컬 메탈스 −13.16%, 제록스 −10.46%.",
+        "points": [
+          "NRG는 좋은 발표에도 장전 상승을 모두 반납했다.",
+          "아이온큐는 +5.83%로 예외였다."
+        ],
+        "meaning": "호재가 나와도 지키지 못하는 장이었다."
+      },
+      {
+        "title": "시카고 제조업 경기 둔화",
+        "preview": "PMI 53.9, 예상 56.6과 전월 57.4를 하회.",
+        "points": [
+          "50 위라 확장은 이어졌다."
+        ],
+        "meaning": "금리는 더 오르는데 경기는 식는 조합은 주식에 불편하다."
+      }
+    ],
+    "interpretation_points": [
+      "S&P500이 11월 종가 7,344.73을 31일에 되찾는지.",
+      "30일 저가 7,300.64를 지키는지.",
+      "엔비디아가 137.71USD를 회복하는지."
+    ],
+    "stocks": {
+      "NVDA": {
+        "reason": "칩 통제법 발효를 앞두고 −2.46%, 장전 상승은 사라졌다.",
+        "watch": "137.71USD 회복, 135.24USD 방어."
+      },
+      "MU": {
+        "reason": "새 악재 없이 업종과 함께 −1.98%, 700달러 아래.",
+        "watch": "708.87USD 회복, 694.16USD 방어."
+      },
+      "OKTA": {
+        "reason": "해킹 불안에 +4.76%, 장중 52주 최고가 뒤 후퇴.",
+        "watch": "247.99USD 방어, 264.00USD 돌파."
+      },
+      "SPCX": {
+        "reason": "그록 훈련 논란에 −2.27%, 저가에서는 조금 회복.",
+        "watch": "148.19USD 방어와 추가 해명."
+      },
+      "SNAP": {
+        "reason": "청소년 소송 합의로 +5.73%, 8년 분할 지급.",
+        "watch": "법원 승인과 4분기 비용."
+      },
+      "IREN": {
+        "reason": "전력 분쟁과 자금 부담에 −7.65%, 저가 근처 마감.",
+        "watch": "13.01USD와 자금 조달 소식."
+      },
+      "NRG": {
+        "reason": "전력 계약 발표에도 장전 상승을 반납하고 −0.81%.",
+        "watch": "106.21USD 방어, 109.50USD 회복."
+      },
+      "ABT": {
+        "reason": "검사 수가 인상과 분유 소송 부담 완화 기대에 +4.17%.",
+        "watch": "109.43USD와 남은 분유 소송."
+      }
+    },
+    "next_checks": [
+      {
+        "title": "주간 실업수당 청구",
+        "detail": "예상 18만 9천 건, 이전 18만 1천 건(이전 회차 인용). 경기 둔화 신호가 이어지는지 본다."
+      },
+      {
+        "title": "올해 마지막 미국장",
+        "detail": "7,344.73을 되찾지 못하면 넉 달 연속 월간 하락이다. 조기 폐장은 없다."
+      },
+      {
+        "title": "중국 공장 장비 허가 만료",
+        "detail": "삼성전자·SK하이닉스의 2027년분 갱신을 확인한다."
+      },
+      {
+        "title": "미국 휴장 · 칩 통제법 발효",
+        "detail": "대중국 칩·장비 통제법이 시행된다. 휴장 중 중국의 대응이 나올 수 있다."
+      },
+      {
+        "title": "한국 새해 첫 거래",
+        "detail": "미국 이틀치와 연휴 소식을 한꺼번에 반영한다."
+      },
+      {
+        "title": "12월 ISM 제조업지수",
+        "detail": "이른 예상 55.0, 이전 55.4."
+      },
+      {
+        "title": "12월 고용보고서",
+        "detail": "11월 고용은 6천 명 감소였다. 1월 26~27일 FOMC 전 마지막 고용 지표다."
+      }
+    ],
+    "key_figure": {
+      "value": "약 92%",
+      "label": "S&P500에서 내린 종목",
+      "note": "14:42 EST 장중",
+      "detail": "업종 ETF 11개도 모두 하락 마감",
+      "direction": "down"
+    },
+    "source_labels": {
+      "nyse": "NYSE Group · 휴장 일정",
+      "cnbc_live": "CNBC · 12/30 시장 라이브",
+      "ap_close": "AP · 12/30 증시",
+      "bbg_wrap": "swissinfo(블룸버그) · 시장 종합",
+      "yahoo_live": "Yahoo · 12/30 시장 라이브",
+      "cnbc_movers": "CNBC · 12/30 특징주",
+      "fomc_minutes": "연준 · 12월 FOMC 의사록",
+      "yahoo_minutes": "Yahoo · 의사록 해설",
+      "cnbc_yield": "CNBC · 국채 금리",
+      "yahoo_cyber": "Yahoo · 보안주 강세",
+      "yahoo_wyoming": "Yahoo · 와이오밍 비상사태",
+      "fm_cyber": "FinancialMarkets.com · 보안주",
+      "inv_iren": "Investing.com · 아이렌",
+      "yahoo_musk": "Yahoo · 스페이스X와 앤트로픽",
+      "cnbc_snap": "CNBC · 스냅 합의",
+      "kt_oil": "코리아타임스 · 유가 정산",
+      "yahoo_abt": "Yahoo · 애보트",
+      "guru_abt": "GuruFocus · 애보트",
+      "fool_usar": "모틀리풀 · USA 레어어스",
+      "nsq_pmi": "Newsquawk · 시카고 PMI",
+      "asiatoday": "AsiaToday · 중국 공장 허가",
+      "admiral": "Admiral Markets · 주간 일정",
+      "bls": "미 노동통계국 · 발표 일정",
+      "us_pre": "주식 브리핑 · 12/30 미국 장전",
+      "us_close": "주식 브리핑 · 12/29 미국 마감",
+      "kitco_2024": "로이터 · 2024-12-30 마감",
+      "inv_2020": "로이터 · 2020년 보안주"
+    },
+    "view": {
+      "headline": "무서워서 던졌다기보다, 새해 전에 짐을 던 하루 같아요. 받쳐 주던 7,376선이 깨져서 바닥은 아직 확인되지 않았어요.",
+      "mood": {
+        "level": "caution",
+        "note": "'경계'가 더 짙어졌어요. 어제는 기술주가 유독 무거웠는데 오늘은 거의 다 내렸어요. 그래도 VIX가 16.83여서 '불안'이라고 부를 만큼 겁먹은 모습은 아니에요."
+      },
+      "drivers": [
+        {
+          "title": "의사록이 나오기 전에 이미 팔았다.",
+          "text": "S&P500은 의사록 발표 직전에 벌써 1% 넘게 내려 있었어요. 내용은 강했지만 금리는 거의 안 움직였고, 주가는 발표 직전보다 조금 높게 끝났어요. 나쁜 소식 자체보다 “굳이 들고 새해를 맞을 필요 있나” 하는 마음이 더 컸던 것으로 보여요.",
+          "sources": [
+            "fomc_minutes",
+            "yf_gspc",
+            "yf_tnx"
+          ]
+        },
+        {
+          "title": "금리가 곧 멈출 거라는 기대가 또 밀렸다.",
+          "text": "거의 모든 위원이 더 올려야 한다고 봤고, 한 번에 더 크게 올리자는 말까지 나왔어요. 시카고 경기 지표는 식는데 금리는 오른다니, 투자자에게는 기댈 구석이 줄었다고 느껴지기 쉬워요.",
+          "sources": [
+            "fomc_minutes",
+            "yahoo_minutes",
+            "nsq_pmi"
+          ]
+        },
+        {
+          "title": "칩주는 반등할 이유를 찾지 못했다.",
+          "text": "장전에 오르던 엔비디아와 마이크론이 개장하자 밀려 각각 −2.46%, −1.98%로 끝났어요. 금요일 대중국 칩 통제법이 시행되는데 미국은 쉬어요. 연휴에 무슨 소식이 나올지 모르니 미리 줄이려는 마음이 들기 쉬워요.",
+          "sources": [
+            "ap_close",
+            "us_pre",
+            "yf_nvda",
+            "yf_mu"
+          ]
+        },
+        {
+          "title": "해킹 뉴스가 쌓이자 보안주로 몰렸다.",
+          "text": "구글에 이어 주정부까지 뚫렸다는 소식은 “보안에는 돈을 아낄 수 없다”는 생각으로 이어지기 쉬워요. 다만 옥타가 264달러에서 254달러로 내려온 걸 보면, 뒤늦게 따라 산 사람은 하루 만에 손실일 수 있어요.",
+          "sources": [
+            "yahoo_cyber",
+            "yahoo_wyoming",
+            "yf_okta"
+          ]
+        },
+        {
+          "title": "좋은 소식도 오래 못 갔다.",
+          "text": "NRG는 큰 전력 계약을 발표하고도 장전 상승을 모두 돌려줬고, 희토류주는 이틀 급등분을 토해 냈어요. 반대로 스냅은 최대 5억 달러를 물게 됐는데도 올랐어요. 지금 시장은 새 희망보다 불확실한 일이 끝나는 쪽을 더 반기는 것으로 보여요.",
+          "sources": [
+            "us_pre",
+            "fool_usar",
+            "cnbc_snap",
+            "yf_nrg",
+            "yf_snap"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "title": "2024년 12월 30일, 산타 없이 끝난 연말",
+          "then": "연말 세금 정리와 비싼 주가, 금리 부담이 겹쳐 S&P500이 1.07% 내린 5,906.94로 마쳤어요. 11개 업종이 모두 내렸어요.",
+          "next": "31일에도 0.43% 더 내려 나흘 연속 하락으로 한 해를 끝냈어요.",
+          "after": "1월 10일 5,827.04까지 1.35% 더 밀렸다가 1월 23일에는 6,118.71로, 12월 30일보다 3.59% 높아졌어요.",
+          "difference": "그때는 연준이 금리를 내리던 때였어요. 지금은 올리는 중이고 10년물이 5%를 넘어서, 반등을 도와줄 힘이 더 약해요.",
+          "sources": [
+            "kitco_2024",
+            "yf_gspc"
+          ]
+        },
+        {
+          "title": "2020년 12월 18일, 솔라윈즈 해킹과 보안주 급등",
+          "then": "대형 해킹이 줄줄이 드러나며 크라우드스트라이크가 10.00%, 팔로알토가 7.30% 올랐어요(종가 기준).",
+          "next": "다음 거래일인 21일 크라우드스트라이크는 3.38% 더 올랐어요.",
+          "after": "22일 고점에서 1월 4일까지 10.85% 밀렸지만, 2월 16일에는 12월 18일보다 18.96% 높았어요.",
+          "difference": "그때는 지수가 최고치 근처였고 금리도 아주 낮았어요. 지금은 시장 전체가 내리는 중이고 옥타가 1년 새 이미 크게 올라 있어요.",
+          "sources": [
+            "inv_2020",
+            "cnbc_movers",
+            "yf_crwd",
+            "yf_panw"
+          ]
+        }
+      ],
+      "paths": {
+        "good": "31일(한국시간 1일 새벽 6시 마감)에 S&P500이 11월 종가 7,344.73을 되찾으면 넉 달 연속 하락은 피해요. 새해 첫 주에 7,376선까지 올라서고 엔비디아가 137.71달러를 회복하면, 이번 하락은 연말 정리였다고 볼 여지가 커져요.",
+        "caution": "30일 저가 7,300.64가 깨지면 사흘 하락이 연말 정리로만 보기는 어려워져요. 오늘처럼 장 초반에 괜찮다가 오후에 밀릴 수 있으니 아침 반등만 보고 안심하지 않는 게 좋아요. 한국은 1월 4일까지 쉬어서, 칩 통제법과 중국 공장 허가 소식을 개장 때 한꺼번에 맞을 수 있어요."
+      },
+      "estimated_at": "2026-12-31T06:25:27+09:00",
+      "input_cutoff": "2026-12-31T06:25:27+09:00",
+      "added_later": false
+    }
+  },
+  "execution": {
+    "scheduled_start": {
+      "new_york": "2026-12-30T16:15:00-05:00",
+      "kst": "2026-12-31T06:15:00+09:00",
+      "utc": "2026-12-30T21:15:00Z"
+    },
+    "actual_start": {
+      "new_york": "2026-12-30T16:15:27-05:00",
+      "kst": "2026-12-31T06:15:27+09:00",
+      "utc": "2026-12-30T21:15:27Z"
+    },
+    "start_offset_seconds": 27,
+    "delay_seconds": 27,
+    "early_seconds": 0,
+    "environment": "Claude Code 클라우드 예약 실행; Bash/Python/Git, gh api(REST), WebSearch·WebFetch, Yahoo Finance 차트 API. 체크아웃 /home/user/cost, main을 origin/main으로 fast-forward.",
+    "model_setting": "not_verified",
+    "request_commit": "2a31a186c6662d3f11166426f59c85ee4f9d463a",
+    "analysis_run_id": 52841617583,
+    "http_inspection": "not_performed",
+    "browser_inspection": "not_performed",
+    "mobile_zoom_inspection": "not_performed",
+    "dispatch_record": "dispatch/us-close-2026-12-30.json",
+    "analysis_status": "success (artifact us-analysis-52841617583 지문 일치, 요청 end_date 2026-12-30·반환 data_date 2026-12-29, 이전 거래일 배경 분석으로 사용)",
+    "analysis_artifact": "us-analysis-52841617583",
+    "analysis_digest_match": true,
+    "analysis_data_date": "2026-12-29"
+  }
+}
