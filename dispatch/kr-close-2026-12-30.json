@@ -1,0 +1,14 @@
+{
+  "report_id": "kr-close-2026-12-30",
+  "status": "queued",
+  "queued_at_kst": "2026-12-30T15:56:14+09:00",
+  "queued_at_utc": "2026-12-30T06:56:14Z",
+  "report_url": "https://meangyulim.github.io/cost/reports/kr-close-2026-12-30/",
+  "deployment_commit": "b2c059b08d38c7fcc62498aca7147971d888614a",
+  "deployment_run_id": 52698567684,
+  "deployment_conclusion": "success",
+  "kakao_summary": "12/30 폐장 코스피 5,177.80(−1.16%), 코스닥 +2.27%. 메모리 둔화 전망에 삼성전자 −2.76%, 하이닉스 −2.85%. 기관 9,194억 매도(잠정). 삼성바이오 +8.45%. 1/4 10시 개장.",
+  "send_tool_called": false,
+  "attempted_record_created": false,
+  "retry_count": 0
+}
