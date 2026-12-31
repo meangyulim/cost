@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-pre-2026-12-31",
+  "latest_id": "us-close-2026-12-31",
   "reports": [
+    {
+      "id": "us-close-2026-12-31",
+      "is_test": false,
+      "market": "US",
+      "session": "close",
+      "market_date": "2026-12-31",
+      "title": "12월 31일 미국장 마감 브리핑",
+      "summary": "S&P500 −0.90% 나흘째·넉 달 연속 하락으로 한 해 마감… 10년물 5.20%, 이란 공습 검토에 브렌트 90달러, 프리포트 +12.53%·제트블루 −13.13%·앤트로픽 −5.65%",
+      "as_of": "2027-01-01T06:00:00+09:00",
+      "queried_at": "2027-01-01T06:27:51+09:00",
+      "path": "reports/us-close-2026-12-31/"
+    },
     {
       "id": "us-pre-2026-12-31",
       "is_test": false,
