@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "latest_id": "us-close-2026-12-30",
+  "latest_id": "us-pre-2026-12-31",
   "reports": [
+    {
+      "id": "us-pre-2026-12-31",
+      "is_test": false,
+      "market": "US",
+      "session": "pre",
+      "market_date": "2026-12-31",
+      "title": "12월 31일 미국장 시작 전 브리핑",
+      "summary": "올해 마지막 거래일, 이란 공습 검토 보도에 WTI +5.70%·10년물 5.14%… 구리 관세 15%에 프리포트 장전 +11.73%, S&P500 선물 −0.4%, 넉 달 연속 하락 갈림길",
+      "as_of": "2026-12-31T06:00:00+09:00",
+      "queried_at": "2026-12-31T23:11:54+09:00",
+      "path": "reports/us-pre-2026-12-31/"
+    },
     {
       "id": "us-close-2026-12-30",
       "is_test": false,
