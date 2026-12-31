@@ -1,13 +1,13 @@
 {
-  "end_date": "2026-12-30",
+  "end_date": "2026-12-31",
   "watch": [
     "FCX",
-    "COP",
+    "ANT",
     "UAL",
-    "XEL",
-    "NVDA",
+    "XOM",
     "MU",
-    "PANW"
+    "NVDA",
+    "CRWV"
   ],
-  "requested_at": "2026-12-31T23:00:33+09:00"
+  "requested_at": "2027-01-01T06:16:30+09:00"
 }
