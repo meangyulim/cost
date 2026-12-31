@@ -1,6 +1,6 @@
 {
   "report_id": "us-close-2026-12-31",
-  "status": "attempted",
+  "status": "sent",
   "queued_at_kst": "2027-01-01T06:28:54+09:00",
   "queued_at_utc": "2026-12-31T21:28:54Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-close-2026-12-31/",
@@ -8,10 +8,16 @@
   "deployment_run_id": 53041137675,
   "deployment_conclusion": "success",
   "kakao_summary": "S&P500 −0.90%, 나흘째·넉 달 연속 하락으로 한 해 마감. 10년물 5.20%, 이란 공습 검토에 WTI +5.9%. 프리포트 +12.53%, 제트블루 −13.13%, 앤트로픽 −5.65%, 엔비디아 −1.33%. 한국 개장 1/4 10시.",
-  "send_tool_called": false,
+  "send_tool_called": true,
   "attempted_record_created": true,
   "retry_count": 0,
   "attempted_at_kst": "2027-01-01T06:29:03+09:00",
   "attempted_at_utc": "2026-12-31T21:29:03Z",
-  "workflow_run_id": 53041239048
+  "workflow_run_id": 53041239048,
+  "message_length": 199,
+  "kakao_result": "sent",
+  "kakao_http_status": 200,
+  "kakao_error_code": null,
+  "result_recorded_at_kst": "2027-01-01T06:29:07+09:00",
+  "result_recorded_at_utc": "2026-12-31T21:29:07Z"
 }
