@@ -1,6 +1,6 @@
 {
   "report_id": "us-pre-2026-12-31",
-  "status": "queued",
+  "status": "attempted",
   "queued_at_kst": "2026-12-31T23:13:04+09:00",
   "queued_at_utc": "2026-12-31T14:13:04Z",
   "report_url": "https://meangyulim.github.io/cost/reports/us-pre-2026-12-31/",
@@ -9,6 +9,9 @@
   "deployment_conclusion": "success",
   "kakao_summary": "이란 공습 검토 보도에 WTI +5.7%, 10년물 5.14%. 내일부터 구리 관세 15%, 프리포트 장전 +11.7%. S&P500 선물 −0.4%, 엔비디아 −1.0%. 11월 종가 7,344.73 못 넘으면 넉 달 연속 하락.",
   "send_tool_called": false,
-  "attempted_record_created": false,
-  "retry_count": 0
+  "attempted_record_created": true,
+  "retry_count": 0,
+  "attempted_at_kst": "2026-12-31T23:13:33+09:00",
+  "attempted_at_utc": "2026-12-31T14:13:33Z",
+  "workflow_run_id": 52979567141
 }
